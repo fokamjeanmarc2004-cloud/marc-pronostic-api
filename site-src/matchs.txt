@@ -7822,6 +7822,7 @@ pronostic_en: Over 1.5 goals
 pronostic_es: Más de 1,5 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 33-27-40
 score: 1-2
 analyse_en: Kick-off Saturday 28 November: 16:00 in Douala, Lagos and Paris, 15:00 in Accra and Dakar, 18:00 in Nairobi.
@@ -7829,11 +7830,13 @@ Manchester United are 19th with 14 goals scored but 23 conceded in 11 games; Bre
 Manchester United's defence concedes more than 2 goals a game and Brentford's attack is efficient: two or more goals look likely.
 My pick: Over 1.5 goals. Bigger odds: over 2.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Manchester United 0-4 Brentford. Prediction won ✅.
 analyse: Coup d'envoi samedi 28 novembre : 16h à Douala et à Paris, 15h à Abidjan et Dakar.
 Manchester United est 19e avec 14 buts marqués mais 23 encaissés en 11 matchs ; Brentford est 6e avec 20 buts marqués.
 Une défense de Manchester United qui prend plus de 2 buts par match et une attaque de Brentford efficace : deux buts ou plus sont probables.
 Mon choix : Plus de 1,5 but dans le match. Option plus grosse cote : plus de 2,5 buts.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Manchester United 0-4 Brentford. Pronostic gagné ✅.
 ---
 date: 2026-11-28 15:30
 competition: Bundesliga
@@ -7935,6 +7938,7 @@ pronostic_en: Atlético Madrid or draw
 pronostic_es: Atlético de Madrid o empate
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 15-22-63
 score: 0-1
 analyse_en: Kick-off Saturday 28 November: 18:30 in Douala, Lagos and Paris, 17:30 in Accra and Dakar, 20:30 in Nairobi.
@@ -7942,11 +7946,13 @@ Atlético Madrid are 3rd with 10 wins in 13 games and only 10 goals conceded. El
 Atlético have a top-table defence: I cover the draw to be safe.
 My pick: Atlético Madrid or draw. Bigger odds: Atlético Madrid to win.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Elche 2-3 Atlético Madrid. Prediction won ✅.
 analyse: Coup d'envoi samedi 28 novembre : 18h30 à Douala et à Paris, 17h30 à Abidjan et Dakar.
 Atlético Madrid est 3e avec 10 victoires en 13 matchs et seulement 10 buts encaissés. Elche est 19e avec 2 victoires.
 L'Atlético a la meilleure défense du haut de tableau : je couvre le nul par prudence.
 Mon choix : Atlético Madrid ou match nul. Option plus grosse cote : Atlético Madrid gagne.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Elche 2-3 Atlético Madrid. Pronostic gagné ✅.
 ---
 date: 2026-11-29 13:00
 competition: Premier League
