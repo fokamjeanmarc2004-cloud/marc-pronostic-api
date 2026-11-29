@@ -7916,6 +7916,7 @@ pronostic_en: Inter to score 2+ goals
 pronostic_es: El Inter marca 2 o más goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 72-18-10
 score: 2-0
 analyse_en: Kick-off Saturday 28 November: 20:45 in Douala, Lagos and Paris, 19:45 in Accra and Dakar, 22:45 in Nairobi.
@@ -7923,11 +7924,13 @@ Inter are 3rd with 9 wins in 12 games and 32 goals scored. Genoa are 10th, with 
 Inter score almost 3 goals a game: at least two goals at home look very likely.
 My pick: Inter to score 2+ goals. Bigger odds: Inter to win and over 2.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Internazionale 4-0 Genoa. Prediction won ✅.
 analyse: Coup d'envoi samedi 28 novembre : 20h45 à Douala et à Paris, 19h45 à Abidjan et Dakar.
 L'Inter est 3e avec 9 victoires en 12 matchs et 32 buts marqués. Gênes est 10e, avec 6 défaites.
 L'Inter marque près de 3 buts par match : au moins deux buts à domicile me paraissent très probables.
 Mon choix : Inter marque au moins 2 buts. Option plus grosse cote : Inter gagne et plus de 2,5 buts.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Inter 4-0 Genoa. Pronostic gagné ✅.
 ---
 date: 2026-11-28 18:30
 competition: Liga
