@@ -7966,6 +7966,7 @@ pronostic_en: Under 3.5 goals
 pronostic_es: Menos de 3,5 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 28-30-42
 score: 1-1
 analyse_en: Kick-off Sunday 29 November: 13:00 in Douala, Lagos and Paris, 12:00 in Accra and Dakar, 15:00 in Nairobi.
@@ -7973,11 +7974,13 @@ Everton are 9th (12 scored, 14 conceded); Liverpool are 4th with 18 scored and 1
 Neither side scores a lot and a derby is often tight: three goals at most looks the most likely.
 My pick: Under 3.5 goals. Bigger odds: under 2.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Everton 1-1 Liverpool. Prediction won ✅.
 analyse: Coup d'envoi dimanche 29 novembre : 13h à Douala et à Paris, 12h à Abidjan et Dakar.
 Everton est 9e (12 buts marqués, 14 encaissés) ; Liverpool est 4e avec 18 buts marqués et 10 encaissés en 11 matchs.
 Les deux équipes marquent peu à l'extérieur comme à domicile et un derby est souvent serré : trois buts maximum me paraissent le plus probable.
 Mon choix : Moins de 3,5 buts dans le match. Option plus grosse cote : moins de 2,5 buts.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Everton 1-1 Liverpool. Pronostic gagné ✅.
 ---
 date: 2026-11-29 16:15
 competition: Liga
@@ -8011,6 +8014,7 @@ pronostic_en: Over 2.5 goals
 pronostic_es: Más de 2,5 goles
 cote:
 bookmaker: 1xbet
+resultat: perdu
 proba: 25-22-53
 score: 1-3
 analyse_en: Kick-off Sunday 29 November: 15:00 in Douala, Lagos and Paris, 14:00 in Accra and Dakar, 17:00 in Nairobi.
@@ -8018,11 +8022,13 @@ Auxerre are 15th and have conceded 25 goals in 11 games; Marseille are 5th with 
 Both sides concede plenty: their games average more than 3 goals, so over 2.5 goals is a good bet.
 My pick: Over 2.5 goals. Bigger odds: over 3.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: AJ Auxerre 0-2 Marseille. Prediction lost ❌.
 analyse: Coup d'envoi dimanche 29 novembre : 15h à Douala et à Paris, 14h à Abidjan et Dakar.
 Auxerre est 15e et a encaissé 25 buts en 11 matchs ; Marseille est 5e avec 24 buts marqués (mais 17 encaissés).
 Deux équipes qui encaissent beaucoup : leurs matchs donnent en moyenne plus de 3 buts, donc plus de 2,5 buts est un bon pari.
 Mon choix : Plus de 2,5 buts dans le match. Option plus grosse cote : plus de 3,5 buts.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : AJ Auxerre 0-2 Marseille. Pronostic perdu ❌.
 ---
 date: 2026-11-29 17:30
 competition: Premier League
@@ -8033,6 +8039,7 @@ pronostic_en: Arsenal or draw
 pronostic_es: Arsenal o empate
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 45-28-27
 score: 1-0
 analyse_en: Kick-off Sunday 29 November: 17:30 in Douala, Lagos and Paris, 16:30 in Accra and Dakar, 19:30 in Nairobi.
@@ -8040,11 +8047,13 @@ Arsenal lead the table with 9 wins in 11 games and 28 points. Manchester City ar
 The big game of the weekend: Arsenal are solid at home, but City can catch anyone out. I cover the draw to be safe.
 My pick: Arsenal or draw. Bigger odds: Arsenal to win.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Arsenal 2-2 Manchester City. Prediction won ✅.
 analyse: Coup d'envoi dimanche 29 novembre : 17h30 à Douala et à Paris, 16h30 à Abidjan et Dakar.
 Arsenal est leader avec 9 victoires en 11 matchs et 28 points. Manchester City est 3e avec 22 points, mais déjà 3 défaites.
 Le choc du week-end : Arsenal est solide à domicile, mais City peut piéger n'importe qui. Je couvre le nul par prudence.
 Mon choix : Arsenal ou match nul. Option plus grosse cote : Arsenal gagne.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Arsenal 2-2 Manchester City. Pronostic gagné ✅.
 ---
 date: 2026-11-29 19:30
 competition: Bundesliga
