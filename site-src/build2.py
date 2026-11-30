@@ -1326,6 +1326,18 @@ button.cta{font:inherit;font-weight:700;cursor:pointer}
 .vm-row{display:flex;justify-content:space-between;gap:10px;font-size:14.5px;padding:8px 0;border-top:1px solid var(--line)}
 .vm-row span{color:var(--muted)}
 .vmomo .vcopy{margin-top:12px}
+.cdj{margin:14px auto 0;max-width:520px;background:#0f1a33;color:#fff;border:2px solid var(--gold);border-radius:16px;padding:14px 16px;text-align:left}
+.cdj *{opacity:1}
+.cdj-h{margin:0;font-weight:800;font-size:17px}
+.cdj-sub{margin:4px 0 10px;font-size:13.5px;color:#c9d3e6}
+.cdj-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:8px}
+.cdj-bk{font-weight:700;min-width:70px}
+.cdj-code{color:#ffd34d;font-size:22px;letter-spacing:2px;font-family:ui-monospace,Consolas,monospace;flex:1}
+.cdj .cdj-btn{width:auto;margin-top:0;padding:9px 16px}
+.cdj-reg{margin:6px 0 0;font-size:13.5px}
+.cdj-reg a{color:var(--gold);text-decoration:none}
+.cdj-warn{margin:10px 0 0;font-size:12px;color:#aab6cc}
+.cdj-h,.cdj-bk,.cdj-reg{color:#fff}
 .vwarn{color:#9b1c1c}
 p.vwarn[style]{background:var(--green-soft);color:var(--green-ink);font-weight:600}
 /* ---------- BARRE D'ONGLETS MOBILE ---------- */
@@ -1371,7 +1383,8 @@ body.has-sticky .tabbar{display:none}
 .vproof-card figcaption em{font-style:normal;font-size:12px;font-weight:800;color:#fff;background:var(--red);border-radius:6px;padding:2px 7px}
 .vproof-card figcaption strong{flex-basis:100%;color:#0f7a3d;font-size:15px}
 .vplans{display:grid;gap:12px;margin-top:8px}
-@media(min-width:760px){.vplans{grid-template-columns:repeat(3,1fr);align-items:stretch}}
+@media(min-width:760px){.vplans{grid-template-columns:repeat(2,1fr);align-items:stretch}}
+@media(min-width:1000px){.vplans{grid-template-columns:repeat(4,1fr)}}
 .vplan{position:relative;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 18px 18px;text-align:center;display:flex;flex-direction:column}
 .vplan.best{border:2px solid var(--green);box-shadow:var(--shadow-lg)}
 @media(max-width:759px){.vplan.best{order:-1;margin-top:10px}}
@@ -1954,7 +1967,7 @@ if(navigator.clipboard&&window.isSecureContext){{navigator.clipboard.writeText(t
   }}
 }}catch(err){{}}}});
 document.addEventListener("keydown",function(e){{var f=e.target.closest&&e.target.closest(".yt-facade");if(f&&(e.key==="Enter"||e.key===" ")){{e.preventDefault();f.click();}}}});</script>
-<link rel="stylesheet" href="style.css?v=2026-12f"><script>
+<link rel="stylesheet" href="style.css?v=2026-12h"><script>
 document.addEventListener("DOMContentLoaded",function(){{
   try{{
     var b=Math.floor(Date.now()/600000); /* recharge les coupons toutes les 10 min */
@@ -3189,9 +3202,10 @@ def mentions_page_ar():
 # ===== PAGE VIP (abonnement premium crypto) =====
 VIP_TG   = "https://t.me/Barcilone"
 VIP_PRICE = "400 $"  # prix annuel (voir VIP_PLANS pour toutes les formules)
-VIP_PRICE_XAF = "25 000 / 65 000 / 240 000 FCFA"   # montants Mobile Money des 3 formules
+VIP_PRICE_XAF = "10 000 / 25 000 / 65 000 / 240 000 FCFA"   # montants Mobile Money des 4 formules
 # Formules VIP : (cle, prix $, prix FCFA, prix mensuel equivalent, meilleure offre ?)
 VIP_PLANS = [
+ ("w1", "18 $", "10 000 FCFA", "", False),   # 7 jours (prix choisi par Marc le 29/11/2026)
  ("m1", "45 $", "25 000 FCFA", "25 000 FCFA", False),
  ("m3", "108 $", "65 000 FCFA", "≈ 21 700 FCFA", False),
  ("y1", "400 $", "240 000 FCFA", "20 000 FCFA", True),
@@ -3204,10 +3218,10 @@ VIP_FX = [("🇨🇲 🇬🇦 🇹🇩 🇨🇬", "FCFA (XAF)", 1, 1000), ("🇨
           ("🇹🇳 Tunisie", "Dinar (TND)", 0.005085, 1), ("🇪🇬 Égypte", "Livre (EGP)", 0.08998, 10), ("🇿🇦 Afrique du Sud", "Rand (ZAR)", 0.028472, 5), ("🇿🇲 Zambie", "Kwacha (ZMW)", 0.034451, 5),
           ("🇦🇴 Angola", "Kwanza (AOA)", 1.5905, 500), ("🇪🇹 Éthiopie", "Birr (ETB)", 0.28678, 100), ("🇲🇬 Madagascar", "Ariary (MGA)", 7.6649, 1000), ("🇧🇮 Burundi", "Franc (BIF)", 5.0767, 1000),
           ("🇬🇲 Gambie", "Dalasi (GMD)", 0.126135, 50), ("🇲🇷 Mauritanie", "Ouguiya (MRU)", 0.068473, 10), ("🇱🇷 Liberia", "Dollar (LRD)", 0.28868, 100), ("🌍 Crypto / autres pays", "Dollar (USD)", None, 1), ("🇪🇺 Europe", "Euro (EUR)", 0.001524, 1)]
-VIP_FX_L = {"fr": ("💱 Le prix dans ta monnaie", "Montants arrondis au taux du jour. Tu paies par Mobile Money (FCFA) ou en crypto ($) ; ce tableau t'aide à savoir combien ça fait chez toi.", "Pays", "Monnaie", "1 mois", "3 mois", "1 an"),
-            "en": ("💱 The price in your currency", "Rounded amounts at today's rate. You pay by Mobile Money (FCFA) or crypto ($); this table shows what it costs in your country.", "Country", "Currency", "1 month", "3 months", "1 year"),
-            "es": ("💱 El precio en tu moneda", "Importes redondeados al tipo de cambio del día. Pagas por Mobile Money (FCFA) o cripto ($).", "País", "Moneda", "1 mes", "3 meses", "1 año"),
-            "ar": ("💱 السعر بعملتك", "مبالغ تقريبية بسعر صرف اليوم. الدفع عبر Mobile Money (فرنك) أو العملات الرقمية ($).", "البلد", "العملة", "شهر", "3 أشهر", "سنة")}
+VIP_FX_L = {"fr": ("💱 Le prix dans ta monnaie", "Montants arrondis au taux du jour. Tu paies par Mobile Money (FCFA) ou en crypto ($) ; ce tableau t'aide à savoir combien ça fait chez toi.", "Pays", "Monnaie", "1 mois", "3 mois", "1 an", "7 jours"),
+            "en": ("💱 The price in your currency", "Rounded amounts at today's rate. You pay by Mobile Money (FCFA) or crypto ($); this table shows what it costs in your country.", "Country", "Currency", "1 month", "3 months", "1 year", "7 days"),
+            "es": ("💱 El precio en tu moneda", "Importes redondeados al tipo de cambio del día. Pagas por Mobile Money (FCFA) o cripto ($).", "País", "Moneda", "1 mes", "3 meses", "1 año", "7 días"),
+            "ar": ("💱 السعر بعملتك", "مبالغ تقريبية بسعر صرف اليوم. الدفع عبر Mobile Money (فرنك) أو العملات الرقمية ($).", "البلد", "العملة", "شهر", "3 أشهر", "سنة", "7 أيام")}
 def vip_fx_html(lang):
     import math
     L = VIP_FX_L[lang]
@@ -3215,9 +3229,9 @@ def vip_fx_html(lang):
         if rate is None: return usd
         v = math.ceil(x * rate / step) * step
         return f"{v:,}".replace(",", " ")
-    rows = "".join(f'<tr><td>{c}</td><td>{m}</td><td><b>{f(25000, r, st, "45")}</b></td><td>{f(65000, r, st, "108")}</td><td>{f(240000, r, st, "400")}</td></tr>' for c, m, r, st in VIP_FX)
+    rows = "".join(f'<tr><td>{c}</td><td>{m}</td><td><b>{f(10000, r, st, "18")}</b></td><td><b>{f(25000, r, st, "45")}</b></td><td>{f(65000, r, st, "108")}</td><td>{f(240000, r, st, "400")}</td></tr>' for c, m, r, st in VIP_FX)
     return (f'<details class="vcbox vfx"><summary>{L[0]}</summary><p class="muted" style="margin:0 0 10px">{L[1]}</p>'
-            f'<div class="vfxwrap"><table><thead><tr><th>{L[2]}</th><th>{L[3]}</th><th>{L[4]}</th><th>{L[5]}</th><th>{L[6]}</th></tr></thead><tbody>{rows}</tbody></table></div></details>')
+            f'<div class="vfxwrap"><table><thead><tr><th>{L[2]}</th><th>{L[3]}</th><th>{L[7]}</th><th>{L[4]}</th><th>{L[5]}</th><th>{L[6]}</th></tr></thead><tbody>{rows}</tbody></table></div></details>')
 # Photos de grosses cotes gagnantes (fichiers a placer dans le dossier site/), ex. "vip-proof-01.jpg"
 # (fichier, match, cote, en direct ?, gain paye ou "")
 VIP_PROOFS = [
@@ -3309,7 +3323,7 @@ CRYPTOS = [
 ]
 VIP_L = {
  "fr": {"proofs_period":'Du 4 au 14 novembre 2026 : 19 nouveaux tickets gagnants, dont un combiné NBA à la cote 25 (4 455 385 F) et un simple à 6 190 000 F, soit plus de 60,6 millions F encaissés. Et depuis le 29 septembre : 71 grosses cotes gagnées, dont 29 en live.',"modes_title":'4 façons de jouer avec le VIP',"modes":[('🎯', 'Côte de 2 VIP', 'Tous les jours', 'Un coupon court pour doubler ta mise, avec mon analyse.', 'Risque modéré'), ('🚀', 'Grosses cotes', 'Plusieurs fois par semaine', "Mes combinés à grosse cote : c'est ce que ma communauté adore. On vise gros avec une petite mise.", 'Risque élevé'), ('⚡', 'Live', 'Pendant les matchs', "Je repère les bons moments en direct et je t'envoie le pari au bon moment.", 'Selon le match'), ('🛡️', 'Haute confiance', "Quand l'occasion se présente", 'Mes sélections les plus solides, pour les jours où tu veux jouer plus prudent.', 'Risque plus faible')],"proofs":'Mes grosses cotes passées',"proofs_sub":'Quelques tickets gagnants partagés avec la communauté. Les gains passés ne garantissent pas les gains futurs.',"momo_title":'Payer par Mobile Money (Orange Money, MTN, Wave)',"momo_sub":"Envoie le montant de ta formule ({xaf}) sur l'un de ces numéros :","momo_name":'Bénéficiaire',"momo_amount":'Montant',"momo_copy":'Copier le numéro',"momo_tip":'Avant de valider, vérifie que le nom affiché correspond au bénéficiaire indiqué : FOKAM JEAN MARC pour Orange Money et MTN, ADADE JEANNE pour Wave.',"crypto_title":'Ou payer en crypto (tous pays)',"title":"VIP Cousin Marc : mes meilleurs coupons en avant-première (25 000 FCFA/mois)",
-  "desc":"Le VIP Cousin Marc : coupons exclusifs chaque jour, analyses complètes et canal privé. 25 000 FCFA par mois, 65 000 FCFA les 3 mois ou 240 000 FCFA l'année. Paiement Mobile Money (Orange, MTN, Wave) ou crypto.",
+  "desc":"Le VIP Cousin Marc : coupons exclusifs chaque jour, analyses complètes et canal privé. 10 000 FCFA les 7 jours, 25 000 FCFA par mois, 65 000 FCFA les 3 mois ou 240 000 FCFA l'année. Paiement Mobile Money (Orange, MTN, Wave) ou crypto.",
   "eyebrow":"Accès VIP · 25 000 FCFA / mois",
   "h1":"Mes meilleurs coupons, <em>avant tout le monde.</em>",
   "sub":"Sur les canaux gratuits, tu vois une partie de mon travail. Dans le VIP, tu reçois tout : les coupons exclusifs, mes analyses complètes et un accès direct à moi.",
@@ -3322,7 +3336,7 @@ VIP_L = {
   "how":[("📲","Les coupons arrivent dans le canal privé","Chaque jour de match, je publie mes sélections VIP dans le canal Telegram réservé aux membres, avant les matchs."),
          ("🧠","Chaque choix est expliqué","Tu sais pourquoi je joue ce match, quelle cote viser et combien de risque il y a. Tu apprends à parier mieux, pas juste à copier."),
          ("💬","Tu peux me poser tes questions","Un doute sur un ticket, une cote qui a bougé ? Tu m'écris directement dans le canal privé.")],
-  "price_title":"Choisis ta formule", "price_label":"Inclus dans toutes les formules", "per_month":"/ mois", "plan_cta":"Choisir", "plans":{"m1":("1 mois",""),"m3":("3 mois","Économise 10 000 FCFA"),"y1":("1 an","Économise 60 000 FCFA")}, "best":"Meilleure offre",
+  "price_title":"Choisis ta formule", "price_label":"Inclus dans toutes les formules", "per_month":"/ mois", "plan_cta":"Choisir", "per_day":"/ jour", "plans":{"w1":("7 jours","Pour tester le VIP"),"m1":("1 mois",""),"m3":("3 mois","Économise 10 000 FCFA"),"y1":("1 an","Économise 60 000 FCFA")}, "best":"Meilleure offre",
   "price_list":['Côte de 2 VIP tous les jours', 'Grosses cotes pour viser gros (petite mise)', 'Pronostics en live pendant les matchs', 'Sélections haute confiance', 'Analyses complètes + canal privé', "Paiement unique : pas d'abonnement caché"],
   "price_cta":"Payer maintenant ↓",
   "pay_title":"Payer en 2 minutes", "choose":"Choisis ta crypto et envoie le montant de ta formule (45 $, 108 $ ou 400 $) :",
@@ -3340,7 +3354,7 @@ VIP_L = {
   "final_title":"Prêt à passer au niveau supérieur ?", "final_sub":"Rejoins le canal privé et reçois mes coupons VIP dès demain.",
   "disc":"18+ · Les paris comportent des risques : aucun gain n'est garanti. Ne mise que ce que tu peux te permettre de perdre."},
  "en": {"proofs_period":'From 4 to 14 November 2026: 19 new winning tickets, including an NBA accumulator at odds of 25 (4,455,385 F) and a single bet worth 6,190,000 F, over 60.6 million F cashed out. And since 29 September: 71 big odds won, 29 of them live.',"modes_title":'4 ways to play with the VIP',"modes":[('🎯', 'VIP odds of 2', 'Every day', 'A short coupon to double your stake, with my analysis.', 'Moderate risk'), ('🚀', 'Big odds', 'Several times a week', 'My big-odds accumulators: what my community loves most. Aim high with a small stake.', 'High risk'), ('⚡', 'Live', 'During matches', 'I spot the right moments live and send you the bet at the right time.', 'Depends on the match'), ('🛡️', 'High confidence', 'When the chance comes', 'My most solid picks, for the days you want to play it safer.', 'Lower risk')],"proofs":'My past big odds',"proofs_sub":"A few winning tickets shared with the community. Past wins don't guarantee future wins.","momo_title":'Pay with Mobile Money (Orange Money, MTN, Wave)',"momo_sub":'Send your plan amount ({xaf}) to one of these numbers:',"momo_name":'Recipient',"momo_amount":'Amount',"momo_copy":'Copy number',"momo_tip":'Before confirming, check that the name shown matches the recipient: FOKAM JEAN MARC for Orange Money and MTN, ADADE JEANNE for Wave.',"crypto_title":'Or pay with crypto (all countries)',"title":"Cousin Marc VIP: my best coupons, before everyone else (25,000 FCFA/month)",
-  "desc":"Cousin Marc VIP: exclusive coupons every day, full analysis and a private channel. 25,000 FCFA a month, 65,000 FCFA for 3 months or 240,000 FCFA a year. Mobile Money (Orange, MTN, Wave) or crypto payment.",
+  "desc":"Cousin Marc VIP: exclusive coupons every day, full analysis and a private channel. 10,000 FCFA for 7 days, 25,000 FCFA a month, 65,000 FCFA for 3 months or 240,000 FCFA a year. Mobile Money (Orange, MTN, Wave) or crypto payment.",
   "eyebrow":"VIP access · 25,000 FCFA / month",
   "h1":"My best coupons, <em>before everyone else.</em>",
   "sub":"On the free channels you see part of my work. In the VIP you get everything: exclusive coupons, my full analysis and direct access to me.",
@@ -3353,7 +3367,7 @@ VIP_L = {
   "how":[("📲","Coupons land in the private channel","On every match day I post my VIP picks in the members-only Telegram channel, before kick-off."),
          ("🧠","Every pick is explained","You know why I play a match, which odds to target and how much risk there is. You learn to bet better, not just copy."),
          ("💬","You can ask me questions","Unsure about a ticket or the odds moved? Message me directly in the private channel.")],
-  "price_title":"Choose your plan", "price_label":"Included in every plan", "per_month":"/ month", "plan_cta":"Choose", "plans":{"m1":("1 month",""),"m3":("3 months","Save 10,000 FCFA"),"y1":("1 year","Save 60,000 FCFA")}, "best":"Best value",
+  "price_title":"Choose your plan", "price_label":"Included in every plan", "per_month":"/ month", "plan_cta":"Choose", "per_day":"/ day", "plans":{"w1":("7 days","To try the VIP"),"m1":("1 month",""),"m3":("3 months","Save 10,000 FCFA"),"y1":("1 year","Save 60,000 FCFA")}, "best":"Best value",
   "price_list":['VIP odds of 2 every day', 'Big odds to aim high (small stake)', 'Live tips during matches', 'High-confidence picks', 'Full analysis + private channel', 'One-time payment: no hidden subscription'],
   "price_cta":"Pay now ↓",
   "pay_title":"Pay in 2 minutes", "choose":"Choose your crypto and send your plan amount (45 $, 108 $ or 400 $):",
@@ -3371,7 +3385,7 @@ VIP_L = {
   "final_title":"Ready to level up?", "final_sub":"Join the private channel and get my VIP coupons from tomorrow.",
   "disc":"18+ · Betting involves risk: no win is guaranteed. Only stake what you can afford to lose."},
  "es": {"proofs_period":'Del 4 al 14 de noviembre de 2026: 19 nuevos tickets ganadores, entre ellos una combinada de NBA a cuota 25 (4 455 385 F) y una simple de 6 190 000 F, más de 60,6 millones F cobrados. Y desde el 29 de septiembre: 71 cuotas altas ganadas, 29 de ellas en vivo.',"modes_title":'4 formas de jugar con el VIP',"modes":[('🎯', 'Cuota de 2 VIP', 'Todos los días', 'Un cupón corto para duplicar tu apuesta, con mi análisis.', 'Riesgo moderado'), ('🚀', 'Cuotas altas', 'Varias veces por semana', 'Mis combinadas de cuota alta: lo que más gusta a mi comunidad. Apunta alto con poca apuesta.', 'Riesgo alto'), ('⚡', 'En vivo', 'Durante los partidos', 'Detecto los buenos momentos en directo y te envío la apuesta a tiempo.', 'Según el partido'), ('🛡️', 'Alta confianza', 'Cuando surge la ocasión', 'Mis selecciones más sólidas, para los días en que quieres jugar más prudente.', 'Riesgo menor')],"proofs":'Mis cuotas altas pasadas',"proofs_sub":'Algunos tickets ganadores compartidos con la comunidad. Las ganancias pasadas no garantizan las futuras.',"momo_title":'Pagar con Mobile Money (Orange Money, MTN, Wave)',"momo_sub":'Envía el importe de tu plan ({xaf}) a uno de estos números:',"momo_name":'Beneficiario',"momo_amount":'Importe',"momo_copy":'Copiar número',"momo_tip":'Antes de confirmar, comprueba que el nombre coincide con el beneficiario: FOKAM JEAN MARC para Orange Money y MTN, ADADE JEANNE para Wave.',"crypto_title":'O pagar en cripto (todos los países)',"title":"VIP Cousin Marc: mis mejores cupones, antes que nadie (25 000 FCFA/mes)",
-  "desc":"VIP Cousin Marc: cupones exclusivos cada día, análisis completos y canal privado. 25 000 FCFA al mes, 65 000 FCFA por 3 meses o 240 000 FCFA al año. Pago por Mobile Money (Orange, MTN, Wave) o cripto.",
+  "desc":"VIP Cousin Marc: cupones exclusivos cada día, análisis completos y canal privado. 10 000 FCFA por 7 días, 25 000 FCFA al mes, 65 000 FCFA por 3 meses o 240 000 FCFA al año. Pago por Mobile Money (Orange, MTN, Wave) o cripto.",
   "eyebrow":"Acceso VIP · 25 000 FCFA / mes",
   "h1":"Mis mejores cupones, <em>antes que nadie.</em>",
   "sub":"En los canales gratuitos ves una parte de mi trabajo. En el VIP lo recibes todo: cupones exclusivos, mis análisis completos y acceso directo a mí.",
@@ -3384,7 +3398,7 @@ VIP_L = {
   "how":[("📲","Los cupones llegan al canal privado","Cada día de partido publico mis selecciones VIP en el canal de Telegram exclusivo para miembros, antes de los partidos."),
          ("🧠","Cada elección está explicada","Sabes por qué juego ese partido, qué cuota buscar y cuánto riesgo hay. Aprendes a apostar mejor, no solo a copiar."),
          ("💬","Puedes hacerme preguntas","¿Dudas con un ticket o la cuota cambió? Escríbeme directamente en el canal privado.")],
-  "price_title":"Elige tu plan", "price_label":"Incluido en todos los planes", "per_month":"/ mes", "plan_cta":"Elegir", "plans":{"m1":("1 mes",""),"m3":("3 meses","Ahorra 10 000 FCFA"),"y1":("1 año","Ahorra 60 000 FCFA")}, "best":"Mejor oferta",
+  "price_title":"Elige tu plan", "price_label":"Incluido en todos los planes", "per_month":"/ mes", "plan_cta":"Elegir", "per_day":"/ día", "plans":{"w1":("7 días","Para probar el VIP"),"m1":("1 mes",""),"m3":("3 meses","Ahorra 10 000 FCFA"),"y1":("1 año","Ahorra 60 000 FCFA")}, "best":"Mejor oferta",
   "price_list":['Cuota de 2 VIP todos los días', 'Cuotas altas para apuntar alto (apuesta pequeña)', 'Pronósticos en vivo durante los partidos', 'Selecciones de alta confianza', 'Análisis completos + canal privado', 'Pago único: sin suscripción oculta'],
   "price_cta":"Pagar ahora ↓",
   "pay_title":"Paga en 2 minutos", "choose":"Elige tu cripto y envía el importe de tu plan (45 $, 108 $ o 400 $):",
@@ -3402,7 +3416,7 @@ VIP_L = {
   "final_title":"¿Listo para subir de nivel?", "final_sub":"Únete al canal privado y recibe mis cupones VIP desde mañana.",
   "disc":"18+ · Las apuestas conllevan riesgo: ninguna ganancia está garantizada. Apuesta solo lo que puedas permitirte perder."},
  "ar": {"proofs_period":'من 4 إلى 14 نوفمبر 2026: 19 تذكرة رابحة جديدة، منها رهان مركب في NBA بنسبة 25 (4 455 385 F) ورهان بسيط بقيمة 6 190 000 F، أي أكثر من 60.6 مليون F من الأرباح. ومنذ 29 سبتمبر: 71 نسبة كبيرة رابحة، منها 29 مباشرة.',"modes_title":'4 طرق للعب مع VIP',"modes":[('🎯', 'رهان بضعف 2 VIP', 'يوميًا', 'قسيمة قصيرة لمضاعفة رهانك مع تحليلي.', 'مخاطرة متوسطة'), ('🚀', 'نسب كبيرة', 'عدة مرات أسبوعيًا', 'رهاناتي المركبة ذات النسب الكبيرة: ما يحبه مجتمعي أكثر. استهدف ربحًا كبيرًا برهان صغير.', 'مخاطرة عالية'), ('⚡', 'مباشر (لايف)', 'أثناء المباريات', 'ألتقط اللحظات المناسبة مباشرة وأرسل لك الرهان في الوقت المناسب.', 'حسب المباراة'), ('🛡️', 'ثقة عالية', 'عند توفر الفرصة', 'أكثر اختياراتي ثباتًا، للأيام التي تريد فيها اللعب بحذر أكبر.', 'مخاطرة أقل')],"proofs":'نسبي الكبيرة السابقة',"proofs_sub":'بعض التذاكر الرابحة التي شاركتها مع المجتمع. الأرباح السابقة لا تضمن الأرباح المستقبلية.',"momo_title":'الدفع عبر Mobile Money (Orange Money وMTN وWave)',"momo_sub":'أرسل مبلغ خطتك ({xaf}) إلى أحد هذه الأرقام:',"momo_name":'المستفيد',"momo_amount":'المبلغ',"momo_copy":'نسخ الرقم',"momo_tip":'قبل التأكيد، تحقق من أن الاسم يطابق المستفيد: FOKAM JEAN MARC لـ Orange Money وMTN، وADADE JEANNE لـ Wave.',"crypto_title":'أو الدفع بالعملات الرقمية (كل الدول)',"title":"VIP Cousin Marc: أفضل قسائمي قبل الجميع (25 000 فرنك شهريًا)",
-  "desc":"VIP Cousin Marc: قسائم حصرية يوميًا وتحليلات كاملة وقناة خاصة. 25 000 فرنك شهريًا، 65 000 فرنك لـ 3 أشهر أو 240 000 فرنك للسنة. الدفع عبر Mobile Money (Orange وMTN وWave) أو بالعملات الرقمية.",
+  "desc":"VIP Cousin Marc: قسائم حصرية يوميًا وتحليلات كاملة وقناة خاصة. 10 000 فرنك لـ 7 أيام، 25 000 فرنك شهريًا، 65 000 فرنك لـ 3 أشهر أو 240 000 فرنك للسنة. الدفع عبر Mobile Money (Orange وMTN وWave) أو بالعملات الرقمية.",
   "eyebrow":"اشتراك VIP · 25 000 فرنك شهريًا",
   "h1":"أفضل قسائمي، <em>قبل الجميع.</em>",
   "sub":"في القنوات المجانية ترى جزءًا من عملي. في VIP تحصل على كل شيء: القسائم الحصرية وتحليلاتي الكاملة وتواصل مباشر معي.",
@@ -3415,7 +3429,7 @@ VIP_L = {
   "how":[("📲","القسائم تصل إلى القناة الخاصة","في كل يوم مباريات أنشر اختياراتي VIP في قناة تيليغرام المخصصة للأعضاء قبل المباريات."),
          ("🧠","كل اختيار مشروح","تعرف لماذا أختار المباراة وما الاحتمال المستهدف وحجم المخاطرة. تتعلم المراهنة بشكل أفضل، لا مجرد النسخ."),
          ("💬","يمكنك طرح أسئلتك","لديك شك في تذكرة أو تغيرت النسبة؟ راسلني مباشرة في القناة الخاصة.")],
-  "price_title":"اختر خطتك", "price_label":"مشمول في كل الخطط", "per_month":"/ شهر", "plan_cta":"اختيار", "plans":{"m1":("شهر واحد",""),"m3":("3 أشهر","وفّر 10 000 فرنك"),"y1":("سنة","وفّر 60 000 فرنك")}, "best":"أفضل عرض",
+  "price_title":"اختر خطتك", "price_label":"مشمول في كل الخطط", "per_month":"/ شهر", "plan_cta":"اختيار", "per_day":"/ يوم", "plans":{"w1":("7 أيام","لتجربة VIP"),"m1":("شهر واحد",""),"m3":("3 أشهر","وفّر 10 000 فرنك"),"y1":("سنة","وفّر 60 000 فرنك")}, "best":"أفضل عرض",
   "price_list":['رهان بضعف 2 VIP يوميًا', 'نسب كبيرة لأرباح أكبر (رهان صغير)', 'توقعات مباشرة أثناء المباريات', 'اختيارات عالية الثقة', 'تحليلات كاملة + قناة خاصة', 'دفعة واحدة: بدون اشتراك مخفي'],
   "price_cta":"ادفع الآن ↓",
   "pay_title":"ادفع في دقيقتين", "choose":"اختر عملتك وأرسل مبلغ خطتك (45 $ أو 108 $ أو 400 $):",
@@ -3463,7 +3477,7 @@ def vip_page(lang):
         btn='' if best else ' alt'
         plans+=(f'<div class="vplan{cls}">{badge}'
                 f'<p class="vp-name">{name}</p><div class="vp-price">{xaf}</div><p class="vp-xaf">{usd} (crypto)</p>'
-                f'<p class="vp-pm">{pm} {L["per_month"]}</p>{save_html}'
+                + (f'<p class="vp-pm">≈ 1 430 FCFA {L["per_day"]}</p>' if key=="w1" else f'<p class="vp-pm">{pm} {L["per_month"]}</p>') + f'{save_html}'
                 f'<a class="cta{btn}" href="#paiement">{L["plan_cta"]}</a></div>')
     steps="".join(f'<li>{x}</li>' for x in L["steps"])
     faq="".join(f'<details{" open" if i==0 else ""}><summary>{q}</summary><p>{a}</p></details>' for i,(q,a) in enumerate(L["faq"]))
@@ -5432,9 +5446,33 @@ TPI_HISTORY = [
  {"date":"27/06/2026","x1bet":"coupon-tpi-1xbet-2026-06-27.jpg","melbet":"coupon-tpi-melbet-2026-06-27.jpg"},
 ]
 
+# ---- Code de reservation du jour (Cote de 2) : le bot Telegram ecrit promo/code-du-jour.json
+#      (message « code 1xbet ABC123 »), la page le lit en direct et ne l'affiche que le jour meme.
+CDJ_L = {
+ "fr": ("🎟️ Code de réservation du jour", "Copie le code, ouvre ton bookmaker, va dans le coupon → « Charger un code » : le ticket se remplit tout seul.", "Copier", "Copié ✓", "Pas encore de compte {bk} ? Inscris-toi avec le code promo", "Vérifie les matchs et ta mise avant de valider. Aucun gain n'est garanti."),
+ "en": ("🎟️ Today's booking code", "Copy the code, open your bookmaker, go to the bet slip → \"Load booking code\": the slip fills itself.", "Copy", "Copied ✓", "No {bk} account yet? Sign up with promo code", "Check the matches and your stake before placing the bet. No win is guaranteed."),
+ "es": ("🎟️ Código de reserva del día", "Copia el código, abre tu casa de apuestas, ve al cupón → «Cargar código»: el boleto se llena solo.", "Copiar", "Copiado ✓", "¿Aún sin cuenta {bk}? Regístrate con el código promocional", "Revisa los partidos y tu apuesta antes de validar. Ninguna ganancia está garantizada."),
+ "ar": ("🎟️ كود الحجز لليوم", "انسخ الكود، افتح موقع المراهنة، اذهب إلى القسيمة ← «تحميل كود»: تمتلئ التذكرة تلقائيًا.", "نسخ", "تم النسخ ✓", "ليس لديك حساب {bk} بعد؟ سجّل بالرمز الترويجي", "تحقق من المباريات ومبلغ الرهان قبل التأكيد. لا يوجد ربح مضمون."),
+}
+def code_du_jour_html(lang):
+    L = CDJ_L[lang]
+    bks = {b["slug"].replace("code-promo-", ""): (b["name"], b["site"], b["code"]) for b in BOOKMAKERS}
+    data = json.dumps({k: bks[k] for k in ("1xbet", "melbet", "paripesa", "winwin", "megapari") if k in bks}, ensure_ascii=False)
+    js = ("(function(){var B=" + data + ",L=" + json.dumps(L, ensure_ascii=False) + ";var box=document.currentScript.previousElementSibling;if(!window.fetch||!box)return;"
+          "var d=new Date(Date.now()+3600000).toISOString().slice(0,10);"
+          "fetch('" + GH_BASE + "/promo/code-du-jour.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(j){"
+          "if(!j||j.date!==d||!j.codes||!j.codes.length)return;var h='<p class=\"cdj-h\">'+L[0]+'</p><p class=\"cdj-sub\">'+L[1]+'</p>';"
+          "j.codes.forEach(function(c){var k=String(c.bk||'').toLowerCase(),b=B[k]||[c.bk,'',''],code=String(c.code||'').replace(/[^A-Za-z0-9]/g,'');if(!code)return;"
+          "h+='<div class=\"cdj-row\"><span class=\"cdj-bk\">'+b[0]+'</span><b class=\"cdj-code\" translate=\"no\">'+code+'</b><button type=\"button\" class=\"vcopy cdj-btn\" data-c=\"'+code+'\">'+L[2]+'</button></div>';"
+          "if(b[1])h+='<p class=\"cdj-reg\">'+L[4].replace('{bk}',b[0])+' <a href=\"'+b[1]+'\" rel=\"sponsored nofollow\" target=\"_blank\"><b translate=\"no\">'+b[2]+'</b> →</a></p>';});"
+          "h+='<p class=\"cdj-warn\">'+L[5]+'</p>';box.innerHTML=h;box.hidden=false;"
+          "box.querySelectorAll('.cdj-btn').forEach(function(x){x.onclick=function(){try{cmCopy(x.getAttribute('data-c'));x.textContent=L[3];}catch(e){}}});"
+          "}).catch(function(){})})();")
+    return f'<div class="cdj" hidden></div><script>{js}</script>'
+
 def cote2_history_html(lang, alt):
     u=f"{GH_BASE}/cote2.jpg"
-    return f'<img src="{u}" data-gh="{u}" alt="{alt}" class="couponimg" loading="lazy" decoding="async">'
+    return f'<img src="{u}" data-gh="{u}" alt="{alt}" class="couponimg" loading="lazy" decoding="async">' + code_du_jour_html(lang)
 
 # ===== PAGES PAYS (SEO local) =====
 # Chaque pays genere :

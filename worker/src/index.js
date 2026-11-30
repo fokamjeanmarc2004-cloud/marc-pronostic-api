@@ -215,8 +215,55 @@ async function addVipProof(env, bytes, info) {
   throw new Error("GitHub : conflit, réessaie");
 }
 
-const VIP_POST = "━━━━━━━━━━━━━━━━━━━━━━━━━━\n⭐ ENCORE UN TICKET GAGNANT DANS LE VIP\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🏆 Mes tickets gagnants : https://cousinmarc-pronostic.com/vip.html#preuves\n💳 Dès 25 000 FCFA par mois · Orange Money, MTN, Wave ou crypto\n👉 https://cousinmarc-pronostic.com/vip.html\n━━━━━━━━━━━━━━━━━━━━━━━━━━\nAucun gain n'est garanti.";
+const VIP_POST = "━━━━━━━━━━━━━━━━━━━━━━━━━━\n⭐ ENCORE UN TICKET GAGNANT DANS LE VIP\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n🏆 Mes tickets gagnants : https://cousinmarc-pronostic.com/vip.html#preuves\n💳 Dès 10 000 FCFA les 7 jours · Orange Money, MTN, Wave ou crypto\n👉 https://cousinmarc-pronostic.com/vip.html\n━━━━━━━━━━━━━━━━━━━━━━━━━━\nAucun gain n'est garanti.";
 
+
+
+// ---------------------------------------------------------------- Code de reservation du jour (message « code 1xbet ABC123 »)
+// Ecrit promo/code-du-jour.json : la page d'accueil et les pages Cote de 2 l'affichent sous le coupon, le jour meme seulement.
+const CDJ_BK = ["1xbet", "melbet", "paripesa", "winwin", "megapari"];
+export function parseCodes(text) {
+  const out = []; let clear = false;
+  for (const raw of (text || "").split(/\r?\n/)) {
+    const w = raw.trim().split(/\s+/).filter(Boolean);
+    if (!w.length || !/^codes?$/i.test(w[0])) continue;
+    if (w[1] && /^(effacer|supprimer|stop|aucun)$/i.test(w[1])) { clear = true; continue; }
+    let bk = "1xbet", code = w[1] || "";
+    if (w[2] && CDJ_BK.includes(w[1].toLowerCase())) { bk = w[1].toLowerCase(); code = w[2]; }
+    code = code.replace(/[^A-Za-z0-9]/g, "").toUpperCase();
+    if (code.length >= 4 && code.length <= 20) out.push({ bk, code });
+  }
+  return { clear, codes: out };
+}
+async function handleCodes(env, chatId, msgText) {
+  const p = parseCodes(msgText);
+  if (!p.clear && !p.codes.length) { await reply(env, chatId, "❓ Écris par exemple :\ncode 1xbet ABC123\ncode melbet XYZ789"); return; }
+  const today = new Date(Date.now() + 3600000).toISOString().slice(0, 10); // date de Douala
+  const path = "promo/code-du-jour.json";
+  try {
+    const cur = await gh(env, `contents/${path}?ref=main`);
+    let sha, old = { date: "", codes: [] };
+    if (cur.ok) {
+      const meta = await cur.json(); sha = meta.sha;
+      try { old = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(meta.content.replace(/\n/g, "")), (ch) => ch.charCodeAt(0)))); } catch (e) {}
+    }
+    let codes = p.clear ? [] : (old.date === today ? (old.codes || []) : []);
+    for (const c of p.codes) { codes = codes.filter((x) => x.bk !== c.bk); codes.push(c); }
+    const body = new TextEncoder().encode(JSON.stringify({ date: today, codes }, null, 1));
+    const r = await gh(env, `contents/${path}`, {
+      method: "PUT", headers: { "content-type": "application/json" },
+      body: JSON.stringify({ message: "Code de reservation du jour depuis Telegram", content: toBase64(body), branch: "main", ...(sha ? { sha } : {}),
+        committer: { name: "cousinmarc-bot", email: "cousinmarc-bot@users.noreply.github.com" } }),
+    });
+    if (!r.ok) throw new Error(`GitHub ${r.status}`);
+    await reply(env, chatId, codes.length
+      ? `✅ Code du jour sur le site (accueil + Côte de 2), visible dans 1 à 5 minutes :\n${codes.map((c) => `• ${c.bk} : ${c.code}`).join("\n")}\nDemain il disparaît tout seul.`
+      : "✅ Code du jour enlevé du site.");
+  } catch (e) {
+    console.log("code", e.message);
+    await reply(env, chatId, "⚠️ Impossible de mettre le code sur le site (vérifie la clé GITHUB_TOKEN dans Cloudflare).");
+  }
+}
 
 // ---------------------------------------------------------------- Resultats des matchs (message « score »)
 // Une ligne par match :  score Roma Real 2-1 gagné   (ou perdu / remboursé ; le score est facultatif)
@@ -640,6 +687,7 @@ async function handleUpdate(update, env) {
     return;
   }
   if (msg.text && /^\s*(score|scores)\b/i.test(msg.text)) { await handleScores(env, chatId, msg.text); return; }
+  if (msg.text && /^\s*codes?\s+\S/i.test(msg.text)) { await handleCodes(env, chatId, msg.text); return; }
 
   let fileId = null, asPhoto = true;
   if (msg.photo && msg.photo.length) fileId = msg.photo[msg.photo.length - 1].file_id;

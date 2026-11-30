@@ -1,12 +1,12 @@
-C:\Users\GLC\Documents\marc-pronostic-api\site-src\build2.py:3454: SyntaxWarning: invalid escape sequence '\w'
-  f'<div class="vproofs">{imgs}</div><p class="muted" style="font-size:13px;margin-top:12px">{L["proofs_sub"]}</p></section>' + '<script>(function(){var R="https://raw.githubusercontent.com/fokamjeanmarc2004-cloud/marc-pronostic-api/main/promo/preuves/";var g=document.querySelector(".vproofs");if(!g||!window.fetch)return;fetch(R+"preuves.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(l){l.filter(function(p){return /^tg-/.test(p.file)}).slice(0,30).reverse().forEach(function(p){var f=document.createElement("figure");f.className="vproof-card";var i=document.createElement("img");i.src=R+p.file;i.loading="lazy";i.alt=(p.titre||"")+" - Cousin Marc";var c=document.createElement("figcaption");var s=document.createElement("span");s.textContent=(p.titre||"").replace(/^[^\w(]+/,"");c.appendChild(s);if(p.cote){var b=document.createElement("b");b.textContent="@"+p.cote;c.appendChild(b)}if(p.gain){var t=document.createElement("strong");t.textContent="✅ "+p.gain;c.appendChild(t)}f.appendChild(i);f.appendChild(c);g.insertBefore(f,g.firstChild)})}).catch(function(){})})();</script>')
-C:\Users\GLC\Documents\marc-pronostic-api\site-src\build2.py:2791: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+C:\Users\GLC\Documents\marc-pronostic-api\site-src\build2.py:3468: SyntaxWarning: invalid escape sequence '\w'
+  f'<div class="vproofs">{imgs}</div><p class="muted" style="font-size:13px;margin-top:12px">{L["proofs_sub"]}</p></section>' + '<script>(function(){var R="https://raw.githubusercontent.com/fokamjeanmarc2004-cloud/marc-pronostic-api/main/promo/preuves/";var g=document.querySelector(".vproofs");if(!g||!window.fetch)return;fetch(R+"preuves.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(l){l.filter(function(p){return /^tg-/.test(p.file)}).slice(0,30).reverse().forEach(function(p){var f=document.createElement("figure");f.className="vproof-card";var i=document.createElement("img");i.src=R+p.file;i.loading="lazy";i.alt=(p.titre||"")+" - Cousin Marc";var c=document.createElement("figcaption");var s=document.createElement("span");s.textContent=(p.titre||"").replace(/^[^\w(]+/,"");c.appendChild(s);if(p.cote){var b=document.createElement("b");b.textContent="@"+p.cote;c.appendChild(b)}if(p.gain){var t=document.createElement("strong");t.textContent="\u2705 "+p.gain;c.appendChild(t)}f.appendChild(i);f.appendChild(c);g.insertBefore(f,g.firstChild)})}).catch(function(){})})();</script>')
+C:\Users\GLC\Documents\marc-pronostic-api\site-src\build2.py:2804: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   lim = datetime.datetime.utcnow() + datetime.timedelta(hours=1) - datetime.timedelta(hours=2)   # heure de Douala - 2 h
-C:\Users\GLC\Documents\marc-pronostic-api\site-src\build2.py:7122: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+C:\Users\GLC\Documents\marc-pronostic-api\site-src\build2.py:7160: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   _DLA_NOW = datetime.datetime.utcnow() + datetime.timedelta(hours=1)   # heure de Douala
   165 page(s) aujourd'hui/demain/competition
   308 page(s) match du jour
-Pages générées :
+Pages g�n�r�es :
  - index.html
  - promo-codes.html
  - 1xbet-promo-code.html
@@ -49,64 +49,64 @@ Pages générées :
  - pronostic-real-madrid.html
  - pronostic-arsenal.html
  - pronostic-liverpool.html
- - pronostic-bayern-munich.html
- - pronostic-como.html
  - pronostic-borussia-dortmund.html
+ - pronostic-como.html
+ - pronostic-bayern-munich.html
  - pronostic-juventus.html
- - pronostic-marseille.html
- - pronostic-lyon.html
- - pronostic-naples.html
  - pronostic-villarreal.html
  - pronostic-rb-leipzig.html
- - pronostic-inter.html
+ - pronostic-marseille.html
  - pronostic-aston-villa.html
+ - pronostic-naples.html
+ - pronostic-lyon.html
  - pronostic-chelsea.html
- - pronostic-minnesota-timberwolves.html
- - pronostic-milan.html
- - pronostic-real-betis.html
- - pronostic-bayer-leverkusen.html
- - pronostic-utah-jazz.html
- - pronostic-sacramento-kings.html
- - pronostic-crystal-palace.html
- - pronostic-lille.html
+ - pronostic-inter.html
  - pronostic-manchester-city.html
- - pronostic-phoenix-suns.html
  - pronostic-roma.html
- - pronostic-new-orleans-pelicans.html
+ - pronostic-lille.html
+ - pronostic-bayer-leverkusen.html
+ - pronostic-milan.html
+ - pronostic-phoenix-suns.html
  - pronostic-new-york-knicks.html
- - pronostic-detroit-pistons.html
- - pronostic-san-antonio-spurs.html
  - pronostic-portland-trail-blazers.html
+ - pronostic-crystal-palace.html
+ - pronostic-minnesota-timberwolves.html
+ - pronostic-sacramento-kings.html
+ - pronostic-new-orleans-pelicans.html
+ - pronostic-detroit-pistons.html
  - pronostic-milwaukee-bucks.html
- - pronostic-memphis-grizzlies.html
- - pronostic-denver-nuggets.html
- - pronostic-as-monaco.html
- - pronostic-alaves.html
- - pronostic-real-sociedad.html
- - pronostic-slavia-prague.html
- - pronostic-dallas-mavericks.html
- - pronostic-nottingham-forest.html
- - pronostic-vfb-stuttgart.html
- - pronostic-atalanta.html
- - pronostic-charlotte-hornets.html
- - pronostic-everton.html
- - pronostic-indiana-pacers.html
- - pronostic-getafe.html
- - pronostic-miami-heat.html
- - pronostic-houston-rockets.html
- - pronostic-oklahoma-city-thunder.html
- - pronostic-galatasaray.html
- - pronostic-la-clippers.html
- - pronostic-sunderland.html
- - pronostic-orlando-magic.html
- - pronostic-brentford.html
- - pronostic-golden-state-warriors.html
- - pronostic-philadelphia-76ers.html
- - pronostic-lens.html
- - pronostic-chicago-bulls.html
- - pronostic-racing-santander.html
- - pronostic-levante.html
+ - pronostic-san-antonio-spurs.html
+ - pronostic-real-betis.html
+ - pronostic-utah-jazz.html
  - pronostic-washington-wizards.html
+ - pronostic-brentford.html
+ - pronostic-alaves.html
+ - pronostic-oklahoma-city-thunder.html
+ - pronostic-getafe.html
+ - pronostic-galatasaray.html
+ - pronostic-lens.html
+ - pronostic-golden-state-warriors.html
+ - pronostic-denver-nuggets.html
+ - pronostic-sunderland.html
+ - pronostic-real-sociedad.html
+ - pronostic-atalanta.html
+ - pronostic-orlando-magic.html
+ - pronostic-miami-heat.html
+ - pronostic-vfb-stuttgart.html
+ - pronostic-houston-rockets.html
+ - pronostic-levante.html
+ - pronostic-slavia-prague.html
+ - pronostic-charlotte-hornets.html
+ - pronostic-racing-santander.html
+ - pronostic-indiana-pacers.html
+ - pronostic-everton.html
+ - pronostic-dallas-mavericks.html
+ - pronostic-as-monaco.html
+ - pronostic-chicago-bulls.html
+ - pronostic-nottingham-forest.html
+ - pronostic-philadelphia-76ers.html
+ - pronostic-memphis-grizzlies.html
+ - pronostic-la-clippers.html
  - pronostic-les-deux-equipes-marquent.html
  - pronostic-plus-de-2-5-buts.html
  - barcelona-predictions.html
@@ -116,64 +116,64 @@ Pages générées :
  - real-madrid-predictions.html
  - arsenal-predictions.html
  - liverpool-predictions.html
- - bayern-munich-predictions.html
- - como-predictions.html
  - borussia-dortmund-predictions.html
+ - como-predictions.html
+ - bayern-munich-predictions.html
  - juventus-predictions.html
- - marseille-predictions.html
- - lyon-predictions.html
- - napoli-predictions.html
  - villarreal-predictions.html
  - rb-leipzig-predictions.html
- - inter-milan-predictions.html
+ - marseille-predictions.html
  - aston-villa-predictions.html
+ - napoli-predictions.html
+ - lyon-predictions.html
  - chelsea-predictions.html
- - minnesota-timberwolves-predictions.html
- - ac-milan-predictions.html
- - real-betis-predictions.html
- - bayer-leverkusen-predictions.html
- - utah-jazz-predictions.html
- - sacramento-kings-predictions.html
- - crystal-palace-predictions.html
- - lille-predictions.html
+ - inter-milan-predictions.html
  - manchester-city-predictions.html
- - phoenix-suns-predictions.html
  - roma-predictions.html
- - new-orleans-pelicans-predictions.html
+ - lille-predictions.html
+ - bayer-leverkusen-predictions.html
+ - ac-milan-predictions.html
+ - phoenix-suns-predictions.html
  - new-york-knicks-predictions.html
- - detroit-pistons-predictions.html
- - san-antonio-spurs-predictions.html
  - portland-trail-blazers-predictions.html
+ - crystal-palace-predictions.html
+ - minnesota-timberwolves-predictions.html
+ - sacramento-kings-predictions.html
+ - new-orleans-pelicans-predictions.html
+ - detroit-pistons-predictions.html
  - milwaukee-bucks-predictions.html
- - memphis-grizzlies-predictions.html
- - denver-nuggets-predictions.html
- - as-monaco-predictions.html
- - alaves-predictions.html
- - real-sociedad-predictions.html
- - slavia-prague-predictions.html
- - dallas-mavericks-predictions.html
- - nottingham-forest-predictions.html
- - vfb-stuttgart-predictions.html
- - atalanta-predictions.html
- - charlotte-hornets-predictions.html
- - everton-predictions.html
- - indiana-pacers-predictions.html
- - getafe-predictions.html
- - miami-heat-predictions.html
- - houston-rockets-predictions.html
- - oklahoma-city-thunder-predictions.html
- - galatasaray-predictions.html
- - la-clippers-predictions.html
- - sunderland-predictions.html
- - orlando-magic-predictions.html
- - brentford-predictions.html
- - golden-state-warriors-predictions.html
- - philadelphia-76ers-predictions.html
- - lens-predictions.html
- - chicago-bulls-predictions.html
- - racing-santander-predictions.html
- - levante-predictions.html
+ - san-antonio-spurs-predictions.html
+ - real-betis-predictions.html
+ - utah-jazz-predictions.html
  - washington-wizards-predictions.html
+ - brentford-predictions.html
+ - alaves-predictions.html
+ - oklahoma-city-thunder-predictions.html
+ - getafe-predictions.html
+ - galatasaray-predictions.html
+ - lens-predictions.html
+ - golden-state-warriors-predictions.html
+ - denver-nuggets-predictions.html
+ - sunderland-predictions.html
+ - real-sociedad-predictions.html
+ - atalanta-predictions.html
+ - orlando-magic-predictions.html
+ - miami-heat-predictions.html
+ - vfb-stuttgart-predictions.html
+ - houston-rockets-predictions.html
+ - levante-predictions.html
+ - slavia-prague-predictions.html
+ - charlotte-hornets-predictions.html
+ - racing-santander-predictions.html
+ - indiana-pacers-predictions.html
+ - everton-predictions.html
+ - dallas-mavericks-predictions.html
+ - as-monaco-predictions.html
+ - chicago-bulls-predictions.html
+ - nottingham-forest-predictions.html
+ - philadelphia-76ers-predictions.html
+ - memphis-grizzlies-predictions.html
+ - la-clippers-predictions.html
  - btts-predictions.html
  - over-2-5-goals-predictions.html
  - football-predictions-today-ar.html
@@ -908,3 +908,12 @@ Pages générées :
  - paris-sportifs-tchad.html
  - sitemap.xml
  - netlify.toml
+ - 404.html
+ - sw.js
+ - manifest.json
+ - style.css
+ - robots.txt
+ - google5d6ef3eb30a3bfc3.html
+  logos Telegram/WhatsApp mis dans 628 page(s)
+  rappels 18+ all�g�s dans 785 page(s)
+rc=0

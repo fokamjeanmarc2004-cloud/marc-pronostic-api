@@ -492,6 +492,18 @@ button.cta{font:inherit;font-weight:700;cursor:pointer}
 .vm-row{display:flex;justify-content:space-between;gap:10px;font-size:14.5px;padding:8px 0;border-top:1px solid var(--line)}
 .vm-row span{color:var(--muted)}
 .vmomo .vcopy{margin-top:12px}
+.cdj{margin:14px auto 0;max-width:520px;background:#0f1a33;color:#fff;border:2px solid var(--gold);border-radius:16px;padding:14px 16px;text-align:left}
+.cdj *{opacity:1}
+.cdj-h{margin:0;font-weight:800;font-size:17px}
+.cdj-sub{margin:4px 0 10px;font-size:13.5px;color:#c9d3e6}
+.cdj-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:8px}
+.cdj-bk{font-weight:700;min-width:70px}
+.cdj-code{color:#ffd34d;font-size:22px;letter-spacing:2px;font-family:ui-monospace,Consolas,monospace;flex:1}
+.cdj .cdj-btn{width:auto;margin-top:0;padding:9px 16px}
+.cdj-reg{margin:6px 0 0;font-size:13.5px}
+.cdj-reg a{color:var(--gold);text-decoration:none}
+.cdj-warn{margin:10px 0 0;font-size:12px;color:#aab6cc}
+.cdj-h,.cdj-bk,.cdj-reg{color:#fff}
 .vwarn{color:#9b1c1c}
 p.vwarn[style]{background:var(--green-soft);color:var(--green-ink);font-weight:600}
 /* ---------- BARRE D'ONGLETS MOBILE ---------- */
@@ -537,7 +549,8 @@ body.has-sticky .tabbar{display:none}
 .vproof-card figcaption em{font-style:normal;font-size:12px;font-weight:800;color:#fff;background:var(--red);border-radius:6px;padding:2px 7px}
 .vproof-card figcaption strong{flex-basis:100%;color:#0f7a3d;font-size:15px}
 .vplans{display:grid;gap:12px;margin-top:8px}
-@media(min-width:760px){.vplans{grid-template-columns:repeat(3,1fr);align-items:stretch}}
+@media(min-width:760px){.vplans{grid-template-columns:repeat(2,1fr);align-items:stretch}}
+@media(min-width:1000px){.vplans{grid-template-columns:repeat(4,1fr)}}
 .vplan{position:relative;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 18px 18px;text-align:center;display:flex;flex-direction:column}
 .vplan.best{border:2px solid var(--green);box-shadow:var(--shadow-lg)}
 @media(max-width:759px){.vplan.best{order:-1;margin-top:10px}}
