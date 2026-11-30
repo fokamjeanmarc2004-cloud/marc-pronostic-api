@@ -8064,6 +8064,7 @@ pronostic_en: Borussia Dortmund or draw
 pronostic_es: Borussia Dortmund o empate
 cote:
 bookmaker: 1xbet
+resultat: perdu
 proba: 50-25-25
 score: 2-1
 analyse_en: Kick-off Sunday 29 November: 19:30 in Douala, Lagos and Paris, 18:30 in Accra and Dakar, 21:30 in Nairobi.
@@ -8071,11 +8072,13 @@ Dortmund lead the table and are unbeaten: 7 wins and 3 draws in 10 games. Leverk
 Dortmund haven't lost this season and play at home: I take them with the draw to cover a tight game.
 My pick: Borussia Dortmund or draw. Bigger odds: Borussia Dortmund to win.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Borussia Dortmund 1-2 Bayer Leverkusen. Prediction lost ❌.
 analyse: Coup d'envoi dimanche 29 novembre : 19h30 à Douala et à Paris, 18h30 à Abidjan et Dakar.
 Dortmund est leader et invaincu : 7 victoires et 3 nuls en 10 matchs. Leverkusen est 5e avec 6 victoires et 24 buts marqués.
 Dortmund n'a pas perdu cette saison et joue à domicile : je le prends avec le nul pour couvrir un match serré.
 Mon choix : Borussia Dortmund ou match nul. Option plus grosse cote : Borussia Dortmund gagne.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Borussia Dortmund 1-2 Bayer Leverkusen. Pronostic perdu ❌.
 ---
 date: 2026-11-29 20:45
 competition: Ligue 1
@@ -8086,6 +8089,7 @@ pronostic_en: Under 3.5 goals
 pronostic_es: Menos de 3,5 goles
 cote:
 bookmaker: 1xbet
+resultat: perdu
 proba: 48-27-25
 score: 1-1
 analyse_en: Kick-off Sunday 29 November: 20:45 in Douala, Lagos and Paris, 19:45 in Accra and Dakar, 22:45 in Nairobi.
@@ -8093,11 +8097,13 @@ Lyon are 4th with only 9 goals conceded in 11 games; Monaco are 8th with 5 draws
 A good Lyon defence and a Monaco side that plays a lot of tight games: three goals at most looks the most likely.
 My pick: Under 3.5 goals. Bigger odds: under 2.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Lyon 1-3 AS Monaco. Prediction lost ❌.
 analyse: Coup d'envoi dimanche 29 novembre : 20h45 à Douala et à Paris, 19h45 à Abidjan et Dakar.
 Lyon est 4e avec seulement 9 buts encaissés en 11 matchs ; Monaco est 8e avec 5 matchs nuls.
 Une bonne défense lyonnaise et un Monaco qui fait beaucoup de matchs serrés : trois buts maximum me paraissent le plus probable.
 Mon choix : Moins de 3,5 buts dans le match. Option plus grosse cote : moins de 2,5 buts.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Lyon 1-3 AS Monaco. Pronostic perdu ❌.
 ---
 date: 2026-11-29 20:45
 competition: Serie A
@@ -8108,6 +8114,7 @@ pronostic_en: Over 1.5 goals
 pronostic_es: Más de 1,5 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 38-30-32
 score: 2-1
 analyse_en: Kick-off Sunday 29 November: 20:45 in Douala, Lagos and Paris, 19:45 in Accra and Dakar, 22:45 in Nairobi.
@@ -8115,11 +8122,13 @@ Como are 5th with 8 wins in 12 games; Juventus are 6th with 6 wins and 19 goals 
 Two teams in good form who score regularly: two or more goals are likely, a safer bet than an exact score.
 My pick: Over 1.5 goals. Bigger odds: over 2.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Como 3-0 Juventus. Prediction won ✅.
 analyse: Coup d'envoi dimanche 29 novembre : 20h45 à Douala et à Paris, 19h45 à Abidjan et Dakar.
 Como est 5e avec 8 victoires en 12 matchs ; la Juventus est 6e avec 6 victoires et 19 buts marqués.
 Deux équipes en forme qui marquent régulièrement : deux buts ou plus sont probables, c'est un pari plus sûr qu'un score exact.
 Mon choix : Plus de 1,5 but dans le match. Option plus grosse cote : plus de 2,5 buts.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Como 3-0 Juventus. Pronostic gagné ✅.
 ---
 date: 2026-12-02 21:30
 competition: Liga
