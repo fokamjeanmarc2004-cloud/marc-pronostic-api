@@ -10,7 +10,15 @@ MAJ_EN = f"{_MOIS_EN[_NOW.month-1]} {_NOW.year}"
 MAJ_ES = f"{_MOIS_ES[_NOW.month-1]} de {_NOW.year}"
 MAJ_AR = f"{_MOIS_AR[_NOW.month-1]} {_NOW.year}"
 
-OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "site")  # dossier "site" a cote du script (Windows/Mac/Linux)
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "site")
+# ---- Alertes sur le telephone (OneSignal, gratuit) : colle ici l'« App ID » de ton compte OneSignal. Vide = alertes desactivees.
+ONESIGNAL_APP_ID = ""
+APP_JS_V = "1"
+SCORE_SLUG = {"fr": "pronostic-score-exact", "en": "correct-score-predictions"}
+HIER_SLUG = {"fr": "pronostic-foot-hier", "en": "football-predictions-yesterday"}
+CONCOURS_SLUG = {"fr": "concours-pronostics", "en": "prediction-contest"}
+# Lot du concours (decision de Marc) : modifie ces deux lignes pour changer le cadeau
+CONCOURS_LOT = {"fr": "7 jours de VIP offerts", "en": "7 days of free VIP"}  # dossier "site" a cote du script (Windows/Mac/Linux)
 os.makedirs(OUT, exist_ok=True)
 BASE = "https://cousinmarc-pronostic.com"
 
@@ -1338,6 +1346,18 @@ button.cta{font:inherit;font-weight:700;cursor:pointer}
 .cdj-reg a{color:var(--gold);text-decoration:none}
 .cdj-warn{margin:10px 0 0;font-size:12px;color:#aab6cc}
 .cdj-h,.cdj-bk,.cdj-reg{color:#fff}
+.vote{margin:22px 0 0;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:16px;padding:14px 16px;color:var(--ink)}
+.vote-h{margin:0;font-weight:800;font-size:18px}.vote-sub{margin:2px 0 10px;font-size:13.5px;color:var(--muted)}
+.vote-btns{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:8px}
+.vote-btns button{position:relative;overflow:hidden;font:inherit;font-weight:700;font-size:14px;padding:12px 8px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--ink);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
+.vote-btns button span,.vote-btns button i{position:relative;z-index:1}.vote-btns button i{font-style:normal;font-size:13px;color:var(--muted)}
+.vote.shown .vote-btns button::before{content:"";position:absolute;left:0;top:0;bottom:0;width:var(--p,0%);background:rgba(245,179,1,.28)}
+.vote-btns button.mine{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold) inset}.vote-btns button:disabled{cursor:default}
+.vote-n{margin:8px 0 0;font-size:13px;color:var(--muted);min-height:1em}
+#cm-inst{position:fixed;right:12px;bottom:calc(92px + env(safe-area-inset-bottom,0px));z-index:80;display:flex;flex-wrap:wrap;align-items:center;gap:6px;max-width:min(330px,calc(100vw - 24px));background:#0f1a33;color:#fff;border:2px solid var(--gold);border-radius:16px;padding:8px 8px 8px 10px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+#cm-inst .ci-go{font:inherit;font-weight:800;font-size:14px;background:var(--gold);color:#1a1205;border:0;border-radius:12px;padding:9px 14px;cursor:pointer}
+#cm-inst .ci-x{font:inherit;font-size:20px;line-height:1;background:transparent;color:#fff;border:0;cursor:pointer;padding:4px 8px}
+#cm-inst .ci-tip{flex-basis:100%;margin:2px 2px 2px;font-size:13px;color:#dfe6f3}
 .vwarn{color:#9b1c1c}
 p.vwarn[style]{background:var(--green-soft);color:var(--green-ink);font-weight:600}
 /* ---------- BARRE D'ONGLETS MOBILE ---------- */
@@ -1931,7 +1951,7 @@ def head(title, desc, canonical, extra="", nav=None, lang="fr", alternates=None,
 <meta name="robots" content="index, follow">
 <link rel="icon" href="favicon.ico?v=3" sizes="any"><link rel="icon" type="image/svg+xml" href="favicon.svg?v=3">
 <link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png?v=3"><link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png?v=3">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=3"><meta name="theme-color" content="#070d1a">{_ORG_LD if canonical.rstrip("/") in (BASE, BASE + "/index.html") else ""}<link rel="manifest" href="manifest.json"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="Cousin Marc"><meta name="mobile-web-app-capable" content="yes"><script>if("serviceWorker"in navigator)addEventListener("load",function(){{navigator.serviceWorker.register("/sw.js").catch(function(){{}})}})</script>
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=3"><meta name="theme-color" content="#070d1a">{_ORG_LD if canonical.rstrip("/") in (BASE, BASE + "/index.html") else ""}<link rel="manifest" href="manifest.json"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="Cousin Marc"><meta name="mobile-web-app-capable" content="yes"><script>if("serviceWorker"in navigator)addEventListener("load",function(){{navigator.serviceWorker.register("/sw.js").catch(function(){{}})}})</script><script src="app.js?v={APP_JS_V}" defer></script>
 <meta property="og:type" content="website"><meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}"><meta property="og:url" content="{canonical}">
 <meta property="og:locale" content="{oglocale}">
@@ -1967,7 +1987,7 @@ if(navigator.clipboard&&window.isSecureContext){{navigator.clipboard.writeText(t
   }}
 }}catch(err){{}}}});
 document.addEventListener("keydown",function(e){{var f=e.target.closest&&e.target.closest(".yt-facade");if(f&&(e.key==="Enter"||e.key===" ")){{e.preventDefault();f.click();}}}});</script>
-<link rel="stylesheet" href="style.css?v=2026-12h"><script>
+<link rel="stylesheet" href="style.css?v=2026-12j"><script>
 document.addEventListener("DOMContentLoaded",function(){{
   try{{
     var b=Math.floor(Date.now()/600000); /* recharge les coupons toutes les 10 min */
@@ -6764,6 +6784,37 @@ MARKET_PAGES = [
   "« Plus de 2,5 buts » veut dire au moins 3 buts dans le match (par exemple 2-1 ou 3-0). C'est le pari idéal pour les affiches entre deux équipes offensives. Voici tous mes pronostics plus de 2,5 buts et leurs résultats.",
   "Over 2.5 goals means at least 3 goals in the game (for example 2-1 or 3-0). It's the ideal bet for games between two attacking sides. Here are all my over 2.5 goals predictions and their results."),
 ]
+MARKET_PAGES += [
+ (r"plus de 1,5 but", "pronostic-plus-de-1-5-buts", "over-1-5-goals-predictions",
+  "Plus de 1,5 but", "Over 1.5 Goals",
+  "« Plus de 1,5 but » veut dire au moins 2 buts dans le match (1-1, 2-0, 3-1…). C'est un pari plus sûr que le plus de 2,5 buts, avec une cote plus petite : je le choisis quand au moins une des deux équipes marque presque à chaque match. Voici tous mes pronostics plus de 1,5 but et leurs résultats.",
+  "Over 1.5 goals means at least 2 goals in the game (1-1, 2-0, 3-1…). It is safer than over 2.5 goals, with lower odds: I pick it when at least one of the two teams scores in almost every game. Here are all my over 1.5 goals predictions and their results."),
+ (r"moins de 3,5 buts", "pronostic-moins-de-3-5-buts", "under-3-5-goals-predictions",
+  "Moins de 3,5 buts", "Under 3.5 Goals",
+  "« Moins de 3,5 buts » veut dire 3 buts au maximum dans le match (0-0, 2-1, 3-0…). Je le choisis pour les matchs fermés, entre deux équipes qui défendent bien ou quand un favori gère son avance. Voici tous mes pronostics moins de 3,5 buts et leurs résultats.",
+  "Under 3.5 goals means 3 goals at most in the game (0-0, 2-1, 3-0…). I pick it for tight games between two good defences, or when a favourite manages its lead. Here are all my under 3.5 goals predictions and their results."),
+ (r"\bou (match )?nul\b", "pronostic-double-chance", "double-chance-predictions",
+  "Double chance", "Double Chance",
+  "La double chance (« équipe ou match nul ») couvre deux résultats sur trois : ton pari est gagné si l'équipe choisie gagne OU fait match nul. La cote est plus petite, mais le risque aussi. Je la joue quand une équipe est solide mais que le match reste ouvert. Voici tous mes pronostics double chance et leurs résultats.",
+  "Double chance (\"team or draw\") covers two of the three outcomes: your bet wins if the chosen team wins OR draws. The odds are lower, but so is the risk. I play it when a team is solid but the game is still open. Here are all my double chance predictions and their results."),
+ (r"marque au moins", "pronostic-equipe-qui-marque", "team-to-score-predictions",
+  "Équipe qui marque", "Team to Score",
+  "« L'équipe marque au moins 1 ou 2 buts » : tu ne paries pas sur le vainqueur, seulement sur les buts d'une équipe. C'est le bon pari quand une attaque est en grande forme face à une défense fragile. Voici tous mes pronostics de ce type et leurs résultats.",
+  "\"Team to score at least 1 or 2 goals\": you are not betting on the winner, only on one team's goals. It is the right bet when an attack is in great form against a weak defence. Here are all my predictions of this kind and their results."),
+ (r"mi-temps", "pronostic-mi-temps", "half-time-predictions",
+  "Mi-temps", "Half-Time",
+  "Les paris à la mi-temps se jouent sur les 45 premières minutes seulement : résultat à la pause, buts en 1re période, mi-temps / fin de match. Voici tous mes pronostics mi-temps et leurs résultats.",
+  "Half-time bets are settled on the first 45 minutes only: half-time result, first-half goals, half-time / full-time. Here are all my half-time predictions and their results."),
+ (r"corner", "pronostic-corners", "corners-predictions", "Corners", "Corners",
+  "Les paris corners : nombre total de corners, équipe qui obtient le plus de corners… Voici tous mes pronostics corners et leurs résultats.",
+  "Corner bets: total number of corners, team with the most corners… Here are all my corner predictions and their results."),
+ (r"carton", "pronostic-cartons", "cards-predictions", "Cartons", "Cards",
+  "Les paris cartons : nombre de cartons jaunes et rouges dans le match. Voici tous mes pronostics cartons et leurs résultats.",
+  "Card bets: number of yellow and red cards in the game. Here are all my card predictions and their results."),
+ (r"buteur", "pronostic-buteur", "goalscorer-predictions", "Buteur", "Goalscorer",
+  "Les paris buteur : un joueur précis marque pendant le match. Voici tous mes pronostics buteur et leurs résultats.",
+  "Goalscorer bets: a given player scores during the game. Here are all my goalscorer predictions and their results."),
+]
 def _market_ms(rx): return [m for m in MATCHS if re.search(rx, m["pronostic"], re.I)]
 
 def topic_page(lang, slug, alt_slugs, h1, title, desc, intro, ms, chips):
@@ -6867,6 +6918,7 @@ def match_page(m):
 <h2><span class="num">01</span> Mon analyse</h2>
 {paras or "<p>Analyse détaillée publiée sur Telegram.</p>"}
 {_pb[0]}
+{vote_html(m, "fr", e1, e2)}
 {team_links_html(m, "fr")}
 {f'<h3 style="margin-top:22px">🎫 Mes tickets avec ce match</h3>{tickets}' if tickets else ""}
 {share_html(f'{BASE}/{m["slug"]}.html', f'{emo(m)} {e1} – {e2} : le pronostic de Cousin Marc → {m["pronostic"]}. Code promo FFN pour ton bonus.', "fr")}
@@ -6920,6 +6972,7 @@ def match_page_en(m):
 <h2><span class="num">01</span> My analysis</h2>
 {paras}
 {_pb[0]}
+{vote_html(m, "en", e1, e2)}
 {team_links_html(m, "en")}
 {share_html(canon, f'{emo(m)} {e1} vs {e2}: Cousin Marc\'s prediction → {pick}. Promo code FFN for your bonus.', "en")}
 <div class="note">A prediction is never a certainty. Only stake what you can afford to lose. 18+</div>
@@ -6973,6 +7026,7 @@ def match_page_ar(m):
 <h2><span class="num">01</span> تحليلي للمباراة</h2>
 {paras}
 {_pb[0]}
+{vote_html(m, "ar", e1, e2)}
 {share_html(canon, f'{emo(m)} {e1} ضد {e2}: توقع كوزين مارك ← {pick}. الرمز الترويجي FFN للحصول على المكافأة.', "ar")}
 <div class="note">التوقع ليس مضمونًا أبدًا. لا تراهن إلا بما يمكنك تحمّل خسارته. +18</div>
 </section>
@@ -7232,6 +7286,9 @@ def nav_links_html(lang, current=""):
     for mk in MARKET_PAGES:
         if len(_market_ms(mk[0])) >= 3:
             items.append((mk[1] if lang == "fr" else mk[2], ("🎯 " + mk[3]) if lang == "fr" else ("🎯 " + mk[4])))
+    items.append((SCORE_SLUG[lang], "🎯 Score exact" if lang == "fr" else "🎯 Correct score"))
+    items.append((HIER_SLUG[lang], "⏪ Hier" if lang == "fr" else "⏪ Yesterday"))
+    items.append((CONCOURS_SLUG[lang], "🏆 Concours" if lang == "fr" else "🏆 Contest"))
     return '<div class="linkchips">' + "".join(f'<a href="{s}.html">{html.escape(l)}</a>' for s, l in items if s != current) + "</div>"
 
 def _stats_html(ms, lang):
@@ -7468,6 +7525,276 @@ for _lang in ("fr", "en"):
             open(os.path.join(OUT, _sl + ".html"), "w", encoding="utf-8").write(comp_page(_comp, _lang)); written.append(_sl + ".html"); NEW_PAGES.append(_sl + ".html")
 print(f"  {len(NEW_PAGES)} page(s) aujourd'hui/demain/competition")
 
+# ============================================================
+#  29/11/2026 : SCORE EXACT, HIER (archive par date), CONCOURS, VOTE « QUI VA GAGNER ? »,
+#  bouton « Installer l'appli » et alertes OneSignal (site/app.js).
+#  Le vote et le concours enregistrent les donnees avec les fonctions Netlify (netlify/functions/).
+# ============================================================
+_JEUX_CSS = """<style>
+.stwrap{overflow-x:auto;margin-top:12px}.stbl{width:100%;border-collapse:collapse;font-size:13.5px}
+.stbl th,.stbl td{padding:8px 5px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.stbl th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.stbl .sc{font-family:var(--display);font-weight:800;white-space:nowrap}.stbl a{color:inherit}
+.hsum{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.hsum span{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-weight:700}
+details.hday{border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin-top:10px;background:rgba(255,255,255,.03)}
+details.hday summary{cursor:pointer;font-weight:700}
+</style>"""
+
+def _fs_tuple(t):
+    r = re.search(r"(\d+)\s*-\s*(\d+)", t or "")
+    return (int(r.group(1)), int(r.group(2))) if r else None
+def _final_sc(m):
+    r = re.search(r"Score final\s*:\s*.*?(\d+)\s*-\s*(\d+)", m.get("analyse", ""))
+    return (int(r.group(1)), int(r.group(2))) if r else None
+def _mlink(m, lang):
+    sl = m["slug"] if lang == "fr" else (m.get("slug_en") or m["slug"])
+    e1, e2 = (m["equipe1"], m["equipe2"]) if lang == "fr" else (_team_l(m["equipe1"], "en"), _team_l(m["equipe2"], "en"))
+    return f'<a href="{sl}.html">{html.escape(e1)} – {html.escape(e2)}</a>'
+def _dshort(dt, lang):
+    return f'{dt:%d/%m}' if lang == "fr" else f'{dt:%m/%d}'
+
+def _simple_page(lang, slug, alt_slugs, title, desc, h1, sub, inner, eyebrow):
+    fr = lang == "fr"
+    body = f"""<header class="hero"><div class="wrap">
+<p class="eyebrow">{eyebrow} · <a href="{"pronostics" if fr else "predictions"}.html" style="color:inherit">{"Tous mes pronostics" if fr else "All my predictions"}</a></p>
+<h1>{h1}</h1>
+<p class="sub">{sub}</p>
+{nav_links_html(lang, slug)}
+</div></header>
+<main class="wrap">
+{inner}
+</main>
+{footer_html() if fr else footer_html_en()}"""
+    nav = nav_fr(en=f"{alt_slugs[1]}.html") if fr else nav_en(fr=f"{alt_slugs[0]}.html")
+    return head(html.escape(title), html.escape(desc), f"{BASE}/{slug}.html", extra=_PG_CSS + _JEUX_CSS,
+                nav=nav, lang=lang, alternates=(f"{BASE}/{alt_slugs[0]}.html", f"{BASE}/{alt_slugs[1]}.html")) + body + "\n</body></html>"
+
+# ---------------------------------------------------------------- Score exact
+def score_page(lang):
+    fr = lang == "fr"
+    now = datetime.datetime.now()
+    ms = [m for m in MATCHS if is_foot(m) and _fs_tuple(m.get("score"))]
+    up = sorted([m for m in ms if not m.get("resultat") and m["dt"] >= now - datetime.timedelta(hours=3)], key=lambda m: m["dt"])
+    past = sorted([m for m in ms if _final_sc(m)], key=lambda m: m["dt"], reverse=True)
+    hits = [m for m in past if _fs_tuple(m["score"]) == _final_sc(m)]
+    H = ("Date", "Match", "Prono", "Final", "") if fr else ("Date", "Game", "Pick", "Final", "")
+    uprows = "".join(f'<tr><td>{_dshort(m["dt"], lang)} {m["dt"]:%H:%M}</td><td>{_mlink(m, lang)}</td><td class="sc">{html.escape(m["score"])}</td></tr>' for m in up)
+    prows = "".join(f'<tr><td>{_dshort(m["dt"], lang)}</td><td>{_mlink(m, lang)}</td><td class="sc">{html.escape(m["score"])}</td>'
+                    f'<td class="sc">{_final_sc(m)[0]}-{_final_sc(m)[1]}</td><td>{"✅" if m in hits else "❌"}</td></tr>' for m in past[:40])
+    uph = (f'<section><h2><span class="num">⚽</span> {"Mes scores exacts pour les prochains matchs" if fr else "My correct score picks for the next games"}</h2>'
+           f'<div class="stwrap"><table class="stbl"><thead><tr><th>{H[0]}</th><th>{H[1]}</th><th>{H[2]}</th></tr></thead><tbody>{uprows}</tbody></table></div></section>') if up else (
+           f'<section><h2><span class="num">⚽</span> {"Prochains matchs" if fr else "Next games"}</h2><p>{"Pas encore de score exact pour les prochains matchs : je les ajoute avec chaque nouvelle analyse." if fr else "No correct score yet for the next games: I add them with every new analysis."}</p></section>')
+    stat = (f'<div class="hsum"><span>🎯 {len(hits)} {"score(s) exact(s) trouvé(s)" if fr else "correct score(s) found"}</span><span>📋 {len(past)} {"matchs comptés" if fr else "games counted"}</span></div>') if past else ""
+    ph = (f'<section><h2><span class="num">✓</span> {"Mon bilan score exact (tous les matchs, même ratés)" if fr else "My correct score record (every game, misses included)"}</h2>{stat}'
+          f'<div class="stwrap"><table class="stbl"><thead><tr>{"".join(f"<th>{x}</th>" for x in H)}</tr></thead><tbody>{prows}</tbody></table></div>'
+          f'<p class="muted" style="font-size:13px">{"Le score exact est le pari le plus difficile : même un bon pronostiqueur se trompe la plupart du temps. Joue-le avec une toute petite mise." if fr else "The correct score is the hardest bet: even a good tipster is wrong most of the time. Play it with a very small stake."}</p></section>') if past else ""
+    note = ('<div class="note">Pour jouer un score exact, inscris-toi sur <a href="code-promo-1xbet.html">1xBet</a> ou <a href="code-promo-melbet.html">Melbet</a> avec le code promo <b>FFN</b>. 18+, un pronostic n\'est jamais sûr.</div>' if fr else
+            '<div class="note">To play a correct score, sign up on <a href="1xbet-promo-code.html">1xBet</a> or <a href="melbet-promo-code.html">Melbet</a> with promo code <b>FFN</b>. 18+, no prediction is ever certain.</div>')
+    if fr:
+        return _simple_page("fr", SCORE_SLUG["fr"], (SCORE_SLUG["fr"], SCORE_SLUG["en"]),
+            "Pronostic score exact : mes scores du jour et mon bilan | Cousin Marc",
+            "Mes pronostics score exact pour les grands matchs, et mon bilan complet : chaque score annoncé comparé au score final, même quand je me trompe. Code promo FFN.",
+            'Pronostic <span class="hl">score exact</span>', "Pour chaque grand match que j'analyse, je donne aussi le score que j'imagine. Ici, tu les trouves tous, avec le vrai score après le match.",
+            uph + ph + note, "🎯 Score exact")
+    return _simple_page("en", SCORE_SLUG["en"], (SCORE_SLUG["fr"], SCORE_SLUG["en"]),
+        "Correct Score Predictions Today & My Record | Cousin Marc",
+        "My correct score predictions for the big games, and my full record: every predicted score compared with the final score, misses included. Promo code FFN.",
+        '<span class="hl">Correct score</span> predictions', "For every big game I analyse, I also give the score I expect. Here they all are, with the real score after the game.",
+        uph + ph + note, "🎯 Correct score")
+
+# ---------------------------------------------------------------- Hier + archive des 7 derniers jours
+def hier_page(lang):
+    fr = lang == "fr"
+    today = _DLA_NOW.date()
+    def day_ms(d): return sorted([m for m in MATCHS if m["dt"].date() == d], key=lambda m: m["dt"])
+    def summ(ms):
+        w, l = _record(ms); p = len([m for m in ms if not m.get("resultat")])
+        bits = [f'✅ {w} {"gagné(s)" if fr else "won"}', f'❌ {l} {"perdu(s)" if fr else "lost"}']
+        if p: bits.append(f'⏳ {p} {"en attente" if fr else "pending"}')
+        return bits
+    y = today - datetime.timedelta(days=1)
+    ms = day_ms(y)
+    lab = _day_lab(y, lang)
+    first = (f'<section><h2><span class="num">⏪</span> {"Mes pronostics du" if fr else "My predictions for"} {lab}</h2>'
+             + (f'<div class="hsum">{"".join(f"<span>{b}</span>" for b in summ(ms))}</div>{_grid(ms, lang)}' if ms else
+                f'<p>{"Pas de pronostic publié ce jour-là." if fr else "No prediction published that day."}</p>') + '</section>')
+    arch = ""
+    for i in range(2, 8):
+        d = today - datetime.timedelta(days=i); dm = day_ms(d)
+        if dm:
+            arch += f'<details class="hday"><summary>{_day_lab(d, lang)} — {" · ".join(summ(dm))}</summary>{_grid(dm, lang)}</details>'
+    arch = f'<section><h2><span class="num">📅</span> {"Les jours d’avant" if fr else "The days before"}</h2>{arch}</section>' if arch else ""
+    more = (f'<p style="margin-top:14px"><a href="{RESULTS_SLUG["fr"]}" style="color:var(--gold);font-weight:700">Tous mes résultats →</a> · <a href="{DAY_SLUGS["fr"][0]}.html" style="color:var(--gold);font-weight:700">Les pronostics d\'aujourd\'hui →</a></p>' if fr else
+            f'<p style="margin-top:14px"><a href="{DAY_SLUGS["en"][0]}.html" style="color:var(--gold);font-weight:700">Today\'s predictions →</a></p>')
+    if fr:
+        return _simple_page("fr", HIER_SLUG["fr"], (HIER_SLUG["fr"], HIER_SLUG["en"]),
+            f"Pronostic foot d'hier ({y.day} {_MOIS_FR[y.month-1]}) : résultats | Cousin Marc",
+            f"Mes pronostics d'hier, {lab}, avec le résultat de chacun (gagné ou perdu), et l'archive des 7 derniers jours. Rien n'est caché.",
+            'Mes pronostics <span class="hl">d\'hier</span>', "Tous les pronostics publiés hier, gagnés comme perdus, puis ceux des jours d'avant. Mis à jour chaque matin.",
+            first + arch + more, f"⏪ {lab}")
+    return _simple_page("en", HIER_SLUG["en"], (HIER_SLUG["fr"], HIER_SLUG["en"]),
+        f"Yesterday's Football Predictions ({_MOIS_EN[y.month-1]} {y.day}): Results | Cousin Marc",
+        f"My predictions from yesterday, {lab}, with the result of each one (won or lost), plus the archive of the last 7 days. Nothing hidden.",
+        'My predictions from <span class="hl">yesterday</span>', "Every prediction published yesterday, won or lost, then the days before. Updated every morning.",
+        first + arch + more, f"⏪ {lab}")
+
+# ---------------------------------------------------------------- Vote « Qui va gagner ? » (pages match)
+def vote_html(m, lang, e1, e2):
+    if m.get("resultat") or m["dt"] < datetime.datetime.now() - datetime.timedelta(hours=2): return ""
+    T = {"fr": ("🗳️ Qui va gagner ?", "Vote, puis regarde ce que pensent les autres visiteurs.", "Nul"),
+         "en": ("🗳️ Who will win?", "Vote, then see what other visitors think.", "Draw"),
+         "ar": ("🗳️ من سيفوز؟", "صوّت، ثم شاهد رأي الزوار الآخرين.", "تعادل")}[lang]
+    ko = int((m["dt"] - datetime.timedelta(hours=1) - datetime.datetime(1970, 1, 1)).total_seconds() * 1000)  # heure de Douala -> UTC
+    opts = [("1", e1)] + ([("N", T[2])] if is_foot(m) else []) + [("2", e2)]
+    btns = "".join(f'<button type="button" data-c="{c}"><span>{html.escape(n)}</span><i></i></button>' for c, n in opts)
+    return f'<div class="vote" data-m="{m["slug"]}" data-ko="{ko}"><p class="vote-h">{T[0]}</p><p class="vote-sub">{T[1]}</p><div class="vote-btns">{btns}</div><p class="vote-n"></p></div>'
+
+# ---------------------------------------------------------------- Concours de pronostics (gratuit, chaque semaine)
+CQ_T = {
+ "fr": {"title": "Concours de pronostics gratuit : gagne {lot} | Cousin Marc",
+        "desc": "Concours de pronostics foot gratuit chaque semaine : donne le résultat (1, N ou 2) des matchs analysés par Cousin Marc, 1 point par bonne réponse. Le 1er gagne {lot}.",
+        "h1": 'Concours de <span class="hl">pronostics</span>', "eyebrow": "🏆 Gratuit · chaque semaine",
+        "sub": "Chaque semaine, devine le résultat des matchs que j'analyse : 1 (victoire à domicile), N (nul) ou 2 (victoire à l'extérieur). 1 point par bonne réponse. Le 1er du classement le dimanche soir gagne <b>{lot}</b>.",
+        "me": "Ton pseudo", "pseudo": "Pseudo (3 à 20 lettres)", "pin": "Code secret (4 chiffres)", "go": "Jouer",
+        "pinnote": "Choisis un code que tu retiens, jamais ton code bancaire ou Mobile Money. Il sert à reprendre ta partie sur un autre téléphone.",
+        "hello": "Connecté :", "logout": "Changer de pseudo", "matches": "Les matchs de la semaine", "save": "Enregistrer mes pronostics",
+        "saved": "✅ Pronostics enregistrés !", "nomatch": "Pas encore de match cette semaine : je publie mes analyses au fil des jours, reviens bientôt.",
+        "closed": "Fermé", "board": "Classement de la semaine", "noboard": "Personne n'a encore de point cette semaine. Sois le premier !",
+        "rank": "Rang", "pts": "Points", "played": "Joués", "prev": "Gagnant(s) de la semaine dernière", "draw": "Nul",
+        "err_pin": "Code secret incorrect pour ce pseudo.", "err_pseudo": "Pseudo invalide : 3 à 20 lettres ou chiffres.", "err_pinfmt": "Le code secret doit faire 4 chiffres.",
+        "err_lock": "Trop d'essais. Réessaie dans une heure.", "err": "Le concours ne répond pas. Réessaie dans un instant.", "login_first": "Entre d'abord ton pseudo et ton code secret.",
+        "rules_h": "Le règlement", "week": "Semaine du",
+        "rules": ["Gratuit : aucun achat, aucun dépôt, aucune inscription chez un bookmaker n'est demandé pour jouer.",
+                  "Réservé aux 18 ans et plus. Un seul pseudo par personne.",
+                  "Tu peux changer tes choix jusqu'au coup d'envoi de chaque match. Ensuite, le match est fermé.",
+                  "1 point par bon résultat (1, N ou 2), d'après le score final à la fin du temps réglementaire.",
+                  "Le classement s'arrête le dimanche à minuit (heure du Cameroun). En cas d'égalité à la 1re place, tous les ex æquo gagnent.",
+                  "Le gagnant m'écrit sur Telegram avec son pseudo et son code secret, avant le mercredi suivant, pour recevoir {lot}.",
+                  "Je peux retirer un pseudo insultant ou un joueur qui utilise plusieurs pseudos."]},
+ "en": {"title": "Free Prediction Contest: win {lot} | Cousin Marc",
+        "desc": "Free football prediction contest every week: pick the result (1, X or 2) of the games analysed by Cousin Marc, 1 point per right answer. The winner gets {lot}.",
+        "h1": 'Prediction <span class="hl">contest</span>', "eyebrow": "🏆 Free · every week",
+        "sub": "Every week, guess the result of the games I analyse: 1 (home win), X (draw) or 2 (away win). 1 point per right answer. The leader on Sunday night wins <b>{lot}</b>.",
+        "me": "Your nickname", "pseudo": "Nickname (3 to 20 letters)", "pin": "Secret code (4 digits)", "go": "Play",
+        "pinnote": "Pick a code you will remember, never your bank or Mobile Money PIN. It lets you continue on another phone.",
+        "hello": "Logged in:", "logout": "Change nickname", "matches": "This week's games", "save": "Save my predictions",
+        "saved": "✅ Predictions saved!", "nomatch": "No game yet this week: I publish my analyses day by day, come back soon.",
+        "closed": "Closed", "board": "This week's leaderboard", "noboard": "Nobody has scored yet this week. Be the first!",
+        "rank": "Rank", "pts": "Points", "played": "Played", "prev": "Last week's winner(s)", "draw": "Draw",
+        "err_pin": "Wrong secret code for this nickname.", "err_pseudo": "Invalid nickname: 3 to 20 letters or digits.", "err_pinfmt": "The secret code must be 4 digits.",
+        "err_lock": "Too many attempts. Try again in an hour.", "err": "The contest is not responding. Try again in a moment.", "login_first": "First enter your nickname and secret code.",
+        "rules_h": "Rules", "week": "Week of",
+        "rules": ["Free: no purchase, no deposit and no bookmaker account needed to play.",
+                  "18+ only. One nickname per person.",
+                  "You can change your picks until each game kicks off. Then the game is closed.",
+                  "1 point per correct result (1, X or 2), based on the final score after normal time.",
+                  "The leaderboard closes on Sunday at midnight (Cameroon time). If several players share 1st place, they all win.",
+                  "The winner messages me on Telegram with their nickname and secret code, before the next Wednesday, to receive {lot}.",
+                  "I may remove an offensive nickname or a player using several nicknames."]},
+}
+
+def concours_page(lang):
+    fr = lang == "fr"
+    T = {k: (v.replace("{lot}", CONCOURS_LOT[lang]) if isinstance(v, str) else [x.replace("{lot}", CONCOURS_LOT[lang]) for x in v]) for k, v in CQ_T[lang].items()}
+    rules = "".join(f"<li>{x}</li>" for x in T["rules"])
+    js_t = json.dumps({k: v for k, v in T.items() if k not in ("rules", "title", "desc", "h1", "sub")}, ensure_ascii=False)
+    inner = f"""<section id="cq-login"><h2><span class="num">1</span> {T["me"]}</h2>
+<div class="cq-box"><form id="cq-form" autocomplete="off"><input id="cq-p" maxlength="20" placeholder="{T["pseudo"]}" required><input id="cq-c" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="{T["pin"]}" required><button class="cta" type="submit">{T["go"]}</button></form>
+<p class="muted" style="font-size:13px;margin:8px 0 0">{T["pinnote"]}</p><p id="cq-who" hidden></p><p id="cq-msg" class="cq-msg"></p></div></section>
+<section><h2><span class="num">2</span> {T["matches"]}</h2><p id="cq-week" class="muted"></p><div id="cq-list"><p class="muted">…</p></div>
+<div class="btnrow" style="justify-content:flex-start"><button id="cq-save" class="cta" type="button">{T["save"]}</button></div><p id="cq-msg2" class="cq-msg"></p></section>
+<section><h2><span class="num">3</span> {T["board"]}</h2><div id="cq-board"><p class="muted">…</p></div><div id="cq-prev"></div></section>
+<section><h2><span class="num">?</span> {T["rules_h"]}</h2><ul class="steps">{rules}</ul>
+<p style="margin-top:12px"><a class="cta alt" href="{VIP_TG}" target="_blank" rel="nofollow">✈️ Telegram</a></p></section>
+<script>(function(){{var T={js_t};
+var $=function(i){{return document.getElementById(i)}};function ls(k,v){{try{{if(v===undefined)return localStorage.getItem(k);if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}}catch(e){{return null}}}}
+var me={{p:ls("cq_p")||"",c:ls("cq_c")||""}},picks={{}},M=[];
+function esc(s){{return String(s).replace(/[&<>"]/g,function(c){{return{{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}}[c]}})}}
+function api(o){{return fetch("/api/concours",{{method:"POST",headers:{{"content-type":"application/json"}},body:JSON.stringify(o)}}).then(function(r){{return r.json()}})}}
+function err(e){{return T["err_"+e]||T.err}}
+function who(){{var w=$("cq-who");if(me.p&&me.ok){{w.hidden=false;w.innerHTML=T.hello+" <b>"+esc(me.p)+"</b> · <a href=\\"#\\" id=\\"cq-out\\">"+T.logout+"</a>";$("cq-form").hidden=true;$("cq-out").onclick=function(e){{e.preventDefault();me={{p:"",c:""}};ls("cq_p",null);ls("cq_c",null);picks={{}};$("cq-form").hidden=false;w.hidden=true;draw()}}}}}}
+function draw(){{var L=$("cq-list");if(!M.length){{L.innerHTML="<p>"+T.nomatch+"</p>";return}}
+L.innerHTML=M.map(function(m){{var lab=["1","N","2"].map(function(c){{var n=c==="1"?m.e1:c==="2"?m.e2:T.draw;var on=picks[m.slug]===c?" on":"";var ok=m.res&&picks[m.slug]===c&&m.res===c?" good":"";return "<button type=\\"button\\" data-s=\\""+m.slug+"\\" data-c=\\""+c+"\\" class=\\"cqb"+on+ok+"\\""+(m.open?"":" disabled")+">"+esc(n)+"</button>"}}).join("");
+var st=m.open?"":(m.sc?" · "+esc(m.sc):" · "+T.closed);return "<div class=\\"cqm\\"><p class=\\"cqm-h\\">"+esc(m.d.slice(8,10)+"/"+m.d.slice(5,7))+" "+esc(m.h)+" · "+esc(m.comp||"")+st+"</p><div class=\\"cqm-b\\">"+lab+"</div></div>"}}).join("");
+L.querySelectorAll(".cqb").forEach(function(b){{b.onclick=function(){{picks[b.getAttribute("data-s")]=b.getAttribute("data-c");draw()}}}})}}
+function board(l,el,prev){{if(!l||!l.length){{el.innerHTML=prev?"":"<p>"+T.noboard+"</p>";return}}
+el.innerHTML=(prev?"<h3>🥇 "+T.prev+"</h3>":"")+"<div class=\\"stwrap\\"><table class=\\"stbl\\"><thead><tr><th>"+T.rank+"</th><th>"+T.me+"</th><th>"+T.pts+"</th><th>"+T.played+"</th></tr></thead><tbody>"+l.map(function(x){{return "<tr"+(x.p===me.p?" class=\\"cq-mine\\"":"")+"><td>"+x.r+"</td><td>"+esc(x.p)+"</td><td><b>"+x.pts+"</b></td><td>"+x.n+"</td></tr>"}}).join("")+"</tbody></table></div>"}}
+function load(){{fetch("/api/concours?t="+Math.floor(Date.now()/60000)).then(function(r){{return r.json()}}).then(function(d){{M=d.matches||[];$("cq-week").textContent=T.week+" "+d.week.split("-").reverse().join("/");draw();board(d.board,$("cq-board"));board(d.prev&&d.prev.top,$("cq-prev"),1)}}).catch(function(){{$("cq-list").innerHTML="<p>"+T.err+"</p>"}})}}
+function login(p,c,silent){{return api({{a:"login",pseudo:p,pin:c}}).then(function(r){{if(r.error){{if(!silent)$("cq-msg").textContent=err(r.error);return}}me={{p:r.pseudo,c:c,ok:1}};ls("cq_p",r.pseudo);ls("cq_c",c);picks=r.picks||{{}};$("cq-msg").textContent="";who();draw()}}).catch(function(){{$("cq-msg").textContent=T.err}})}}
+$("cq-form").onsubmit=function(e){{e.preventDefault();var p=$("cq-p").value.trim(),c=$("cq-c").value.trim();if(!/^[0-9]{{4}}$/.test(c)){{$("cq-msg").textContent=T.err_pinfmt;return}}login(p,c)}};
+$("cq-save").onclick=function(){{if(!me.ok){{$("cq-msg2").textContent=T.login_first;$("cq-login").scrollIntoView();return}}api({{a:"save",pseudo:me.p,pin:me.c,picks:picks}}).then(function(r){{$("cq-msg2").textContent=r.error?err(r.error):T.saved;if(r.picks){{picks=r.picks;draw()}}}}).catch(function(){{$("cq-msg2").textContent=T.err}})}};
+load();if(me.p&&me.c)login(me.p,me.c,1);}})();</script>"""
+    css = """<style>.cq-box{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:16px;padding:14px}
+#cq-form{display:flex;flex-wrap:wrap;gap:8px}#cq-form[hidden]{display:none}#cq-form input{flex:1 1 160px;font:inherit;padding:11px 12px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.06);color:var(--ink)}
+#cq-form .cta{margin:0}.cq-msg{font-weight:700;margin:8px 0 0;min-height:1em}
+.cqm{border-bottom:1px solid var(--line);padding:10px 0}.cqm-h{margin:0 0 6px;font-size:13px;color:var(--muted)}
+.cqm-b{display:grid;grid-template-columns:1fr auto 1fr;gap:6px}.cqb{font:inherit;font-weight:700;font-size:14px;padding:10px 8px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--ink);cursor:pointer}
+.cqb.on{background:var(--gold);border-color:var(--gold);color:#1a1205}.cqb.good{outline:3px solid #22a06b}.cqb:disabled{cursor:default;opacity:.65}.cqb.on:disabled{opacity:1}
+.cq-mine td{background:rgba(245,179,1,.15)}</style>"""
+    if fr:
+        return _simple_page("fr", CONCOURS_SLUG["fr"], (CONCOURS_SLUG["fr"], CONCOURS_SLUG["en"]), T["title"], T["desc"], T["h1"], T["sub"], css + inner, T["eyebrow"])
+    return _simple_page("en", CONCOURS_SLUG["en"], (CONCOURS_SLUG["fr"], CONCOURS_SLUG["en"]), T["title"], T["desc"], T["h1"], T["sub"], css + inner, T["eyebrow"])
+
+for _lang in ("fr", "en"):
+    for _sl, _fn in ((SCORE_SLUG[_lang], score_page), (HIER_SLUG[_lang], hier_page), (CONCOURS_SLUG[_lang], concours_page)):
+        open(os.path.join(OUT, _sl + ".html"), "w", encoding="utf-8").write(_fn(_lang)); written.append(_sl + ".html"); NEW_PAGES.append(_sl + ".html")
+
+# ---------------------------------------------------------------- site/app.js : installer l'appli, alertes OneSignal, vote
+_APP_T = {
+ "fr": {"inst": "📲 Installer l'appli", "ios": "Sur iPhone : touche Partager ⬆️ puis « Sur l'écran d'accueil ».", "later": "Plus tard",
+        "votes": "votes", "vote1": "vote", "closed": "Votes fermés : le match a commencé.", "err": "Réessaie dans un instant.",
+        "push": "Reçois une alerte quand mes pronos du jour et le code du jour sont en ligne.", "yes": "Oui", "no": "Plus tard"},
+ "en": {"inst": "📲 Install the app", "ios": "On iPhone: tap Share ⬆️ then \"Add to Home Screen\".", "later": "Later",
+        "votes": "votes", "vote1": "vote", "closed": "Voting closed: the game has started.", "err": "Try again in a moment.",
+        "push": "Get an alert when my daily picks and the booking code are online.", "yes": "Yes", "no": "Later"},
+ "es": {"inst": "📲 Instalar la app", "ios": "En iPhone: toca Compartir ⬆️ y luego «Añadir a pantalla de inicio».", "later": "Más tarde",
+        "votes": "votos", "vote1": "voto", "closed": "Votación cerrada: el partido empezó.", "err": "Inténtalo de nuevo.",
+        "push": "Recibe un aviso cuando mis pronósticos del día estén en línea.", "yes": "Sí", "no": "Más tarde"},
+ "ar": {"inst": "📲 ثبّت التطبيق", "ios": "على iPhone: اضغط مشاركة ⬆️ ثم «إضافة إلى الشاشة الرئيسية».", "later": "لاحقًا",
+        "votes": "صوت", "vote1": "صوت", "closed": "التصويت مغلق: بدأت المباراة.", "err": "حاول مرة أخرى بعد قليل.",
+        "push": "استلم تنبيهًا عند نشر توقعات اليوم.", "yes": "نعم", "no": "لاحقًا"},
+}
+APP_JS = r"""(function(){
+var T=__T__,APP="__APP__";var L=(document.documentElement.lang||"fr").slice(0,2),t=T[L]||T.fr;
+function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+/* ---- Installer l'appli (PWA) */
+var standalone=(window.matchMedia&&matchMedia("(display-mode: standalone)").matches)||navigator.standalone;
+if(!standalone&&Date.now()>(+ls("cm_inst")||0)){
+ var deferred=null,ios=/iphone|ipad|ipod/i.test(navigator.userAgent)&&!/crios|fxios/i.test(navigator.userAgent);
+ var show=function(){if(document.getElementById("cm-inst"))return;var d=document.createElement("div");d.id="cm-inst";
+  var go=document.createElement("button");go.type="button";go.className="ci-go";go.textContent=t.inst;
+  var x=document.createElement("button");x.type="button";x.className="ci-x";x.setAttribute("aria-label",t.later);x.textContent="×";
+  var tip=document.createElement("p");tip.className="ci-tip";tip.textContent=t.ios;tip.hidden=true;
+  go.onclick=function(){if(deferred){deferred.prompt();(deferred.userChoice||Promise.resolve()).then(function(){d.remove()});deferred=null}else{tip.hidden=!tip.hidden}};
+  x.onclick=function(){ls("cm_inst",Date.now()+14*864e5);d.remove()};
+  d.appendChild(go);d.appendChild(x);d.appendChild(tip);document.body.appendChild(d)};
+ addEventListener("beforeinstallprompt",function(e){e.preventDefault();deferred=e;setTimeout(show,6000)});
+ if(ios)setTimeout(show,9000);
+ addEventListener("appinstalled",function(){var d=document.getElementById("cm-inst");if(d)d.remove();ls("cm_inst",Date.now()+3650*864e5)});
+}
+/* ---- Alertes (OneSignal) : actif seulement si l'App ID est rempli dans build2.py */
+if(APP){window.OneSignalDeferred=window.OneSignalDeferred||[];var s=document.createElement("script");s.src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";s.defer=true;document.head.appendChild(s);
+ OneSignalDeferred.push(function(OneSignal){return OneSignal.init({appId:APP,serviceWorkerPath:"sw.js",serviceWorkerParam:{scope:"/"},
+  promptOptions:{slidedown:{prompts:[{type:"push",autoPrompt:true,text:{actionMessage:t.push,acceptButton:t.yes,cancelButton:t.no},delay:{pageViews:2,timeDelay:15}}]}}})});}
+/* ---- Vote « Qui va gagner ? » */
+var vid=ls("cm_vid");if(!vid){vid=(Math.random().toString(36).slice(2)+Date.now().toString(36)).replace(/[^a-z0-9]/g,"").slice(0,24);ls("cm_vid",vid)}
+Array.prototype.forEach.call(document.querySelectorAll(".vote[data-m]"),function(box){
+ var m=box.getAttribute("data-m"),ko=+box.getAttribute("data-ko")||0,mine=ls("cmv_"+m),closed=Date.now()>ko;
+ var btns=box.querySelectorAll("button[data-c]"),info=box.querySelector(".vote-n");
+ var paint=function(c){var tot=(c["1"]||0)+(c["N"]||0)+(c["2"]||0);if(!tot)return;
+  Array.prototype.forEach.call(btns,function(b){var k=b.getAttribute("data-c"),p=Math.round(100*(c[k]||0)/tot);b.style.setProperty("--p",p+"%");b.querySelector("i").textContent=p+" %";b.classList.toggle("mine",k===mine)});
+  box.classList.add("shown");info.textContent=tot+" "+(tot>1?t.votes:t.vote1)+(closed?" · "+t.closed:"")};
+ var dis=function(v){Array.prototype.forEach.call(btns,function(b){b.disabled=v})};
+ if(closed){dis(true);info.textContent=t.closed}
+ fetch("/api/vote?m="+encodeURIComponent(m)).then(function(r){return r.ok?r.json():null}).then(function(c){if(c&&!c.error&&(mine||closed))paint(c)}).catch(function(){});
+ Array.prototype.forEach.call(btns,function(b){b.onclick=function(){if(closed)return;var k=b.getAttribute("data-c");mine=k;ls("cmv_"+m,k);dis(true);
+  fetch("/api/vote",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({m:m,c:k,v:vid})}).then(function(r){return r.json()}).then(function(c){
+   if(c&&!c.error)paint(c);else{info.textContent=c&&c.error==="closed"?t.closed:t.err;if(c&&c.error==="closed"){closed=true;return}}dis(false)}).catch(function(){info.textContent=t.err;dis(false)})}});
+});
+})();"""
+open(os.path.join(OUT, "app.js"), "w", encoding="utf-8").write(APP_JS.replace("__T__", json.dumps(_APP_T, ensure_ascii=False)).replace("__APP__", ONESIGNAL_APP_ID)); written.append("app.js")
+
+
 open(os.path.join(OUT,"pronostics.html"),"w",encoding="utf-8").write(pronostics_page()); written.append("pronostics.html")
 open(os.path.join(OUT,COMPARE_SLUG),"w",encoding="utf-8").write(compare_page()); written.append(COMPARE_SLUG)
 open(os.path.join(OUT,COMPARE_SLUG_EN),"w",encoding="utf-8").write(compare_page_en()); written.append(COMPARE_SLUG_EN)
@@ -7484,7 +7811,7 @@ for _m in MATCHS:
 _now = datetime.datetime.now() - datetime.timedelta(days=1)
 open(os.path.join(OUT, "matchs.json"), "w", encoding="utf-8").write(json.dumps(
     [{"d": f'{_m["dt"]:%Y-%m-%d}', "h": f'{_m["dt"]:%H:%M}', "comp": _m.get("competition", ""), "e1": _m["equipe1"], "e2": _m["equipe2"],
-      "p": _m["pronostic"], "p_en": _m.get("pronostic_en") or "", "slug": _m["slug"], "slug_en": _m.get("slug_en", ""), "combine": bool(_m.get("combine"))}
+      "p": _m["pronostic"], "p_en": _m.get("pronostic_en") or "", "slug": _m["slug"], "slug_en": _m.get("slug_en", ""), "combine": bool(_m.get("combine")), "sp": sport_of(_m)}
      for _m in sorted(MATCHS, key=lambda x: x["dt"]) if not _m.get("resultat") and _m["dt"] > _now], ensure_ascii=False))
 written.append("matchs.json")
 # resultats des 7 derniers jours pour le bot (message « Résultats validés » dans le canal)
@@ -7494,7 +7821,7 @@ def _final_score(_m):
 _past = datetime.datetime.now() - datetime.timedelta(days=7)
 open(os.path.join(OUT, "resultats.json"), "w", encoding="utf-8").write(json.dumps(
     [{"d": f'{_m["dt"]:%Y-%m-%d}', "h": f'{_m["dt"]:%H:%M}', "comp": _m.get("competition", ""), "e1": _m["equipe1"], "e2": _m["equipe2"],
-      "p": _m["pronostic"], "p_en": _m.get("pronostic_en") or "", "res": _m["resultat"], "sc": _final_score(_m), "slug": _m["slug"], "slug_en": _m.get("slug_en", "")}
+      "p": _m["pronostic"], "p_en": _m.get("pronostic_en") or "", "res": _m["resultat"], "sc": _final_score(_m), "slug": _m["slug"], "slug_en": _m.get("slug_en", ""), "sp": sport_of(_m)}
      for _m in sorted(MATCHS, key=lambda x: x["dt"]) if _m.get("resultat") and _m["dt"] > _past], ensure_ascii=False))
 written.append("resultats.json")
 # ---------------------------------------------------------------- Page « Mon bilan en direct » (FR + EN), calculee depuis matchs.txt
@@ -8376,7 +8703,7 @@ MANIFEST = {
     {"src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}
   ]
 }
-SW_JS = """const V='cm-v1';
+SW_JS = ("importScripts('https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js');\n" if ONESIGNAL_APP_ID else "") + """const V='cm-v1';
 self.addEventListener('install',e=>{self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||new URL(r.url).origin!==location.origin)return;

@@ -1,0 +1,8 @@
+{
+  "name": "cousinmarc-site",
+  "private": true,
+  "description": "Fonctions Netlify du site (vote et concours)",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  }
+}

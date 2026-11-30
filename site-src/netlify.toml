@@ -546,8 +546,20 @@
   force = true
 
 [[redirects]]
+  from = "/concours-pronostics"
+  to = "/concours-pronostics.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/conference-league-predictions"
   to = "/conference-league-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/correct-score-predictions"
+  to = "/correct-score-predictions.html"
   status = 301
   force = true
 
@@ -606,6 +618,12 @@
   force = true
 
 [[redirects]]
+  from = "/double-chance-predictions"
+  to = "/double-chance-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/europa-league-predictions"
   to = "/europa-league-predictions.html"
   status = 301
@@ -656,6 +674,12 @@
 [[redirects]]
   from = "/football-predictions-tomorrow"
   to = "/football-predictions-tomorrow.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/football-predictions-yesterday"
+  to = "/football-predictions-yesterday.html"
   status = 301
   force = true
 
@@ -980,6 +1004,12 @@
 [[redirects]]
   from = "/orlando-magic-predictions"
   to = "/orlando-magic-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/over-1-5-goals-predictions"
+  to = "/over-1-5-goals-predictions.html"
   status = 301
   force = true
 
@@ -1484,6 +1514,12 @@
 [[redirects]]
   from = "/prediction-congo-comores-2026-11-17"
   to = "/prediction-congo-comores-2026-11-17.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/prediction-contest"
+  to = "/prediction-contest.html"
   status = 301
   force = true
 
@@ -3414,6 +3450,12 @@
   force = true
 
 [[redirects]]
+  from = "/pronostic-double-chance"
+  to = "/pronostic-double-chance.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronostic-egnatia-lincoln-red-imps-2026-11-26"
   to = "/pronostic-egnatia-lincoln-red-imps-2026-11-26.html"
   status = 301
@@ -3452,6 +3494,12 @@
 [[redirects]]
   from = "/pronostic-elversberg-freiburg-2026-11-21"
   to = "/pronostic-elversberg-freiburg-2026-11-21.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-equipe-qui-marque"
+  to = "/pronostic-equipe-qui-marque.html"
   status = 301
   force = true
 
@@ -3560,6 +3608,12 @@
 [[redirects]]
   from = "/pronostic-foot-demain"
   to = "/pronostic-foot-demain.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-foot-hier"
+  to = "/pronostic-foot-hier.html"
   status = 301
   force = true
 
@@ -4260,6 +4314,12 @@
   force = true
 
 [[redirects]]
+  from = "/pronostic-moins-de-3-5-buts"
+  to = "/pronostic-moins-de-3-5-buts.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronostic-monaco-nordsjlland-2026-11-05"
   to = "/pronostic-monaco-nordsjlland-2026-11-05.html"
   status = 301
@@ -4514,6 +4574,12 @@
 [[redirects]]
   from = "/pronostic-phoenix-suns"
   to = "/pronostic-phoenix-suns.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-plus-de-1-5-buts"
+  to = "/pronostic-plus-de-1-5-buts.html"
   status = 301
   force = true
 
@@ -4814,6 +4880,12 @@
 [[redirects]]
   from = "/pronostic-schalke-04-vfb-stuttgart-2026-11-21"
   to = "/pronostic-schalke-04-vfb-stuttgart-2026-11-21.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-score-exact"
+  to = "/pronostic-score-exact.html"
   status = 301
   force = true
 
@@ -5280,6 +5352,12 @@
   force = true
 
 [[redirects]]
+  from = "/team-to-score-predictions"
+  to = "/team-to-score-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/tennis-predictions"
   to = "/tennis-predictions.html"
   status = 301
@@ -5318,6 +5396,12 @@
 [[redirects]]
   from = "/track-record"
   to = "/track-record.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/under-3-5-goals-predictions"
+  to = "/under-3-5-goals-predictions.html"
   status = 301
   force = true
 

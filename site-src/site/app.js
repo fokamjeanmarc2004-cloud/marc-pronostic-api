@@ -1,0 +1,38 @@
+(function(){
+var T={"fr": {"inst": "📲 Installer l'appli", "ios": "Sur iPhone : touche Partager ⬆️ puis « Sur l'écran d'accueil ».", "later": "Plus tard", "votes": "votes", "vote1": "vote", "closed": "Votes fermés : le match a commencé.", "err": "Réessaie dans un instant.", "push": "Reçois une alerte quand mes pronos du jour et le code du jour sont en ligne.", "yes": "Oui", "no": "Plus tard"}, "en": {"inst": "📲 Install the app", "ios": "On iPhone: tap Share ⬆️ then \"Add to Home Screen\".", "later": "Later", "votes": "votes", "vote1": "vote", "closed": "Voting closed: the game has started.", "err": "Try again in a moment.", "push": "Get an alert when my daily picks and the booking code are online.", "yes": "Yes", "no": "Later"}, "es": {"inst": "📲 Instalar la app", "ios": "En iPhone: toca Compartir ⬆️ y luego «Añadir a pantalla de inicio».", "later": "Más tarde", "votes": "votos", "vote1": "voto", "closed": "Votación cerrada: el partido empezó.", "err": "Inténtalo de nuevo.", "push": "Recibe un aviso cuando mis pronósticos del día estén en línea.", "yes": "Sí", "no": "Más tarde"}, "ar": {"inst": "📲 ثبّت التطبيق", "ios": "على iPhone: اضغط مشاركة ⬆️ ثم «إضافة إلى الشاشة الرئيسية».", "later": "لاحقًا", "votes": "صوت", "vote1": "صوت", "closed": "التصويت مغلق: بدأت المباراة.", "err": "حاول مرة أخرى بعد قليل.", "push": "استلم تنبيهًا عند نشر توقعات اليوم.", "yes": "نعم", "no": "لاحقًا"}},APP="";var L=(document.documentElement.lang||"fr").slice(0,2),t=T[L]||T.fr;
+function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+/* ---- Installer l'appli (PWA) */
+var standalone=(window.matchMedia&&matchMedia("(display-mode: standalone)").matches)||navigator.standalone;
+if(!standalone&&Date.now()>(+ls("cm_inst")||0)){
+ var deferred=null,ios=/iphone|ipad|ipod/i.test(navigator.userAgent)&&!/crios|fxios/i.test(navigator.userAgent);
+ var show=function(){if(document.getElementById("cm-inst"))return;var d=document.createElement("div");d.id="cm-inst";
+  var go=document.createElement("button");go.type="button";go.className="ci-go";go.textContent=t.inst;
+  var x=document.createElement("button");x.type="button";x.className="ci-x";x.setAttribute("aria-label",t.later);x.textContent="×";
+  var tip=document.createElement("p");tip.className="ci-tip";tip.textContent=t.ios;tip.hidden=true;
+  go.onclick=function(){if(deferred){deferred.prompt();(deferred.userChoice||Promise.resolve()).then(function(){d.remove()});deferred=null}else{tip.hidden=!tip.hidden}};
+  x.onclick=function(){ls("cm_inst",Date.now()+14*864e5);d.remove()};
+  d.appendChild(go);d.appendChild(x);d.appendChild(tip);document.body.appendChild(d)};
+ addEventListener("beforeinstallprompt",function(e){e.preventDefault();deferred=e;setTimeout(show,6000)});
+ if(ios)setTimeout(show,9000);
+ addEventListener("appinstalled",function(){var d=document.getElementById("cm-inst");if(d)d.remove();ls("cm_inst",Date.now()+3650*864e5)});
+}
+/* ---- Alertes (OneSignal) : actif seulement si l'App ID est rempli dans build2.py */
+if(APP){window.OneSignalDeferred=window.OneSignalDeferred||[];var s=document.createElement("script");s.src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";s.defer=true;document.head.appendChild(s);
+ OneSignalDeferred.push(function(OneSignal){return OneSignal.init({appId:APP,serviceWorkerPath:"sw.js",serviceWorkerParam:{scope:"/"},
+  promptOptions:{slidedown:{prompts:[{type:"push",autoPrompt:true,text:{actionMessage:t.push,acceptButton:t.yes,cancelButton:t.no},delay:{pageViews:2,timeDelay:15}}]}}})});}
+/* ---- Vote « Qui va gagner ? » */
+var vid=ls("cm_vid");if(!vid){vid=(Math.random().toString(36).slice(2)+Date.now().toString(36)).replace(/[^a-z0-9]/g,"").slice(0,24);ls("cm_vid",vid)}
+Array.prototype.forEach.call(document.querySelectorAll(".vote[data-m]"),function(box){
+ var m=box.getAttribute("data-m"),ko=+box.getAttribute("data-ko")||0,mine=ls("cmv_"+m),closed=Date.now()>ko;
+ var btns=box.querySelectorAll("button[data-c]"),info=box.querySelector(".vote-n");
+ var paint=function(c){var tot=(c["1"]||0)+(c["N"]||0)+(c["2"]||0);if(!tot)return;
+  Array.prototype.forEach.call(btns,function(b){var k=b.getAttribute("data-c"),p=Math.round(100*(c[k]||0)/tot);b.style.setProperty("--p",p+"%");b.querySelector("i").textContent=p+" %";b.classList.toggle("mine",k===mine)});
+  box.classList.add("shown");info.textContent=tot+" "+(tot>1?t.votes:t.vote1)+(closed?" · "+t.closed:"")};
+ var dis=function(v){Array.prototype.forEach.call(btns,function(b){b.disabled=v})};
+ if(closed){dis(true);info.textContent=t.closed}
+ fetch("/api/vote?m="+encodeURIComponent(m)).then(function(r){return r.ok?r.json():null}).then(function(c){if(c&&!c.error&&(mine||closed))paint(c)}).catch(function(){});
+ Array.prototype.forEach.call(btns,function(b){b.onclick=function(){if(closed)return;var k=b.getAttribute("data-c");mine=k;ls("cmv_"+m,k);dis(true);
+  fetch("/api/vote",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({m:m,c:k,v:vid})}).then(function(r){return r.json()}).then(function(c){
+   if(c&&!c.error)paint(c);else{info.textContent=c&&c.error==="closed"?t.closed:t.err;if(c&&c.error==="closed"){closed=true;return}}dis(false)}).catch(function(){info.textContent=t.err;dis(false)})}});
+});
+})();
