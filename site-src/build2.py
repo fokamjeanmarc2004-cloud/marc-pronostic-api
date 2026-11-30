@@ -18,7 +18,7 @@ SCORE_SLUG = {"fr": "pronostic-score-exact", "en": "correct-score-predictions"}
 HIER_SLUG = {"fr": "pronostic-foot-hier", "en": "football-predictions-yesterday"}
 CONCOURS_SLUG = {"fr": "concours-pronostics", "en": "prediction-contest"}
 # Lot du concours (decision de Marc) : modifie ces deux lignes pour changer le cadeau
-CONCOURS_LOT = {"fr": "7 jours de VIP offerts", "en": "7 days of free VIP"}  # dossier "site" a cote du script (Windows/Mac/Linux)
+CONCOURS_LOT = {"fr": "24 h de VIP offertes", "en": "24 hours of free VIP"}  # dossier "site" a cote du script (Windows/Mac/Linux)
 os.makedirs(OUT, exist_ok=True)
 BASE = "https://cousinmarc-pronostic.com"
 
