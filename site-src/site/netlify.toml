@@ -244,12 +244,6 @@
   force = true
 
 [[redirects]]
-  from = "/betting-calculators"
-  to = "/betting-calculators.html"
-  status = 301
-  force = true
-
-[[redirects]]
   from = "/betting-promo-codes-cameroon"
   to = "/betting-promo-codes-cameroon.html"
   status = 301
@@ -978,12 +972,6 @@
 [[redirects]]
   from = "/orlando-magic-predictions"
   to = "/orlando-magic-predictions.html"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/outils-parieur"
-  to = "/outils-parieur.html"
   status = 301
   force = true
 
