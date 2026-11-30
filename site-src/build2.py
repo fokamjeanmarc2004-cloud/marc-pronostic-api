@@ -1470,19 +1470,22 @@ def _crown(gid="cg", solid=False):
 _DICE = ('<svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><defs><linearGradient id="dgm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff7d1"/>'
          '<stop offset="1" stop-color="#e0a800"/></linearGradient></defs><rect x="4" y="4" width="24" height="24" rx="6" fill="url(#dgm)"/>'
          '<g fill="#1a1205"><circle cx="11" cy="11" r="2.3"/><circle cx="21" cy="21" r="2.3"/><circle cx="16" cy="16" r="2.3"/><circle cx="21" cy="11" r="2.3"/><circle cx="11" cy="21" r="2.3"/></g></svg>')
+_CALC = ('<svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><rect x="6" y="3" width="20" height="26" rx="4" fill="url(#dgm)"/>'
+         '<rect x="9" y="6" width="14" height="6" rx="1.5" fill="#1a1205"/><g fill="#1a1205"><circle cx="11" cy="16.5" r="1.6"/><circle cx="16" cy="16.5" r="1.6"/><circle cx="21" cy="16.5" r="1.6"/>'
+         '<circle cx="11" cy="21.5" r="1.6"/><circle cx="16" cy="21.5" r="1.6"/><circle cx="21" cy="21.5" r="1.6"/><circle cx="11" cy="26" r="1.4"/><circle cx="16" cy="26" r="1.4"/><circle cx="21" cy="26" r="1.4"/></g></svg>')
 _FFN = '<span class="icffn" translate="no">FFN</span>'
 _I = {"home": _ic("logo-cm-96.png?v=1"), "codes": _FFN, "prono": _ic("ico/multisport.webp"), "comps": _ic("logos/comp-uefa-champions-d.webp"),
-      "cote2": _ic("ico/ballon.webp"), "tpi": _DICE, "res": _ic("ico/trophee.webp"), "shop": _ic("livre-cv-multi.webp"), "vip": _crown("cgm")}
+      "cote2": _ic("ico/ballon.webp"), "tpi": _DICE, "res": _ic("ico/trophee.webp"), "shop": _ic("livre-cv-multi.webp"), "vip": _crown("cgm"), "calc": _CALC}
 SHOP_SLUG = {"fr": "livres.html", "en": "shop.html", "es": "tienda.html", "ar": "boutique-ar.html"}
 CODES_SLUG = {"fr": "codes-promo.html", "en": "bookmaker-promo-codes.html", "es": "codigos-promocionales-casas.html", "ar": "codes-promo-ar.html"}
 NAV_L = {
   "fr": {"title": "Menu", "items": [("accueil", _I["home"], "Accueil", "index.html"), ("codes", _I["codes"], "Codes promo", "codes-promo.html"),
          ("analyses", _I["prono"], "Pronostics", "pronostics.html"), ("comps", _I["comps"], "Compétitions", "competitions.html"), ("cote2", _I["cote2"], "Côte de 2", "cote-de-2.html"),
-         ("tpi", _I["tpi"], "Total Pair/Impair", "total-pair-impair.html"), ("resultats", _I["res"], "Résultats", "resultats.html"),
+         ("tpi", _I["tpi"], "Total Pair/Impair", "total-pair-impair.html"), ("resultats", _I["res"], "Résultats", "resultats.html"), ("outils", _I["calc"], "Calculateur", "outils-parieur.html"),
          ("livres", _I["shop"], "Boutique", "livres.html"), ("vip", _I["vip"], "VIP", "vip.html")]},
   "en": {"title": "Menu", "items": [("accueil", _I["home"], "Home", "promo-codes.html"), ("codes", _I["codes"], "Promo codes", "bookmaker-promo-codes.html"),
          ("analyses", _I["prono"], "Predictions", "predictions.html"), ("comps", _I["comps"], "All competitions", "all-competitions.html"), ("cote2", _I["cote2"], "Odds of 2", "odds-of-2.html"),
-         ("tpi", _I["tpi"], "Total Odd/Even", "total-odd-even.html"), ("resultats", _I["res"], "Results", "results.html"),
+         ("tpi", _I["tpi"], "Total Odd/Even", "total-odd-even.html"), ("resultats", _I["res"], "Results", "results.html"), ("outils", _I["calc"], "Calculators", "betting-calculators.html"),
          ("livres", _I["shop"], "Shop", "shop.html"), ("vip", _I["vip"], "VIP", "vip-en.html")]},
   "es": {"title": "Menú", "items": [("accueil", _I["home"], "Inicio", "codigos-promocionales.html"), ("codes", _I["codes"], "Códigos promo", "codigos-promocionales-casas.html"),
          ("analyses", _I["prono"], "Pronósticos", "pronosticos.html"), ("comps", _I["comps"], "Competiciones", "all-competitions.html"), ("cote2", _I["cote2"], "Cuota de 2", "cuota-de-2.html"),
@@ -1644,6 +1647,7 @@ def footer_html():
 <a href="resultats.html">Résultats</a>
 <a href="competitions.html">Compétitions</a>
 <a href="bilan.html">Mon bilan</a>
+<a href="outils-parieur.html">Calculateur de paris</a>
 <a href="livres.html">Boutique</a>
 <a href="actualites.html">Actualités</a>
 <a href="a-propos.html">À propos</a>
@@ -3800,6 +3804,7 @@ def footer_html_en():
 <a href="results.html">Results</a>
 <a href="all-competitions.html">All competitions</a>
 <a href="track-record.html">Track record</a>
+<a href="betting-calculators.html">Betting calculators</a>
 <a href="which-bookmaker.html">Which bookmaker?</a>
 <a href="promo-code-not-working.html">Promo code not working</a>
 <a href="news.html">News</a>
@@ -7576,6 +7581,224 @@ def bilan_page(lang="fr"):
 
 open(os.path.join(OUT, BILAN_SLUG), "w", encoding="utf-8").write(bilan_page("fr")); written.append(BILAN_SLUG)
 open(os.path.join(OUT, BILAN_SLUG_EN), "w", encoding="utf-8").write(bilan_page("en")); written.append(BILAN_SLUG_EN)
+# ---------------------------------------------------------------- Page « Outils du parieur » (calculateurs) FR + EN
+OUTILS_SLUG, OUTILS_SLUG_EN = "outils-parieur.html", "betting-calculators.html"
+_OUTILS_CSS = """<style>
+.otnav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 6px}
+.otnav a{padding:8px 14px;border-radius:999px;background:var(--soft);font-size:15px;font-weight:600;text-decoration:none;color:inherit}
+.otcard{background:var(--soft);border-radius:18px;padding:18px;margin:14px 0 26px}
+.otrow{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+.otrow label{min-width:120px;font-size:15px;color:var(--ink2)}
+.otcard input,.otcard select{font:inherit;font-size:17px;padding:10px 12px;border-radius:12px;border:1px solid rgba(128,128,128,.4);background:rgba(0,0,0,.18);color:inherit;width:140px;min-height:44px}
+.otcard select{width:auto}
+.otlegs .otrow input{width:110px}
+.otx{border:0;background:none;color:inherit;font-size:22px;cursor:pointer;min-width:44px;min-height:44px;opacity:.7}
+.otadd{font:inherit;font-weight:700;padding:10px 16px;border-radius:12px;border:1px dashed rgba(128,128,128,.6);background:none;color:inherit;cursor:pointer;min-height:44px}
+.otres{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:14px}
+.otres div{border-radius:14px;padding:12px;text-align:center;background:rgba(0,0,0,.18)}
+.otres b{display:block;font-size:24px;line-height:1.15;color:var(--gold)}
+.otres span{font-size:13px;color:var(--ink2)}
+.otcard .ottip{font-size:14px;color:var(--ink2);margin:10px 0 0}
+@media(max-width:520px){.otrow label{min-width:100%}.otcard input{width:100%}.otlegs .otrow input{width:calc(100% - 60px)}}
+</style>"""
+
+_OUTILS_JS = r"""<script>(function(){var L=window.OT_L;
+function num(v){v=String(v||'').replace(',','.').replace(/\s/g,'');var n=parseFloat(v);return isFinite(n)?n:NaN;}
+function fmt(n,d){if(!isFinite(n))return '–';return n.toLocaleString(L.loc,{maximumFractionDigits:d==null?2:d,minimumFractionDigits:0});}
+function $(id){return document.getElementById(id);}
+/* 1. Gains combine */
+var legs=$('otlegs');
+function addLeg(v){if(legs.children.length>=30)return;var r=document.createElement('div');r.className='otrow';
+r.innerHTML='<label>'+L.odd+' '+(legs.children.length+1)+'</label><input inputmode="decimal" placeholder="1.85" value="'+(v||'')+'"><button type="button" class="otx" aria-label="'+L.del+'">×</button>';
+r.querySelector('input').addEventListener('input',calc);r.querySelector('.otx').addEventListener('click',function(){r.remove();renum();calc();});legs.appendChild(r);}
+function renum(){Array.prototype.forEach.call(legs.children,function(r,i){r.querySelector('label').textContent=L.odd+' '+(i+1);});}
+function calc(){var s=num($('otstake').value),t=1,k=0;Array.prototype.forEach.call(legs.querySelectorAll('input'),function(i){var o=num(i.value);if(o>1){t*=o;k++;}});
+var c=$('otcur').value;if(!k){$('ottot').textContent='–';$('otwin').textContent='–';$('otprof').textContent='–';$('otprob').textContent='–';return;}
+$('ottot').textContent=fmt(t,3);$('otwin').textContent=isFinite(s)?fmt(s*t,0)+' '+c:'–';$('otprof').textContent=isFinite(s)?fmt(s*t-s,0)+' '+c:'–';
+$('otprob').textContent=fmt(100/t,1)+' %';}
+$('otadd').addEventListener('click',function(){addLeg('');});['otstake','otcur'].forEach(function(id){$(id).addEventListener('input',calc);$(id).addEventListener('change',calc);});
+addLeg('1.50');addLeg('1.80');addLeg('');calc();
+/* 2. Convertisseur */
+function gcd(a,b){return b?gcd(b,a%b):a;}
+function fromDec(d,skip){if(!(d>1)){['cvdec','cvfrac','cvus','cvprob'].forEach(function(id){if(id!==skip)$(id).value='';});return;}
+if(skip!=='cvdec')$('cvdec').value=fmt(d,3).replace(/\s/g,'');
+if(skip!=='cvfrac'){var n=Math.round((d-1)*100),q=100,g=gcd(n,q);$('cvfrac').value=(n/g)+'/'+(q/g);}
+if(skip!=='cvus'){var u=d>=2?Math.round((d-1)*100):Math.round(-100/(d-1));$('cvus').value=(u>0?'+':'')+u;}
+if(skip!=='cvprob')$('cvprob').value=fmt(100/d,1).replace(/\s/g,'');}
+$('cvdec').addEventListener('input',function(){fromDec(num(this.value),'cvdec');});
+$('cvfrac').addEventListener('input',function(){var p=this.value.split('/');var a=num(p[0]),b=p.length>1?num(p[1]):1;fromDec(b>0?1+a/b:NaN,'cvfrac');});
+$('cvus').addEventListener('input',function(){var u=num(this.value);fromDec(u>=100?1+u/100:(u<=-100?1+100/(-u):NaN),'cvus');});
+$('cvprob').addEventListener('input',function(){var p=num(this.value);fromDec(p>0&&p<100?100/p:NaN,'cvprob');});
+$('cvdec').value='1.85';fromDec(1.85,'cvdec');
+/* 3. Marge */
+function marg(){var o=['mg1','mgx','mg2'].map(function(id){return num($(id).value);}).filter(function(x){return x>1;});
+if(o.length<2){['mgm','mgp'].forEach(function(id){$(id).textContent='–';});$('mgfair').textContent='–';return;}
+var s=o.reduce(function(a,x){return a+1/x;},0);$('mgm').textContent=fmt((s-1)*100,1)+' %';
+$('mgp').textContent=o.map(function(x){return fmt(100/x/s,0)+' %';}).join(' · ');
+$('mgfair').textContent=o.map(function(x){return fmt(x*s,2);}).join(' · ');}
+['mg1','mgx','mg2'].forEach(function(id){$(id).addEventListener('input',marg);});marg();
+/* 4. Mise selon le budget */
+function bank(){var b=num($('bkcap').value),p=num($('bkpct').value),c=$('otcur').value;
+$('bkmise').textContent=(b>0&&p>0)?fmt(b*p/100,0)+' '+c:'–';$('bkn').textContent=(p>0)?fmt(Math.floor(100/p),0):'–';}
+['bkcap','bkpct'].forEach(function(id){$(id).addEventListener('input',bank);});$('otcur').addEventListener('change',bank);bank();
+})();</script>"""
+
+_OUTILS_T = {
+ "fr": dict(
+   title="Calculateur de pari combiné, convertisseur de cotes et marge | Cousin Marc",
+   desc="Outils gratuits du parieur : calcule le gain d'un pari simple ou combiné, convertis les cotes (décimale, fractionnelle, américaine, probabilité) et découvre la marge du bookmaker.",
+   eyebrow="Outils gratuits · mis à jour " + MAJ_FR,
+   h1='Mes <span class="hl">outils</span> de parieur',
+   sub="Calcule ton gain avant de valider ton coupon, compare les cotes et garde ta mise sous contrôle. Gratuit, sans inscription, marche sur téléphone.",
+   nav=("Gain combiné", "Convertir une cote", "Marge du bookmaker", "Quelle mise ?"),
+   h_calc="Calculateur de gain (simple ou combiné)",
+   p_calc="Entre ta mise et la cote de chaque match. Pour un pari simple, laisse une seule cote.",
+   stake="Mise", cur="Monnaie", odd="Cote", add="+ Ajouter un match", dele="Supprimer",
+   r=("Cote totale", "Gain potentiel", "Bénéfice", "Chance selon la cote"),
+   tip_calc="Plus tu ajoutes de matchs, plus la cote monte… mais plus la chance de tout gagner baisse. Mon conseil : 2 à 4 matchs maximum.",
+   h_conv="Convertisseur de cotes",
+   p_conv="Remplis une case, les autres se calculent toutes seules.",
+   cv=("Cote décimale (Afrique, Europe)", "Cote fractionnelle (UK)", "Cote américaine (US)", "Probabilité (%)"),
+   h_mg="Marge du bookmaker sur un match",
+   p_mg="Entre les cotes 1, N et 2 d'un même match (ou seulement 2 cotes pour le tennis ou la NBA). Plus la marge est basse, mieux tu es payé.",
+   mg=("Cote 1", "Cote N", "Cote 2"), mgr=("Marge du bookmaker", "Probabilités réelles", "Cotes « justes »"),
+   tip_mg="Astuce : compare la même rencontre sur 2 ou 3 bookmakers et joue là où la marge est la plus basse.",
+   h_bk="Quelle mise pour ton budget ?",
+   p_bk="Ne mise jamais tout ton argent sur un coupon. Choisis le budget que tu peux perdre sans problème et un pourcentage par pari.",
+   bk=("Budget total", "% par pari"), bkr=("Mise conseillée par pari", "Nombre de paris avant d'avoir tout misé"),
+   tip_bk="La plupart des parieurs sérieux misent entre 1 et 5 % de leur budget par pari.",
+   h_faq="Questions fréquentes",
+   faq=[("Comment calculer le gain d'un pari combiné ?",
+         "On multiplie toutes les cotes entre elles, puis on multiplie le résultat par la mise. Exemple : cotes 1,50 × 1,80 × 2,10 = 5,67 ; avec 1 000 FCFA de mise, le gain potentiel est de 5 670 FCFA, soit 4 670 FCFA de bénéfice."),
+        ("Que veut dire une cote de 2 ?",
+         "Une cote de 2,00 double ta mise : 1 000 FCFA misés rapportent 2 000 FCFA si le pari est gagnant. Elle correspond à une probabilité de 50 % selon le bookmaker."),
+        ("Comment convertir une cote décimale en probabilité ?",
+         "Divise 100 par la cote. Une cote de 1,25 = 80 %, une cote de 4,00 = 25 %. C'est la probabilité « vue » par le bookmaker, marge comprise."),
+        ("C'est quoi la marge du bookmaker ?",
+         "C'est la part que le bookmaker garde pour lui sur chaque match. On l'obtient en additionnant 1/cote de chaque issue : au-dessus de 100 %, la différence est sa marge. Une marge de 4 à 6 % est correcte, au-delà de 8 % c'est cher."),
+        ("Ces calculs garantissent-ils un gain ?",
+         "Non. Ils t'aident seulement à savoir ce que tu peux gagner et à mieux gérer ta mise. Un pari reste un risque : ne joue que l'argent que tu peux perdre.")],
+   h_cta="Inscris-toi avec mon code promo FFN",
+   p_cta="Tu veux appliquer ces calculs sur un vrai coupon ? Ouvre ton compte avec le code promo FFN pour recevoir le bonus de bienvenue, puis suis mes pronostics du jour.",
+   cta=("Voir les codes promo", "codes-promo.html", "Pronostics du jour", "pronostics.html"),
+   note="Outils donnés à titre indicatif. 18+ · Les paris comportent des risques : joue de façon responsable.",
+   loc="fr-FR"),
+ "en": dict(
+   title="Accumulator Bet Calculator, Odds Converter & Margin | Cousin Marc",
+   desc="Free betting calculators: work out the returns of a single or accumulator bet, convert odds (decimal, fractional, American, probability) and check the bookmaker's margin.",
+   eyebrow="Free tools · updated " + MAJ_EN,
+   h1='My betting <span class="hl">calculators</span>',
+   sub="Work out your returns before you place your slip, compare odds and keep your stakes under control. Free, no sign-up, works on your phone.",
+   nav=("Accumulator returns", "Convert odds", "Bookmaker margin", "How much to stake?"),
+   h_calc="Bet returns calculator (single or accumulator)",
+   p_calc="Enter your stake and the odds of each selection. For a single bet, keep just one line.",
+   stake="Stake", cur="Currency", odd="Odds", add="+ Add a selection", dele="Remove",
+   r=("Total odds", "Potential returns", "Profit", "Implied chance"),
+   tip_calc="The more selections you add, the higher the odds… but the lower your chance of winning them all. My advice: 2 to 4 selections at most.",
+   h_conv="Odds converter",
+   p_conv="Fill in one box, the others are calculated automatically.",
+   cv=("Decimal odds (Africa, Europe)", "Fractional odds (UK)", "American odds (US)", "Probability (%)"),
+   h_mg="Bookmaker margin on a match",
+   p_mg="Enter the home, draw and away odds of the same match (or just 2 odds for tennis or NBA). The lower the margin, the better you get paid.",
+   mg=("Home odds", "Draw odds", "Away odds"), mgr=("Bookmaker margin", "True probabilities", "Fair odds"),
+   tip_mg="Tip: compare the same match on 2 or 3 bookmakers and bet where the margin is lowest.",
+   h_bk="How much should you stake?",
+   p_bk="Never put all your money on one slip. Pick a budget you can afford to lose and a percentage per bet.",
+   bk=("Total budget", "% per bet"), bkr=("Suggested stake per bet", "Bets before your budget is used up"),
+   tip_bk="Most serious bettors stake between 1 and 5% of their budget per bet.",
+   h_faq="Frequently asked questions",
+   faq=[("How do you calculate accumulator returns?",
+         "Multiply all the odds together, then multiply the result by your stake. Example: 1.50 × 1.80 × 2.10 = 5.67; with a 1,000 stake, the potential return is 5,670, i.e. 4,670 profit."),
+        ("What do odds of 2 mean?",
+         "Odds of 2.00 double your stake: 1,000 staked returns 2,000 if the bet wins. It matches a 50% probability according to the bookmaker."),
+        ("How do you turn decimal odds into a probability?",
+         "Divide 100 by the odds. Odds of 1.25 = 80%, odds of 4.00 = 25%. That is the probability the bookmaker sees, margin included."),
+        ("What is the bookmaker's margin?",
+         "It is the share the bookmaker keeps on every match. Add up 1/odds for each outcome: anything above 100% is its margin. 4 to 6% is fair, above 8% is expensive."),
+        ("Do these calculators guarantee a win?",
+         "No. They only show what you can win and help you manage your stakes. Betting is always a risk: only bet money you can afford to lose.")],
+   h_cta="Sign up with my promo code FFN",
+   p_cta="Want to use these numbers on a real slip? Open your account with the promo code FFN to get the welcome bonus, then follow my daily predictions.",
+   cta=("See the promo codes", "bookmaker-promo-codes.html", "Today's predictions", "predictions.html"),
+   note="Tools given for information only. 18+ · Betting involves risk: play responsibly.",
+   loc="en-GB"),
+}
+
+def outils_page(lang="fr"):
+    T = _OUTILS_T[lang]; en = lang == "en"
+    jsonld = json.dumps([
+        {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in T["faq"]]},
+        {"@context": "https://schema.org", "@type": "WebApplication", "name": re.sub("<[^>]+>", "", T["h1"]), "applicationCategory": "UtilitiesApplication",
+         "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "url": f"{BASE}/{OUTILS_SLUG_EN if en else OUTILS_SLUG}"}], ensure_ascii=False)
+    lj = json.dumps({"odd": T["odd"], "del": T["dele"], "loc": T["loc"]}, ensure_ascii=False)
+    curs = "".join(f'<option>{c}</option>' for c in (["FCFA", "₦", "GH₵", "KSh", "USh", "$", "€"] if en else ["FCFA", "€", "$", "₦", "GH₵", "CDF", "GNF"]))
+    res = lambda ids, labels: "".join(f'<div><b id="{i}">–</b><span>{l}</span></div>' for i, l in zip(ids, labels))
+    inp = lambda i, l, v="", ph="": f'<div class="otrow"><label for="{i}">{l}</label><input id="{i}" inputmode="decimal" value="{v}" placeholder="{ph}"></div>'
+    qa = "".join(f'<details{" open" if i == 0 else ""}><summary>{q}</summary><p>{a}</p></details>' for i, (q, a) in enumerate(T["faq"]))
+    nv = "".join(f'<a href="#{h}">{t}</a>' for h, t in zip(("gain", "convertir", "marge", "mise"), T["nav"]))
+    return head(T["title"], T["desc"], f"{BASE}/{OUTILS_SLUG_EN if en else OUTILS_SLUG}",
+                extra=_OUTILS_CSS + f'<script type="application/ld+json">{jsonld}</script>',
+                nav=(nav_en(fr=OUTILS_SLUG) if en else nav_fr(en=OUTILS_SLUG_EN)), lang=lang,
+                alternates=(f"{BASE}/{OUTILS_SLUG}", f"{BASE}/{OUTILS_SLUG_EN}")) + f"""
+<header class="hero"><div class="wrap">
+<p class="eyebrow">{T["eyebrow"]}</p>
+<h1>{T["h1"]}</h1>
+<p class="sub">{T["sub"]}</p>
+</div></header>
+<main class="wrap">
+<div class="otnav">{nv}</div>
+<section id="gain">
+<h2><span class="num">01</span> {T["h_calc"]}</h2>
+<p>{T["p_calc"]}</p>
+<div class="otcard">
+<div class="otrow"><label for="otstake">{T["stake"]}</label><input id="otstake" inputmode="decimal" value="1000"><select id="otcur" aria-label="{T["cur"]}">{curs}</select></div>
+<div class="otlegs" id="otlegs"></div>
+<button type="button" class="otadd" id="otadd">{T["add"]}</button>
+<div class="otres">{res(("ottot", "otwin", "otprof", "otprob"), T["r"])}</div>
+<p class="ottip">💡 {T["tip_calc"]}</p>
+</div>
+</section>
+<section id="convertir">
+<h2><span class="num">02</span> {T["h_conv"]}</h2>
+<p>{T["p_conv"]}</p>
+<div class="otcard">
+{inp("cvdec", T["cv"][0])}{inp("cvfrac", T["cv"][1], ph="17/20")}{inp("cvus", T["cv"][2], ph="-118")}{inp("cvprob", T["cv"][3])}
+</div>
+</section>
+<section id="marge">
+<h2><span class="num">03</span> {T["h_mg"]}</h2>
+<p>{T["p_mg"]}</p>
+<div class="otcard">
+{inp("mg1", T["mg"][0], "2.10")}{inp("mgx", T["mg"][1], "3.30")}{inp("mg2", T["mg"][2], "3.40")}
+<div class="otres">{res(("mgm", "mgp", "mgfair"), T["mgr"])}</div>
+<p class="ottip">💡 {T["tip_mg"]}</p>
+</div>
+</section>
+<section id="mise">
+<h2><span class="num">04</span> {T["h_bk"]}</h2>
+<p>{T["p_bk"]}</p>
+<div class="otcard">
+{inp("bkcap", T["bk"][0], "20000")}{inp("bkpct", T["bk"][1], "3")}
+<div class="otres">{res(("bkmise", "bkn"), T["bkr"])}</div>
+<p class="ottip">💡 {T["tip_bk"]}</p>
+</div>
+</section>
+<section>
+<h2><span class="num">05</span> {T["h_faq"]}</h2>
+{qa}
+</section>
+<section>
+<h2><span class="num">06</span> {T["h_cta"]}</h2>
+<p>{T["p_cta"]}</p>
+<div class="btnrow" style="justify-content:flex-start"><a class="cta" href="{T["cta"][1]}">{T["cta"][0]}</a><a class="cta alt" href="{T["cta"][3]}">{T["cta"][2]}</a></div>
+<div class="note">{T["note"]}</div>
+</section>
+</main>
+<script>window.OT_L={lj};</script>{_OUTILS_JS}
+{footer_html_en() if en else footer_html()}"""
+
+open(os.path.join(OUT, OUTILS_SLUG), "w", encoding="utf-8").write(outils_page("fr")); written.append(OUTILS_SLUG); NEW_PAGES.append(OUTILS_SLUG)
+open(os.path.join(OUT, OUTILS_SLUG_EN), "w", encoding="utf-8").write(outils_page("en")); written.append(OUTILS_SLUG_EN); NEW_PAGES.append(OUTILS_SLUG_EN)
 # ---------------------------------------------------------------- Page « Toutes les compétitions » : un onglet par compétition, même sans match
 COMP_ALL_SLUG = {"fr": "competitions.html", "en": "all-competitions.html"}
 # (groupe FR, groupe EN, [(nom FR = valeur du champ competition dans matchs.txt, nom EN, drapeau)])
