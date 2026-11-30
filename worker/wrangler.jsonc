@@ -1,9 +1,10 @@
 {
-  // Bot Telegram Cousin Marc sur Cloudflare Workers
+  // ATTENTION : deployer depuis la RACINE du depot (npx wrangler deploy dans marc-pronostic-api),
+  // qui utilise ../wrangler.jsonc. Ce fichier-ci garde les memes reglages au cas ou.
   "name": "cousinmarc-bot",
   "main": "src/index.js",
   "compatibility_date": "2025-09-01",
-  // 5h00, 20h00 et 23h00 UTC = 6h00, 21h00 et minuit au Cameroun (promo + pronostics du canal)
-  "triggers": { "crons": ["0 5 * * *", "0 20 * * *", "0 23 * * *"] },
+  // Un seul horaire (limite de 5 sur le compte gratuit) : 5h, 12h et 20h UTC = 6h, 13h (rappel VIP) et 21h au Cameroun
+  "triggers": { "crons": ["0 5,12,20 * * *"] },
   "observability": { "enabled": true }
 }
