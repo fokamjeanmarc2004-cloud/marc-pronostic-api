@@ -1511,11 +1511,11 @@ CODES_SLUG = {"fr": "codes-promo.html", "en": "bookmaker-promo-codes.html", "es"
 NAV_L = {
   "fr": {"title": "Menu", "items": [("accueil", _I["home"], "Accueil", "index.html"), ("codes", _I["codes"], "Codes promo", "codes-promo.html"),
          ("analyses", _I["prono"], "Pronostics", "pronostics.html"), ("comps", _I["comps"], "Compétitions", "competitions.html"), ("cote2", _I["cote2"], "Côte de 2", "cote-de-2.html"),
-         ("tpi", _I["tpi"], "Total Pair/Impair", "total-pair-impair.html"), ("resultats", _I["res"], "Résultats", "resultats.html"),
+         ("tpi", _I["tpi"], "Total Pair/Impair", "total-pair-impair.html"), ("resultats", _I["res"], "Résultats", "resultats.html"), ("concours", _I["comps"], "Concours gratuit", "concours-pronostics.html"),
          ("livres", _I["shop"], "Boutique", "livres.html"), ("vip", _I["vip"], "VIP", "vip.html")]},
   "en": {"title": "Menu", "items": [("accueil", _I["home"], "Home", "promo-codes.html"), ("codes", _I["codes"], "Promo codes", "bookmaker-promo-codes.html"),
          ("analyses", _I["prono"], "Predictions", "predictions.html"), ("comps", _I["comps"], "All competitions", "all-competitions.html"), ("cote2", _I["cote2"], "Odds of 2", "odds-of-2.html"),
-         ("tpi", _I["tpi"], "Total Odd/Even", "total-odd-even.html"), ("resultats", _I["res"], "Results", "results.html"),
+         ("tpi", _I["tpi"], "Total Odd/Even", "total-odd-even.html"), ("resultats", _I["res"], "Results", "results.html"), ("concours", _I["comps"], "Free contest", "prediction-contest.html"),
          ("livres", _I["shop"], "Shop", "shop.html"), ("vip", _I["vip"], "VIP", "vip-en.html")]},
   "es": {"title": "Menú", "items": [("accueil", _I["home"], "Inicio", "codigos-promocionales.html"), ("codes", _I["codes"], "Códigos promo", "codigos-promocionales-casas.html"),
          ("analyses", _I["prono"], "Pronósticos", "pronosticos.html"), ("comps", _I["comps"], "Competiciones", "all-competitions.html"), ("cote2", _I["cote2"], "Cuota de 2", "cuota-de-2.html"),
