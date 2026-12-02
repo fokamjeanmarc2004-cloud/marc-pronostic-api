@@ -19,6 +19,9 @@ HIER_SLUG = {"fr": "pronostic-foot-hier", "en": "football-predictions-yesterday"
 CONCOURS_SLUG = {"fr": "concours-pronostics", "en": "prediction-contest"}
 # Lot du concours (decision de Marc) : modifie ces deux lignes pour changer le cadeau
 CONCOURS_LOT = {"fr": "24 h de VIP offertes", "en": "24 hours of free VIP"}
+# 02/12/2026 (demande de Marc : alleger le site) : concours et vote retires pour l'instant. Mettre True pour les remettre.
+CONCOURS_ACTIF = False
+VOTE_ACTIF = False
 os.makedirs(OUT, exist_ok=True)
 BASE = "https://cousinmarc-pronostic.com"
 
@@ -1511,11 +1514,11 @@ CODES_SLUG = {"fr": "codes-promo.html", "en": "bookmaker-promo-codes.html", "es"
 NAV_L = {
   "fr": {"title": "Menu", "items": [("accueil", _I["home"], "Accueil", "index.html"), ("codes", _I["codes"], "Codes promo", "codes-promo.html"),
          ("analyses", _I["prono"], "Pronostics", "pronostics.html"), ("comps", _I["comps"], "Compétitions", "competitions.html"), ("cote2", _I["cote2"], "Côte de 2", "cote-de-2.html"),
-         ("tpi", _I["tpi"], "Total Pair/Impair", "total-pair-impair.html"), ("resultats", _I["res"], "Résultats", "resultats.html"), ("concours", _I["comps"], "Concours gratuit", "concours-pronostics.html"),
+         ("tpi", _I["tpi"], "Total Pair/Impair", "total-pair-impair.html"), ("resultats", _I["res"], "Résultats", "resultats.html"),
          ("livres", _I["shop"], "Boutique", "livres.html"), ("vip", _I["vip"], "VIP", "vip.html")]},
   "en": {"title": "Menu", "items": [("accueil", _I["home"], "Home", "promo-codes.html"), ("codes", _I["codes"], "Promo codes", "bookmaker-promo-codes.html"),
          ("analyses", _I["prono"], "Predictions", "predictions.html"), ("comps", _I["comps"], "All competitions", "all-competitions.html"), ("cote2", _I["cote2"], "Odds of 2", "odds-of-2.html"),
-         ("tpi", _I["tpi"], "Total Odd/Even", "total-odd-even.html"), ("resultats", _I["res"], "Results", "results.html"), ("concours", _I["comps"], "Free contest", "prediction-contest.html"),
+         ("tpi", _I["tpi"], "Total Odd/Even", "total-odd-even.html"), ("resultats", _I["res"], "Results", "results.html"),
          ("livres", _I["shop"], "Shop", "shop.html"), ("vip", _I["vip"], "VIP", "vip-en.html")]},
   "es": {"title": "Menú", "items": [("accueil", _I["home"], "Inicio", "codigos-promocionales.html"), ("codes", _I["codes"], "Códigos promo", "codigos-promocionales-casas.html"),
          ("analyses", _I["prono"], "Pronósticos", "pronosticos.html"), ("comps", _I["comps"], "Competiciones", "all-competitions.html"), ("cote2", _I["cote2"], "Cuota de 2", "cuota-de-2.html"),
@@ -7288,7 +7291,7 @@ def nav_links_html(lang, current=""):
             items.append((mk[1] if lang == "fr" else mk[2], ("🎯 " + mk[3]) if lang == "fr" else ("🎯 " + mk[4])))
     items.append((SCORE_SLUG[lang], "🎯 Score exact" if lang == "fr" else "🎯 Correct score"))
     items.append((HIER_SLUG[lang], "⏪ Hier" if lang == "fr" else "⏪ Yesterday"))
-    items.append((CONCOURS_SLUG[lang], "🏆 Concours" if lang == "fr" else "🏆 Contest"))
+    if CONCOURS_ACTIF: items.append((CONCOURS_SLUG[lang], "🏆 Concours" if lang == "fr" else "🏆 Contest"))
     return '<div class="linkchips">' + "".join(f'<a href="{s}.html">{html.escape(l)}</a>' for s, l in items if s != current) + "</div>"
 
 def _stats_html(ms, lang):
@@ -7640,6 +7643,7 @@ def hier_page(lang):
 
 # ---------------------------------------------------------------- Vote « Qui va gagner ? » (pages match)
 def vote_html(m, lang, e1, e2):
+    if not VOTE_ACTIF: return ""
     if m.get("resultat") or m["dt"] < datetime.datetime.now() - datetime.timedelta(hours=2): return ""
     T = {"fr": ("🗳️ Qui va gagner ?", "Vote, puis regarde ce que pensent les autres visiteurs.", "Nul"),
          "en": ("🗳️ Who will win?", "Vote, then see what other visitors think.", "Draw"),
@@ -7737,6 +7741,7 @@ load();if(me.p&&me.c)login(me.p,me.c,1);}})();</script>"""
 
 for _lang in ("fr", "en"):
     for _sl, _fn in ((SCORE_SLUG[_lang], score_page), (HIER_SLUG[_lang], hier_page), (CONCOURS_SLUG[_lang], concours_page)):
+        if _fn is concours_page and not CONCOURS_ACTIF: continue
         open(os.path.join(OUT, _sl + ".html"), "w", encoding="utf-8").write(_fn(_lang)); written.append(_sl + ".html"); NEW_PAGES.append(_sl + ".html")
 
 # ---------------------------------------------------------------- site/app.js : installer l'appli, alertes OneSignal, vote
@@ -8648,6 +8653,11 @@ for _old, _new in (("pronostic-cameroun-namibie-2026-11-11", "pronostic-cameroun
                    ("pronostic-cameroun-namibie-2026-11-11-ar", "pronostic-cameroun-namibie-2026-11-12-ar.html")):
     for _f in (_old, _old + ".html"):
         _retired_redirects += f'\n[[redirects]]\n  from = "/{_f}"\n  to = "/{_new}"\n  status = 301\n  force = true\n'
+# Concours retire (02/12/2026) : ses anciennes adresses renvoient vers les pronostics.
+if not CONCOURS_ACTIF:
+    for _old, _new in ((CONCOURS_SLUG["fr"], "pronostics.html"), (CONCOURS_SLUG["en"], "predictions.html")):
+        for _f in (_old, _old + ".html"):
+            _retired_redirects += f'\n[[redirects]]\n  from = "/{_f}"\n  to = "/{_new}"\n  status = 301\n  force = true\n'
 for _lg in ("fr", "en", "es", "ar"):
     for _f in (GAINS_SLUG[_lg], GAINS_SLUG[_lg][:-5]):
         _retired_redirects += f'\n[[redirects]]\n  from = "/{_f}"\n  to = "/{RESULTS_SLUG[_lg]}"\n  status = 301\n  force = true\n'

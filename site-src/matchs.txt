@@ -8151,3 +8151,249 @@ Barcelone a marqué 51 buts en 13 matchs de Liga et reçoit l'Atlético, 3e avec
 Le leader et le 3e du classement : l'attaque de Barcelone est la meilleure du championnat, donc plus de 2,5 buts me paraît un bon choix.
 Mon choix : Plus de 2,5 buts dans le match. Option plus grosse cote : Barcelone gagne et plus de 1,5 but.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-02 19:00
+competition: Liga
+equipe1: Real Sociedad
+equipe2: Real Madrid
+pronostic: Real Madrid marque au moins 2 buts
+pronostic_en: Real Madrid to score 2+ goals
+pronostic_es: El Real Madrid marca 2 o más goles
+cote:
+bookmaker: 1xbet
+proba: 20-22-58
+score: 1-2
+analyse_en: Kick-off Wednesday 2 December: 19:00 in Douala, Lagos and Paris, 18:00 in Accra and Dakar.
+Real Madrid are 3rd with 34 goals scored in 14 La Liga games (11 wins). Real Sociedad have conceded 27 goals in 14 games.
+A strong attack against a leaky defence: Real Madrid scoring at least twice is a safer bet than a simple away win in San Sebastián.
+My pick: Real Madrid to score 2+ goals. Bigger odds: Real Madrid to win and both teams to score.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi mercredi 2 décembre : 19h à Douala et à Paris, 18h à Abidjan et Dakar.
+Le Real Madrid est 3e avec 34 buts marqués en 14 matchs de Liga (11 victoires). La Real Sociedad a encaissé 27 buts en 14 matchs.
+Une grosse attaque contre une défense qui prend beaucoup de buts : que le Real marque au moins 2 buts est plus sûr qu'une simple victoire à l'extérieur.
+Mon choix : Real Madrid marque au moins 2 buts. Option plus grosse cote : Real Madrid gagne et les deux équipes marquent.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-02 20:30
+competition: Premier League
+equipe1: Liverpool
+equipe2: Sunderland
+pronostic: Liverpool gagne et plus de 1,5 but
+pronostic_en: Liverpool to win and over 1.5 goals
+pronostic_es: Gana el Liverpool y más de 1,5 goles
+cote:
+bookmaker: 1xbet
+proba: 68-20-12
+score: 2-0
+analyse_en: Kick-off Wednesday 2 December: 20:30 in Douala and Lagos, 19:30 in London, Accra and Dakar.
+Liverpool are 4th (6 wins, 4 draws, 2 defeats, 19 goals scored, 11 conceded). Sunderland are 18th with only 8 goals scored in 12 games, the worst attack in the league.
+At Anfield against the weakest attack in the league, Liverpool should win with at least two goals in the match.
+My pick: Liverpool to win and over 1.5 goals. Bigger odds: Liverpool to win to nil.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi mercredi 2 décembre : 20h30 à Douala, 19h30 à Londres, Abidjan et Dakar.
+Liverpool est 4e (6 victoires, 4 nuls, 2 défaites, 19 buts marqués, 11 encaissés). Sunderland est 18e avec seulement 8 buts marqués en 12 matchs, la pire attaque du championnat.
+À Anfield contre l'attaque la plus faible de la Premier League, Liverpool devrait gagner avec au moins 2 buts dans le match.
+Mon choix : Liverpool gagne et plus de 1,5 but. Option plus grosse cote : Liverpool gagne sans encaisser de but.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-02 20:30
+competition: Premier League
+equipe1: Manchester City
+equipe2: Leeds United
+pronostic: Moins de 3,5 buts dans le match
+pronostic_en: Under 3.5 goals
+pronostic_es: Menos de 3,5 goles
+cote:
+bookmaker: 1xbet
+proba: 60-23-17
+score: 2-0
+analyse_en: Kick-off Wednesday 2 December: 20:30 in Douala and Lagos, 19:30 in London, Accra and Dakar.
+Manchester City are 2nd (24 goals scored, 16 conceded). Leeds United are 7th and have the best defence in the league with only 9 goals conceded in 12 games.
+City should control the game, but Leeds rarely concede many: a match with 3 goals or fewer is the most likely outcome.
+My pick: Under 3.5 goals. Bigger odds: Manchester City to win and under 3.5 goals.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi mercredi 2 décembre : 20h30 à Douala, 19h30 à Londres, Abidjan et Dakar.
+Manchester City est 2e (24 buts marqués, 16 encaissés). Leeds United est 7e et a la meilleure défense du championnat : seulement 9 buts encaissés en 12 matchs.
+City devrait dominer, mais Leeds prend très peu de buts : un match avec 3 buts ou moins est le plus probable.
+Mon choix : Moins de 3,5 buts dans le match. Option plus grosse cote : Manchester City gagne et moins de 3,5 buts.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-02 20:30
+competition: Premier League
+equipe1: Chelsea
+equipe2: Crystal Palace
+pronostic: Victoire de Chelsea
+pronostic_en: Chelsea to win
+pronostic_es: Gana el Chelsea
+cote:
+bookmaker: 1xbet
+proba: 62-21-17
+score: 2-1
+analyse_en: Kick-off Wednesday 2 December: 20:30 in Douala and Lagos, 19:30 in London, Accra and Dakar.
+Chelsea are 11th (5 wins, 1 draw, 6 defeats, 22 goals scored). Crystal Palace are bottom with 2 wins in 12 games and 30 goals conceded, the worst defence in the league.
+Chelsea are irregular, but at home against the last-placed side with the leakiest defence, they are clear favourites.
+My pick: Chelsea to win. Bigger odds: Chelsea to win and over 2.5 goals.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi mercredi 2 décembre : 20h30 à Douala, 19h30 à Londres, Abidjan et Dakar.
+Chelsea est 11e (5 victoires, 1 nul, 6 défaites, 22 buts marqués). Crystal Palace est dernier avec 2 victoires en 12 matchs et 30 buts encaissés, la pire défense du championnat.
+Chelsea n'est pas régulier, mais à domicile contre le dernier qui encaisse beaucoup, il est nettement favori.
+Mon choix : victoire de Chelsea. Option plus grosse cote : Chelsea gagne et plus de 2,5 buts.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-02 21:15
+competition: Premier League
+equipe1: Brentford
+equipe2: Arsenal
+pronostic: Arsenal ou match nul
+pronostic_en: Arsenal or draw
+pronostic_es: Arsenal o empate
+cote:
+bookmaker: 1xbet
+proba: 25-30-45
+score: 1-2
+analyse_en: Kick-off Wednesday 2 December: 21:15 in Douala and Lagos, 20:15 in London, Accra and Dakar.
+Arsenal lead the league with 29 points (9 wins, 2 draws, 1 defeat) and only 9 goals conceded. Brentford are 6th with 24 goals scored and only 2 defeats in 12 games.
+Brentford are dangerous at home, so the double chance on the leader is safer than a simple Arsenal win.
+My pick: Arsenal or draw. Bigger odds: Arsenal to win.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi mercredi 2 décembre : 21h15 à Douala, 20h15 à Londres, Abidjan et Dakar.
+Arsenal est leader avec 29 points (9 victoires, 2 nuls, 1 défaite) et seulement 9 buts encaissés. Brentford est 6e avec 24 buts marqués et seulement 2 défaites en 12 matchs.
+Brentford est dangereux chez lui : la double chance sur le leader est plus sûre qu'une simple victoire d'Arsenal.
+Mon choix : Arsenal ou match nul. Option plus grosse cote : victoire d'Arsenal.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-02 21:15
+competition: Premier League
+equipe1: Newcastle
+equipe2: Manchester United
+pronostic: Plus de 2,5 buts dans le match
+pronostic_en: Over 2.5 goals
+pronostic_es: Más de 2,5 goles
+cote:
+bookmaker: 1xbet
+proba: 48-27-25
+score: 2-1
+analyse_en: Kick-off Wednesday 2 December: 21:15 in Douala and Lagos, 20:15 in London, Accra and Dakar.
+Manchester United are 19th with 1 win in 12 games and 27 goals conceded; their matches average more than 3 goals. Newcastle are 12th (16 goals scored, 18 conceded).
+United's defence concedes a lot and both teams can score: over 2.5 goals is the best option.
+My pick: Over 2.5 goals. Bigger odds: Newcastle to win and both teams to score.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi mercredi 2 décembre : 21h15 à Douala, 20h15 à Londres, Abidjan et Dakar.
+Manchester United est 19e avec 1 seule victoire en 12 matchs et 27 buts encaissés : ses matchs font en moyenne plus de 3 buts. Newcastle est 12e (16 buts marqués, 18 encaissés).
+La défense de United prend beaucoup de buts et les deux équipes peuvent marquer : plus de 2,5 buts est la meilleure option.
+Mon choix : Plus de 2,5 buts dans le match. Option plus grosse cote : Newcastle gagne et les deux équipes marquent.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-03 21:00
+competition: Premier League
+equipe1: Tottenham Hotspur
+equipe2: Fulham
+pronostic: Moins de 2,5 buts dans le match
+pronostic_en: Under 2.5 goals
+pronostic_es: Menos de 2,5 goles
+cote:
+bookmaker: 1xbet
+proba: 48-30-22
+score: 1-0
+analyse_en: Kick-off Thursday 3 December: 21:00 in Douala and Lagos, 20:00 in London, Accra and Dakar.
+Tottenham are 8th with 14 goals scored and 11 conceded in 12 games, about 2 goals per match. Fulham are 17th with only 12 goals scored and 5 draws.
+Two teams that score little: a tight match with 2 goals or fewer is the most likely.
+My pick: Under 2.5 goals. Bigger odds: Tottenham to win and under 2.5 goals.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi jeudi 3 décembre : 21h à Douala, 20h à Londres, Abidjan et Dakar.
+Tottenham est 8e avec 14 buts marqués et 11 encaissés en 12 matchs, environ 2 buts par match. Fulham est 17e avec seulement 12 buts marqués et 5 matchs nuls.
+Deux équipes qui marquent peu : un match serré avec 2 buts ou moins est le plus probable.
+Mon choix : Moins de 2,5 buts dans le match. Option plus grosse cote : Tottenham gagne et moins de 2,5 buts.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-03 01:30
+competition: NBA
+sport: basket
+equipe1: Boston Celtics
+equipe2: Charlotte Hornets
+pronostic: Moins de 220,5 points dans le match
+pronostic_en: Under 220.5 points
+pronostic_es: Menos de 220,5 puntos
+cote:
+bookmaker: 1xbet
+proba: 78-22
+score: 112-101
+analyse_en: Tip-off Thursday 3 December at 01:30 in Douala and Lagos (Wednesday 19:30 in Boston), 00:30 in Accra and Dakar.
+Charlotte Hornets have the weakest attack in the NBA with 102.4 points per game (5-14, 1-7 on the road). Boston Celtics (13-8) allow only 103.1 points per game, one of the best defences.
+A strong defence against the weakest attack: the total should stay well below 220 points.
+My pick: Under 220.5 points. Bigger odds: Celtics to win and under 220.5 points.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Début du match jeudi 3 décembre à 1h30 à Douala (mercredi 19h30 à Boston), 0h30 à Abidjan et Dakar.
+Charlotte a la pire attaque de la NBA avec 102,4 points par match (5 victoires, 14 défaites, 1-7 à l'extérieur). Boston (13-8) n'encaisse que 103,1 points par match, une des meilleures défenses.
+Une grosse défense contre l'attaque la plus faible : le total devrait rester bien sous les 220 points.
+Mon choix : Moins de 220,5 points dans le match. Option plus grosse cote : victoire des Celtics et moins de 220,5 points.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-03 02:00
+competition: NBA
+sport: basket
+equipe1: San Antonio Spurs
+equipe2: Toronto Raptors
+pronostic: Spurs -6,5 points (handicap)
+pronostic_en: Spurs -6.5
+pronostic_es: Spurs -6,5
+cote:
+bookmaker: 1xbet
+proba: 76-24
+score: 118-106
+analyse_en: Tip-off Thursday 3 December at 02:00 in Douala and Lagos (Wednesday 19:00 in San Antonio), 01:00 in Accra and Dakar.
+San Antonio Spurs are 17-5 (9-3 at home) and allow only 106.7 points per game. Toronto Raptors are 8-12 and score 112.6 points per game.
+The Spurs win their home games by a clear margin, so a win by 7 points or more is a good choice.
+My pick: Spurs -6.5. Bigger odds: Spurs -10.5.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Début du match jeudi 3 décembre à 2h à Douala (mercredi 19h à San Antonio), 1h à Abidjan et Dakar.
+Les Spurs sont à 17 victoires et 5 défaites (9-3 à domicile) et n'encaissent que 106,7 points par match. Toronto est à 8 victoires et 12 défaites.
+Les Spurs gagnent chez eux avec un bon écart : une victoire avec 7 points d'écart ou plus est un bon choix.
+Mon choix : Spurs -6,5 points (handicap). Option plus grosse cote : Spurs -10,5 points.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-03 02:00
+competition: NBA
+sport: basket
+equipe1: New Orleans Pelicans
+equipe2: Los Angeles Lakers
+pronostic: Victoire des Lakers
+pronostic_en: Lakers to win
+pronostic_es: Ganan los Lakers
+cote:
+bookmaker: 1xbet
+proba: 30-70
+score: 112-121
+analyse_en: Tip-off Thursday 3 December at 02:00 in Douala and Lagos (Wednesday 19:00 in New Orleans), 01:00 in Accra and Dakar.
+Los Angeles Lakers are 16-5 and 8-3 on the road. New Orleans Pelicans are 7-15 and allow 120.4 points per game, one of the worst defences.
+The Lakers are much stronger on record and win often away from home.
+My pick: Lakers to win. Bigger odds: Lakers -5.5.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Début du match jeudi 3 décembre à 2h à Douala (mercredi 19h à La Nouvelle-Orléans), 1h à Abidjan et Dakar.
+Les Lakers sont à 16 victoires et 5 défaites, 8-3 à l'extérieur. New Orleans est à 7 victoires et 15 défaites et encaisse 120,4 points par match.
+Les Lakers ont un bien meilleur bilan et gagnent souvent loin de chez eux.
+Mon choix : victoire des Lakers. Option plus grosse cote : Lakers -5,5 points.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-03 02:00
+competition: NBA
+sport: basket
+equipe1: Oklahoma City Thunder
+equipe2: Brooklyn Nets
+pronostic: Thunder plus de 112,5 points
+pronostic_en: Thunder over 112.5 points
+pronostic_es: Thunder más de 112,5 puntos
+cote:
+bookmaker: 1xbet
+proba: 75-25
+score: 118-105
+analyse_en: Tip-off Thursday 3 December at 02:00 in Douala and Lagos (Wednesday 19:00 in Oklahoma City), 01:00 in Accra and Dakar.
+Oklahoma City Thunder score 112.7 points per game and are 6-2 at home. Brooklyn Nets are 5-15 and allow 118.5 points per game.
+Against one of the weakest defences in the league, the Thunder should pass 112 points at home.
+My pick: Thunder over 112.5 points. Bigger odds: Thunder -9.5.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Début du match jeudi 3 décembre à 2h à Douala (mercredi 19h à Oklahoma City), 1h à Abidjan et Dakar.
+Le Thunder marque 112,7 points par match et est à 6-2 à domicile. Brooklyn est à 5 victoires et 15 défaites et encaisse 118,5 points par match.
+Contre une des pires défenses de la ligue, le Thunder devrait dépasser 112 points chez lui.
+Mon choix : Thunder plus de 112,5 points. Option plus grosse cote : Thunder -9,5 points.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
