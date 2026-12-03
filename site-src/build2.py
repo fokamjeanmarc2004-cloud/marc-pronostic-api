@@ -6536,12 +6536,13 @@ def _date_fr(dt):
 
 _RES_FR = {"gagne": ("✅ Gagné", "win"), "gagné": ("✅ Gagné", "win"), "perdu": ("❌ Perdu", "lose"), "rembourse": ("↩️ Remboursé", "void"), "remboursé": ("↩️ Remboursé", "void")}
 
-SPORT_EMO = {"foot": "⚽", "basket": "🏀", "tennis": "🎾"}
-SPORT_LD = {"foot": "Football", "basket": "Basketball", "tennis": "Tennis"}
+SPORT_EMO = {"foot": "⚽", "basket": "🏀", "tennis": "🎾", "hockey": "🏒"}
+SPORT_LD = {"foot": "Football", "basket": "Basketball", "tennis": "Tennis", "hockey": "Ice hockey"}
 def sport_of(m):
     s = (m.get("sport") or "foot").strip().lower()
-    return {"football": "foot", "basketball": "basket", "nba": "basket"}.get(s, s) if s else "foot"
+    return {"football": "foot", "basketball": "basket", "nba": "basket", "nhl": "hockey", "hockey sur glace": "hockey"}.get(s, s) if s else "foot"
 def is_foot(m): return sport_of(m) == "foot"
+def has_draw(m): return sport_of(m) in ("foot", "hockey")
 def emo(m): return SPORT_EMO.get(sport_of(m), "⚽")
 
 def match_card(m, link=True):
@@ -6583,7 +6584,7 @@ HOME_VENUE = {
     "Racing Santander": ("El Sardinero", "Santander", "ES"), "Cameroun": ("Cameroun", "", "CM"),
     "Slavia Prague": ("Fortuna Arena", "Prague", "CZ"),
 }
-ORGANIZER = {"Ligue des Champions": ("UEFA", "https://www.uefa.com"), "Ligue Europa": ("UEFA", "https://www.uefa.com"), "Ligue Conférence": ("UEFA", "https://www.uefa.com"), "NBA": ("NBA", "https://www.nba.com"), "Tennis": ("ATP Tour", "https://www.atptour.com"),
+ORGANIZER = {"Ligue des Champions": ("UEFA", "https://www.uefa.com"), "Ligue Europa": ("UEFA", "https://www.uefa.com"), "Ligue Conférence": ("UEFA", "https://www.uefa.com"), "NBA": ("NBA", "https://www.nba.com"), "NHL": ("NHL", "https://www.nhl.com"), "Tennis": ("ATP Tour", "https://www.atptour.com"),
              "Ligue 1": ("Ligue de Football Professionnel", "https://www.lfp.fr"), "Premier League": ("Premier League", "https://www.premierleague.com"),
              "Liga": ("LaLiga", "https://www.laliga.com"), "Liga 2": ("LaLiga Hypermotion", "https://www.laliga.com"), "CAN": ("CAF", "https://www.cafonline.com")}
 
@@ -6645,6 +6646,7 @@ _ALT_L = {
         "fu35": "{f} gagne et moins de 3,5 buts", "u35": "Moins de 3,5 buts", "hcp": "{f} gagne avec 2 buts d'écart ou plus (handicap -1)",
         "draw": "Match nul · {p} % de chances selon mon estimation", "btts": "Les deux équipes marquent",
         "bm": "{f} gagne avec plus de {x} points d'écart", "tot": "Plus de {n} points au total (si la ligne existe)",
+        "hot": "{f} gagne, prolongation et tirs au but inclus", "hu": "Moins de 6,5 buts dans le match", "hh": "{f} gagne avec 2 buts d'écart ou plus (handicap -1,5)",
         "s1": "{f} gagne au moins un set", "s20": "{f} gagne 2 sets à 0", "o25": "Plus de 2,5 sets dans le match", "g": "Moins de 22,5 jeux (si la ligne existe)"},
  "en": {"h": "Other betting options", "lv": ("🟢 Safe", "🟡 Balanced", "🔴 Bold"),
         "note": "These are ideas based on my analysis, not certainties. Check the odds exist and compare them before you bet.",
@@ -6652,6 +6654,7 @@ _ALT_L = {
         "fu35": "{f} win and under 3.5 goals", "u35": "Under 3.5 goals", "hcp": "{f} win by 2+ goals (handicap -1)",
         "draw": "Draw · {p}% chance by my estimate", "btts": "Both teams to score",
         "bm": "{f} win by more than {x} points", "tot": "Over {n} total points (if the line exists)",
+        "hot": "{f} win, including overtime and shootout", "hu": "Under 6.5 goals in the game", "hh": "{f} win by 2+ goals (puck line -1.5)",
         "s1": "{f} win at least one set", "s20": "{f} win 2 sets to 0", "o25": "Over 2.5 sets in the match", "g": "Under 22.5 games (if the line exists)"},
  "ar": {"h": "خيارات رهان أخرى", "lv": ("🟢 حذر", "🟡 متوازن", "🔴 جريء"),
         "note": "هذه أفكار مبنية على تحليلي وليست مؤكدة. تأكد من وجود النسبة وقارنها قبل اللعب.",
@@ -6659,6 +6662,7 @@ _ALT_L = {
         "fu35": "فوز {f} وأقل من 3.5 أهداف", "u35": "أقل من 3.5 أهداف", "hcp": "فوز {f} بفارق هدفين أو أكثر",
         "draw": "تعادل · {p}٪ حسب تقديري", "btts": "كلا الفريقين يسجل",
         "bm": "فوز {f} بأكثر من {x} نقطة", "tot": "أكثر من {n} نقطة في المجموع (إن وُجد الخط)",
+        "hot": "فوز {f} مع احتساب الوقت الإضافي وركلات الترجيح", "hu": "أقل من 6.5 أهداف في المباراة", "hh": "فوز {f} بفارق هدفين أو أكثر (-1.5)",
         "s1": "{f} يفوز بمجموعة واحدة على الأقل", "s20": "فوز {f} 2-0 في المجموعات", "o25": "أكثر من 2.5 مجموعة", "g": "أقل من 22.5 شوطًا (إن وُجد الخط)"},
 }
 def alt_bets_html(m, lang, e1, e2, pick, p):
@@ -6681,6 +6685,8 @@ def alt_bets_html(m, lang, e1, e2, pick, p):
             items = [L["tot"].format(n=str(max(150, tot - 15) - 0.5).replace(".", ",") if lang == "fr" else str(max(150, tot - 15) - 0.5)),
                      L["bm"].format(f=fav, x=str(x1).replace(".", ",") if lang == "fr" else x1),
                      L["bm"].format(f=fav, x=str(x2).replace(".", ",") if lang == "fr" else x2)]
+        elif sp == "hockey":
+            items = [L["hot"].format(f=fav), L["hu"], L["hh"].format(f=fav)]
         elif sp == "tennis":
             items = [L["s1"].format(f=fav), L["s20"].format(f=fav) if pf >= 60 else L["o25"], L["g"]]
         else:
@@ -6695,7 +6701,7 @@ def proba_html(m, lang, e1, e2, pick, when):
     p = _proba(m)
     if not p: return "", ""
     T = _PB_TXT[lang]; es = html.escape
-    two = not is_foot(m)
+    two = not has_draw(m)
     rows = [(T["win"].format(t=e1), p[0], "#16a34a")] + ([] if two else [(T["draw"], p[1], "#94a3b8")]) + [(T["win"].format(t=e2), p[2], "#2563eb")]
     bars = "".join(f'<div style="display:flex;align-items:center;gap:10px;margin:8px 0"><span style="flex:0 0 42%;font-size:.95em">{es(lab)}</span>'
                    f'<span style="flex:1;background:rgba(148,163,184,.25);border-radius:99px;height:12px;overflow:hidden"><span style="display:block;height:100%;width:{v}%;background:{c};border-radius:99px"></span></span>'
@@ -7073,6 +7079,7 @@ COMP_L = {"Ligue des Champions": {"en": "Champions League", "es": "Liga de Campe
           "Ligue Europa": {"en": "Europa League", "es": "Europa League", "ar": "الدوري الأوروبي"},
           "Ligue Conférence": {"en": "Conference League", "es": "Conference League", "ar": "دوري المؤتمر الأوروبي"},
           "NBA": {"en": "NBA", "es": "NBA", "ar": "الدوري الأمريكي لكرة السلة"},
+          "NHL": {"en": "NHL", "es": "NHL", "ar": "الدوري الأمريكي للهوكي على الجليد"},
           "Tennis": {"en": "Tennis", "es": "Tenis", "ar": "التنس"},
           "Ligue 1": {"en": "Ligue 1", "es": "Ligue 1", "ar": "الدوري الفرنسي"},
           "Premier League": {"en": "Premier League", "es": "Premier League", "ar": "الدوري الإنجليزي"},
@@ -7231,6 +7238,9 @@ COMP_PAGES = {
  "NBA": ("pronostic-nba", "nba-predictions",
    "Mes pronostics NBA : les Lakers, les Celtics, les Warriors, le Thunder… Les matchs se jouent la nuit en Afrique (entre 1h et 4h30 à Douala) : je publie mon analyse la veille, avec mes probabilités et le score probable, puis le résultat le lendemain.",
    "My NBA predictions: the Lakers, Celtics, Warriors, Thunder… Games are played overnight in Africa (between 1am and 4:30am in Douala and Lagos): I post my analysis the day before, with my probabilities and predicted score, then the result the next day."),
+ "NHL": ("pronostic-nhl", "nhl-predictions",
+   "Mes pronostics NHL (hockey sur glace) : Carolina, Colorado, Minnesota, Edmonton, les Rangers… Les matchs se jouent la nuit en Afrique (entre 1h et 4h à Douala). Attention : le 1X2 se joue sur le temps réglementaire, le match nul existe. Mon analyse, mes probabilités et le résultat de chaque match.",
+   "My NHL (ice hockey) predictions: Carolina, Colorado, Minnesota, Edmonton, the Rangers… Games are played overnight in Africa (between 1am and 4am in Douala and Lagos). Note: 1X2 is settled on regulation time, so the draw exists. My analysis, probabilities and the result of every game."),
  "Tennis": ("pronostic-tennis", "tennis-predictions",
    "Mes pronostics tennis sur les grands tournois (Masters de Turin, Grand Chelem, Masters 1000) : pas de match nul, donc des paris simples sur le vainqueur, le nombre de sets ou de jeux. Mon analyse et le résultat de chaque match.",
    "My tennis predictions for the big tournaments (ATP Finals, Grand Slams, Masters 1000): no draws, so simple bets on the winner, the number of sets or games. My analysis and the result of every match."),
@@ -7649,7 +7659,7 @@ def vote_html(m, lang, e1, e2):
          "en": ("🗳️ Who will win?", "Vote, then see what other visitors think.", "Draw"),
          "ar": ("🗳️ من سيفوز؟", "صوّت، ثم شاهد رأي الزوار الآخرين.", "تعادل")}[lang]
     ko = int((m["dt"] - datetime.timedelta(hours=1) - datetime.datetime(1970, 1, 1)).total_seconds() * 1000)  # heure de Douala -> UTC
-    opts = [("1", e1)] + ([("N", T[2])] if is_foot(m) else []) + [("2", e2)]
+    opts = [("1", e1)] + ([("N", T[2])] if has_draw(m) else []) + [("2", e2)]
     btns = "".join(f'<button type="button" data-c="{c}"><span>{html.escape(n)}</span><i></i></button>' for c, n in opts)
     return f'<div class="vote" data-m="{m["slug"]}" data-ko="{ko}"><p class="vote-h">{T[0]}</p><p class="vote-sub">{T[1]}</p><div class="vote-btns">{btns}</div><p class="vote-n"></p></div>'
 
@@ -7880,7 +7890,7 @@ def _bilan_rows(rows, label):
 def bilan_page(lang="fr"):
     D = _bilan_data(); en = lang == "en"
     a, d7, d30 = D["all"], D["d7"], D["d30"]
-    sp = {"foot": ("⚽ Football", "⚽ Football"), "basket": ("🏀 Basket (NBA)", "🏀 Basketball (NBA)"), "tennis": ("🎾 Tennis", "🎾 Tennis")}
+    sp = {"foot": ("⚽ Football", "⚽ Football"), "basket": ("🏀 Basket (NBA)", "🏀 Basketball (NBA)"), "hockey": ("🏒 Hockey (NHL)", "🏒 Ice hockey (NHL)"), "tennis": ("🎾 Tennis", "🎾 Tennis")}
     first = f'{D["first"].day} {_MOIS_FR[D["first"].month-1]} {D["first"].year}' if not en else f'{_MOIS_EN[D["first"].month-1]} {D["first"].day}, {D["first"].year}'
     month_l = lambda k: (f"{_MOIS_EN[k[1]-1]} {k[0]}" if en else f"{_MOIS_FR[k[1]-1].capitalize()} {k[0]}")
     comp_l = lambda c: (COMP_L.get(c, {}).get("en", c) if en else c)
@@ -7965,7 +7975,7 @@ COMP_CAT = [
    ("Championnat d'Égypte", "Egyptian Premier League", "🇪🇬"), ("Championnat d'Afrique du Sud", "South African Premiership", "🇿🇦")]),
  ("Amériques et Asie", "Americas and Asia", [("MLS", "MLS (USA)", "🇺🇸"), ("Brasileirão", "Brasileirão (Brazil)", "🇧🇷"), ("Liga argentine", "Argentine Liga", "🇦🇷"), ("Liga MX", "Liga MX (Mexico)", "🇲🇽"),
    ("J1 League", "J1 League (Japan)", "🇯🇵"), ("K League 1", "K League 1 (South Korea)", "🇰🇷"), ("Saudi Pro League", "Saudi Pro League", "🇸🇦"), ("A-League", "A-League (Australia)", "🇦🇺")]),
- ("Autres sports", "Other sports", [("NBA", "NBA", "🏀"), ("Tennis", "Tennis", "🎾")]),
+ ("Autres sports", "Other sports", [("NBA", "NBA", "🏀"), ("NHL", "NHL (ice hockey)", "🏒"), ("Tennis", "Tennis", "🎾")]),
 ]
 for _g in COMP_CAT:
     for _fr, _en, _fl in _g[2]:
