@@ -121,6 +121,18 @@ def _find(m, league):
     return None if reached else "offline"
 
 
+def _final(c):
+    """Score final ESPN du match (f1 = equipe1, f2 = equipe2) si le match est termine."""
+    evs = _board(c["l"], c["d"])
+    if evs is None: return "offline"
+    for e in evs:
+        if str(e.get("id")) != c["e"]: continue
+        if ((e.get("status") or {}).get("type") or {}).get("state") != "post": return None
+        sc = {str((x.get("team") or {}).get("id")): str(x.get("score", "")) for x in (e.get("competitions") or [{}])[0].get("competitors") or []}
+        if sc.get(c["t1"], "") != "" and sc.get(c["t2"], "") != "": return sc[c["t1"]], sc[c["t2"]]
+    return None
+
+
 def attach(matchs, max_lookups=120):
     """Ajoute m['espn'] = {l, e, d, t1, t2, g1, g2} aux matchs (si trouves). Ne plante jamais."""
     try: cache = json.load(open(CACHE_FILE, encoding="utf-8"))
@@ -139,6 +151,11 @@ def attach(matchs, max_lookups=120):
                 cache[m["slug"]] = c = r; changed = True
             elif m["dt"] < now - datetime.timedelta(days=1):
                 cache[m["slug"]] = c = {"none": 1}; changed = True  # match passe introuvable : on ne recherche plus
+        if c and not c.get("none") and "f1" not in c and not offline and lookups < max_lookups + 150                 and m["dt"] < now - datetime.timedelta(hours=2, minutes=30):
+            lookups += 1
+            r = _final(c)
+            if r == "offline": offline = True
+            elif r: c["f1"], c["f2"] = r; changed = True
         if c and not c.get("none"):
             # logo efface ou absent : on le reprend du cache des autres matchs de la meme equipe
             for k in ("g1", "g2"):

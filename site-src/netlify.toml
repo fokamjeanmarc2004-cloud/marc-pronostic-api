@@ -846,6 +846,12 @@
   force = true
 
 [[redirects]]
+  from = "/live-scores"
+  to = "/live-scores.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/liverpool-predictions"
   to = "/liverpool-predictions.html"
   status = 301
@@ -890,6 +896,12 @@
 [[redirects]]
   from = "/marseille-predictions"
   to = "/marseille-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/matchs-en-direct"
+  to = "/matchs-en-direct.html"
   status = 301
   force = true
 

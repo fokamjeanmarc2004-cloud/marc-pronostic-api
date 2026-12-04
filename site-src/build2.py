@@ -16,6 +16,7 @@ ONESIGNAL_APP_ID = "305653bb-3d42-470a-a673-57451d48f99d"
 APP_JS_V = "3"
 SCORE_SLUG = {"fr": "pronostic-score-exact", "en": "correct-score-predictions"}
 HIER_SLUG = {"fr": "pronostic-foot-hier", "en": "football-predictions-yesterday"}
+DIRECT_SLUG = {"fr": "matchs-en-direct", "en": "live-scores"}
 CONCOURS_SLUG = {"fr": "concours-pronostics", "en": "prediction-contest"}
 # Lot du concours (decision de Marc) : modifie ces deux lignes pour changer le cadeau
 CONCOURS_LOT = {"fr": "24 h de VIP offertes", "en": "24 hours of free VIP"}
@@ -1507,25 +1508,26 @@ _DICE = ('<svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><de
          '<stop offset="1" stop-color="#e0a800"/></linearGradient></defs><rect x="4" y="4" width="24" height="24" rx="6" fill="url(#dgm)"/>'
          '<g fill="#1a1205"><circle cx="11" cy="11" r="2.3"/><circle cx="21" cy="21" r="2.3"/><circle cx="16" cy="16" r="2.3"/><circle cx="21" cy="11" r="2.3"/><circle cx="11" cy="21" r="2.3"/></g></svg>')
 _FFN = '<span class="icffn" translate="no">FFN</span>'
+_I_LIVE = '<img src="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 34 34%27%3E%3Ccircle cx=%2717%27 cy=%2717%27 r=%2715%27 fill=%27%23ef4444%27 opacity=%27.25%27/%3E%3Ccircle cx=%2717%27 cy=%2717%27 r=%278%27 fill=%27%23ef4444%27/%3E%3C/svg%3E" alt="" width="34" height="34">'
 _I = {"home": _ic("logo-cm-96.png?v=1"), "codes": _FFN, "prono": _ic("ico/multisport.webp"), "comps": _ic("logos/comp-uefa-champions-d.webp"),
       "cote2": _ic("ico/ballon.webp"), "tpi": _DICE, "res": _ic("ico/trophee.webp"), "shop": _ic("livre-cv-multi.webp"), "vip": _crown("cgm")}
 SHOP_SLUG = {"fr": "livres.html", "en": "shop.html", "es": "tienda.html", "ar": "boutique-ar.html"}
 CODES_SLUG = {"fr": "codes-promo.html", "en": "bookmaker-promo-codes.html", "es": "codigos-promocionales-casas.html", "ar": "codes-promo-ar.html"}
 NAV_L = {
   "fr": {"title": "Menu", "items": [("accueil", _I["home"], "Accueil", "index.html"), ("codes", _I["codes"], "Codes promo", "codes-promo.html"),
-         ("analyses", _I["prono"], "Pronostics", "pronostics.html"), ("comps", _I["comps"], "Compétitions", "competitions.html"), ("cote2", _I["cote2"], "Côte de 2", "cote-de-2.html"),
+         ("analyses", _I["prono"], "Pronostics", "pronostics.html"), ("direct", _I_LIVE, "Matchs en direct", "matchs-en-direct.html"), ("comps", _I["comps"], "Compétitions", "competitions.html"), ("cote2", _I["cote2"], "Côte de 2", "cote-de-2.html"),
          ("tpi", _I["tpi"], "Total Pair/Impair", "total-pair-impair.html"), ("resultats", _I["res"], "Résultats", "resultats.html"),
          ("livres", _I["shop"], "Boutique", "livres.html"), ("vip", _I["vip"], "VIP", "vip.html")]},
   "en": {"title": "Menu", "items": [("accueil", _I["home"], "Home", "promo-codes.html"), ("codes", _I["codes"], "Promo codes", "bookmaker-promo-codes.html"),
-         ("analyses", _I["prono"], "Predictions", "predictions.html"), ("comps", _I["comps"], "All competitions", "all-competitions.html"), ("cote2", _I["cote2"], "Odds of 2", "odds-of-2.html"),
+         ("analyses", _I["prono"], "Predictions", "predictions.html"), ("direct", _I_LIVE, "Live scores", "live-scores.html"), ("comps", _I["comps"], "All competitions", "all-competitions.html"), ("cote2", _I["cote2"], "Odds of 2", "odds-of-2.html"),
          ("tpi", _I["tpi"], "Total Odd/Even", "total-odd-even.html"), ("resultats", _I["res"], "Results", "results.html"),
          ("livres", _I["shop"], "Shop", "shop.html"), ("vip", _I["vip"], "VIP", "vip-en.html")]},
   "es": {"title": "Menú", "items": [("accueil", _I["home"], "Inicio", "codigos-promocionales.html"), ("codes", _I["codes"], "Códigos promo", "codigos-promocionales-casas.html"),
-         ("analyses", _I["prono"], "Pronósticos", "pronosticos.html"), ("comps", _I["comps"], "Competiciones", "all-competitions.html"), ("cote2", _I["cote2"], "Cuota de 2", "cuota-de-2.html"),
+         ("analyses", _I["prono"], "Pronósticos", "pronosticos.html"), ("direct", _I_LIVE, "En directo", "live-scores.html"), ("comps", _I["comps"], "Competiciones", "all-competitions.html"), ("cote2", _I["cote2"], "Cuota de 2", "cuota-de-2.html"),
          ("tpi", _I["tpi"], "Total Par/Impar", "total-par-impar.html"), ("resultats", _I["res"], "Resultados", "resultados.html"),
          ("livres", _I["shop"], "Tienda", "tienda.html"), ("vip", _I["vip"], "VIP", "vip-es.html")]},
   "ar": {"title": "القائمة", "items": [("accueil", _I["home"], "الرئيسية", "promo-codes-ar.html"), ("codes", _I["codes"], "الرموز الترويجية", "codes-promo-ar.html"),
-         ("analyses", _I["prono"], "التوقعات", "pronostics-ar.html"), ("comps", _I["comps"], "المسابقات", "all-competitions.html"), ("cote2", _I["cote2"], "رهان بضعف 2", "cote-2-ar.html"),
+         ("analyses", _I["prono"], "التوقعات", "pronostics-ar.html"), ("direct", _I_LIVE, "مباشر", "live-scores.html"), ("comps", _I["comps"], "المسابقات", "all-competitions.html"), ("cote2", _I["cote2"], "رهان بضعف 2", "cote-2-ar.html"),
          ("tpi", _I["tpi"], "زوجي/فردي", "total-pair-impair-ar.html"), ("resultats", _I["res"], "النتائج", "resultats-ar.html"),
          ("livres", _I["shop"], "المتجر", "boutique-ar.html"), ("vip", _I["vip"], "VIP", "vip-ar.html")]},
 }
@@ -6535,7 +6537,7 @@ try:  # logos des equipes + id ESPN du match (score en direct) : voir team_logos
 except Exception as _e:
     print("  ! logos ESPN ignores :", _e)
 
-def mteams_html(m, n1, n2, vs="vs", big=False):
+def mteams_html(m, n1, n2, vs="vs", big=False, lang="fr"):
     """Noms des deux equipes avec leur logo ; data-live = le site affiche le score en direct (app.js)."""
     E = m.get("espn") or {}
     sz = 56 if big else 30
@@ -6543,11 +6545,16 @@ def mteams_html(m, n1, n2, vs="vs", big=False):
         img = f'<img class="tlogo" src="{g}" alt="" width="{sz}" height="{sz}" loading="lazy" decoding="async">' if g else ""
         return f'<b>{img}<i>{html.escape(n)}</i></b>'
     live = ""
-    if E.get("e") and not m.get("resultat"):
+    if E.get("e"):
         ko = int((m["dt"] - datetime.datetime(1970, 1, 1)).total_seconds() - 3600) * 1000  # Douala = UTC+1
         live = f' data-live="{E["l"]}|{E["e"]}|{E["d"]}|{E["t1"]}|{E["t2"]}" data-ko="{ko}"'
     cls = "mteams lg" if (E.get("g1") or E.get("g2")) else "mteams"
-    return f'<div class="{cls}" dir="ltr"{live}>{side(n1, E.get("g1"))}<span class="mvs">{vs}</span>{side(n2, E.get("g2"))}</div>'
+    mid = f'<span class="mvs">{vs}</span>'
+    if E.get("f1") is not None and E.get("f2") is not None:  # match termine : score final ESPN
+        lab = {"fr": "Score final", "en": "Full time", "es": "Final", "ar": "النتيجة النهائية"}.get(lang, "Score final")
+        mid = f'<span class="mvs sc post">{html.escape(E["f1"])} - {html.escape(E["f2"])}<small>{lab}</small></span>'
+        live = ""
+    return f'<div class="{cls}" dir="ltr"{live}>{side(n1, E.get("g1"))}{mid}{side(n2, E.get("g2"))}</div>'
 
 def _date_fr(dt):
     return f'{_JOURS_FR[dt.weekday()]} {dt.day} {_MOIS_FR[dt.month-1]} {dt.year} à {dt:%H:%M}'
@@ -6990,7 +6997,7 @@ def match_page_en(m):
 <p class="eyebrow"><a href="predictions.html" style="color:inherit">📊 All predictions</a> · {comp_link(m.get("competition", ""), "en")} · {when} · <a href="{m["slug"]}.html" hreflang="fr" style="color:inherit">🇫🇷 Français</a>{f' · <a href="{m["slug_ar"]}.html" hreflang="ar" style="color:inherit">العربية</a>' if m.get("slug_ar") else ""}</p>
 <h1>{html.escape(e1)} <span class="hl">vs</span> {html.escape(e2)} prediction</h1>
 <div class="mcard big"><div class="mmeta">{html.escape(comp)} · {d:%H:%M} Lagos / Douala time</div>
-{mteams_html(m, e1, e2, big=True)}
+{mteams_html(m, e1, e2, big=True, lang="en")}
 <div class="mpick"><span>My prediction: {html.escape(pick)}</span>{f'<b>@{html.escape(m["cote"])}</b>' if m.get("cote") else ""}</div>{f'<span class="mstatus">{res}</span>' if res else ""}</div>
 <div class="btnrow"><a class="cta" href="{b["site"]}" rel="sponsored nofollow">Play this prediction on {b["name"]}</a><button class="cta alt" onclick="copyCode(this,'{b["code"]}')">📋 Code promo {b["code"]}</button></div>
 </div></header>
@@ -7044,7 +7051,7 @@ def match_page_ar(m):
 <p class="eyebrow"><a href="pronostics-ar.html" style="color:inherit">📊 كل التوقعات</a> · {f'<a href="{COMP_AR_SLUG[m.get("competition")]}.html" style="color:inherit">{html.escape(comp)}</a>' if comp_ar_ok(m.get("competition", "")) else html.escape(comp)} · {when} · <a href="{m["slug"]}.html" hreflang="fr" style="color:inherit">Français</a> · <a href="{m["slug_en"]}.html" hreflang="en" style="color:inherit">English</a></p>
 <h1>توقع مباراة {html.escape(e1)} <span class="hl">ضد</span> {html.escape(e2)}</h1>
 <div class="mcard big"><div class="mmeta">{html.escape(comp)} · {d:%H:%M} بتوقيت الجزائر وتونس والمغرب</div>
-{mteams_html(m, e1, e2, "ضد", big=True)}
+{mteams_html(m, e1, e2, "ضد", big=True, lang="ar")}
 <div class="mpick"><span>توقعي: {html.escape(pick)}</span>{f'<b>@{html.escape(m["cote"])}</b>' if m.get("cote") else ""}</div>{f'<span class="mstatus">{res}</span>' if res else ""}</div>
 <div class="btnrow"><a class="cta" href="{b["site"]}" rel="sponsored nofollow">العب هذا التوقع على {b["name"]}</a><button class="cta alt" onclick="copyCode(this,'{b["code"]}')">📋 الرمز الترويجي {b["code"]}</button></div>
 </div></header>
@@ -7167,7 +7174,7 @@ def match_card_l(m, lang):
             f'{m["slug_ar"]}.html"' if lang == "ar" and m.get("slug_ar") else f'{m["slug"]}.html" hreflang="fr"')
     return (f'<a class="mcard" href="{href} data-c="{html.escape(comp)}">'
             f'<div class="mmeta">{html.escape(comp)} · {when}</div>'
-            + mteams_html(m, _team_l(m["equipe1"], lang), _team_l(m["equipe2"], lang)) +
+            + mteams_html(m, _team_l(m["equipe1"], lang), _team_l(m["equipe2"], lang), lang=lang) +
             f'<div class="mpick"><span>{html.escape(pick)}</span>{cote}</div>{status}</a>')
 
 def analyses_block(lang):
@@ -7310,7 +7317,7 @@ _PG_CSS = """<style>.astats{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0
 def nav_links_html(lang, current=""):
     """Puces de liens : aujourd'hui, demain et chaque competition (maillage interne)."""
     t1, t2 = DAY_SLUGS[lang]
-    items = [(t1, "📅 Aujourd'hui" if lang == "fr" else "📅 Today"), (t2, "➡️ Demain" if lang == "fr" else "➡️ Tomorrow")]
+    items = [(DIRECT_SLUG[lang], "🔴 En direct" if lang == "fr" else "🔴 Live scores"), (t1, "📅 Aujourd'hui" if lang == "fr" else "📅 Today"), (t2, "➡️ Demain" if lang == "fr" else "➡️ Tomorrow")]
     for comp, v in COMP_PAGES.items():
         if comp_page_ok(comp):
             items.append((v[0] if lang == "fr" else v[1], comp if lang == "fr" else COMP_L.get(comp, {}).get("en", comp)))
@@ -7772,6 +7779,116 @@ for _lang in ("fr", "en"):
         if _fn is concours_page and not CONCOURS_ACTIF: continue
         open(os.path.join(OUT, _sl + ".html"), "w", encoding="utf-8").write(_fn(_lang)); written.append(_sl + ".html"); NEW_PAGES.append(_sl + ".html")
 
+# ---------------------------------------------------------------- Page « Matchs en direct » (scores en temps reel, /api/direct)
+DIRECT_SLUG = {"fr": "matchs-en-direct", "en": "live-scores"}
+_DIR_COMP = {  # code ESPN -> (nom FR, nom EN) ; logo pris dans COMP_LOGO quand il existe
+ "soccer/uefa.champions": ("Ligue des Champions", "Champions League"), "soccer/uefa.europa": ("Ligue Europa", "Europa League"),
+ "soccer/uefa.europa.conf": ("Ligue Conférence", "Conference League"), "soccer/eng.1": ("Premier League", "Premier League"),
+ "soccer/esp.1": ("Liga", "LaLiga"), "soccer/fra.1": ("Ligue 1", "Ligue 1"), "soccer/ita.1": ("Serie A", "Serie A"), "soccer/ger.1": ("Bundesliga", "Bundesliga"),
+ "soccer/eng.2": ("Championship", "Championship"), "soccer/esp.2": ("Liga 2", "LaLiga 2"), "soccer/fra.2": ("Ligue 2", "Ligue 2"), "soccer/ita.2": ("Serie B", "Serie B"),
+ "soccer/ger.2": ("2. Bundesliga", "2. Bundesliga"), "soccer/por.1": ("Liga Portugal", "Liga Portugal"), "soccer/ned.1": ("Eredivisie", "Eredivisie"),
+ "soccer/ned.2": ("Eerste Divisie", "Eerste Divisie"), "soccer/tur.1": ("Süper Lig", "Süper Lig"), "soccer/bel.1": ("Pro League", "Pro League"),
+ "soccer/sco.1": ("Scottish Premiership", "Scottish Premiership"), "soccer/ksa.1": ("Saudi Pro League", "Saudi Pro League"), "soccer/usa.1": ("MLS", "MLS"),
+ "soccer/uefa.nations": ("Ligue des nations UEFA", "UEFA Nations League"), "soccer/caf.nations_qual": ("Éliminatoires CAN 2027", "AFCON 2027 qualifiers"),
+ "soccer/caf.nations": ("Coupe d'Afrique des Nations", "Africa Cup of Nations"), "soccer/caf.champions": ("Ligue des champions CAF", "CAF Champions League"),
+ "soccer/caf.confed": ("Coupe de la Confédération CAF", "CAF Confederation Cup"), "soccer/fifa.friendly": ("Matchs amicaux", "Friendlies"),
+ "soccer/fifa.world": ("Coupe du monde", "World Cup"), "soccer/fifa.worldq.uefa": ("Qualifs Mondial (Europe)", "World Cup qualifiers (Europe)"),
+ "soccer/fifa.worldq.caf": ("Qualifs Mondial (Afrique)", "World Cup qualifiers (Africa)"), "basketball/nba": ("NBA", "NBA"), "hockey/nhl": ("NHL", "NHL")}
+_DIR_T = {
+ "fr": {"title": "Matchs en direct : scores foot, NBA et NHL en temps réel | Cousin Marc",
+        "desc": "Suis tous les matchs du jour en direct : Ligue des Champions, Premier League, Liga, Ligue 1, CAN, NBA… Score en temps réel, buteurs, cartons rouges et alerte à chaque but.",
+        "h1": 'Matchs <span class="hl">en direct</span>', "eyebrow": "🔴 Scores en temps réel",
+        "sub": "Tous les matchs du jour des grands championnats, avec le score qui bouge tout seul, les buteurs et une alerte à chaque but.",
+        "js": {"y": "Hier", "t": "Aujourd'hui", "m": "Demain", "all": "Tous", "live": "🔴 En direct", "mine": "📊 Mes pronos", "ft": "Terminé", "ht": "Mi-temps",
+               "goal": "BUT !", "prono": "Mon prono", "none": "Aucun match pour ce choix.", "load": "Chargement des matchs…", "err": "Impossible de charger les scores, nouvel essai dans 30 s.",
+               "on": "🔔 Alertes but activées", "off": "🔕 Activer les alertes but", "upd": "Mis à jour à", "csc": "csc", "pen": "pén."},
+        "note": "Scores mis à jour automatiquement toutes les 30 secondes (source : ESPN), avec parfois une minute de retard sur la télé. Heures affichées à l'heure de ton téléphone."},
+ "en": {"title": "Live Scores: Football, NBA and NHL in Real Time | Cousin Marc",
+        "desc": "Follow every match of the day live: Champions League, Premier League, LaLiga, AFCON, NBA… Real-time scores, scorers, red cards and an alert on every goal.",
+        "h1": 'Live <span class="hl">scores</span>', "eyebrow": "🔴 Real-time scores",
+        "sub": "Every match of the day from the big leagues, with scores that update by themselves, scorers and an alert on every goal.",
+        "js": {"y": "Yesterday", "t": "Today", "m": "Tomorrow", "all": "All", "live": "🔴 Live", "mine": "📊 My picks", "ft": "Full time", "ht": "Half time",
+               "goal": "GOAL!", "prono": "My pick", "none": "No match for this choice.", "load": "Loading matches…", "err": "Could not load scores, retrying in 30 s.",
+               "on": "🔔 Goal alerts on", "off": "🔕 Turn on goal alerts", "upd": "Updated at", "csc": "o.g.", "pen": "pen."},
+        "note": "Scores update automatically every 30 seconds (source: ESPN), sometimes a minute behind TV. Times shown in your phone's time zone."},
+}
+_DIR_CSS = """<style>
+.dx-bar{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}.dx-bar button{min-height:40px;padding:8px 14px;border-radius:999px;border:1px solid var(--bd);background:var(--bg2);color:var(--tx);font:700 14px/1 var(--sans);cursor:pointer}
+.dx-bar button.on{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}.dx-bar b{display:inline-block;min-width:18px;margin-left:6px;padding:2px 5px;border-radius:9px;background:#ef4444;color:#fff;font-size:11px}.dx-bar b[hidden]{display:none}
+.dx-alert{min-height:40px;padding:8px 14px;border-radius:10px;border:1px dashed var(--bd);background:none;color:var(--muted);font:700 13px var(--sans);cursor:pointer;margin-bottom:14px}.dx-alert.on{color:#22c55e;border-color:#22c55e}
+.dx-lg{margin:18px 0 8px;display:flex;align-items:center;gap:10px;font:800 15px var(--sans);color:var(--tx)}.dx-lg img{width:28px;height:28px;padding:3px;border-radius:7px;background:#fff;object-fit:contain}
+.dx-m{display:grid;grid-template-columns:62px 1fr auto;gap:4px 10px;align-items:center;padding:10px 12px;border:1px solid var(--bd);border-radius:12px;background:var(--bg2);margin-bottom:8px;transition:background .3s}
+.dx-st{grid-row:span 2;font:800 12px/1.2 var(--sans);color:var(--muted);text-align:center}.dx-m.in .dx-st{color:#ef4444}.dx-m.in .dx-st:before{content:"";display:block;width:8px;height:8px;margin:0 auto 4px;border-radius:50%;background:#ef4444;animation:cmlive 1.2s infinite}
+.dx-t{display:flex;align-items:center;gap:8px;min-width:0;font:700 15px var(--sans);color:var(--tx)}.dx-t span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.dx-t img{width:24px;height:24px;flex:none;object-fit:contain;background:#fff;border-radius:50%;padding:2px}
+.dx-s{font:800 18px var(--display);color:var(--tx);text-align:right;font-variant-numeric:tabular-nums}.dx-m.pre .dx-s{color:transparent}
+.dx-ev{grid-column:2/4;font:600 12px/1.5 var(--sans);color:var(--muted)}.dx-p{grid-column:2/4;justify-self:start;font:800 12px var(--sans);color:var(--brand);text-decoration:none}
+.dx-m.goal{background:rgba(34,197,94,.22);border-color:#22c55e}.dx-m.goal .dx-s{color:#22c55e}
+#dx-toast{position:fixed;left:50%;top:76px;transform:translateX(-50%);z-index:99;max-width:92vw;padding:12px 18px;border-radius:14px;background:#22c55e;color:#04210f;font:800 15px var(--sans);box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.dx-info{font:600 12px var(--sans);color:var(--muted);margin:6px 0 0}
+</style>"""
+_DIR_JS = r"""<script>(function(){
+var T=__T__,LG=__LG__,MINE=__MINE__,ORD=Object.keys(LG),box=document.getElementById("dx"),day=0,flt="all",prev={},timer=null,first=true;
+function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+var alerts=ls("cm_dx_al")==="1";
+function ymd(d){return d.toISOString().slice(0,10).replace(/-/g,"")}
+function sm(u){var m=/^https:\/\/a\.espncdn\.com(\/i\/.+\.png)$/.exec(u||"");return m?"https://a.espncdn.com/combiner/i?img="+m[1]+"&h=48&w=48":u}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function beep(){try{var A=window.AudioContext||window.webkitAudioContext,a=new A(),o=a.createOscillator(),g=a.createGain();o.frequency.value=880;o.connect(g);g.connect(a.destination);g.gain.setValueAtTime(.2,a.currentTime);g.gain.exponentialRampToValueAtTime(.001,a.currentTime+.6);o.start();o.stop(a.currentTime+.6)}catch(e){}}
+function toast(s){var t=document.getElementById("dx-toast");if(t)t.remove();t=el("div","",s);t.id="dx-toast";document.body.appendChild(t);setTimeout(function(){t.remove()},7000)}
+function goal(m,side){var tm=side==="h"?m.h:m.a,ev=m.ev.filter(function(e){return e.k==="g"&&e.tm===tm.id}).pop();
+ var s="⚽ "+T.goal+" "+tm.n+(ev&&ev.p?" ("+ev.p+" "+ev.m+")":"")+" · "+m.h.n+" "+m.h.sc+"-"+m.a.sc+" "+m.a.n;toast(s);
+ if(alerts){beep();if(navigator.vibrate)navigator.vibrate([200,100,200]);if(document.hidden&&window.Notification&&Notification.permission==="granted"){try{new Notification(T.goal,{body:s,icon:"logo-cm-96.png"})}catch(e){}}}}
+function load(){
+ var base=new Date();base.setHours(0,0,0,0);base.setDate(base.getDate()+day);var end=new Date(base.getTime()+864e5-1);
+ var ds=[ymd(new Date(base.getTime()-864e5)),ymd(base),ymd(end)].filter(function(x,i,a){return a.indexOf(x)===i});
+ Promise.all(ds.map(function(d){return fetch("/api/direct?d="+d).then(function(r){return r.ok?r.json():{m:[]}})})).then(function(rs){
+  var seen={},ms=[];rs.forEach(function(r){(r.m||[]).forEach(function(m){var k=Date.parse(m.k);if(seen[m.id]||k<base.getTime()||k>end.getTime())return;seen[m.id]=1;ms.push(m)})});
+  ms.forEach(function(m){var p=prev[m.id];if(p&&!first){if(+m.h.sc>+p.h)goal(m,"h");if(+m.a.sc>+p.a)goal(m,"a");m._g=(+m.h.sc>+p.h||+m.a.sc>+p.a)}prev[m.id]={h:m.h.sc,a:m.a.sc}});
+  first=false;draw(ms);var live=ms.some(function(m){return m.s==="in"||(m.s==="pre"&&Date.parse(m.k)-Date.now()<36e5)});
+  clearTimeout(timer);if(day===0)timer=setTimeout(load,live?30e3:300e3);
+ }).catch(function(){box.textContent=T.err;clearTimeout(timer);timer=setTimeout(load,30e3)})}
+function draw(ms){
+ var nl=ms.filter(function(m){return m.s==="in"}).length;document.getElementById("dx-nl").textContent=nl||"";document.getElementById("dx-nl").hidden=!nl;
+ var list=ms.filter(function(m){return flt==="all"||(flt==="live"&&m.s==="in")||(flt==="mine"&&MINE[m.id])});
+ list.sort(function(a,b){return ORD.indexOf(a.l)-ORD.indexOf(b.l)||(a.s==="in"?-1:0)-(b.s==="in"?-1:0)||Date.parse(a.k)-Date.parse(b.k)});
+ box.textContent="";if(!list.length){box.appendChild(el("p","",T.none));return}
+ var cur=null;list.forEach(function(m){
+  if(m.l!==cur){cur=m.l;var h=el("div","dx-lg"),L=LG[m.l]||[m.l,""];if(L[1]){var i=el("img");i.src=L[1];i.alt="";i.width=28;i.height=28;h.appendChild(i)}h.appendChild(el("span","",L[0]));box.appendChild(h)}
+  var r=el("div","dx-m "+m.s+(m._g?" goal":"")),k=new Date(m.k);
+  var st=m.s==="pre"?k.toLocaleTimeString([], {hour:"2-digit",minute:"2-digit"}):m.s==="post"?T.ft:(/^(HT|Halftime)$/i.test(m.c)?T.ht:m.c);
+  r.appendChild(el("div","dx-st",st));
+  [m.h,m.a].forEach(function(t,ix){var d=el("div","dx-t");if(t.g){var i=el("img");i.src=sm(t.g);i.alt="";i.loading="lazy";i.width=24;i.height=24;d.appendChild(i)}d.appendChild(el("span","",t.n));r.appendChild(d);r.appendChild(el("div","dx-s",m.s==="pre"?"-":t.sc))});
+  var ev=m.ev.map(function(e){var who=e.tm===m.h.id?m.h.n:m.a.n;return (e.k==="g"?"⚽ ":"🟥 ")+e.m+" "+e.p+(e.x?" ("+T[e.x]+")":"")+" · "+who});
+  if(ev.length)r.appendChild(el("div","dx-ev",ev.join("   ")));
+  if(MINE[m.id]){var a=el("a","dx-p","📊 "+T.prono+" →");a.href=MINE[m.id];r.appendChild(a)}
+  box.appendChild(r)});
+ document.getElementById("dx-up").textContent=T.upd+" "+new Date().toLocaleTimeString([], {hour:"2-digit",minute:"2-digit",second:"2-digit"});
+}
+var bar=document.getElementById("dx-days");[["y",-1],["t",0],["m",1]].forEach(function(x){var b=el("button",x[1]===0?"on":"",T[x[0]]);b.type="button";b.onclick=function(){day=x[1];prev={};first=true;[].forEach.call(bar.children,function(c){c.classList.remove("on")});b.classList.add("on");box.textContent=T.load;load()};bar.appendChild(b)});
+var fb=document.getElementById("dx-flt");[["all",T.all],["live",T.live],["mine",T.mine]].forEach(function(x){var b=el("button",x[0]==="all"?"on":"",x[1]);b.type="button";if(x[0]==="live"){var n=el("b","","");n.id="dx-nl";n.hidden=true;b.appendChild(n)}
+ b.onclick=function(){flt=x[0];[].forEach.call(fb.children,function(c){c.classList.remove("on")});b.classList.add("on");load()};fb.appendChild(b)});
+var al=document.getElementById("dx-al");function paintAl(){al.textContent=alerts?T.on:T.off;al.classList.toggle("on",alerts)}paintAl();
+al.onclick=function(){alerts=!alerts;ls("cm_dx_al",alerts?"1":"0");paintAl();if(alerts){beep();if(window.Notification&&Notification.permission==="default")Notification.requestPermission()}};
+document.addEventListener("visibilitychange",function(){if(!document.hidden&&day===0){clearTimeout(timer);load()}});
+box.textContent=T.load;load();
+})();</script>"""
+
+def direct_page(lang):
+    T = _DIR_T[lang]
+    lg = {k: [v[0] if lang == "fr" else v[1], COMP_LOGO.get(v[0], "")] for k, v in _DIR_COMP.items()}
+    mine = {}
+    for m in MATCHS:
+        E = m.get("espn") or {}
+        if E.get("e"):
+            mine[E["e"]] = (m["slug"] if lang == "fr" else m.get("slug_en") or m["slug"]) + ".html"
+    js = (_DIR_JS.replace("__T__", json.dumps(T["js"], ensure_ascii=False)).replace("__LG__", json.dumps(lg, ensure_ascii=False))
+          .replace("__MINE__", json.dumps(mine)))
+    inner = (f'<section><div class="dx-bar" id="dx-days"></div><div class="dx-bar" id="dx-flt"></div>'
+             f'<button type="button" class="dx-alert" id="dx-al"></button><div id="dx" aria-live="polite"></div>'
+             f'<p class="dx-info" id="dx-up"></p><p class="dx-info">{T["note"]}</p></section>' + _DIR_CSS + js)
+    return _simple_page(lang, DIRECT_SLUG[lang], (DIRECT_SLUG["fr"], DIRECT_SLUG["en"]), T["title"], T["desc"], T["h1"], T["sub"], inner, T["eyebrow"])
+
+
 # ---------------------------------------------------------------- site/app.js : installer l'appli, alertes OneSignal, vote
 _APP_T = {
  "fr": {"inst": "📲 Installer l'appli", "ios": "Sur iPhone : touche Partager ⬆️ puis « Sur l'écran d'accueil ».", "later": "Plus tard",
@@ -8013,6 +8130,8 @@ for _g in COMP_CAT:
         COMP_L.setdefault(_fr, {}).setdefault("en", _en)
         COMP_L[_fr].setdefault("es", _en)
 COMP_LOGO = {"Éliminatoires CAN 2027": "logos/comp-caf-nations.webp", "Ligue des nations UEFA": "logos/comp-uefa-nations.webp", "Matchs amicaux": "logos/comp-fifa-friendly.webp", "Ligue des nations CONCACAF": "logos/comp-concacaf-nations-league.webp", "Ligue des Champions": "logos/comp-uefa-champions.webp", "Ligue Europa": "logos/comp-uefa-europa.webp", "Ligue Conférence": "logos/comp-uefa-europa-conf.webp", "Premier League": "logos/comp-eng-1.webp", "Liga": "logos/comp-esp-1.webp", "Serie A": "logos/comp-ita-1.webp", "Bundesliga": "logos/comp-ger-1.webp", "Ligue 1": "logos/comp-fra-1.webp", "Championship": "logos/comp-eng-2.webp", "Liga 2": "logos/comp-esp-2.webp", "Serie B": "logos/comp-ita-2.webp", "2. Bundesliga": "logos/comp-ger-2.webp", "Ligue 2": "logos/comp-fra-2.webp", "Liga Portugal 2": "logos/comp-por-2.webp", "Eerste Divisie": "logos/comp-ned-2.webp", "Eredivisie": "logos/comp-ned-1.webp", "Liga Portugal": "logos/comp-por-1.webp", "Süper Lig": "logos/comp-tur-1.webp", "Pro League": "logos/comp-bel-1.webp", "Scottish Premiership": "logos/comp-sco-1.webp", "Super League Grèce": "logos/comp-gre-1.webp", "Championnat d'Ukraine": "logos/comp-ukr-1.webp", "Championnat de Russie": "logos/comp-rus-1.webp", "Ekstraklasa": "logos/comp-pol-1.webp", "Bundesliga autrichienne": "logos/comp-aut-1.webp", "Super League Suisse": "logos/comp-sui-1.webp", "Superliga Danemark": "logos/comp-den-1.webp", "Allsvenskan": "logos/comp-swe-1.webp", "Eliteserien": "logos/comp-nor-1.webp", "Ligue des champions CAF": "logos/comp-caf-champions.webp", "Coupe de la Confédération CAF": "logos/comp-caf-confed.webp", "Championnat d'Égypte": "logos/comp-egy-1.webp", "Championnat d'Afrique du Sud": "logos/comp-rsa-1.webp", "MLS": "logos/comp-usa-1.webp", "Brasileirão": "logos/comp-bra-1.webp", "Liga argentine": "logos/comp-arg-1.webp", "Liga MX": "logos/comp-mex-1.webp", "J1 League": "logos/comp-jpn-1.webp", "K League 1": "logos/comp-kor-1.webp", "Saudi Pro League": "logos/comp-ksa-1.webp", "A-League": "logos/comp-aus-1.webp", "NBA": "logos/comp-nba.webp", "Tennis": "logos/comp-atp.webp"}
+for _lang in ("fr", "en"):
+    open(os.path.join(OUT, DIRECT_SLUG[_lang] + ".html"), "w", encoding="utf-8").write(direct_page(_lang)); written.append(DIRECT_SLUG[_lang] + ".html"); NEW_PAGES.append(DIRECT_SLUG[_lang] + ".html")
 def comp_logo(c, size=40):
     src = COMP_LOGO.get(c)
     if not src:
