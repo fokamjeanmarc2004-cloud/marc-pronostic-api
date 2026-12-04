@@ -400,33 +400,51 @@ function etDateOf(douala) { // "2026-11-11 01:30" (heure de Douala, UTC+1) -> "2
   return new Date(utc - 5 * 3600000).toISOString().slice(0, 10).replace(/-/g, "");
 }
 
+const US_LG = { NBA: "basketball/nba", NHL: "hockey/nhl" };
+
+// Verdict NBA / NHL : victoire, plus/moins (total), handicap, total d'une equipe. Autre pari -> null (laisse a la main)
+export function usVerdict(pen, e1, e2, s1, s2) {
+  const p = (pen || "").trim();
+  let m;
+  const side = (x) => { const k = plain(x); if (!k) return null; const a = plain(e1).includes(k), b = plain(e2).includes(k); return a === b ? null : a ? 1 : 2; };
+  const ok = (b) => (b ? "gagne" : "perdu");
+  const mine = (t) => (t === 1 ? s1 : s2), opp = (t) => (t === 1 ? s2 : s1);
+  if (/quarter|half|period|1st|first|overtime|regulation|60 min|and|&|,/i.test(p.replace(/ to win$/i, ""))) return null;
+  if ((m = p.match(/^(over|under) (\d+(?:\.\d+)?) (?:total )?(?:points|goals)$/i))) { const t = s1 + s2, l = +m[2]; return t === l ? null : ok(/over/i.test(m[1]) ? t > l : t < l); }
+  if ((m = p.match(/^(.+?) to win$/i))) { const t = side(m[1]); return t && s1 !== s2 ? ok(mine(t) > opp(t)) : null; }
+  if ((m = p.match(/^(.+?) (over|under) (\d+(?:\.\d+)?) (?:points|goals)$/i))) { const t = side(m[1]), l = +m[3]; return !t || mine(t) === l ? null : ok(/over/i.test(m[2]) ? mine(t) > l : mine(t) < l); }
+  if ((m = p.match(/^(.+?) \(?([+-]\d+(?:\.\d+)?)\)?(?: points| goals)?(?: \(?handicap\)?)?$/i))) { const t = side(m[1]); if (!t) return null; const v = mine(t) + +m[2] - opp(t); return v === 0 ? null : ok(v > 0); }
+  return null;
+}
+
 export function nbaPending(text, now = new Date()) {
   const out = [];
   text.split("\n---\n").forEach((b, i) => {
-    if (!/^competition:\s*NBA\s*$/m.test(b) || /^resultat:/m.test(b)) return;
+    const lg = US_LG[((b.match(/^competition:\s*(.+)$/m) || [])[1] || "").trim()];
+    if (!lg || /^resultat:/m.test(b)) return;
     const d = (b.match(/^date:\s*(.+)$/m) || [])[1];
     if (!d) return;
     const start = Date.parse(d.trim().replace(" ", "T") + ":00+01:00");
     // termine (au moins 3h apres le debut) et pas plus vieux que 5 jours
-    if (start + 3 * 3600000 > now.getTime() || start < now.getTime() - 5 * 86400000) return;
-    out.push({ i, et: etDateOf(d) });
+    if (start + 3 * 3600000 > now.getTime() || start < now.getTime() - 8 * 86400000) return;
+    out.push({ i, et: etDateOf(d), lg });
   });
   return out;
 }
 
 export function nbaApply(block, game) {
-  // game = { home, away, hs, as } (noms ESPN « displayName » et points)
+  // game = { home, away, hs, as } (noms ESPN « displayName » et points / buts)
   const get = (k) => ((block.match(new RegExp(`^${k}:\\s*(.+)$`, "m")) || [])[1] || "").trim();
   const e1 = get("equipe1"), e2 = get("equipe2"), p = get("pronostic"), pen = get("pronostic_en");
-  const s1 = plain(e1) === plain(game.home) ? game.hs : game.as, s2 = plain(e1) === plain(game.home) ? game.as : game.hs;
-  const winner = s1 > s2 ? e1 : e2;
-  const pick = (pen.match(/^(.+?)\s+to win$/i) || [])[1];
-  if (!pick || s1 === s2) return null; // pronostic non « vainqueur » : on laisse le resultat a la main
-  const res = plain(winner).includes(plain(pick)) ? "gagne" : "perdu";
-  const sc = `${s1}-${s2}`;
-  const fr = `Score final : ${e1} ${sc} ${e2}. ` + (res === "gagne" ? `Pronostic gagné ✅ : ${p.charAt(0).toLowerCase() + p.slice(1)}.` : `Pronostic perdu ❌ : ${winner} a gagné.`);
-  const en = `Final score: ${e1} ${sc} ${e2}. ` + (res === "gagne" ? `Prediction won ✅: ${pen}.` : `Prediction lost ❌: ${winner} won.`);
+  const e1home = plain(e1) === plain(game.home) || footSame(e1, game.home);
+  const s1 = e1home ? game.hs : game.as, s2 = e1home ? game.as : game.hs;
+  const res = usVerdict(pen, e1, e2, s1, s2);
+  if (!res) return null; // pari non reconnu : on laisse le resultat a la main
+  const sc = `${s1}-${s2}`, pl = p;
+  const fr = `Score final : ${e1} ${sc} ${e2}. ` + (res === "gagne" ? `Pronostic gagné ✅ : ${pl}.` : `Pronostic perdu ❌ (${pl}).`);
+  const en = `Final score: ${e1} ${sc} ${e2}. ` + (res === "gagne" ? `Prediction won ✅: ${pen}.` : `Prediction lost ❌ (${pen}).`);
   const ar = `النتيجة النهائية: ${sc}. ${AR_RES[res]}`;
+  const icon = /^competition:\s*NHL/m.test(block) ? "🏒" : "🏀";
   const lines = block.split("\n");
   const k = lines.findIndex((l) => l.startsWith("bookmaker:"));
   lines.splice(k + 1, 0, `resultat: ${res}`);
@@ -439,7 +457,7 @@ export function nbaApply(block, game) {
     return [end, key === "analyse" ? fr : key === "analyse_en" ? en : ar];
   }).sort((a, b) => b[0] - a[0]);
   for (const [end, txt] of ins) lines.splice(end + 1, 0, txt);
-  return { block: lines.join("\n"), line: `🏀 ${e1} ${sc} ${e2} : ${res === "gagne" ? "✅ gagné" : "❌ perdu"}` };
+  return { block: lines.join("\n"), line: `${icon} ${e1} ${sc} ${e2} : ${res === "gagne" ? "✅ gagné" : "❌ perdu"}` };
 }
 
 export async function nbaResults(env, now = new Date(), dryText = null, dry = false) {
@@ -468,10 +486,12 @@ async function nbaResultsOnce(env, now, dryText, dry) {
   }
   const pending = nbaPending(text, now);
   const games = {};
-  for (const et of [...new Set(pending.map((x) => x.et))]) {
+  for (const key of [...new Set(pending.map((x) => `${x.lg}|${x.et}`))]) {
+    const [lg, et] = key.split("|");
     let data = null;
     for (const host of ["https://site.api.espn.com", "https://site.web.api.espn.com", "https://cdn.espn.com/core"]) {
-      const u = host.includes("core") ? `${host}/nba/scoreboard?xhr=1&dates=${et}` : `${host}/apis/site/v2/sports/basketball/nba/scoreboard?dates=${et}`;
+      if (host.includes("core") && lg !== "basketball/nba") continue;
+      const u = host.includes("core") ? `${host}/nba/scoreboard?xhr=1&dates=${et}` : `${host}/apis/site/v2/sports/${lg}/scoreboard?dates=${et}`;
       try {
         const r = await fetch(u, { headers: { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36", "Accept": "application/json" } });
         NBA_DBG.push(`${u} -> ${r.status}`);
@@ -487,14 +507,15 @@ async function nbaResultsOnce(env, now, dryText, dry) {
       if (!ev.status?.type?.completed) continue;
       const c = ev.competitions[0].competitors;
       const h = c.find((t) => t.homeAway === "home"), a = c.find((t) => t.homeAway === "away");
-      games[`${et}|${plain(h.team.displayName)}|${plain(a.team.displayName)}`] = { home: h.team.displayName, away: a.team.displayName, hs: +h.score, as: +a.score };
+      (games[key] = games[key] || []).push({ home: h.team.displayName, away: a.team.displayName, hs: +h.score, as: +a.score });
     }
   }
   const blocks = text.split("\n---\n");
   const done = [];
-  for (const { i, et } of pending) {
-    const e1 = plain((blocks[i].match(/^equipe1:\s*(.+)$/m) || [])[1] || ""), e2 = plain((blocks[i].match(/^equipe2:\s*(.+)$/m) || [])[1] || "");
-    const g = games[`${et}|${e1}|${e2}`] || games[`${et}|${e2}|${e1}`];
+  for (const { i, et, lg } of pending) {
+    const e1 = ((blocks[i].match(/^equipe1:\s*(.+)$/m) || [])[1] || "").trim(), e2 = ((blocks[i].match(/^equipe2:\s*(.+)$/m) || [])[1] || "").trim();
+    const same = (a, b) => plain(a) === plain(b) || footSame(a, b);
+    const g = (games[`${lg}|${et}`] || []).find((x) => (same(e1, x.home) && same(e2, x.away)) || (same(e1, x.away) && same(e2, x.home)));
     if (!g) continue;
     const r = nbaApply(blocks[i], g);
     if (!r) continue;
@@ -580,13 +601,13 @@ const ESPN_UA = { "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Apple
 export async function footPass(blocks, now = new Date(), force = false) {
   const todo = [];
   blocks.forEach((b, i) => {
-    if (/^resultat:/m.test(b) || /^sport:\s*(basket|tennis)/m.test(b) || /^combine:/m.test(b)) return;
+    if (/^resultat:/m.test(b) || /^sport:\s*(basket|tennis|hockey)/m.test(b)) return;
     const comp = ((b.match(/^competition:\s*(.+)$/m) || [])[1] || "").trim(), d = (b.match(/^date:\s*(.+)$/m) || [])[1];
     if (!FOOT_LEAGUE[comp] || !d) return;
     const start = Date.parse(d.trim().replace(" ", "T") + ":00+01:00");
     if (isNaN(start)) return;
     // termine (2h15 apres le coup d'envoi) et pas plus vieux que 5 jours
-    if (!force && (start + 135 * 60000 > now.getTime() || start < now.getTime() - 5 * 86400000)) return;
+    if (!force && (start + 135 * 60000 > now.getTime() || start < now.getTime() - 8 * 86400000)) return;
     todo.push({ i, start, lg: FOOT_LEAGUE[comp], day: new Date(start).toISOString().slice(0, 10).replace(/-/g, "") });
   });
   const cache = {}, done = [];
@@ -1220,7 +1241,7 @@ export default {
       ctx.waitUntil(safe("données ESPN du jour", () => espnSnapshot(env, when)));
     } else if (h === 15) {
       // 16h : secours. Si la tache cloud Claude n'a rien publie aujourd'hui, le bot publie quelques pronostics simples
-      ctx.waitUntil(safe("pronostics de secours", () => secours(env, when)).then(async (r) => {
+      ctx.waitUntil(safe("résultats 16h", () => nbaResults(env, when)).then(() => safe("pronostics de secours", () => secours(env, when))).then(async (r) => {
         if (admin && String(r).startsWith("pronostics de secours")) { try { await reply(env, admin, "ℹ️ La tâche Claude n'a rien publié aujourd'hui : " + r); } catch (x) { /* rien */ } }
       }));
     } else if (h === 20) {
