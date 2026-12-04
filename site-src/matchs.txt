@@ -7893,6 +7893,7 @@ pronostic_en: Real Madrid to win
 pronostic_es: Gana el Real Madrid
 cote:
 bookmaker: 1xbet
+resultat: perdu
 combine: oui
 proba: 78-14-8
 score: 3-0
@@ -7901,11 +7902,13 @@ Real Madrid are 2nd with 11 wins in 13 games and 33 goals scored. Alavés are 9t
 At home, Real have a clear edge on paper: the win is the logical pick.
 My pick: Real Madrid to win. Bigger odds: Real Madrid to win and over 1.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Real Madrid 1-2 Alavés. Prediction lost ❌.
 analyse: Coup d'envoi samedi 28 novembre : 21h à Douala et à Paris, 20h à Abidjan et Dakar.
 Le Real Madrid est 2e avec 11 victoires en 13 matchs et 33 buts marqués. Alavés est 9e, avec 4 victoires seulement.
 À domicile, le Real a une très nette supériorité sur le papier : la victoire est le choix logique.
 Mon choix : Victoire du Real Madrid. Option plus grosse cote : le Real Madrid gagne et plus de 1,5 but.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Real Madrid 1-2 Alavés. Pronostic perdu ❌.
 ---
 date: 2026-11-28 20:45
 competition: Serie A
@@ -8340,6 +8343,7 @@ pronostic_en: Under 220.5 points
 pronostic_es: Menos de 220,5 puntos
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 78-22
 score: 112-101
 analyse_en: Tip-off Thursday 3 December at 01:30 in Douala and Lagos (Wednesday 19:30 in Boston), 00:30 in Accra and Dakar.
@@ -8347,11 +8351,13 @@ Charlotte Hornets have the weakest attack in the NBA with 102.4 points per game 
 A strong defence against the weakest attack: the total should stay well below 220 points.
 My pick: Under 220.5 points. Bigger odds: Celtics to win and under 220.5 points.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Boston Celtics 105-99 Charlotte Hornets. Prediction won ✅: Under 220.5 points.
 analyse: Début du match jeudi 3 décembre à 1h30 à Douala (mercredi 19h30 à Boston), 0h30 à Abidjan et Dakar.
 Charlotte a la pire attaque de la NBA avec 102,4 points par match (5 victoires, 14 défaites, 1-7 à l'extérieur). Boston (13-8) n'encaisse que 103,1 points par match, une des meilleures défenses.
 Une grosse défense contre l'attaque la plus faible : le total devrait rester bien sous les 220 points.
 Mon choix : Moins de 220,5 points dans le match. Option plus grosse cote : victoire des Celtics et moins de 220,5 points.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Boston Celtics 105-99 Charlotte Hornets. Pronostic gagné ✅ : Moins de 220,5 points dans le match.
 ---
 date: 2026-12-03 02:00
 competition: NBA
@@ -8363,6 +8369,7 @@ pronostic_en: Spurs -6.5
 pronostic_es: Spurs -6,5
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 76-24
 score: 118-106
 analyse_en: Tip-off Thursday 3 December at 02:00 in Douala and Lagos (Wednesday 19:00 in San Antonio), 01:00 in Accra and Dakar.
@@ -8370,11 +8377,13 @@ San Antonio Spurs are 17-5 (9-3 at home) and allow only 106.7 points per game. T
 The Spurs win their home games by a clear margin, so a win by 7 points or more is a good choice.
 My pick: Spurs -6.5. Bigger odds: Spurs -10.5.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: San Antonio Spurs 120-109 Toronto Raptors. Prediction won ✅: Spurs -6.5.
 analyse: Début du match jeudi 3 décembre à 2h à Douala (mercredi 19h à San Antonio), 1h à Abidjan et Dakar.
 Les Spurs sont à 17 victoires et 5 défaites (9-3 à domicile) et n'encaissent que 106,7 points par match. Toronto est à 8 victoires et 12 défaites.
 Les Spurs gagnent chez eux avec un bon écart : une victoire avec 7 points d'écart ou plus est un bon choix.
 Mon choix : Spurs -6,5 points (handicap). Option plus grosse cote : Spurs -10,5 points.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : San Antonio Spurs 120-109 Toronto Raptors. Pronostic gagné ✅ : Spurs -6,5 points (handicap).
 ---
 date: 2026-12-03 02:00
 competition: NBA
@@ -8412,6 +8421,7 @@ pronostic_en: Thunder over 112.5 points
 pronostic_es: Thunder más de 112,5 puntos
 cote:
 bookmaker: 1xbet
+resultat: perdu
 proba: 75-25
 score: 118-105
 analyse_en: Tip-off Thursday 3 December at 02:00 in Douala and Lagos (Wednesday 19:00 in Oklahoma City), 01:00 in Accra and Dakar.
@@ -8419,11 +8429,13 @@ Oklahoma City Thunder score 112.7 points per game and are 6-2 at home. Brooklyn 
 Against one of the weakest defences in the league, the Thunder should pass 112 points at home.
 My pick: Thunder over 112.5 points. Bigger odds: Thunder -9.5.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Oklahoma City Thunder 111-119 Brooklyn Nets. Prediction lost ❌ (Thunder over 112.5 points).
 analyse: Début du match jeudi 3 décembre à 2h à Douala (mercredi 19h à Oklahoma City), 1h à Abidjan et Dakar.
 Le Thunder marque 112,7 points par match et est à 6-2 à domicile. Brooklyn est à 5 victoires et 15 défaites et encaisse 118,5 points par match.
 Contre une des pires défenses de la ligue, le Thunder devrait dépasser 112 points chez lui.
 Mon choix : Thunder plus de 112,5 points. Option plus grosse cote : Thunder -9,5 points.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Oklahoma City Thunder 111-119 Brooklyn Nets. Pronostic perdu ❌ (Thunder plus de 112,5 points).
 ---
 date: 2026-12-04 04:00
 competition: NHL
