@@ -19,8 +19,9 @@ Tout est écrit en **français**, simplement (il n'est pas développeur).
    - Tech et business en ligne en Afrique francophone (mobile money, e-commerce, YouTube / TikTok).
    - L'actualité crypto / IA / tech importante de la semaine.
    Tu n'as pas d'autre accès à internet que WebSearch : ne lance pas curl ni WebFetch.
+   Si une recherche donne des résultats vagues ou sans date, refais-la en mode « extended » et avec des mots précis (nom d'outil, « this week », date du jour). Vise au moins 5 infos datées de la semaine ; une info non datée ne va pas dans le rapport.
 2. Garde 5 à 8 infos **vérifiées** (datées de la semaine, source fiable). Pas de rumeurs.
-3. Écris le rapport (Markdown) dans `veille/AAAA-MM-JJ.md` (date du lundi), avec ce plan :
+3. Écris le rapport (Markdown) dans `/tmp/veille.md` (JAMAIS dans le dépôt), daté du jour de l'exécution, avec ce plan :
    ```
    # Veille de la semaine — JJ mois AAAA
    ## En bref (3 lignes)
