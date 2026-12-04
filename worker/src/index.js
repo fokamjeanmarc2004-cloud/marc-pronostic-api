@@ -157,7 +157,7 @@ const SNAP_FOOT = ["eng.1", "esp.1", "fra.1", "ita.1", "ger.1", "uefa.champions"
 const SNAP_TABLE = ["eng.1", "esp.1", "fra.1", "ita.1", "ger.1", "uefa.champions"];
 function snapGame(e) {
   const c = (e.competitions || [])[0] || {}, st = (e.status || {}).type || {};
-  const side = (x) => ({ n: (x.team || {}).displayName, id: (x.team || {}).id, sc: x.score, rec: ((x.records || [])[0] || {}).summary || "",
+  const side = (x) => ({ n: (x.team || {}).displayName, id: (x.team || {}).id, ab: (x.team || {}).abbreviation, sc: x.score, rec: ((x.records || [])[0] || {}).summary || "",
     form: x.form || "" });
   const h = (c.competitors || []).find((x) => x.homeAway === "home"), a = (c.competitors || []).find((x) => x.homeAway === "away");
   const od = (c.odds || [])[0] || {};
@@ -174,7 +174,7 @@ function snapTable(j) {
   walk(j);
   return out;
 }
-async function espnSnapshot(env, when) {
+export async function espnSnapshot(env, when) {
   const d = (k) => new Date(when.getTime() + k * 864e5).toISOString().slice(0, 10).replace(/-/g, "");
   const get = (u) => fetch(u, { headers: { "User-Agent": "Mozilla/5.0" } }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
   const out = { cree: when.toISOString(), note: "Heures en UTC (Douala = UTC+1). dom = equipe a domicile.", foot: {}, classements: {}, nba: null, nbaClassement: null };
@@ -622,6 +622,153 @@ export async function footPass(blocks, now = new Date(), force = false) {
   return done;
 }
 
+// ---- SECOURS : si la tache cloud Claude n'a rien publie aujourd'hui (limite atteinte, panne), le bot publie lui-meme
+// 3 a 6 pronostics simples a 16h (Cameroun), a partir des cotes ESPN du fichier donnees/espn-du-jour.json.
+// Seulement des paris que le bot sait corriger tout seul ensuite (victoire, double chance, X marque 2+ buts, plus de 1,5 but).
+const SEC_COMP = { "eng.1": "Premier League", "esp.1": "Liga", "fra.1": "Ligue 1", "ita.1": "Serie A", "ger.1": "Bundesliga",
+  "uefa.champions": "Ligue des Champions", "uefa.europa": "Ligue Europa", "uefa.europa.conf": "Ligue Conférence",
+  "uefa.nations": "Ligue des nations UEFA", "caf.nations_qual": "Éliminatoires CAN 2027" };
+const J_FR = ["dimanche", "lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi"], M_FR = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
+const J_EN = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], M_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+const BK_FR = "La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.";
+const BK_EN = "Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.";
+
+function secOrd(n) { n = +n; return n + ((n % 100 >= 11 && n % 100 <= 13) ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th"); }
+function secProb(o) { return o < 0 ? -o / (-o + 100) : 100 / (o + 100); }
+// « PSG -250 » -> { s: "dom" | "ext", v: -250 } (equipe nommee = favorite des bookmakers)
+function secFav(g) {
+  const m = (((g.cotes || {}).details) || "").match(/^(\S+)\s+([+-]?\d+(?:\.\d+)?)$/);
+  if (!m || !g.dom || !g.ext) return null;
+  const ab = m[1].toUpperCase();
+  const s = (g.dom.ab || "").toUpperCase() === ab ? "dom" : (g.ext.ab || "").toUpperCase() === ab ? "ext" : null;
+  return s ? { s, v: +m[2] } : null;
+}
+const secNum = (x, fr) => (fr ? String(x).replace(".", ",") : String(x));
+function secForme(f, fr) { return (f || "").slice(-5).split("").map((c) => (fr ? { W: "V", D: "N", L: "D" }[c] || c : c)).join("-"); }
+function secRank(tab, n) { return (tab || []).find((t) => plain(t.n) === plain(n)); }
+function secWhen(utc, fr, nba) {
+  const t = new Date(Date.parse(utc) + 3600000); // heure de Douala
+  const hh = String(t.getUTCHours()).padStart(2, "0"), mm = String(t.getUTCMinutes()).padStart(2, "0");
+  const u = new Date(Date.parse(utc)), uh = String(u.getUTCHours()).padStart(2, "0");
+  const d = fr ? `${J_FR[t.getUTCDay()]} ${t.getUTCDate()} ${M_FR[t.getUTCMonth()]}` : `${J_EN[t.getUTCDay()]} ${t.getUTCDate()} ${M_EN[t.getUTCMonth()]}`;
+  if (fr) return `${nba ? "Début du match" : "Coup d'envoi"} ${d} à ${+hh}h${mm} à Douala, ${+uh}h${mm} à Abidjan et Dakar.`;
+  return `${nba ? "Tip-off" : "Kick-off"} ${d} at ${hh}:${mm} in Douala and Lagos, ${uh}:${mm} in Accra and Dakar.`;
+}
+function secDeja(text, utc, a, b) { // ce match est-il deja dans matchs.txt (meme jour, memes equipes) ?
+  const day = new Date(Date.parse(utc) + 3600000).toISOString().slice(0, 10);
+  return text.replace(/\r/g, "").split("\n---\n").some((bl) => {
+    const g = (k) => ((bl.match(new RegExp("^" + k + ":\\s*(.+)$", "m")) || [])[1] || "").trim();
+    return g("date").startsWith(day) && ((footSame(g("equipe1"), a) && footSame(g("equipe2"), b)) || (footSame(g("equipe1"), b) && footSame(g("equipe2"), a)));
+  });
+}
+
+// Choisit les pronostics de secours. snap = donnees/espn-du-jour.json, text = matchs.txt. Renvoie [{bloc, ligne}]
+export function secoursPicks(snap, text, now = new Date()) {
+  const from = now.getTime() + 45 * 60000;
+  const to = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() + 1, 12, 0); // demain 13h Cameroun (prochaine tache cloud)
+  const inWin = (g) => { const t = Date.parse(g.utc); return g.etat === "pre" && t >= from && t <= to; };
+  const foot = [];
+  for (const [lg, games] of Object.entries(snap.foot || {})) {
+    if (!SEC_COMP[lg]) continue;
+    for (const g of games) {
+      if (!inWin(g) || secDeja(text, g.utc, g.dom.n, g.ext.n)) continue;
+      const f = secFav(g), tot = +((g.cotes || {}).total) || 0;
+      const fav = f ? g[f.s] : null, p = f ? secProb(f.v) : 0;
+      let k = null, conf = 0;
+      if (fav && p >= 0.8 && tot >= 3.5) { k = "2buts"; conf = p; }
+      else if (fav && p >= 0.72) { k = "victoire"; conf = p; }
+      else if (fav && p >= 0.55) { k = "double"; conf = Math.min(0.9, p + 0.17); }
+      else if (tot >= 3.5) { k = "over15"; conf = 0.74; }
+      if (k) foot.push({ lg, g, f, fav, p, tot, k, conf });
+    }
+  }
+  foot.sort((x, y) => y.conf - x.conf);
+  const nba = [];
+  for (const g of snap.nba || []) {
+    if (!inWin(g) || secDeja(text, g.utc, g.dom.n, g.ext.n)) continue;
+    const f = secFav(g);
+    if (f && Math.abs(f.v) >= 6) nba.push({ g, f, fav: g[f.s], spread: Math.abs(f.v), tot: +((g.cotes || {}).total) || 0 });
+  }
+  nba.sort((x, y) => y.spread - x.spread);
+  const out = [];
+  for (const c of foot.slice(0, 4)) out.push(secFootBloc(c, snap));
+  for (const c of nba.slice(0, 2)) out.push(secNbaBloc(c, snap));
+  return out;
+}
+
+function secFootBloc(c, snap) {
+  const { lg, g, fav, p, tot, k } = c, F = fav ? fav.n : "", pc = Math.round(p * 100);
+  const P = { "2buts": [`${F} marque au moins 2 buts`, `${F} to score 2+ goals`, `${F} marca al menos 2 goles`],
+    victoire: [`${F} gagne`, `${F} to win`, `Gana ${F}`],
+    double: [`${F} ou match nul`, `${F} or draw`, `${F} o empate`],
+    over15: ["Plus de 1,5 but dans le match", "Over 1.5 goals", "Más de 1,5 goles"] }[k];
+  const tab = (snap.classements || {})[lg];
+  const desc = (t, fr) => {
+    const r = secRank(tab, t.n), fo = secForme(t.form, fr);
+    if (fr) return `${t.n}${r ? ` est ${+r.rang === 1 ? "1er" : r.rang + "e"} avec ${r.pts} points (${r.bp} buts marqués, ${r.bc} encaissés)` : ` a un bilan de ${t.rec} (V-N-D)`}${fo ? `, forme récente ${fo}` : ""}.`;
+    return `${t.n}${r ? ` are ${secOrd(r.rang)} with ${r.pts} points (${r.bp} scored, ${r.bc} conceded)` : ` have a ${t.rec} record (W-D-L)`}${fo ? `, recent form ${fo}` : ""}.`;
+  };
+  const why = {
+    "2buts": [`Les bookmakers donnent ${F} très largement favori (environ ${pc} % de chances de gagner) et le match est annoncé avec beaucoup de buts (ligne à ${secNum(tot, 1)}).`,
+      `Bookmakers make ${F} clear favourites (about ${pc}% to win) and expect plenty of goals (line at ${tot}).`],
+    victoire: [`Les bookmakers donnent ${F} nettement favori : environ ${pc} % de chances de gagner.`, `Bookmakers make ${F} clear favourites: about ${pc}% to win.`],
+    double: [`${F} part favori (environ ${pc} % de victoire) : avec le match nul en plus, ce pari couvre deux résultats sur trois.`,
+      `${F} start as favourites (about ${pc}% to win): adding the draw covers two results out of three.`],
+    over15: [`Le match est annoncé ouvert (ligne de buts à ${secNum(tot, 1)}) : 2 buts ou plus, c'est le scénario le plus probable.`,
+      `This one is expected to be open (goal line at ${tot}): two goals or more is the most likely scenario.`] }[k];
+  const fr = [secWhen(g.utc, 1), desc(g.dom, 1) + " " + desc(g.ext, 1), why[0], `Mon choix : ${P[0]}.`, BK_FR].join("\n");
+  const en = [secWhen(g.utc, 0), desc(g.dom, 0) + " " + desc(g.ext, 0), why[1], `My pick: ${P[1]}.`, BK_EN].join("\n");
+  const date = new Date(Date.parse(g.utc) + 3600000).toISOString().slice(0, 16).replace("T", " ");
+  return { ligne: `⚽ ${g.dom.n} – ${g.ext.n} : ${P[0]}`, bloc: [`date: ${date}`, `competition: ${SEC_COMP[lg]}`, `equipe1: ${g.dom.n}`, `equipe2: ${g.ext.n}`,
+    `pronostic: ${P[0]}`, `pronostic_en: ${P[1]}`, `pronostic_es: ${P[2]}`, "cote:", "bookmaker: 1xbet", `analyse_en: ${en}`, `analyse: ${fr}`].join("\n") };
+}
+
+function secNbaBloc(c, snap) {
+  const { g, fav, spread, tot } = c, F = fav.n;
+  const st = (t) => secRank(snap.nbaClassement, t.n);
+  const line = (t, fr) => { const s = st(t); const m = s && s.moyPour ? (fr ? ` marque ${secNum(s.moyPour, 1)} points par match et en encaisse ${secNum(s.moyContre, 1)}` : ` score ${s.moyPour} points per game and allow ${s.moyContre}`) : "";
+    return fr ? `${t.n} (${t.rec})${m}.` : `${t.n} (${t.rec})${m}.`; };
+  const fr = [secWhen(g.utc, 1, 1), line(g.dom, 1) + " " + line(g.ext, 1),
+    `Les bookmakers donnent ${F} favori de ${secNum(spread, 1)} points${tot ? ` (total attendu : ${secNum(tot, 1)} points)` : ""} : un écart assez grand pour jouer la victoire simple.`,
+    `Mon choix : Victoire des ${F}.`, BK_FR].join("\n");
+  const en = [secWhen(g.utc, 0, 1), line(g.dom, 0) + " " + line(g.ext, 0),
+    `Bookmakers make ${F} ${spread}-point favourites${tot ? ` (expected total: ${tot})` : ""}: a big enough gap to back the straight win.`,
+    `My pick: ${F} to win.`, BK_EN].join("\n");
+  const date = new Date(Date.parse(g.utc) + 3600000).toISOString().slice(0, 16).replace("T", " ");
+  return { ligne: `🏀 ${g.ext.n} @ ${g.dom.n} : Victoire des ${F}`, bloc: ["date: " + date, "competition: NBA", "sport: basket", `equipe1: ${g.dom.n}`, `equipe2: ${g.ext.n}`,
+    `pronostic: Victoire des ${F}`, `pronostic_en: ${F} to win`, `pronostic_es: Gana ${F}`, "cote:", "bookmaker: 1xbet", `analyse_en: ${en}`, `analyse: ${fr}`].join("\n") };
+}
+
+async function ghText(env, path) {
+  const r = await gh(env, `contents/${path}?ref=main`);
+  if (!r.ok) throw new Error(`GitHub ${r.status} (${path})`);
+  const meta = await r.json();
+  const bin = atob(meta.content.replace(/\n/g, ""));
+  return { sha: meta.sha, text: new TextDecoder().decode(Uint8Array.from(bin, (ch) => ch.charCodeAt(0))) };
+}
+
+export async function secours(env, now = new Date(), dry = false) {
+  const since = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate())).toISOString();
+  const cr = await gh(env, `commits?path=site-src/matchs.txt&sha=main&since=${since}&per_page=20`);
+  if (!cr.ok) throw new Error(`GitHub ${cr.status} (commits)`);
+  const humains = (await cr.json()).filter((c) => ((c.commit || {}).committer || {}).name !== "cousinmarc-bot");
+  if (humains.length && !dry) return `secours inutile : pronostics déjà publiés aujourd'hui (${humains.length} mise(s) à jour)`;
+  const snap = JSON.parse((await ghText(env, "donnees/espn-du-jour.json")).text);
+  if (now.getTime() - Date.parse(snap.cree) > 8 * 3600000) throw new Error("données ESPN du jour trop vieilles : pas de pronostic de secours");
+  const cur = await ghText(env, "site-src/matchs.txt");
+  const picks = secoursPicks(snap, cur.text, now);
+  if (!picks.length) return "secours : aucun match assez sûr dans les cotes du jour";
+  if (dry) return "TEST (rien écrit) :\n" + picks.map((p) => p.bloc).join("\n---\n");
+  const out = cur.text.replace(/\s*$/, "") + "\n---\n" + picks.map((p) => p.bloc).join("\n---\n") + "\n";
+  const put = await gh(env, "contents/site-src/matchs.txt", {
+    method: "PUT", headers: { "content-type": "application/json" },
+    body: JSON.stringify({ message: `Pronostics de secours (bot) : ${picks.length} match(s)`, content: toBase64(new TextEncoder().encode(out)), branch: "main", sha: cur.sha,
+      committer: { name: "cousinmarc-bot", email: "cousinmarc-bot@users.noreply.github.com" } }),
+  });
+  if (!put.ok) throw new Error(`GitHub ${put.status}: ${(await put.text()).slice(0, 150)}`);
+  return `pronostics de secours publiés (${picks.length})\n` + picks.map((p) => p.ligne).join("\n");
+}
+
 // ---------------------------------------------------------------- Resultats TENNIS automatiques (ATP, scores ESPN)
 // Seulement les pronostics « X to win » et les matchs vraiment termines (STATUS_FINAL) : abandon, forfait... = laisse a la main.
 export function tennisVerdict(pen, comp) {
@@ -1034,6 +1181,14 @@ export default {
       return new Response(typeof out === "string" ? out : JSON.stringify(out), { headers: { "content-type": "text/plain; charset=utf-8" } });
     }
 
+    // Test du secours (lecture seule) : /secours-test?key=...
+    if (url.pathname === "/secours-test") {
+      if (!keyOk) return new Response(keyHelp(), { status: 403, headers: { "content-type": "text/plain; charset=utf-8" } });
+      let out;
+      try { out = await secours(env, new Date(), true); } catch (e) { out = "erreur : " + e.message; }
+      return new Response(out, { headers: { "content-type": "text/plain; charset=utf-8" } });
+    }
+
     if (url.pathname === "/vip") {
       if (!keyOk) return new Response(keyHelp(), { status: 403, headers: { "content-type": "text/plain; charset=utf-8" } });
       const out = await sendVip(env);
@@ -1043,7 +1198,7 @@ export default {
     return new Response("Bot Cousin Marc : en ligne ✅", { headers: { "content-type": "text/plain; charset=utf-8" } });
   },
 
-  // Réveils Cloudflare réellement actifs : 5h, 12h et 20h UTC = 6h, 13h et 21h au Cameroun.
+  // Réveils Cloudflare réellement actifs : 5h, 12h, 15h et 20h UTC = 6h, 13h, 16h et 21h au Cameroun.
   async scheduled(event, env, ctx) {
     const when = new Date(event.scheduledTime), h = when.getUTCHours();
     const admin = (env.TELEGRAM_ALLOWED_ID || "").split(",")[0].trim();
@@ -1063,6 +1218,11 @@ export default {
       if (!enPause(when)) ctx.waitUntil(safe("promo 13h", () => sendMidi(env, when)));
       // 13h : donnees ESPN pour la tache cloud « Pronostics du jour » (lancee a 13h20 Cameroun)
       ctx.waitUntil(safe("données ESPN du jour", () => espnSnapshot(env, when)));
+    } else if (h === 15) {
+      // 16h : secours. Si la tache cloud Claude n'a rien publie aujourd'hui, le bot publie quelques pronostics simples
+      ctx.waitUntil(safe("pronostics de secours", () => secours(env, when)).then(async (r) => {
+        if (admin && String(r).startsWith("pronostics de secours")) { try { await reply(env, admin, "ℹ️ La tâche Claude n'a rien publié aujourd'hui : " + r); } catch (x) { /* rien */ } }
+      }));
     } else if (h === 20) {
       // 21h : resultats, puis « Résultats validés », puis les pronostics de la nuit (NBA)
       ctx.waitUntil((async () => {
