@@ -13,7 +13,7 @@ MAJ_AR = f"{_MOIS_AR[_NOW.month-1]} {_NOW.year}"
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "site")
 # ---- Alertes sur le telephone (OneSignal, gratuit) : colle ici l'« App ID » de ton compte OneSignal. Vide = alertes desactivees.
 ONESIGNAL_APP_ID = "305653bb-3d42-470a-a673-57451d48f99d"
-APP_JS_V = "2"
+APP_JS_V = "3"
 SCORE_SLUG = {"fr": "pronostic-score-exact", "en": "correct-score-predictions"}
 HIER_SLUG = {"fr": "pronostic-foot-hier", "en": "football-predictions-yesterday"}
 CONCOURS_SLUG = {"fr": "concours-pronostics", "en": "prediction-contest"}
@@ -1990,7 +1990,7 @@ if(navigator.clipboard&&window.isSecureContext){{navigator.clipboard.writeText(t
   }}
 }}catch(err){{}}}});
 document.addEventListener("keydown",function(e){{var f=e.target.closest&&e.target.closest(".yt-facade");if(f&&(e.key==="Enter"||e.key===" ")){{e.preventDefault();f.click();}}}});</script>
-<link rel="stylesheet" href="style.css?v=2026-12j"><script>
+<link rel="stylesheet" href="style.css?v=2026-12k"><script>
 document.addEventListener("DOMContentLoaded",function(){{
   try{{
     var b=Math.floor(Date.now()/600000); /* recharge les coupons toutes les 10 min */
@@ -6530,6 +6530,24 @@ def load_matchs():
     return out
 
 MATCHS = load_matchs()
+try:  # logos des equipes + id ESPN du match (score en direct) : voir team_logos.py
+    import team_logos; team_logos.attach(MATCHS)
+except Exception as _e:
+    print("  ! logos ESPN ignores :", _e)
+
+def mteams_html(m, n1, n2, vs="vs", big=False):
+    """Noms des deux equipes avec leur logo ; data-live = le site affiche le score en direct (app.js)."""
+    E = m.get("espn") or {}
+    sz = 56 if big else 30
+    def side(n, g):
+        img = f'<img class="tlogo" src="{g}" alt="" width="{sz}" height="{sz}" loading="lazy" decoding="async">' if g else ""
+        return f'<b>{img}<i>{html.escape(n)}</i></b>'
+    live = ""
+    if E.get("e") and not m.get("resultat"):
+        ko = int((m["dt"] - datetime.datetime(1970, 1, 1)).total_seconds() - 3600) * 1000  # Douala = UTC+1
+        live = f' data-live="{E["l"]}|{E["e"]}|{E["d"]}|{E["t1"]}|{E["t2"]}" data-ko="{ko}"'
+    cls = "mteams lg" if (E.get("g1") or E.get("g2")) else "mteams"
+    return f'<div class="{cls}" dir="ltr"{live}>{side(n1, E.get("g1"))}<span class="mvs">{vs}</span>{side(n2, E.get("g2"))}</div>'
 
 def _date_fr(dt):
     return f'{_JOURS_FR[dt.weekday()]} {dt.day} {_MOIS_FR[dt.month-1]} {dt.year} à {dt:%H:%M}'
@@ -6550,7 +6568,7 @@ def match_card(m, link=True):
     status = f'<span class="mstatus {res[1]}">{res[0]}</span>' if res else '<span class="mstatus soon">À venir</span>'
     cote = f'<b>@{html.escape(m["cote"])}</b>' if m.get("cote") else ""
     inner = (f'<div class="mmeta">{"" if is_foot(m) else emo(m) + " "}{html.escape(m.get("competition", "Football"))} · {m["dt"].day} {_MOIS_FR[m["dt"].month-1]} · {m["dt"]:%H:%M}</div>'
-             f'<div class="mteams"><b>{html.escape(m["equipe1"])}</b><span>vs</span><b>{html.escape(m["equipe2"])}</b></div>'
+             + mteams_html(m, m["equipe1"], m["equipe2"], big=not link) +
              f'<div class="mpick"><span>{html.escape(m["pronostic"])}</span>{cote}</div>{status}')
     return f'<a class="mcard" href="{m["slug"]}.html">{inner}</a>' if link else f'<div class="mcard big">{inner}</div>'
 
@@ -6972,7 +6990,7 @@ def match_page_en(m):
 <p class="eyebrow"><a href="predictions.html" style="color:inherit">📊 All predictions</a> · {comp_link(m.get("competition", ""), "en")} · {when} · <a href="{m["slug"]}.html" hreflang="fr" style="color:inherit">🇫🇷 Français</a>{f' · <a href="{m["slug_ar"]}.html" hreflang="ar" style="color:inherit">العربية</a>' if m.get("slug_ar") else ""}</p>
 <h1>{html.escape(e1)} <span class="hl">vs</span> {html.escape(e2)} prediction</h1>
 <div class="mcard big"><div class="mmeta">{html.escape(comp)} · {d:%H:%M} Lagos / Douala time</div>
-<div class="mteams"><b>{html.escape(e1)}</b><span>vs</span><b>{html.escape(e2)}</b></div>
+{mteams_html(m, e1, e2, big=True)}
 <div class="mpick"><span>My prediction: {html.escape(pick)}</span>{f'<b>@{html.escape(m["cote"])}</b>' if m.get("cote") else ""}</div>{f'<span class="mstatus">{res}</span>' if res else ""}</div>
 <div class="btnrow"><a class="cta" href="{b["site"]}" rel="sponsored nofollow">Play this prediction on {b["name"]}</a><button class="cta alt" onclick="copyCode(this,'{b["code"]}')">📋 Code promo {b["code"]}</button></div>
 </div></header>
@@ -7026,7 +7044,7 @@ def match_page_ar(m):
 <p class="eyebrow"><a href="pronostics-ar.html" style="color:inherit">📊 كل التوقعات</a> · {f'<a href="{COMP_AR_SLUG[m.get("competition")]}.html" style="color:inherit">{html.escape(comp)}</a>' if comp_ar_ok(m.get("competition", "")) else html.escape(comp)} · {when} · <a href="{m["slug"]}.html" hreflang="fr" style="color:inherit">Français</a> · <a href="{m["slug_en"]}.html" hreflang="en" style="color:inherit">English</a></p>
 <h1>توقع مباراة {html.escape(e1)} <span class="hl">ضد</span> {html.escape(e2)}</h1>
 <div class="mcard big"><div class="mmeta">{html.escape(comp)} · {d:%H:%M} بتوقيت الجزائر وتونس والمغرب</div>
-<div class="mteams"><b>{html.escape(e1)}</b><span>ضد</span><b>{html.escape(e2)}</b></div>
+{mteams_html(m, e1, e2, "ضد", big=True)}
 <div class="mpick"><span>توقعي: {html.escape(pick)}</span>{f'<b>@{html.escape(m["cote"])}</b>' if m.get("cote") else ""}</div>{f'<span class="mstatus">{res}</span>' if res else ""}</div>
 <div class="btnrow"><a class="cta" href="{b["site"]}" rel="sponsored nofollow">العب هذا التوقع على {b["name"]}</a><button class="cta alt" onclick="copyCode(this,'{b["code"]}')">📋 الرمز الترويجي {b["code"]}</button></div>
 </div></header>
@@ -7149,7 +7167,7 @@ def match_card_l(m, lang):
             f'{m["slug_ar"]}.html"' if lang == "ar" and m.get("slug_ar") else f'{m["slug"]}.html" hreflang="fr"')
     return (f'<a class="mcard" href="{href} data-c="{html.escape(comp)}">'
             f'<div class="mmeta">{html.escape(comp)} · {when}</div>'
-            f'<div class="mteams" dir="ltr"><b>{html.escape(_team_l(m["equipe1"], lang))}</b><span>vs</span><b>{html.escape(_team_l(m["equipe2"], lang))}</b></div>'
+            + mteams_html(m, _team_l(m["equipe1"], lang), _team_l(m["equipe2"], lang)) +
             f'<div class="mpick"><span>{html.escape(pick)}</span>{cote}</div>{status}</a>')
 
 def analyses_block(lang):
@@ -7758,16 +7776,16 @@ for _lang in ("fr", "en"):
 _APP_T = {
  "fr": {"inst": "📲 Installer l'appli", "ios": "Sur iPhone : touche Partager ⬆️ puis « Sur l'écran d'accueil ».", "later": "Plus tard",
         "votes": "votes", "vote1": "vote", "closed": "Votes fermés : le match a commencé.", "err": "Réessaie dans un instant.",
-        "push": "Reçois une alerte quand mes pronos du jour et le code du jour sont en ligne.", "yes": "Oui", "no": "Plus tard"},
+        "push": "Reçois une alerte quand mes pronos du jour et le code du jour sont en ligne.", "yes": "Oui", "no": "Plus tard", "ft": "Terminé", "ht": "Mi-temps"},
  "en": {"inst": "📲 Install the app", "ios": "On iPhone: tap Share ⬆️ then \"Add to Home Screen\".", "later": "Later",
         "votes": "votes", "vote1": "vote", "closed": "Voting closed: the game has started.", "err": "Try again in a moment.",
-        "push": "Get an alert when my daily picks and the booking code are online.", "yes": "Yes", "no": "Later"},
+        "push": "Get an alert when my daily picks and the booking code are online.", "yes": "Yes", "no": "Later", "ft": "Full time", "ht": "Half time"},
  "es": {"inst": "📲 Instalar la app", "ios": "En iPhone: toca Compartir ⬆️ y luego «Añadir a pantalla de inicio».", "later": "Más tarde",
         "votes": "votos", "vote1": "voto", "closed": "Votación cerrada: el partido empezó.", "err": "Inténtalo de nuevo.",
-        "push": "Recibe un aviso cuando mis pronósticos del día estén en línea.", "yes": "Sí", "no": "Más tarde"},
+        "push": "Recibe un aviso cuando mis pronósticos del día estén en línea.", "yes": "Sí", "no": "Más tarde", "ft": "Final", "ht": "Descanso"},
  "ar": {"inst": "📲 ثبّت التطبيق", "ios": "على iPhone: اضغط مشاركة ⬆️ ثم «إضافة إلى الشاشة الرئيسية».", "later": "لاحقًا",
         "votes": "صوت", "vote1": "صوت", "closed": "التصويت مغلق: بدأت المباراة.", "err": "حاول مرة أخرى بعد قليل.",
-        "push": "استلم تنبيهًا عند نشر توقعات اليوم.", "yes": "نعم", "no": "لاحقًا"},
+        "push": "استلم تنبيهًا عند نشر توقعات اليوم.", "yes": "نعم", "no": "لاحقًا", "ft": "انتهت", "ht": "استراحة"},
 }
 APP_JS = r"""(function(){
 var T=__T__,APP="__APP__";var L=(document.documentElement.lang||"fr").slice(0,2),t=T[L]||T.fr;
@@ -7806,6 +7824,19 @@ Array.prototype.forEach.call(document.querySelectorAll(".vote[data-m]"),function
   fetch("/api/vote",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({m:m,c:k,v:vid})}).then(function(r){return r.json()}).then(function(c){
    if(c&&!c.error)paint(c);else{info.textContent=c&&c.error==="closed"?t.closed:t.err;if(c&&c.error==="closed"){closed=true;return}}dis(false)}).catch(function(){info.textContent=t.err;dis(false)})}});
 });
+/* ---- Score en direct (logos ESPN, /api/live) */
+(function(){var els=[].slice.call(document.querySelectorAll(".mteams[data-live]"));if(!els.length||!window.fetch)return;
+ var act=function(){var n=Date.now();return els.filter(function(e){var k=+e.getAttribute("data-ko");return n>k-6e5&&n<k+5*36e5&&!e.getAttribute("data-done")})};
+ var tick=function(){var a=act();if(!a.length)return;if(document.hidden){setTimeout(tick,15e3);return}
+  var q=a.map(function(e){return e.getAttribute("data-live").split("|").slice(0,3).join("|")});
+  q=q.filter(function(x,i){return q.indexOf(x)===i}).slice(0,20).join(",");
+  fetch("/api/live?q="+encodeURIComponent(q)).then(function(r){return r.ok?r.json():{}}).then(function(o){
+   a.forEach(function(e){var p=e.getAttribute("data-live").split("|"),g=o[p[1]];if(!g||g.s==="pre")return;
+    var v=e.querySelector(".mvs");if(!v)return;var h=g.sc[p[3]],w=g.sc[p[4]];if(h==null||w==null||h===""||w==="")return;
+    var c=g.s==="post"?t.ft:(/^(HT|Halftime)$/i.test(g.c)?t.ht:g.c);
+    v.className="mvs sc "+g.s;v.textContent=h+" - "+w;var sm=document.createElement("small");sm.textContent=c;v.appendChild(sm);
+    if(g.s==="post")e.setAttribute("data-done","1")})}).catch(function(){}).then(function(){setTimeout(tick,45e3)})};
+ tick()})();
 })();"""
 open(os.path.join(OUT, "app.js"), "w", encoding="utf-8").write(APP_JS.replace("__T__", json.dumps(_APP_T, ensure_ascii=False)).replace("__APP__", ONESIGNAL_APP_ID)); written.append("app.js")
 
@@ -9614,6 +9645,22 @@ CSS += r'''
 ::selection{background:rgba(251,191,36,.35);color:#fff}
 html{scrollbar-color:#34486e var(--bg1);accent-color:var(--brand);caret-color:var(--brand)}
 a{text-underline-offset:3px}
+/* ---- Logos des equipes + score en direct (dec. 2026) */
+.mteams.lg{display:grid;grid-template-columns:1fr auto 1fr;align-items:start;gap:8px;flex-wrap:nowrap}
+.mteams.lg b{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;font-size:15px;line-height:1.2;min-width:0}
+.mteams.lg b i{font-style:normal;overflow-wrap:anywhere}
+.mcard.big .mteams.lg b{font-size:20px}
+.tlogo{width:44px;height:44px;padding:6px;border-radius:50%;background:#fff;object-fit:contain;box-shadow:0 2px 8px rgba(0,0,0,.35);flex:none}
+.mcard.big .tlogo{width:72px;height:72px;padding:9px}
+.mteams .mvs{align-self:center;font-family:var(--sans);font-size:13px;font-weight:800;color:var(--muted);padding:0 4px;white-space:nowrap;text-align:center}
+.mteams.lg .mvs{margin-top:14px}.mcard.big .mteams.lg .mvs{margin-top:24px}
+.mvs.sc{font-family:var(--display);font-size:24px;color:var(--tx)!important;line-height:1}
+.mcard.big .mvs.sc{font-size:34px}
+.mvs small{display:block;margin-top:4px;font:800 11px/1 var(--sans);letter-spacing:.04em;text-transform:uppercase}
+.mvs.in small{color:#ef4444}.mvs.in small:before{content:"";display:inline-block;width:7px;height:7px;margin-right:5px;border-radius:50%;background:#ef4444;vertical-align:1px;animation:cmlive 1.2s infinite}
+.mvs.post small{color:var(--muted)}
+@keyframes cmlive{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.mvs.in small:before{animation:none}}
 '''
 open(os.path.join(OUT,"style.css"),"w",encoding="utf-8").write(CSS); written.append("style.css")
 open(os.path.join(OUT,"robots.txt"),"w",encoding="utf-8").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n"); written.append("robots.txt")
