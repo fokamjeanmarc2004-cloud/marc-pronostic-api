@@ -150,6 +150,48 @@ async function gh(env, path, init = {}) {
   });
 }
 
+// ---- Donnees ESPN du jour pour la tache cloud « Pronostics du jour » (le cloud de Claude ne peut pas joindre ESPN).
+// Une fois par jour (13h Cameroun) : foot aujourd'hui + demain, NBA hier a demain (dates UTC) + classements -> donnees/espn-du-jour.json (hors site-src : pas de reconstruction).
+// ~30 appels ESPN (un par ligue et par jour) + 2 GitHub : reste sous la limite gratuite de 50 appels par reveil.
+const SNAP_FOOT = ["eng.1", "esp.1", "fra.1", "ita.1", "ger.1", "uefa.champions", "uefa.europa", "uefa.europa.conf", "uefa.nations", "caf.nations_qual"];
+const SNAP_TABLE = ["eng.1", "esp.1", "fra.1", "ita.1", "ger.1", "uefa.champions"];
+function snapGame(e) {
+  const c = (e.competitions || [])[0] || {}, st = (e.status || {}).type || {};
+  const side = (x) => ({ n: (x.team || {}).displayName, id: (x.team || {}).id, sc: x.score, rec: ((x.records || [])[0] || {}).summary || "",
+    form: x.form || "" });
+  const h = (c.competitors || []).find((x) => x.homeAway === "home"), a = (c.competitors || []).find((x) => x.homeAway === "away");
+  const od = (c.odds || [])[0] || {};
+  return { id: e.id, utc: e.date, etat: st.state, detail: st.shortDetail, dom: h ? side(h) : null, ext: a ? side(a) : null,
+    cotes: od.details ? { details: od.details, total: od.overUnder } : undefined };
+}
+function snapTable(j) {
+  const out = [];
+  const walk = (n) => { for (const ch of n.children || []) walk(ch); for (const en of ((n.standings || {}).entries || [])) {
+    const v = {}; for (const s of en.stats || []) v[s.name] = s.displayValue ?? s.value;
+    out.push({ n: (en.team || {}).displayName, rang: v.rank, j: v.gamesPlayed, v: v.wins, nul: v.ties, d: v.losses, bp: v.pointsFor, bc: v.pointsAgainst,
+      pts: v.points, moyPour: v.avgPointsFor, moyContre: v.avgPointsAgainst, serie: v.streak, dom: v.Home || v.home, ext: v.Road || v.away || v.road, bilan: v.overall });
+  } };
+  walk(j);
+  return out;
+}
+async function espnSnapshot(env, when) {
+  const d = (k) => new Date(when.getTime() + k * 864e5).toISOString().slice(0, 10).replace(/-/g, "");
+  const get = (u) => fetch(u, { headers: { "User-Agent": "Mozilla/5.0" } }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  const out = { cree: when.toISOString(), note: "Heures en UTC (Douala = UTC+1). dom = equipe a domicile.", foot: {}, classements: {}, nba: null, nbaClassement: null };
+  await Promise.all([
+    ...SNAP_FOOT.flatMap((l) => [0, 1].map(async (k) => { const j = await get(`https://site.api.espn.com/apis/site/v2/sports/soccer/${l}/scoreboard?dates=${d(k)}`);
+      if (j && (j.events || []).length) out.foot[l] = (out.foot[l] || []).concat(j.events.map(snapGame)); })),
+    ...SNAP_TABLE.map(async (l) => { const j = await get(`https://site.api.espn.com/apis/v2/sports/soccer/${l}/standings`); if (j) out.classements[l] = snapTable(j); }),
+    ...[-1, 0, 1].map(async (k) => { const j = await get(`https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=${d(k)}`);
+      if (j) out.nba = (out.nba || []).concat((j.events || []).map(snapGame)); }),
+    (async () => { const j = await get("https://site.api.espn.com/apis/v2/sports/basketball/nba/standings"); if (j) out.nbaClassement = snapTable(j); })(),
+  ]);
+  const n = Object.values(out.foot).reduce((t, x) => t + x.length, 0) + (out.nba || []).length;
+  if (!n) throw new Error("ESPN n'a renvoyé aucun match");
+  await saveToGithub(env, "donnees/espn-du-jour.json", new TextEncoder().encode(JSON.stringify(out)), "donnees ESPN du jour");
+  return `${n} matchs enregistrés`;
+}
+
 async function saveToGithub(env, file, bytes, label) {
   const current = await gh(env, `contents/${file}?ref=main`);
   const sha = current.ok ? (await current.json()).sha : undefined;
@@ -1019,6 +1061,8 @@ export default {
     } else if (h === 12) {
       // 13h : la seule promo du jour (rien pendant la trêve)
       if (!enPause(when)) ctx.waitUntil(safe("promo 13h", () => sendMidi(env, when)));
+      // 13h : donnees ESPN pour la tache cloud « Pronostics du jour » (lancee a 13h20 Cameroun)
+      ctx.waitUntil(safe("données ESPN du jour", () => espnSnapshot(env, when)));
     } else if (h === 20) {
       // 21h : resultats, puis « Résultats validés », puis les pronostics de la nuit (NBA)
       ctx.waitUntil((async () => {
