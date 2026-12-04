@@ -112,7 +112,7 @@ def _find(m, league):
             cs = (e.get("competitions") or [{}])[0].get("competitors") or []
             if len(cs) != 2: continue
             names = [c.get("team", {}) for c in cs]
-            def match(t, nm): return any(same(nm, t.get(f, "")) for f in ("displayName", "shortDisplayName", "name", "location") if t.get(f))
+            def match(t, nm): return any(same(nm, t.get(f, "")) for f in ("displayName", "shortDisplayName", "name") if t.get(f))
             for i, j in ((0, 1), (1, 0)):
                 if match(names[i], m["equipe1"]) and match(names[j], m["equipe2"]):
                     return {"l": league, "e": str(e.get("id")), "d": day,
@@ -133,7 +133,7 @@ def _final(c):
     return None
 
 
-def attach(matchs, max_lookups=120):
+def attach(matchs, max_lookups=400):
     """Ajoute m['espn'] = {l, e, d, t1, t2, g1, g2} aux matchs (si trouves). Ne plante jamais."""
     try: cache = json.load(open(CACHE_FILE, encoding="utf-8"))
     except (OSError, ValueError): cache = {}
