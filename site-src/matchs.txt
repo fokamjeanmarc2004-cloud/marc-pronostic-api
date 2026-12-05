@@ -8838,6 +8838,7 @@ pronostic_en: Bayer Leverkusen to win and over 1.5 goals
 pronostic_es: Bayer Leverkusen gana y más de 1,5 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 combine: oui
 proba: 73-15-12
 score: 3-1
@@ -8846,11 +8847,13 @@ Bayer Leverkusen are 5th (7-1-3) with 26 goals scored and have won 4 of their la
 Leverkusen should win and score more than once against the worst defence of the league.
 My pick: Bayer Leverkusen to win and over 1.5 goals. Bigger odds: Bayer Leverkusen -1.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Bayer Leverkusen 3-1 Borussia Mönchengladbach. Prediction won ✅.
 analyse: Coup d'envoi samedi 5 décembre : 15h30 à Douala, 14h30 à Londres, Abidjan et Dakar.
 Leverkusen est 5e (7-1-3) avec 26 buts marqués et a gagné 4 de ses 5 derniers matchs (LWWWW). Mönchengladbach est 18e : une seule victoire en 11 matchs (1-2-8) et 29 buts encaissés.
 Leverkusen devrait gagner et marquer plus d'une fois face à la pire défense de la ligue.
 Mon choix : Bayer Leverkusen gagne et plus de 1,5 but. Option plus grosse cote : Bayer Leverkusen -1,5 but.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Bayer Leverkusen 3-1 Borussia Mönchengladbach. Pronostic gagné ✅.
 ---
 date: 2026-12-05 16:00
 competition: Premier League
@@ -8861,6 +8864,7 @@ pronostic_en: Over 1.5 goals
 pronostic_es: Más de 1,5 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 combine: oui
 proba: 45-25-30
 score: 2-1
@@ -8869,11 +8873,13 @@ Manchester United are 19th (1-5-7) and concede a lot: 29 goals in 13 games. Cove
 Two leaky defences: at least 2 goals in the match is the most solid option.
 My pick: Over 1.5 goals. Bigger odds: Over 2.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Manchester United 3-1 Coventry City. Prediction won ✅.
 analyse: Coup d'envoi samedi 5 décembre : 16h à Douala, 15h à Londres, Abidjan et Dakar.
 Manchester United est 19e (1-5-7) et encaisse beaucoup : 29 buts en 13 matchs. Coventry est 14e (5-0-8) et a encaissé 24 buts ; ses résultats alternent victoire et défaite (WLWLW).
 Deux défenses fragiles : au moins 2 buts dans le match est l'option la plus solide.
 Mon choix : Plus de 1,5 but dans le match. Option plus grosse cote : Plus de 2,5 buts.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Manchester United 3-1 Coventry City. Pronostic gagné ✅.
 ---
 date: 2026-12-05 21:00
 competition: Premier League
@@ -9028,16 +9034,19 @@ pronostic_en: Lille or draw
 pronostic_es: Lille o empate
 cote:
 bookmaker: 1xbet
+resultat: gagne
 analyse_en: Kick-off Saturday 5 December at 17:15 in Douala and Lagos, 16:15 in Accra and Dakar.
 Lille are 5th with 21 points (15 scored, 10 conceded), recent form L-W-L-W-D. AJ Auxerre are 16th with 11 points (14 scored, 27 conceded), recent form L-D-L-L-D.
 Lille start as favourites (about 71% to win): adding the draw covers two results out of three.
 My pick: Lille or draw.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Lille 1-1 AJ Auxerre. Prediction won ✅.
 analyse: Coup d'envoi samedi 5 décembre à 17h15 à Douala, 16h15 à Abidjan et Dakar.
 Lille est 5e avec 21 points (15 buts marqués, 10 encaissés), forme récente D-V-D-V-N. AJ Auxerre est 16e avec 11 points (14 buts marqués, 27 encaissés), forme récente D-N-D-D-N.
 Lille part favori (environ 71 % de victoire) : avec le match nul en plus, ce pari couvre deux résultats sur trois.
 Mon choix : Lille ou match nul.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Lille 1-1 AJ Auxerre. Pronostic gagné ✅.
 ---
 date: 2026-12-05 20:45
 competition: Ligue 1
@@ -9068,16 +9077,19 @@ pronostic_en: Internazionale or draw
 pronostic_es: Internazionale o empate
 cote:
 bookmaker: 1xbet
+resultat: gagne
 analyse_en: Kick-off Saturday 5 December at 18:00 in Douala and Lagos, 17:00 in Accra and Dakar.
 Frosinone are 6th with 23 points (28 scored, 20 conceded), recent form W-L-L-W-W. Internazionale are 3rd with 32 points (36 scored, 17 conceded), recent form W-W-W-D-W.
 Internazionale start as favourites (about 67% to win): adding the draw covers two results out of three.
 My pick: Internazionale or draw.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Frosinone 4-4 Internazionale. Prediction won ✅.
 analyse: Coup d'envoi samedi 5 décembre à 18h00 à Douala, 17h00 à Abidjan et Dakar.
 Frosinone est 6e avec 23 points (28 buts marqués, 20 encaissés), forme récente V-D-D-V-V. Internazionale est 3e avec 32 points (36 buts marqués, 17 encaissés), forme récente V-V-V-N-V.
 Internazionale part favori (environ 67 % de victoire) : avec le match nul en plus, ce pari couvre deux résultats sur trois.
 Mon choix : Internazionale ou match nul.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Frosinone 4-4 Internazionale. Pronostic gagné ✅.
 ---
 date: 2026-12-05 20:45
 competition: Ligue 1
