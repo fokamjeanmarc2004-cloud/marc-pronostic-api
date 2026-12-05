@@ -9018,3 +9018,83 @@ Portland (15-7) et Memphis (15-8) ont presque le même bilan. Memphis marque 116
 Deux équipes équilibrées avec de bonnes attaques : un match serré est probable, donc +6,5 points pour Memphis est une belle marge même si les Grizzlies perdent.
 Mon choix : Memphis +6,5 points (handicap). Option plus grosse cote : victoire de Memphis.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-05 17:15
+competition: Ligue 1
+equipe1: Lille
+equipe2: AJ Auxerre
+pronostic: Lille ou match nul
+pronostic_en: Lille or draw
+pronostic_es: Lille o empate
+cote:
+bookmaker: 1xbet
+analyse_en: Kick-off Saturday 5 December at 17:15 in Douala and Lagos, 16:15 in Accra and Dakar.
+Lille are 5th with 21 points (15 scored, 10 conceded), recent form L-W-L-W-D. AJ Auxerre are 16th with 11 points (14 scored, 27 conceded), recent form L-D-L-L-D.
+Lille start as favourites (about 71% to win): adding the draw covers two results out of three.
+My pick: Lille or draw.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi samedi 5 décembre à 17h15 à Douala, 16h15 à Abidjan et Dakar.
+Lille est 5e avec 21 points (15 buts marqués, 10 encaissés), forme récente D-V-D-V-N. AJ Auxerre est 16e avec 11 points (14 buts marqués, 27 encaissés), forme récente D-N-D-D-N.
+Lille part favori (environ 71 % de victoire) : avec le match nul en plus, ce pari couvre deux résultats sur trois.
+Mon choix : Lille ou match nul.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-05 20:45
+competition: Ligue 1
+equipe1: Paris FC
+equipe2: Le Mans
+pronostic: Paris FC ou match nul
+pronostic_en: Paris FC or draw
+pronostic_es: Paris FC o empate
+cote:
+bookmaker: 1xbet
+analyse_en: Kick-off Saturday 5 December at 20:45 in Douala and Lagos, 19:45 in Accra and Dakar.
+Paris FC are 2nd with 23 points (21 scored, 11 conceded), recent form L-W-W-W-L. Le Mans are 13th with 14 points (17 scored, 22 conceded), recent form W-W-D-L-D.
+Paris FC start as favourites (about 68% to win): adding the draw covers two results out of three.
+My pick: Paris FC or draw.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi samedi 5 décembre à 20h45 à Douala, 19h45 à Abidjan et Dakar.
+Paris FC est 2e avec 23 points (21 buts marqués, 11 encaissés), forme récente D-V-V-V-D. Le Mans est 13e avec 14 points (17 buts marqués, 22 encaissés), forme récente V-V-N-D-N.
+Paris FC part favori (environ 68 % de victoire) : avec le match nul en plus, ce pari couvre deux résultats sur trois.
+Mon choix : Paris FC ou match nul.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-05 18:00
+competition: Serie A
+equipe1: Frosinone
+equipe2: Internazionale
+pronostic: Internazionale ou match nul
+pronostic_en: Internazionale or draw
+pronostic_es: Internazionale o empate
+cote:
+bookmaker: 1xbet
+analyse_en: Kick-off Saturday 5 December at 18:00 in Douala and Lagos, 17:00 in Accra and Dakar.
+Frosinone are 6th with 23 points (28 scored, 20 conceded), recent form W-L-L-W-W. Internazionale are 3rd with 32 points (36 scored, 17 conceded), recent form W-W-W-D-W.
+Internazionale start as favourites (about 67% to win): adding the draw covers two results out of three.
+My pick: Internazionale or draw.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi samedi 5 décembre à 18h00 à Douala, 17h00 à Abidjan et Dakar.
+Frosinone est 6e avec 23 points (28 buts marqués, 20 encaissés), forme récente V-D-D-V-V. Internazionale est 3e avec 32 points (36 buts marqués, 17 encaissés), forme récente V-V-V-N-V.
+Internazionale part favori (environ 67 % de victoire) : avec le match nul en plus, ce pari couvre deux résultats sur trois.
+Mon choix : Internazionale ou match nul.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-05 20:45
+competition: Ligue 1
+equipe1: AS Monaco
+equipe2: Angers
+pronostic: AS Monaco gagne
+pronostic_en: AS Monaco to win
+pronostic_es: Gana AS Monaco
+cote:
+bookmaker: 1xbet
+analyse_en: Kick-off Saturday 5 December at 20:45 in Douala and Lagos, 19:45 in Accra and Dakar.
+AS Monaco are 8th with 20 points (17 scored, 13 conceded), recent form W-W-D-D-W. Angers are 17th with 8 points (11 scored, 28 conceded), recent form L-L-L-L-D.
+Bookmakers make AS Monaco clear favourites: about 79% to win.
+My pick: AS Monaco to win.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi samedi 5 décembre à 20h45 à Douala, 19h45 à Abidjan et Dakar.
+AS Monaco est 8e avec 20 points (17 buts marqués, 13 encaissés), forme récente V-V-N-N-V. Angers est 17e avec 8 points (11 buts marqués, 28 encaissés), forme récente D-D-D-D-N.
+Les bookmakers donnent AS Monaco nettement favori : environ 79 % de chances de gagner.
+Mon choix : AS Monaco gagne.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
