@@ -8763,6 +8763,7 @@ pronostic_en: Paris Saint-Germain or draw
 pronostic_es: París Saint-Germain o empate
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 13-20-67
 score: 1-2
 analyse_en: Kick-off Friday 4 December: 20:45 in Douala and Lagos, 19:45 in London, Accra and Dakar.
@@ -8770,11 +8771,13 @@ Paris Saint-Germain lead Ligue 1 (9-2-1, 27 goals scored) and have won 4 of thei
 PSG are the clear favourites, and a draw is the only other realistic outcome: "PSG or draw" is the safest way to play this match.
 My pick: Paris Saint-Germain or draw. Bigger odds: Paris Saint-Germain to win and over 1.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Toulouse 0-2 Paris Saint-Germain. Prediction won ✅.
 analyse: Coup d'envoi vendredi 4 décembre : 20h45 à Douala, 19h45 à Londres, Abidjan et Dakar.
 Le Paris Saint-Germain est leader de la Ligue 1 (9-2-1, 27 buts marqués) et a gagné 4 de ses 5 derniers matchs (WDWWW). Toulouse est 10e (4-5-3) avec déjà 5 matchs nuls.
 Le PSG est nettement favori, et le match nul est la seule autre issue réaliste : « PSG ou match nul » est la façon la plus sûre de jouer ce match.
 Mon choix : Paris Saint-Germain ou match nul. Option plus grosse cote : Paris Saint-Germain gagne et plus de 1,5 but.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Toulouse 0-2 Paris Saint-Germain. Pronostic gagné ✅.
 ---
 date: 2026-12-04 20:30
 competition: Bundesliga
@@ -8785,6 +8788,7 @@ pronostic_en: Bayern Munich to score 2+ goals
 pronostic_es: Bayern Múnich marca al menos 2 goles
 cote:
 bookmaker: 1xbet
+resultat: perdu
 proba: 80-12-8
 score: 3-0
 analyse_en: Kick-off Friday 4 December: 20:30 in Douala and Lagos, 19:30 in London, Accra and Dakar.
@@ -8792,11 +8796,13 @@ Bayern Munich are 2nd (6-5-0) with the best attack of the league: 30 goals in 11
 At home against a mid-table side, Bayern should score at least twice.
 My pick: Bayern Munich to score 2+ goals. Bigger odds: Bayern Munich to win and over 3.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Bayern Munich 1-0 SC Paderborn 07. Prediction lost ❌.
 analyse: Coup d'envoi vendredi 4 décembre : 20h30 à Douala, 19h30 à Londres, Abidjan et Dakar.
 Le Bayern Munich est 2e (6-5-0) avec la meilleure attaque de la ligue : 30 buts en 11 matchs, environ 2,7 par match. Paderborn est 11e (3-4-4) et a encaissé 16 buts.
 À domicile contre une équipe du milieu de tableau, le Bayern devrait marquer au moins 2 fois.
 Mon choix : Bayern Munich marque au moins 2 buts. Option plus grosse cote : Bayern Munich gagne et plus de 3,5 buts.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Bayern Munich 1-0 Paderborn 07. Pronostic perdu ❌.
 ---
 date: 2026-12-05 13:30
 competition: Premier League
@@ -8922,6 +8928,7 @@ pronostic_en: 76ers over 105.5 points
 pronostic_es: 76ers más de 105,5 puntos
 cote:
 bookmaker: 1xbet
+resultat: perdu
 proba: 44-56
 score: 111-115
 analyse_en: Tip-off Saturday 5 December at 01:00 in Douala and Lagos (Friday 19:00 in Atlanta), 00:00 in Accra and Dakar.
@@ -8929,11 +8936,13 @@ Philadelphia 76ers are 18-5 and score 113.6 points per game. Atlanta Hawks (13-8
 Against a defence that concedes more than 112, the 76ers should pass 105 points quite easily.
 My pick: 76ers over 105.5 points. Bigger odds: Over 220.5 points in the match.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Atlanta Hawks 107-98 Philadelphia 76ers. Prediction lost ❌ (76ers over 105.5 points).
 analyse: Début du match samedi 5 décembre à 1h à Douala (vendredi 19h à Atlanta), minuit à Abidjan et Dakar.
 Philadelphie est à 18 victoires et 5 défaites et marque 113,6 points par match. Atlanta (13-8) encaisse 112,2 points par match et reste sur 2 défaites.
 Face à une défense qui encaisse plus de 112 points, les 76ers devraient dépasser 105 points assez facilement.
 Mon choix : 76ers plus de 105,5 points. Option plus grosse cote : Plus de 220,5 points dans le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Atlanta Hawks 107-98 Philadelphia 76ers. Pronostic perdu ❌ (76ers plus de 105,5 points).
 ---
 date: 2026-12-05 03:30
 competition: NBA
