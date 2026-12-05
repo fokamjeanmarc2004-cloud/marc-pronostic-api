@@ -8813,6 +8813,7 @@ pronostic_en: Over 2.5 goals
 pronostic_es: Más de 2,5 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 30-27-43
 score: 1-2
 analyse_en: Kick-off Saturday 5 December: 13:30 in Douala and Lagos, 12:30 in London, Accra and Dakar.
@@ -8820,11 +8821,13 @@ Chelsea are 9th (6-1-6) and their games are open: 24 goals scored and 24 concede
 A big clash between two teams that score: 3 goals or more is very likely.
 My pick: Over 2.5 goals. Bigger odds: Liverpool to win and over 1.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Chelsea 3-0 Liverpool. Prediction won ✅.
 analyse: Coup d'envoi samedi 5 décembre : 13h30 à Douala, 12h30 à Londres, Abidjan et Dakar.
 Chelsea est 9e (6-1-6) et ses matchs sont ouverts : 24 buts marqués et 24 encaissés en 13 matchs, soit 3,7 buts par match. Liverpool est 3e (7-4-2) avec 21 buts marqués, et reste sur 4 matchs sans défaite (WDWWW).
 Une grosse affiche entre deux équipes qui marquent : 3 buts ou plus est très probable.
 Mon choix : Plus de 2,5 buts dans le match. Option plus grosse cote : Liverpool gagne et plus de 1,5 but.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Chelsea 3-0 Liverpool. Pronostic gagné ✅.
 ---
 date: 2026-12-05 15:30
 competition: Bundesliga
@@ -8954,6 +8957,7 @@ pronostic_en: Spurs to win
 pronostic_es: Gana San Antonio
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 22-78
 score: 105-118
 analyse_en: Tip-off Saturday 5 December at 03:30 in Douala and Lagos (Friday 20:30 in Dallas), 02:30 in Accra and Dakar.
@@ -8961,11 +8965,13 @@ San Antonio Spurs are 18-5 and have the best difference between points scored an
 A clear gap between a top team and a team in difficulty: the Spurs are the safe pick.
 My pick: Spurs to win. Bigger odds: Spurs -6.5 points.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Dallas Mavericks 122-129 San Antonio Spurs. Prediction won ✅: Spurs to win.
 analyse: Début du match samedi 5 décembre à 3h30 à Douala (vendredi 20h30 à Dallas), 2h30 à Abidjan et Dakar.
 San Antonio est à 18 victoires et 5 défaites et a un des meilleurs écarts de la ligue : 117,3 points marqués et 106,8 encaissés par match, 8-2 à l'extérieur. Dallas (12-9) marque 111,5 points, en encaisse 112,0 et reste sur 2 défaites.
 Un net écart entre une équipe du haut de tableau et une équipe en difficulté : les Spurs sont le choix sûr.
 Mon choix : victoire des Spurs. Option plus grosse cote : Spurs -6,5 points.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Dallas Mavericks 122-129 San Antonio Spurs. Pronostic gagné ✅ : Victoire des Spurs.
 ---
 date: 2026-12-06 01:30
 competition: NBA
