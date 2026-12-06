@@ -8890,6 +8890,7 @@ pronostic_en: Manchester City or draw
 pronostic_es: Manchester City o empate
 cote:
 bookmaker: 1xbet
+resultat: gagne
 combine: oui
 proba: 28-27-45
 score: 1-2
@@ -8898,11 +8899,13 @@ Manchester City are 2nd (8-2-3) with 26 goals scored. Brentford are 6th (5-6-2) 
 A close match is possible, but City rarely lose: "City or draw" covers two out of three results.
 My pick: Manchester City or draw. Bigger odds: Manchester City to win.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Brentford 1-1 Manchester City. Prediction won ✅.
 analyse: Coup d'envoi samedi 5 décembre : 21h à Douala, 20h à Londres, Abidjan et Dakar.
 Manchester City est 2e (8-2-3) avec 26 buts marqués. Brentford est 6e (5-6-2) et solide en défense (12 buts encaissés), mais a déjà fait 6 matchs nuls.
 Un match serré est possible, mais City perd rarement : « City ou match nul » couvre deux résultats sur trois.
 Mon choix : Manchester City ou match nul. Option plus grosse cote : victoire de Manchester City.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Brentford 1-1 Manchester City. Pronostic gagné ✅.
 ---
 date: 2026-12-05 21:00
 competition: Liga
@@ -8913,6 +8916,7 @@ pronostic_en: Barcelona to score 2+ goals
 pronostic_es: Barcelona marca al menos 2 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 combine: oui
 proba: 78-14-8
 score: 3-0
@@ -8921,11 +8925,13 @@ Barcelona lead La Liga (14-0-1) with 58 goals in 15 games, almost 4 per match, a
 Barça's attack is by far the best in Spain: scoring twice at home is very likely.
 My pick: Barcelona to score 2+ goals. Bigger odds: Barcelona to win and over 3.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Barcelona 4-1 Celta Vigo. Prediction won ✅.
 analyse: Coup d'envoi samedi 5 décembre : 21h à Douala, 20h à Londres, Abidjan et Dakar.
 Barcelone est leader de la Liga (14-0-1) avec 58 buts en 15 matchs, presque 4 par match, et a gagné ses 5 derniers matchs (WWWWW). Le Celta Vigo est 15e (2-7-5) et a perdu 4 de ses 5 derniers matchs.
 L'attaque du Barça est de loin la meilleure d'Espagne : marquer 2 fois à domicile est très probable.
 Mon choix : Barcelone marque au moins 2 buts. Option plus grosse cote : Barcelone gagne et plus de 3,5 buts.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Barcelone 4-1 Celta Vigo. Pronostic gagné ✅.
 ---
 date: 2026-12-05 01:00
 competition: NBA
@@ -8989,6 +8995,7 @@ pronostic_en: Over 200.5 points
 pronostic_es: Más de 200,5 puntos
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 46-54
 score: 107-109
 analyse_en: Tip-off Sunday 6 December at 01:30 in Douala and Lagos (Saturday 19:30 in Detroit), 00:30 in Accra and Dakar.
@@ -8996,11 +9003,13 @@ Detroit Pistons score 111.5 points per game and allow 105.6; Boston Celtics scor
 Even with two of the best defences in the league, both teams score more than 111 per game: the 200-point mark should be reached.
 My pick: Over 200.5 points. Bigger odds: Over 207.5 points.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Detroit Pistons 103-117 Boston Celtics. Prediction won ✅: Over 200.5 points.
 analyse: Début du match dimanche 6 décembre à 1h30 à Douala (samedi 19h30 à Detroit), 0h30 à Abidjan et Dakar.
 Detroit marque 111,5 points par match et en encaisse 105,6 ; Boston en marque 111,0 et en encaisse 103,0. Les deux équipes sont sur 2 victoires de suite (Detroit 14-7, Boston 14-8).
 Même avec deux des meilleures défenses de la ligue, les deux équipes marquent plus de 111 points par match : la barre des 200 points devrait être atteinte.
 Mon choix : Plus de 200,5 points dans le match. Option plus grosse cote : Plus de 207,5 points.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Detroit Pistons 103-117 Boston Celtics. Pronostic gagné ✅ : Plus de 200,5 points dans le match.
 ---
 date: 2026-12-06 04:00
 competition: NBA
@@ -9057,16 +9066,19 @@ pronostic_en: Paris FC or draw
 pronostic_es: Paris FC o empate
 cote:
 bookmaker: 1xbet
+resultat: gagne
 analyse_en: Kick-off Saturday 5 December at 20:45 in Douala and Lagos, 19:45 in Accra and Dakar.
 Paris FC are 2nd with 23 points (21 scored, 11 conceded), recent form L-W-W-W-L. Le Mans are 13th with 14 points (17 scored, 22 conceded), recent form W-W-D-L-D.
 Paris FC start as favourites (about 68% to win): adding the draw covers two results out of three.
 My pick: Paris FC or draw.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Paris FC 0-0 Le Mans. Prediction won ✅.
 analyse: Coup d'envoi samedi 5 décembre à 20h45 à Douala, 19h45 à Abidjan et Dakar.
 Paris FC est 2e avec 23 points (21 buts marqués, 11 encaissés), forme récente D-V-V-V-D. Le Mans est 13e avec 14 points (17 buts marqués, 22 encaissés), forme récente V-V-N-D-N.
 Paris FC part favori (environ 68 % de victoire) : avec le match nul en plus, ce pari couvre deux résultats sur trois.
 Mon choix : Paris FC ou match nul.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Paris FC 0-0 Le Mans. Pronostic gagné ✅.
 ---
 date: 2026-12-05 18:00
 competition: Serie A
@@ -9100,13 +9112,16 @@ pronostic_en: AS Monaco to win
 pronostic_es: Gana AS Monaco
 cote:
 bookmaker: 1xbet
+resultat: gagne
 analyse_en: Kick-off Saturday 5 December at 20:45 in Douala and Lagos, 19:45 in Accra and Dakar.
 AS Monaco are 8th with 20 points (17 scored, 13 conceded), recent form W-W-D-D-W. Angers are 17th with 8 points (11 scored, 28 conceded), recent form L-L-L-L-D.
 Bookmakers make AS Monaco clear favourites: about 79% to win.
 My pick: AS Monaco to win.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: AS Monaco 2-1 Angers. Prediction won ✅.
 analyse: Coup d'envoi samedi 5 décembre à 20h45 à Douala, 19h45 à Abidjan et Dakar.
 AS Monaco est 8e avec 20 points (17 buts marqués, 13 encaissés), forme récente V-V-N-N-V. Angers est 17e avec 8 points (11 buts marqués, 28 encaissés), forme récente D-D-D-D-N.
 Les bookmakers donnent AS Monaco nettement favori : environ 79 % de chances de gagner.
 Mon choix : AS Monaco gagne.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : AS Monaco 2-1 Angers. Pronostic gagné ✅.
