@@ -27,8 +27,8 @@ Données : UN seul script Python qui lit donnees/espn-du-jour.json (rien d'autre
 - L'heure du fichier est en UTC : heure de Douala = UTC + 1 (Abidjan/Dakar/Accra = UTC, Londres = UTC en hiver, Paris = Douala en hiver).
 
 Choix :
-- FOOT : 4 à 7 matchs des prochaines 36 h, les plus recherchés en Afrique francophone (Ligue des champions, Premier League, Liga, Ligue 1, Serie A, Bundesliga, gros clubs, sélections africaines). Valeurs « competition: » autorisées : Ligue des Champions, Ligue Europa, Ligue Conférence, Premier League, Liga, Ligue 1, Serie A, Bundesliga, Ligue des nations UEFA, Éliminatoires CAN 2027 (pas de coupes nationales : le site n'a pas leur logo).
-- NBA : 3 ou 4 matchs de la nuit suivante (grosses équipes ou gros favori clair). « sport: basket » et « competition: NBA ».
+- FOOT : 5 matchs maximum (3 à 5) des prochaines 36 h (réduit le 5/12/2026 pour ménager la limite hebdomadaire), les plus recherchés en Afrique francophone (Ligue des champions, Premier League, Liga, Ligue 1, Serie A, Bundesliga, gros clubs, sélections africaines). Valeurs « competition: » autorisées : Ligue des Champions, Ligue Europa, Ligue Conférence, Premier League, Liga, Ligue 1, Serie A, Bundesliga, Ligue des nations UEFA, Éliminatoires CAN 2027 (pas de coupes nationales : le site n'a pas leur logo).
+- NBA : 3 matchs maximum de la nuit suivante (grosses équipes ou gros favori clair). « sport: basket » et « competition: NBA ».
 - Pas de doublon (vérifie que le match n'est pas déjà dans matchs.txt). N'invente jamais un match ni un chiffre : seulement les chiffres ESPN. Si rien d'intéressant, publie moins, c'est normal.
 
 VARIÉTÉ DES PARIS (demande de Cousin Marc, OBLIGATOIRE) : au plus 1 pari sur 3 est une victoire simple. Le reste, choisi selon les vrais chiffres :
