@@ -9182,6 +9182,7 @@ pronostic_en: Under 3.5 goals
 pronostic_es: Menos de 3,5 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 28-30-42
 score: 1-1
 analyse_en: Kick-off Sunday 6 December at 17:30 in Douala and Lagos, 16:30 in Accra, Dakar and London.
@@ -9189,11 +9190,13 @@ Tottenham are 10th with 19 points (15 scored, 12 conceded), recent form D-W-W-L-
 Both teams score and concede few goals (Arsenal 20 goals in 13 games, Tottenham 15), so a tight derby with 3 goals or fewer is likely.
 My pick: under 3.5 goals. Bigger odds: under 2.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Tottenham Hotspur 1-1 Arsenal. Prediction won ✅.
 analyse: Coup d'envoi dimanche 6 décembre à 17h30 à Douala, 16h30 à Abidjan, Dakar et Londres.
 Tottenham est 10e avec 19 points (15 buts marqués, 12 encaissés), forme récente N-V-V-D-V. Arsenal est 1er avec 30 points (20 buts marqués, 10 encaissés), forme récente N-N-N-N-V.
 Les deux équipes marquent et encaissent peu de buts (Arsenal 20 buts en 13 matchs, Tottenham 15) : un derby serré avec 3 buts ou moins est probable.
 Mon choix : moins de 3,5 buts. Option plus grosse cote : moins de 2,5 buts.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Tottenham Hotspur 1-1 Arsenal. Pronostic gagné ✅.
 ---
 date: 2026-12-06 16:15
 competition: Liga
@@ -9204,6 +9207,7 @@ pronostic_en: Real Madrid to score 2+ goals
 pronostic_es: Real Madrid marca 2 o más goles
 cote:
 bookmaker: 1xbet
+resultat: perdu
 proba: 18-20-62
 score: 1-2
 analyse_en: Kick-off Sunday 6 December at 16:15 in Douala and Lagos, 15:15 in Accra and Dakar.
@@ -9211,11 +9215,13 @@ Athletic Club are 10th with 19 points (19 scored, 15 conceded), recent form W-W-
 Real Madrid score about 2.5 goals per game and the bookmakers set the total at 3.5 goals, so 2 or more goals from Real is a good option (about 62% to win).
 My pick: Real Madrid to score 2+ goals. Bigger odds: Real Madrid to win.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Athletic Club 1-1 Real Madrid. Prediction lost ❌.
 analyse: Coup d'envoi dimanche 6 décembre à 16h15 à Douala, 15h15 à Abidjan et Dakar.
 Athletic Club est 10e avec 19 points (19 buts marqués, 15 encaissés), forme récente V-V-D-N-V. Le Real Madrid est 2e avec 36 points (38 buts marqués, 13 encaissés), forme récente V-D-V-V-V.
 Le Real Madrid marque environ 2,5 buts par match et les bookmakers fixent le total à 3,5 buts : 2 buts ou plus pour le Real est une bonne option (environ 62 % de victoire).
 Mon choix : le Real Madrid marque au moins 2 buts. Option plus grosse cote : victoire du Real Madrid.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Athletic Club 1-1 Real Madrid. Pronostic perdu ❌.
 ---
 date: 2026-12-07 00:00
 competition: NBA
