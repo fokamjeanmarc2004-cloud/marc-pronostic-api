@@ -9021,6 +9021,7 @@ pronostic_en: Memphis +6.5 points (handicap)
 pronostic_es: Memphis +6,5 puntos (hándicap)
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 55-45
 score: 114-111
 analyse_en: Tip-off Sunday 6 December at 04:00 in Douala and Lagos (Saturday 19:00 in Portland), 03:00 in Accra and Dakar.
@@ -9028,11 +9029,13 @@ Portland Trail Blazers (15-7) and Memphis Grizzlies (15-8) have almost the same 
 Two equal teams with strong attacks: a close game is likely, so +6.5 points for Memphis is a safe margin even if the Grizzlies lose.
 My pick: Memphis +6.5 points (handicap). Bigger odds: Memphis to win.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Portland Trail Blazers 88-102 Memphis Grizzlies. Prediction won ✅.
 analyse: Début du match dimanche 6 décembre à 4h à Douala (samedi 19h à Portland), 3h à Abidjan et Dakar.
 Portland (15-7) et Memphis (15-8) ont presque le même bilan. Memphis marque 116,3 points par match et est à 10-3 à l'extérieur ; Portland en marque 116,0 et en encaisse 109,6.
 Deux équipes équilibrées avec de bonnes attaques : un match serré est probable, donc +6,5 points pour Memphis est une belle marge même si les Grizzlies perdent.
 Mon choix : Memphis +6,5 points (handicap). Option plus grosse cote : victoire de Memphis.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Portland Trail Blazers 88-102 Memphis Grizzlies. Pronostic gagné ✅.
 ---
 date: 2026-12-05 17:15
 competition: Ligue 1
@@ -9125,3 +9128,160 @@ Les bookmakers donnent AS Monaco nettement favori : environ 79 % de chances de g
 Mon choix : AS Monaco gagne.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
 Score final : AS Monaco 2-1 Angers. Pronostic gagné ✅.
+---
+date: 2026-12-06 20:45
+competition: Serie A
+equipe1: Milan
+equipe2: Parma
+pronostic: Plus de 1,5 buts
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+cote:
+bookmaker: 1xbet
+proba: 80-12-8
+score: 3-0
+analyse_en: Kick-off Sunday 6 December at 20:45 in Douala and Lagos, 19:45 in Accra and Dakar.
+Milan are 4th with 30 points (29 scored, 14 conceded), recent form W-W-W-W-L. Parma are 19th with 8 points (10 scored, 25 conceded), recent form L-L-L-W-D.
+Bookmakers make Milan big favourites (about 80% to win) and Parma concede almost 2 goals per game, so at least 2 goals in the match is very likely.
+My pick: over 1.5 goals. Bigger odds: Milan to win.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi dimanche 6 décembre à 20h45 à Douala, 19h45 à Abidjan et Dakar.
+Milan est 4e avec 30 points (29 buts marqués, 14 encaissés), forme récente V-V-V-V-D. Parma est 19e avec 8 points (10 buts marqués, 25 encaissés), forme récente D-D-D-V-N.
+Les bookmakers donnent Milan grand favori (environ 80 % de victoire) et Parma encaisse presque 2 buts par match : au moins 2 buts dans le match est très probable.
+Mon choix : plus de 1,5 buts. Option plus grosse cote : victoire de Milan.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-06 21:00
+competition: Liga
+equipe1: Atlético Madrid
+equipe2: Real Betis
+pronostic: Atlético Madrid ou match nul
+pronostic_en: Atlético Madrid or draw
+pronostic_es: Atlético de Madrid o empate
+cote:
+bookmaker: 1xbet
+proba: 64-22-14
+score: 2-1
+analyse_en: Kick-off Sunday 6 December at 21:00 in Douala and Lagos, 20:00 in Accra and Dakar.
+Atlético Madrid are 3rd with 34 points (30 scored, 14 conceded), recent form L-W-W-W-L. Real Betis are 4th with 27 points (21 scored, 17 conceded), recent form W-L-W-D-W.
+Atlético start as favourites (about 64% to win): adding the draw covers two results out of three.
+My pick: Atlético Madrid or draw. Bigger odds: Atlético Madrid to win.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi dimanche 6 décembre à 21h00 à Douala, 20h00 à Abidjan et Dakar.
+Atlético Madrid est 3e avec 34 points (30 buts marqués, 14 encaissés), forme récente D-V-V-V-D. Le Real Betis est 4e avec 27 points (21 buts marqués, 17 encaissés), forme récente V-D-V-N-V.
+L'Atlético part favori (environ 64 % de victoire) : avec le match nul en plus, ce pari couvre deux résultats sur trois.
+Mon choix : Atlético Madrid ou match nul. Option plus grosse cote : victoire de l'Atlético.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-06 17:30
+competition: Premier League
+equipe1: Tottenham Hotspur
+equipe2: Arsenal
+pronostic: Moins de 3,5 buts
+pronostic_en: Under 3.5 goals
+pronostic_es: Menos de 3,5 goles
+cote:
+bookmaker: 1xbet
+proba: 28-30-42
+score: 1-1
+analyse_en: Kick-off Sunday 6 December at 17:30 in Douala and Lagos, 16:30 in Accra, Dakar and London.
+Tottenham are 10th with 19 points (15 scored, 12 conceded), recent form D-W-W-L-W. Arsenal are 1st with 30 points (20 scored, 10 conceded), recent form D-D-D-D-W.
+Both teams score and concede few goals (Arsenal 20 goals in 13 games, Tottenham 15), so a tight derby with 3 goals or fewer is likely.
+My pick: under 3.5 goals. Bigger odds: under 2.5 goals.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi dimanche 6 décembre à 17h30 à Douala, 16h30 à Abidjan, Dakar et Londres.
+Tottenham est 10e avec 19 points (15 buts marqués, 12 encaissés), forme récente N-V-V-D-V. Arsenal est 1er avec 30 points (20 buts marqués, 10 encaissés), forme récente N-N-N-N-V.
+Les deux équipes marquent et encaissent peu de buts (Arsenal 20 buts en 13 matchs, Tottenham 15) : un derby serré avec 3 buts ou moins est probable.
+Mon choix : moins de 3,5 buts. Option plus grosse cote : moins de 2,5 buts.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-06 16:15
+competition: Liga
+equipe1: Athletic Club
+equipe2: Real Madrid
+pronostic: Real Madrid marque au moins 2 buts
+pronostic_en: Real Madrid to score 2+ goals
+pronostic_es: Real Madrid marca 2 o más goles
+cote:
+bookmaker: 1xbet
+proba: 18-20-62
+score: 1-2
+analyse_en: Kick-off Sunday 6 December at 16:15 in Douala and Lagos, 15:15 in Accra and Dakar.
+Athletic Club are 10th with 19 points (19 scored, 15 conceded), recent form W-W-L-D-W. Real Madrid are 2nd with 36 points (38 scored, 13 conceded), recent form W-L-W-W-W.
+Real Madrid score about 2.5 goals per game and the bookmakers set the total at 3.5 goals, so 2 or more goals from Real is a good option (about 62% to win).
+My pick: Real Madrid to score 2+ goals. Bigger odds: Real Madrid to win.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi dimanche 6 décembre à 16h15 à Douala, 15h15 à Abidjan et Dakar.
+Athletic Club est 10e avec 19 points (19 buts marqués, 15 encaissés), forme récente V-V-D-N-V. Le Real Madrid est 2e avec 36 points (38 buts marqués, 13 encaissés), forme récente V-D-V-V-V.
+Le Real Madrid marque environ 2,5 buts par match et les bookmakers fixent le total à 3,5 buts : 2 buts ou plus pour le Real est une bonne option (environ 62 % de victoire).
+Mon choix : le Real Madrid marque au moins 2 buts. Option plus grosse cote : victoire du Real Madrid.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-07 00:00
+competition: NBA
+sport: basket
+equipe1: New York Knicks
+equipe2: Washington Wizards
+pronostic: New York Knicks gagnent
+pronostic_en: New York Knicks to win
+pronostic_es: Gana New York Knicks
+cote:
+bookmaker: 1xbet
+proba: 78-22
+score: 113-103
+analyse_en: Tip-off Monday 7 December at 00:00 in Douala and Lagos (Sunday 18:00 in New York), 23:00 in Accra and Dakar.
+New York Knicks (12-10) score 109.4 points per game and allow 106.1, and they are 7-5 at home. Washington Wizards (7-15) score 109.9 but allow 116.5 points per game and are 4-8 on the road, on a 4-game losing run.
+Bookmakers favour New York by 10.5 points, so a home win is very likely.
+My pick: New York Knicks to win. Bigger odds: Knicks -10.5 points (handicap).
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Début du match lundi 7 décembre à 0h à Douala (dimanche 18h à New York), 23h à Abidjan et Dakar.
+New York Knicks (12-10) marque 109,4 points par match et en encaisse 106,1, avec un bilan de 7-5 à domicile. Washington Wizards (7-15) marque 109,9 mais encaisse 116,5 points par match, 4-8 à l'extérieur, et reste sur 4 défaites de suite.
+Les bookmakers donnent New York favori de 10,5 points : une victoire à domicile est très probable.
+Mon choix : victoire des New York Knicks. Option plus grosse cote : Knicks -10,5 points (handicap).
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-07 01:00
+competition: NBA
+sport: basket
+equipe1: Oklahoma City Thunder
+equipe2: Los Angeles Lakers
+pronostic: Lakers plus de 108,5 points
+pronostic_en: Lakers over 108.5 points
+pronostic_es: Lakers más de 108,5 puntos
+cote:
+bookmaker: 1xbet
+proba: 45-55
+score: 111-115
+analyse_en: Tip-off Monday 7 December at 01:00 in Douala and Lagos (Sunday 19:00 in Oklahoma City), 00:00 in Accra and Dakar.
+Los Angeles Lakers (17-5) score 117.4 points per game and are 9-3 on the road; Oklahoma City Thunder (11-11) allow 110.7 points per game.
+The Lakers are slight favourites (-2.5), and their scoring average is well above 108.5, so this is a safe margin.
+My pick: Lakers over 108.5 points. Bigger odds: Lakers to win.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Début du match lundi 7 décembre à 1h à Douala (dimanche 19h à Oklahoma City), 0h à Abidjan et Dakar.
+Los Angeles Lakers (17-5) marque 117,4 points par match et est à 9-3 à l'extérieur ; Oklahoma City Thunder (11-11) encaisse 110,7 points par match.
+Les Lakers sont légers favoris (-2,5) et leur moyenne de points est bien au-dessus de 108,5 : la marge est confortable.
+Mon choix : Lakers plus de 108,5 points. Option plus grosse cote : victoire des Lakers.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-07 00:00
+competition: NBA
+sport: basket
+equipe1: Cleveland Cavaliers
+equipe2: Orlando Magic
+pronostic: Plus de 214,5 points dans le match
+pronostic_en: Over 214.5 points
+pronostic_es: Más de 214,5 puntos
+cote:
+bookmaker: 1xbet
+proba: 52-48
+score: 114-111
+analyse_en: Tip-off Monday 7 December at 00:00 in Douala and Lagos (Sunday 18:00 in Cleveland), 23:00 in Accra and Dakar.
+Cleveland Cavaliers (10-12) score 116.9 points per game and allow 117.0. Orlando Magic (10-10) score 107.7 and allow 109.9, with a 3-game winning run.
+The bookmakers set the total at 223.5 points and the two teams' averages point to about 225, so over 214.5 keeps a comfortable margin.
+My pick: over 214.5 points. Bigger odds: over 223.5 points.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Début du match lundi 7 décembre à 0h à Douala (dimanche 18h à Cleveland), 23h à Abidjan et Dakar.
+Cleveland Cavaliers (10-12) marque 116,9 points par match et en encaisse 117,0. Orlando Magic (10-10) en marque 107,7 et en encaisse 109,9, avec 3 victoires de suite.
+Les bookmakers fixent le total à 223,5 points et les moyennes des deux équipes donnent environ 225 : plus de 214,5 laisse une belle marge.
+Mon choix : plus de 214,5 points. Option plus grosse cote : plus de 223,5 points.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
