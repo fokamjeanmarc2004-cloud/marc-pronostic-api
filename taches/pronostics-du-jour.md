@@ -31,10 +31,15 @@ Choix :
 - NBA : 3 matchs maximum de la nuit suivante (grosses équipes ou gros favori clair). « sport: basket » et « competition: NBA ».
 - Pas de doublon (vérifie que le match n'est pas déjà dans matchs.txt). N'invente jamais un match ni un chiffre : seulement les chiffres ESPN. Si rien d'intéressant, publie moins, c'est normal.
 
-VARIÉTÉ DES PARIS (demande de Cousin Marc, OBLIGATOIRE) : au plus 1 pari sur 3 est une victoire simple. Le reste, choisi selon les vrais chiffres :
-- Foot : Plus de 1,5 / 2,5 buts, Moins de 2,5 / 3,5 / 4,5 buts, « X marque au moins 2 buts », « X gagne et plus de 1,5 but », « X ou match nul », « X ou match nul + moins de 4,5 buts », handicap (X -1 / outsider +1,5), « Les deux équipes ne marquent pas ». Au maximum 1 « les deux équipes marquent » par semaine (seulement 56 % de réussite).
-- NBA : plus/moins de points dans le match (base : moyennes de points marqués/encaissés des deux équipes), handicap (« Spurs -6,5 points (handicap) »), total d'une équipe (« Thunder plus de 112,5 points »), victoire seulement pour un gros favori. Pas de nul en NBA, pas de mi-temps/quart-temps.
-- FIABILITÉ : privilégie les paris à forte probabilité ; une victoire simple seulement si proba ≥ 70 %. Le score probable et la proba doivent coller au pari (un « plus de 2,5 buts » a un score probable avec 3 buts ou plus).
+OBJECTIF 80 % DE RÉUSSITE (demande de Cousin Marc, 6/12/2026) — vrai bilan du site sur 345 pronostics : Plus de 1,5 but 84 %, « X gagne et plus de 1,5 but » 83 %, double chance 74 %, victoire NBA 72 %, victoire foot 69 %, X marque 69 %, Plus de 2,5 buts/points 60 %, Moins de X 59 %, les deux équipes marquent 55 %. Donc :
+- FOOT, priorité absolue (la majorité des paris) : « Plus de 1,5 but dans le match » (quand les deux équipes marquent régulièrement ou qu'un favori marque beaucoup) et « X gagne et plus de 1,5 but » (gros favori à domicile, proba de victoire ≥ 70 %).
+- FOOT, seulement si c'est très clair : « X ou match nul » (favori modéré, proba X ou nul ≥ 80 %), victoire simple (proba ≥ 75 %), « X marque au moins 2 buts » (attaque nettement au-dessus de 2 buts par match contre une défense faible).
+- FOOT, INTERDITS sauf cas évident (au plus 1 par jour, avec des chiffres très nets) : « les deux équipes marquent », « plus de 2,5 buts », « moins de 2,5 / 3,5 buts ».
+- NBA : victoire seulement pour un gros favori (meilleur bilan net + avantage domicile/extérieur), handicap modéré (-4,5 à -7,5) pour un très gros favori, total d'une équipe seulement si l'écart de moyennes est net. Évite les plus/moins de points du match entier sauf écart évident.
+- Variété : mélange les types AUTORISÉS ci-dessus (pas que des victoires), mais la fiabilité passe avant la variété.
+- QUALITÉ AVANT QUANTITÉ : si un match n'offre aucun pari à forte probabilité, ne le publie pas. 2 ou 3 pronostics solides valent mieux que 8 risqués ; un jour sans match fiable, publie seulement les résultats.
+- Ne supprime ni ne modifie JAMAIS un résultat perdu : les défaites restent affichées. On monte le taux en choisissant mieux, jamais en cachant.
+- Le score probable et la proba doivent coller au pari (un « plus de 1,5 but » a un score probable avec 2 buts ou plus).
 - VENDREDI uniquement : parmi les matchs du samedi/dimanche déjà publiés ou que tu publies, marque les 3 ou 4 plus solides avec « combine: oui » juste après « bookmaker: 1xbet » (combiné du week-end, types de paris mélangés).
 
 Format d'un bloc foot (copie le modèle des derniers blocs du fichier) :
