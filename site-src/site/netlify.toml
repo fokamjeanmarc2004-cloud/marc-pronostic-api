@@ -862,12 +862,6 @@
   force = true
 
 [[redirects]]
-  from = "/live-scores"
-  to = "/live-scores.html"
-  status = 301
-  force = true
-
-[[redirects]]
   from = "/liverpool-predictions"
   to = "/liverpool-predictions.html"
   status = 301
@@ -912,12 +906,6 @@
 [[redirects]]
   from = "/marseille-predictions"
   to = "/marseille-predictions.html"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/matchs-en-direct"
-  to = "/matchs-en-direct.html"
   status = 301
   force = true
 
@@ -6693,6 +6681,30 @@
 [[redirects]]
   from = "/pronostic-cameroun-namibie-2026-11-11-ar.html"
   to = "/pronostic-cameroun-namibie-2026-11-12-ar.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/matchs-en-direct"
+  to = "/pronostics.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/matchs-en-direct.html"
+  to = "/pronostics.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/live-scores"
+  to = "/predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/live-scores.html"
+  to = "/predictions.html"
   status = 301
   force = true
 

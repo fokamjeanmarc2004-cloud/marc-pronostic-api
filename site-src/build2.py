@@ -17,6 +17,8 @@ APP_JS_V = "3"
 SCORE_SLUG = {"fr": "pronostic-score-exact", "en": "correct-score-predictions"}
 HIER_SLUG = {"fr": "pronostic-foot-hier", "en": "football-predictions-yesterday"}
 DIRECT_SLUG = {"fr": "matchs-en-direct", "en": "live-scores"}
+# 06/12/2026 (demande de Marc) : page « Matchs en direct » retiree (scores restes bloques). True pour la remettre.
+DIRECT_ACTIF = False
 CONCOURS_SLUG = {"fr": "concours-pronostics", "en": "prediction-contest"}
 # Lot du concours (decision de Marc) : modifie ces deux lignes pour changer le cadeau
 CONCOURS_LOT = {"fr": "24 h de VIP offertes", "en": "24 hours of free VIP"}
@@ -1515,19 +1517,19 @@ SHOP_SLUG = {"fr": "livres.html", "en": "shop.html", "es": "tienda.html", "ar": 
 CODES_SLUG = {"fr": "codes-promo.html", "en": "bookmaker-promo-codes.html", "es": "codigos-promocionales-casas.html", "ar": "codes-promo-ar.html"}
 NAV_L = {
   "fr": {"title": "Menu", "items": [("accueil", _I["home"], "Accueil", "index.html"), ("codes", _I["codes"], "Codes promo", "codes-promo.html"),
-         ("analyses", _I["prono"], "Pronostics", "pronostics.html"), ("direct", _I_LIVE, "Matchs en direct", "matchs-en-direct.html"), ("comps", _I["comps"], "Compétitions", "competitions.html"), ("cote2", _I["cote2"], "Côte de 2", "cote-de-2.html"),
+         ("analyses", _I["prono"], "Pronostics", "pronostics.html"), ("comps", _I["comps"], "Compétitions", "competitions.html"), ("cote2", _I["cote2"], "Côte de 2", "cote-de-2.html"),
          ("tpi", _I["tpi"], "Total Pair/Impair", "total-pair-impair.html"), ("resultats", _I["res"], "Résultats", "resultats.html"),
          ("livres", _I["shop"], "Boutique", "livres.html"), ("vip", _I["vip"], "VIP", "vip.html")]},
   "en": {"title": "Menu", "items": [("accueil", _I["home"], "Home", "promo-codes.html"), ("codes", _I["codes"], "Promo codes", "bookmaker-promo-codes.html"),
-         ("analyses", _I["prono"], "Predictions", "predictions.html"), ("direct", _I_LIVE, "Live scores", "live-scores.html"), ("comps", _I["comps"], "All competitions", "all-competitions.html"), ("cote2", _I["cote2"], "Odds of 2", "odds-of-2.html"),
+         ("analyses", _I["prono"], "Predictions", "predictions.html"), ("comps", _I["comps"], "All competitions", "all-competitions.html"), ("cote2", _I["cote2"], "Odds of 2", "odds-of-2.html"),
          ("tpi", _I["tpi"], "Total Odd/Even", "total-odd-even.html"), ("resultats", _I["res"], "Results", "results.html"),
          ("livres", _I["shop"], "Shop", "shop.html"), ("vip", _I["vip"], "VIP", "vip-en.html")]},
   "es": {"title": "Menú", "items": [("accueil", _I["home"], "Inicio", "codigos-promocionales.html"), ("codes", _I["codes"], "Códigos promo", "codigos-promocionales-casas.html"),
-         ("analyses", _I["prono"], "Pronósticos", "pronosticos.html"), ("direct", _I_LIVE, "En directo", "live-scores.html"), ("comps", _I["comps"], "Competiciones", "all-competitions.html"), ("cote2", _I["cote2"], "Cuota de 2", "cuota-de-2.html"),
+         ("analyses", _I["prono"], "Pronósticos", "pronosticos.html"), ("comps", _I["comps"], "Competiciones", "all-competitions.html"), ("cote2", _I["cote2"], "Cuota de 2", "cuota-de-2.html"),
          ("tpi", _I["tpi"], "Total Par/Impar", "total-par-impar.html"), ("resultats", _I["res"], "Resultados", "resultados.html"),
          ("livres", _I["shop"], "Tienda", "tienda.html"), ("vip", _I["vip"], "VIP", "vip-es.html")]},
   "ar": {"title": "القائمة", "items": [("accueil", _I["home"], "الرئيسية", "promo-codes-ar.html"), ("codes", _I["codes"], "الرموز الترويجية", "codes-promo-ar.html"),
-         ("analyses", _I["prono"], "التوقعات", "pronostics-ar.html"), ("direct", _I_LIVE, "مباشر", "live-scores.html"), ("comps", _I["comps"], "المسابقات", "all-competitions.html"), ("cote2", _I["cote2"], "رهان بضعف 2", "cote-2-ar.html"),
+         ("analyses", _I["prono"], "التوقعات", "pronostics-ar.html"), ("comps", _I["comps"], "المسابقات", "all-competitions.html"), ("cote2", _I["cote2"], "رهان بضعف 2", "cote-2-ar.html"),
          ("tpi", _I["tpi"], "زوجي/فردي", "total-pair-impair-ar.html"), ("resultats", _I["res"], "النتائج", "resultats-ar.html"),
          ("livres", _I["shop"], "المتجر", "boutique-ar.html"), ("vip", _I["vip"], "VIP", "vip-ar.html")]},
 }
@@ -7319,7 +7321,7 @@ _PG_CSS = """<style>.astats{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0
 def nav_links_html(lang, current=""):
     """Puces de liens : aujourd'hui, demain et chaque competition (maillage interne)."""
     t1, t2 = DAY_SLUGS[lang]
-    items = [(DIRECT_SLUG[lang], "🔴 En direct" if lang == "fr" else "🔴 Live scores"), (t1, "📅 Aujourd'hui" if lang == "fr" else "📅 Today"), (t2, "➡️ Demain" if lang == "fr" else "➡️ Tomorrow")]
+    items = ([(DIRECT_SLUG[lang], "🔴 En direct" if lang == "fr" else "🔴 Live scores")] if DIRECT_ACTIF else []) + [(t1, "📅 Aujourd'hui" if lang == "fr" else "📅 Today"), (t2, "➡️ Demain" if lang == "fr" else "➡️ Tomorrow")]
     for comp, v in COMP_PAGES.items():
         if comp_page_ok(comp):
             items.append((v[0] if lang == "fr" else v[1], comp if lang == "fr" else COMP_L.get(comp, {}).get("en", comp)))
@@ -8300,7 +8302,7 @@ for _g in COMP_CAT:
         COMP_L.setdefault(_fr, {}).setdefault("en", _en)
         COMP_L[_fr].setdefault("es", _en)
 COMP_LOGO = {"Éliminatoires CAN 2027": "logos/comp-caf-nations.webp", "Ligue des nations UEFA": "logos/comp-uefa-nations.webp", "Matchs amicaux": "logos/comp-fifa-friendly.webp", "Ligue des nations CONCACAF": "logos/comp-concacaf-nations-league.webp", "Ligue des Champions": "logos/comp-uefa-champions.webp", "Ligue Europa": "logos/comp-uefa-europa.webp", "Ligue Conférence": "logos/comp-uefa-europa-conf.webp", "Premier League": "logos/comp-eng-1.webp", "Liga": "logos/comp-esp-1.webp", "Serie A": "logos/comp-ita-1.webp", "Bundesliga": "logos/comp-ger-1.webp", "Ligue 1": "logos/comp-fra-1.webp", "Championship": "logos/comp-eng-2.webp", "Liga 2": "logos/comp-esp-2.webp", "Serie B": "logos/comp-ita-2.webp", "2. Bundesliga": "logos/comp-ger-2.webp", "Ligue 2": "logos/comp-fra-2.webp", "Liga Portugal 2": "logos/comp-por-2.webp", "Eerste Divisie": "logos/comp-ned-2.webp", "Eredivisie": "logos/comp-ned-1.webp", "Liga Portugal": "logos/comp-por-1.webp", "Süper Lig": "logos/comp-tur-1.webp", "Pro League": "logos/comp-bel-1.webp", "Scottish Premiership": "logos/comp-sco-1.webp", "Super League Grèce": "logos/comp-gre-1.webp", "Championnat d'Ukraine": "logos/comp-ukr-1.webp", "Championnat de Russie": "logos/comp-rus-1.webp", "Ekstraklasa": "logos/comp-pol-1.webp", "Bundesliga autrichienne": "logos/comp-aut-1.webp", "Super League Suisse": "logos/comp-sui-1.webp", "Superliga Danemark": "logos/comp-den-1.webp", "Allsvenskan": "logos/comp-swe-1.webp", "Eliteserien": "logos/comp-nor-1.webp", "Ligue des champions CAF": "logos/comp-caf-champions.webp", "Coupe de la Confédération CAF": "logos/comp-caf-confed.webp", "Championnat d'Égypte": "logos/comp-egy-1.webp", "Championnat d'Afrique du Sud": "logos/comp-rsa-1.webp", "MLS": "logos/comp-usa-1.webp", "Brasileirão": "logos/comp-bra-1.webp", "Liga argentine": "logos/comp-arg-1.webp", "Liga MX": "logos/comp-mex-1.webp", "J1 League": "logos/comp-jpn-1.webp", "K League 1": "logos/comp-kor-1.webp", "Saudi Pro League": "logos/comp-ksa-1.webp", "A-League": "logos/comp-aus-1.webp", "NBA": "logos/comp-nba.webp", "Tennis": "logos/comp-atp.webp"}
-for _lang in ("fr", "en"):
+for _lang in (("fr", "en") if DIRECT_ACTIF else ()):
     open(os.path.join(OUT, DIRECT_SLUG[_lang] + ".html"), "w", encoding="utf-8").write(direct_page(_lang)); written.append(DIRECT_SLUG[_lang] + ".html"); NEW_PAGES.append(DIRECT_SLUG[_lang] + ".html")
 def comp_logo(c, size=40):
     src = COMP_LOGO.get(c)
@@ -8983,6 +8985,11 @@ for _old, _new in (("pronostic-cameroun-namibie-2026-11-11", "pronostic-cameroun
                    ("pronostic-cameroun-namibie-2026-11-11-ar", "pronostic-cameroun-namibie-2026-11-12-ar.html")):
     for _f in (_old, _old + ".html"):
         _retired_redirects += f'\n[[redirects]]\n  from = "/{_f}"\n  to = "/{_new}"\n  status = 301\n  force = true\n'
+# Page « Matchs en direct » retiree (06/12/2026) : anciennes adresses -> pronostics.
+if not DIRECT_ACTIF:
+    for _old, _new in ((DIRECT_SLUG["fr"], "pronostics.html"), (DIRECT_SLUG["en"], "predictions.html")):
+        for _f in (_old, _old + ".html"):
+            _retired_redirects += f'\n[[redirects]]\n  from = "/{_f}"\n  to = "/{_new}"\n  status = 301\n  force = true\n'
 # Concours retire (02/12/2026) : ses anciennes adresses renvoient vers les pronostics.
 if not CONCOURS_ACTIF:
     for _old, _new in ((CONCOURS_SLUG["fr"], "pronostics.html"), (CONCOURS_SLUG["en"], "predictions.html")):
