@@ -7296,8 +7296,172 @@ COMP_PAGES = {
    "AFCON 2027 qualifiers: Cameroon, Ivory Coast, Senegal, Nigeria and Africa's other big teams. My predictions for the national team games."),
 }
 
+# ============================================================
+#  CALENDRIER AUTOMATIQUE (07/12/2026) : scripts/calendrier.py recupere sur ESPN tous les matchs deja
+#  programmes de chaque competition (foot, NBA, NHL, MLB, NFL) + un pronostic calcule pour chacun
+#  -> site-src/calendrier.json. Affiche sur les pages competition, « Toutes les competitions » et aujourd'hui/demain.
+# ============================================================
+try:
+    _CALD = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "calendrier.json"), encoding="utf-8"))
+except Exception:
+    _CALD = {}
+CAL = _CALD.get("comps", {})
+CAL_MAJ = _CALD.get("maj", "")
+def _cal_dt(e): return datetime.datetime.strptime(e["t"], "%Y-%m-%d %H:%M")
+def cal_up(comp):
+    lim = _DLA_NOW - datetime.timedelta(hours=2)
+    return [e for e in CAL.get(comp, {}).get("ev", []) if "fs" not in e and _cal_dt(e) >= lim]
+def cal_won(comp): return [e for e in reversed(CAL.get(comp, {}).get("ev", [])) if e.get("ok") == 1][:12]
+def _cal_tn(e, side, lang): return e.get(side + "f", e[side]) if lang == "fr" else e[side]
+_CAL_SP = {"foot": "⚽", "basket": "🏀", "hockey": "🏒", "baseball": "⚾", "nfl": "🏈"}
+_CAL_CSS = """<style>
+.calsec{margin:28px 0}
+.calmo{border:1px solid var(--line);border-radius:16px;margin:10px 0;background:var(--soft);overflow:hidden}
+.calmo>summary{cursor:pointer;padding:13px 16px;font-weight:800;font-size:16px;list-style:none;display:flex;justify-content:space-between;gap:10px}
+.calmo>summary::-webkit-details-marker{display:none}
+.calmo>summary small{color:var(--muted);font-weight:600}
+.calr{display:flex;gap:12px;align-items:center;padding:10px 16px;border-top:1px solid var(--line)}
+.calt{flex:0 0 74px;font-size:12.5px;color:var(--muted);line-height:1.25}
+.calt b{display:block;font-size:15px;color:var(--ink)}
+.calm{flex:1;min-width:0}
+.calm>b{display:block;font-size:15px;line-height:1.3}
+.calm small{display:block;font-size:13px;color:var(--muted);margin-top:3px;line-height:1.35}
+.calm em{font-style:normal;color:var(--gold);font-weight:700}
+.calc{flex:0 0 auto;font-weight:800;font-size:14px;color:var(--gold);text-align:right}
+.calc small{display:block;font-size:11px;color:var(--muted);font-weight:600}
+.calr.ok .calc{color:#22c55e}
+.caltab{border:1px solid var(--line);border-radius:16px;margin:14px 0;background:var(--soft)}
+.caltab>summary{cursor:pointer;padding:13px 16px;font-weight:800}
+.caltab .tw{overflow-x:auto;padding:0 10px 12px}
+.caltab table{width:100%;border-collapse:collapse;font-size:13.5px}
+.caltab th,.caltab td{padding:7px 6px;border-top:1px solid var(--line);text-align:right;white-space:nowrap}
+.caltab th:nth-child(2),.caltab td:nth-child(2){text-align:left;white-space:normal}
+.caltab h4{margin:12px 6px 4px;font-size:14px}
+.calnote{font-size:13px;color:var(--muted);margin:8px 0 0}
+.calday h3{margin:18px 0 6px;font-size:16px}
+</style>"""
+_CAL_T = {
+ "fr": {"pick": "Pronostic", "soon": "Pronostic publié quelques jours avant le match", "score": "score probable", "conf": "confiance",
+        "won": "Derniers pronostics gagnés", "tab": "Classement", "cal": "Calendrier et pronostics", "more": "Voir tous les matchs et pronostics",
+        "n1": "match", "nn": "matchs", "day": "Tous les matchs du jour",
+        "note": "Pronostics calculés à partir des statistiques de la saison (classement, buts ou points marqués et encaissés, avantage du terrain), revus chaque jour jusqu'à 48 h avant le match. Pour les grandes affiches, j'écris en plus une analyse complète. Heures de Douala. 18+, un pronostic n'est jamais sûr."},
+ "en": {"pick": "Prediction", "soon": "Prediction posted a few days before the game", "score": "predicted score", "conf": "confidence",
+        "won": "Latest winning predictions", "tab": "Standings", "cal": "Fixtures and predictions", "more": "See every game and prediction",
+        "n1": "game", "nn": "games", "day": "Every game of the day",
+        "note": "Predictions calculated from this season's statistics (standings, goals or points scored and conceded, home advantage), reviewed every day until 48 hours before kick-off. For the big games I also write a full analysis. Times in Lagos and Douala (WAT). 18+, no prediction is ever certain."},
+}
+def _cal_when(e, lang):
+    d = _cal_dt(e)
+    if lang == "fr":
+        return f'{_JOURS_FR[d.weekday()][:3]}. {d.day:02d}/{d.month:02d}<b>{d.hour}h{d.minute:02d}</b>'
+    return f'{_JOURS_L["en"][d.weekday()][:3]} {d.day:02d}/{d.month:02d}<b>{d.hour:02d}:{d.minute:02d}</b>'
+def cal_row(e, lang, comp=None):
+    T = _CAL_T[lang]; es = html.escape
+    teams = f'{es(_cal_tn(e, "h", lang))} – {es(_cal_tn(e, "a", lang))}'
+    sub = ""
+    if comp: sub += f'{es(comp if lang == "fr" else COMP_L.get(comp, {}).get("en", CAL.get(comp, {}).get("en", comp)))} · '
+    if e.get("r"): sub += es(e["r"]) + " · "
+    if e.get("k"):
+        pick = e["pf"] if lang == "fr" else e["pe"]
+        sub += f'{T["pick"]} : <em>{es(pick)}</em>' + (f' · {T["score"]} {es(e["sc"])}' if e.get("sc") else "")
+        right = (f'✅ {es(e["fs"])}<small>{"gagné" if lang == "fr" else "won"}</small>' if e.get("ok") == 1
+                 else f'{e.get("c", "")} %<small>{T["conf"]}</small>')
+    else:
+        sub += T["soon"]; right = ""
+    return (f'<div class="calr{" ok" if e.get("ok") == 1 else ""}"><span class="calt">{_cal_when(e, lang)}</span>'
+            f'<span class="calm"><b>{teams}</b><small>{sub}</small></span><span class="calc">{right}</span></div>')
+def _cal_months(evs, lang, open_first=True):
+    T = _CAL_T[lang]; out = ""; groups = {}
+    for e in evs: groups.setdefault(e["t"][:7], []).append(e)
+    for i, (k, g) in enumerate(groups.items()):
+        y, m = int(k[:4]), int(k[5:7])
+        lab = f"{_MOIS_FR[m-1].capitalize()} {y}" if lang == "fr" else f"{_MOIS_EN[m-1]} {y}"
+        out += (f'<details class="calmo"{" open" if (i == 0 and open_first) else ""}><summary>{lab}<small>{len(g)} {T["n1"] if len(g) == 1 else T["nn"]}</small></summary>'
+                + "".join(cal_row(e, lang) for e in g) + "</details>")
+    return out
+def cal_table(comp, lang):
+    c = CAL.get(comp) or {}; tabs = c.get("tab") or []
+    if not tabs or not any(t["rows"] for t in tabs): return ""
+    sp = c.get("sport"); fr = lang == "fr"
+    if sp == "foot": cols = ("#", "Équipe" if fr else "Team", "J" if fr else "P", "V" if fr else "W", "N" if fr else "D", "D" if fr else "L", "Pts", "+/-")
+    elif sp == "hockey": cols = ("#", "Équipe" if fr else "Team", "J" if fr else "GP", "V" if fr else "W", "D" if fr else "L", "DP" if fr else "OTL", "Pts")
+    else: cols = ("#", "Équipe" if fr else "Team", "V" if fr else "W", "D" if fr else "L", "%")
+    body = ""
+    for t in tabs:
+        if not t["rows"]: continue
+        trs = ""
+        for i, r in enumerate(t["rows"]):
+            rk, n, gp, w, d, l, pts, pf, pa, otl = r
+            if sp == "foot": cells = (rk or i + 1, n, gp, w, d, l, pts, f"{pf - pa:+d}")
+            elif sp == "hockey": cells = (rk or i + 1, n, gp, w, l, otl, pts)
+            else: cells = (rk or i + 1, n, w, l, f"{(100 * w / (w + l)) if w + l else 0:.0f}")
+            trs += "<tr>" + "".join(f"<td>{html.escape(str(x))}</td>" for x in cells) + "</tr>"
+        head_ = "<tr>" + "".join(f"<th>{x}</th>" for x in cols) + "</tr>"
+        body += (f'<h4>{html.escape(t["n"])}</h4>' if len(tabs) > 1 and t["n"] else "") + f"<table><thead>{head_}</thead><tbody>{trs}</tbody></table>"
+    return f'<details class="caltab"><summary>📊 {_CAL_T[lang]["tab"]}</summary><div class="tw">{body}</div></details>'
+def cal_section(comp, lang, limit=None, link=None):
+    if comp not in CAL: return ""
+    T = _CAL_T[lang]; up = cal_up(comp); won = cal_won(comp)
+    if not up and not won: return ""
+    nm = comp if lang == "fr" else COMP_L.get(comp, {}).get("en", CAL[comp].get("en", comp))
+    sp = _CAL_SP.get(CAL[comp].get("sport"), "⚽")
+    if limit:
+        rows = "".join(cal_row(e, lang) for e in up[:limit])
+        more = f'<p><a href="{link}" style="color:var(--gold);font-weight:700">{T["more"]} {html.escape(nm)} ({len(up)}) →</a></p>' if link and len(up) > limit else ""
+        return f'<div class="calmo" style="padding-bottom:2px">{rows}</div>{more}' if rows else ""
+    h = f'<section class="calsec" id="calendrier"><h2><span class="num">{sp}</span> {T["cal"]} {html.escape(nm)}</h2>'
+    h += _cal_months(up, lang) if up else ""
+    if won:
+        h += f'<h3>{T["won"]}</h3><div class="calmo">' + "".join(cal_row(e, lang) for e in won) + "</div>"
+    h += cal_table(comp, lang) + f'<p class="calnote">{T["note"]}</p></section>'
+    return h
+def cal_day_html(d, lang, foot_only=True):
+    """Tous les matchs du jour d (date), par competition."""
+    T = _CAL_T[lang]; ds = d.strftime("%Y-%m-%d"); out = ""; n = 0
+    for comp, c in CAL.items():
+        if foot_only and c.get("sport") != "foot": continue
+        evs = [e for e in c.get("ev", []) if e["t"].startswith(ds) and "fs" not in e]
+        if not evs: continue
+        n += len(evs)
+        nm = comp if lang == "fr" else COMP_L.get(comp, {}).get("en", c.get("en", comp))
+        lk = (COMP_PAGES[comp][0 if lang == "fr" else 1] + ".html") if comp_page_ok(comp) else None
+        out += (f'<h3>{c.get("fl", "")} ' + (f'<a href="{lk}" style="color:inherit">{html.escape(nm)}</a>' if lk else html.escape(nm)) + "</h3>"
+                + '<div class="calmo">' + "".join(cal_row(e, lang) for e in evs) + "</div>")
+    if not out: return ""
+    return f'<section class="calsec calday"><h2><span class="num">📋</span> {T["day"]} ({n})</h2>{out}<p class="calnote">{T["note"]}</p></section>'
+def _cal_slug(x): return re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFD", x).encode("ascii", "ignore").decode().lower()).strip("-")
+_CAL_MK = {"foot": ("vainqueur, double chance, nombre de buts ou les deux équipes marquent", "winner, double chance, number of goals or both teams to score"),
+           "basket": ("vainqueur du match et score probable", "winner and predicted score"),
+           "hockey": ("vainqueur (prolongation incluse) ou nombre de buts", "winner (incl. overtime) or number of goals"),
+           "baseball": ("vainqueur du match et score probable", "winner and predicted score"),
+           "nfl": ("vainqueur du match et score probable", "winner and predicted score")}
+def _cal_intro(comp, lang):
+    c = CAL[comp]; sp = c.get("sport", "foot"); fr = lang == "fr"
+    nm = comp if fr else COMP_L.get(comp, {}).get("en", c.get("en", comp))
+    lead = [r[1] for t in (c.get("tab") or [])[:1] for r in t["rows"][:3]]
+    up = cal_up(comp)
+    if fr:
+        s = f"Tous les matchs de {nm} déjà programmés ({len(up)} à venir), avec mon pronostic pour chacun : {_CAL_MK[sp][0]}. Le calendrier se met à jour chaque jour et les résultats sont ajoutés après chaque match."
+        if lead: s += f" En tête du classement : {', '.join(lead[:-1])} et {lead[-1]}." if len(lead) > 1 else f" En tête du classement : {lead[0]}."
+        if sp in ("basket", "hockey", "baseball", "nfl"): s += " Les matchs se jouent surtout la nuit en Afrique : toutes les heures sont à l'heure de Douala."
+    else:
+        s = f"Every scheduled {nm} game ({len(up)} coming up), with my prediction for each one: {_CAL_MK[sp][1]}. The fixture list is updated every day and results are added after every game."
+        if lead: s += f" Top of the table: {', '.join(lead[:-1])} and {lead[-1]}." if len(lead) > 1 else f" Top of the table: {lead[0]}."
+        if sp in ("basket", "hockey", "baseball", "nfl"): s += " Most games are played overnight in Africa: all times are Lagos and Douala time (WAT)."
+    return s
+_used = {v[0] for v in COMP_PAGES.values()} | {v[1] for v in COMP_PAGES.values()}
+for _c, _v in CAL.items():
+    if _c in COMP_PAGES or not (cal_up(_c) or cal_won(_c)): continue
+    _en = re.sub(r"\s*\(.*?\)", "", _v.get("en", _c))
+    _fs, _es = "pronostic-" + _cal_slug(_c), _cal_slug(_en) + "-predictions"
+    if _fs in _used: _fs += "-calendrier"
+    if _es in _used: _es = _cal_slug(_v.get("en", _c)) + "-predictions"
+    _used |= {_fs, _es}
+    COMP_PAGES[_c] = (_fs, _es, None, None)
+    COMP_L.setdefault(_c, {}).setdefault("en", _v.get("en", _c))
+
 def _comp_ms(comp): return [m for m in MATCHS if m.get("competition") == comp]
-def comp_page_ok(comp): return comp in COMP_PAGES and len(_comp_ms(comp)) >= 3
+def comp_page_ok(comp): return comp in COMP_PAGES and (len(_comp_ms(comp)) >= 3 or bool(cal_up(comp)) or bool(cal_won(comp)))
 def comp_link(comp, lang="fr"):
     if not comp_page_ok(comp):
         return html.escape(COMP_L.get(comp, {}).get(lang, comp) if lang != "fr" else comp)
@@ -7323,7 +7487,7 @@ def nav_links_html(lang, current=""):
     t1, t2 = DAY_SLUGS[lang]
     items = ([(DIRECT_SLUG[lang], "🔴 En direct" if lang == "fr" else "🔴 Live scores")] if DIRECT_ACTIF else []) + [(t1, "📅 Aujourd'hui" if lang == "fr" else "📅 Today"), (t2, "➡️ Demain" if lang == "fr" else "➡️ Tomorrow")]
     for comp, v in COMP_PAGES.items():
-        if comp_page_ok(comp):
+        if comp_page_ok(comp) and len(_comp_ms(comp)) >= 3:
             items.append((v[0] if lang == "fr" else v[1], comp if lang == "fr" else COMP_L.get(comp, {}).get("en", comp)))
     for mk in MARKET_PAGES:
         if len(_market_ms(mk[0])) >= 3:
@@ -7371,6 +7535,7 @@ def day_page(lang, offset):
 <main class="wrap">
 <section id="matchs">{found}{share_html(f"{BASE}/{slug}.html", f"⚽ Les pronostics foot de Cousin Marc pour {word} ({lab}). Code promo FFN pour ton bonus.", "fr") if ms else ""}</section>
 {combine_html()}
+{cal_day_html(d, 'fr')}
 {nexth}
 <section><h2><span class="num">?</span> Comment je choisis mes pronostics</h2>
 <p>Je ne publie pas 200 matchs par jour comme les robots de pronostics : je choisis seulement les grandes affiches que je connais (Ligue des champions, Premier League, Liga, Ligue 1, Serie A, sélections africaines), et j'écris une vraie analyse pour chacune. Après le match, j'ajoute le score final dans l'analyse.</p>
@@ -7397,6 +7562,7 @@ def day_page(lang, offset):
 </div></header>
 <main class="wrap">
 <section id="matchs">{found}{share_html(f"{BASE}/{slug}.html", f"⚽ Cousin Marc's football predictions for {word} ({lab}). Promo code FFN for your bonus.", "en") if ms else ""}</section>
+{cal_day_html(d, 'en')}
 {nexth}
 <section><h2><span class="num">?</span> How I choose my predictions</h2>
 <p>I don't publish 200 games a day like prediction robots: I only pick the big games I know well (Champions League, Premier League, La Liga, Ligue 1, Serie A, African national teams) and I write a real analysis for each. After the game, I add the final score to the analysis.</p>
@@ -7407,11 +7573,13 @@ def day_page(lang, offset):
 </main>
 {footer_html_en()}"""
         nav = nav_en(fr=f"{DAY_SLUGS['fr'][offset]}.html")
-    return head(html.escape(title), html.escape(desc), f"{BASE}/{slug}.html", extra=_PG_CSS + f'<script type="application/ld+json">{_itemlist(ms, lang, title)}</script>',
+    return head(html.escape(title), html.escape(desc), f"{BASE}/{slug}.html", extra=_PG_CSS + _CAL_CSS + f'<script type="application/ld+json">{_itemlist(ms, lang, title)}</script>',
                 nav=nav, lang=lang, alternates=alt) + body + "\n</body></html>"
 
 def comp_page(comp, lang):
     fr_sl, en_sl, intro_fr, intro_en = COMP_PAGES[comp]
+    if intro_fr is None: intro_fr, intro_en = _cal_intro(comp, "fr"), _cal_intro(comp, "en")
+    _hascal = bool(cal_up(comp))
     slug = fr_sl if lang == "fr" else en_sl
     ms = _comp_ms(comp)
     now = datetime.datetime.now()
@@ -7420,8 +7588,9 @@ def comp_page(comp, lang):
     alt = (f"{BASE}/{fr_sl}.html", f"{BASE}/{en_sl}.html") + ((None, f"{BASE}/{COMP_AR_SLUG[comp]}.html") if comp_ar_ok(comp) else ())
     name = comp if lang == "fr" else COMP_L.get(comp, {}).get("en", comp)
     if lang == "fr":
-        title = f"Pronostic {comp} : mes analyses et résultats | Cousin Marc"
-        desc = f"Mes pronostics {comp} gratuits : analyse de chaque grand match, mon choix et le résultat. Code promo FFN pour ton bonus."
+        title = (f"Pronostic {comp} : calendrier et pronostics de tous les matchs | Cousin Marc" if _hascal else f"Pronostic {comp} : mes analyses et résultats | Cousin Marc")
+        desc = (f"Pronostic {comp} : les {len(cal_up(comp))} prochains matchs programmés avec mon pronostic pour chacun, score probable, classement et résultats. Code promo FFN pour ton bonus." if _hascal
+                else f"Mes pronostics {comp} gratuits : analyse de chaque grand match, mon choix et le résultat. Code promo FFN pour ton bonus.")
         uph = f'<section><h2><span class="num">⚽</span> Prochains matchs de {comp}</h2>{_grid(up, lang)}</section>' if up else ""
         doneh = f'<section><h2><span class="num">✓</span> Mes derniers pronostics {comp} gagnés</h2>{_grid(done, lang)}</section>' if done else ""
         body = f"""<header class="hero"><div class="wrap">
@@ -7432,15 +7601,16 @@ def comp_page(comp, lang):
 {nav_links_html("fr", slug)}
 </div></header>
 <main class="wrap">
-{uph}{doneh}
+{uph}{cal_section(comp, lang)}{doneh}
 {f'<section><h2><span class="num">+</span> Pronostics par équipe</h2>{_team_chips(sorted({x for m in ms for x in (m["equipe1"], m["equipe2"])}), "fr")}</section>' if _team_chips(sorted({x for m in ms for x in (m["equipe1"], m["equipe2"])}), "fr") else ""}
 <div class="note">Pour jouer mes pronostics {comp}, inscris-toi avec le code promo <b>FFN</b> sur <a href="code-promo-1xbet.html">1xBet</a>, <a href="code-promo-melbet.html">Melbet</a> ou <a href="code-promo-paripesa.html">Paripesa</a>. 18+, un pronostic n'est jamais sûr.</div>
 </main>
 {footer_html()}"""
         nav = nav_fr(en=f"{en_sl}.html")
     else:
-        title = f"{name} Predictions: Analysis & Results | Cousin Marc"
-        desc = f"Free {name} predictions: analysis of every big game, my pick and the result. Promo code FFN for your bonus."
+        title = (f"{name} Predictions: Fixtures & Tips for Every Game | Cousin Marc" if _hascal else f"{name} Predictions: Analysis & Results | Cousin Marc")
+        desc = (f"{name} predictions: the next {len(cal_up(comp))} scheduled games with my pick for each, predicted score, standings and results. Promo code FFN for your bonus." if _hascal
+                else f"Free {name} predictions: analysis of every big game, my pick and the result. Promo code FFN for your bonus.")
         uph = f'<section><h2><span class="num">⚽</span> Next {name} games</h2>{_grid(up, lang)}</section>' if up else ""
         doneh = f'<section><h2><span class="num">✓</span> My latest winning {name} predictions</h2>{_grid(done, lang)}</section>' if done else ""
         body = f"""<header class="hero"><div class="wrap">
@@ -7451,13 +7621,13 @@ def comp_page(comp, lang):
 {nav_links_html("en", slug)}
 </div></header>
 <main class="wrap">
-{uph}{doneh}
+{uph}{cal_section(comp, lang)}{doneh}
 {f'<section><h2><span class="num">+</span> Predictions by team</h2>{_team_chips(sorted({x for m in ms for x in (m["equipe1"], m["equipe2"])}), "en")}</section>' if _team_chips(sorted({x for m in ms for x in (m["equipe1"], m["equipe2"])}), "en") else ""}
 <div class="note">To play my {name} predictions, sign up with the promo code <b>FFN</b> on <a href="1xbet-promo-code.html">1xBet</a>, <a href="melbet-promo-code.html">Melbet</a> or <a href="paripesa-promo-code.html">Paripesa</a>. 18+, no prediction is ever certain.</div>
 </main>
 {footer_html_en()}"""
         nav = nav_en(fr=f"{fr_sl}.html")
-    return head(html.escape(title), html.escape(desc), f"{BASE}/{slug}.html", extra=_PG_CSS + f'<script type="application/ld+json">{_itemlist(up + done, lang, title)}</script>',
+    return head(html.escape(title), html.escape(desc), f"{BASE}/{slug}.html", extra=_PG_CSS + _CAL_CSS + f'<script type="application/ld+json">{_itemlist(up + done, lang, title)}</script>',
                 nav=nav, lang=lang, alternates=alt) + body + "\n</body></html>"
 
 
@@ -8280,7 +8450,7 @@ open(os.path.join(OUT, BILAN_SLUG_EN), "w", encoding="utf-8").write(bilan_page("
 COMP_ALL_SLUG = {"fr": "competitions.html", "en": "all-competitions.html"}
 # (groupe FR, groupe EN, [(nom FR = valeur du champ competition dans matchs.txt, nom EN, drapeau)])
 COMP_CAT = [
- ("Sélections", "National teams", [("Éliminatoires CAN 2027", "AFCON 2027 qualifiers", "🌍"), ("Ligue des nations UEFA", "UEFA Nations League", "🇪🇺"),
+ ("Sélections", "National teams", [("Éliminatoires CAN 2027", "AFCON 2027 qualifiers", "🌍"), ("Coupe d'Afrique des Nations 2027", "Africa Cup of Nations 2027", "🌍"), ("Ligue des nations UEFA", "UEFA Nations League", "🇪🇺"),
    ("Matchs amicaux", "International friendlies", "🤝"), ("Ligue des nations CONCACAF", "CONCACAF Nations League", "🌎")]),
  ("Coupes d'Europe", "European cups", [("Ligue des Champions", "Champions League", "⭐"), ("Ligue Europa", "Europa League", "🟠"), ("Ligue Conférence", "Conference League", "🟢")]),
  ("Grands championnats", "Top leagues", [("Premier League", "Premier League", "🇬🇧"), ("Liga", "La Liga", "🇪🇸"), ("Serie A", "Serie A", "🇮🇹"), ("Bundesliga", "Bundesliga", "🇩🇪"), ("Ligue 1", "Ligue 1", "🇫🇷")]),
@@ -8293,9 +8463,13 @@ COMP_CAT = [
    ("Allsvenskan", "Allsvenskan (Sweden)", "🇸🇪"), ("Eliteserien", "Eliteserien (Norway)", "🇳🇴")]),
  ("Afrique", "Africa", [("Ligue des champions CAF", "CAF Champions League", "🌍"), ("Coupe de la Confédération CAF", "CAF Confederation Cup", "🌍"),
    ("Championnat d'Égypte", "Egyptian Premier League", "🇪🇬"), ("Championnat d'Afrique du Sud", "South African Premiership", "🇿🇦")]),
- ("Amériques et Asie", "Americas and Asia", [("MLS", "MLS (USA)", "🇺🇸"), ("Brasileirão", "Brasileirão (Brazil)", "🇧🇷"), ("Liga argentine", "Argentine Liga", "🇦🇷"), ("Liga MX", "Liga MX (Mexico)", "🇲🇽"),
-   ("J1 League", "J1 League (Japan)", "🇯🇵"), ("K League 1", "K League 1 (South Korea)", "🇰🇷"), ("Saudi Pro League", "Saudi Pro League", "🇸🇦"), ("A-League", "A-League (Australia)", "🇦🇺")]),
- ("Autres sports", "Other sports", [("NBA", "NBA", "🏀"), ("NHL", "NHL (ice hockey)", "🏒"), ("Tennis", "Tennis", "🎾")]),
+ ("Amériques", "Americas", [("MLS", "MLS (USA)", "🇺🇸"), ("Brasileirão", "Brasileirão (Brazil)", "🇧🇷"), ("Liga argentine", "Argentine Liga", "🇦🇷"), ("Liga MX", "Liga MX (Mexico)", "🇲🇽"),
+   ("Copa Libertadores", "Copa Libertadores", "🌎"), ("Copa Sudamericana", "Copa Sudamericana", "🌎"), ("Ligue des champions CONCACAF", "CONCACAF Champions Cup", "🌎")]),
+ ("Asie et Océanie", "Asia and Oceania", [("J1 League", "J1 League (Japan)", "🇯🇵"), ("K League 1", "K League 1 (South Korea)", "🇰🇷"), ("Saudi Pro League", "Saudi Pro League", "🇸🇦"),
+   ("Ligue des champions AFC", "AFC Champions League Elite", "🌏"), ("Chinese Super League", "Chinese Super League", "🇨🇳"), ("Indian Super League", "Indian Super League", "🇮🇳"), ("A-League", "A-League (Australia)", "🇦🇺")]),
+ ("Coupes nationales", "Domestic cups", [("FA Cup", "FA Cup", "🇬🇧"), ("Carabao Cup", "Carabao Cup (League Cup)", "🇬🇧"), ("Copa del Rey", "Copa del Rey", "🇪🇸"), ("Supercoupe d'Espagne", "Spanish Super Cup", "🇪🇸"),
+   ("Coupe de France", "Coupe de France", "🇫🇷"), ("Coppa Italia", "Coppa Italia", "🇮🇹"), ("DFB-Pokal", "DFB-Pokal (German Cup)", "🇩🇪")]),
+ ("Autres sports", "Other sports", [("NBA", "NBA", "🏀"), ("NHL", "NHL (ice hockey)", "🏒"), ("MLB", "MLB (baseball)", "⚾"), ("NFL", "NFL (American football)", "🏈"), ("Tennis", "Tennis", "🎾")]),
 ]
 for _g in COMP_CAT:
     for _fr, _en, _fl in _g[2]:
@@ -8325,10 +8499,10 @@ _COMP_CSS = """<style>
 </style>"""
 _COMP_T = {
  "fr": {"title": "Toutes les compétitions : pronostics foot, NBA, tennis | Cousin Marc", "desc": "Toutes les compétitions suivies par Cousin Marc : sélections, coupes d'Europe, championnats, deuxièmes divisions. Clique sur une compétition pour voir ses matchs et ses résultats.",
-        "eyebrow": "Pronostics", "h1": 'Toutes les <span class="hl">compétitions</span>', "sub": "Clique sur une compétition pour voir ses matchs.", "next": "Les prochains matchs", "none": "Pas de match pour l'instant. Reviens bientôt : j'ajoute les matchs dès qu'ils sont programmés.",
+        "eyebrow": "Pronostics", "h1": 'Toutes les <span class="hl">compétitions</span>', "sub": "Clique sur une compétition pour voir ses matchs.", "next": "Les prochains matchs", "none": "Pas de match programmé pour l'instant : la saison est en pause ou son calendrier n'est pas encore publié par la ligue. Les matchs et mes pronostics apparaîtront ici automatiquement dès leur publication.",
         "n1": "1 match à venir", "nn": "{n} matchs à venir", "soon": "Bientôt", "up": "À venir", "last": "Derniers résultats", "all": "Tous mes pronostics", "allhref": "pronostics.html", "lang": "fr"},
  "en": {"title": "All competitions: football, NBA and tennis predictions | Cousin Marc", "desc": "Every competition followed by Cousin Marc: national teams, European cups, leagues and second divisions. Tap a competition to see its games and results.",
-        "eyebrow": "Predictions", "h1": 'All <span class="hl">competitions</span>', "sub": "Tap a competition to see its games.", "next": "Next games", "none": "No game for now. Come back soon: I add games as soon as they are scheduled.",
+        "eyebrow": "Predictions", "h1": 'All <span class="hl">competitions</span>', "sub": "Tap a competition to see its games.", "next": "Next games", "none": "No game scheduled for now: the season is on a break or the league has not published its fixtures yet. Games and my predictions will appear here automatically as soon as they are published.",
         "n1": "1 game coming up", "nn": "{n} games coming up", "soon": "Coming soon", "up": "Coming up", "last": "Latest results", "all": "All my predictions", "allhref": "predictions.html", "lang": "en"},
 }
 def comps_page(lang):
@@ -8345,11 +8519,12 @@ def comps_page(lang):
     for gname, items in cat:
         cards = ""
         for fr, en, fl in items:
-            u = ups(fr); n = len(u); nm = fr if lang == "fr" else en
+            u = ups(fr); cu = cal_up(fr); n = len(u) + len(cu); nm = fr if lang == "fr" else en
             st = (T["n1"] if n == 1 else T["nn"].format(n=n)) if n else T["soon"]
             cards += f'<a class="ccard{" has" if n else ""}" href="#{slug_of(fr)}" data-t="{slug_of(fr)}">{comp_logo(fr) or f'<span class="fl">{fl}</span>'}<span><b>{es(nm)}</b><small>{st}</small></span></a>'
             body = ""
             if u: body += f'<h3>{T["up"]}</h3>{_grid(u, lang)}'
+            if cu: body += (f'<h3>{_CAL_T[lang]["cal"]}</h3>' if u else "") + cal_section(fr, lang, limit=10, link=(COMP_PAGES[fr][0 if lang == "fr" else 1] + ".html") if comp_page_ok(fr) else None)
             lr = lastres(fr)
             if lr: body += f'<h3>{T["last"]}</h3>{_grid(lr, lang)}'
             if not body: body = f'<div class="cmpempty">{T["none"]}</div>'
@@ -8367,7 +8542,7 @@ def comps_page(lang):
           'var e=document.getElementById(id);if(e)e.scrollIntoView({behavior:"smooth",block:"start"})}'
           'cc.forEach(function(c){c.addEventListener("click",function(ev){ev.preventDefault();var id=c.getAttribute("data-t");history.replaceState(null,"","#"+id);show(id)})});'
           'if(location.hash&&document.getElementById(location.hash.slice(1)))show(location.hash.slice(1))})();</script>')
-    return head(T["title"], T["desc"], f"{BASE}/{slug}", extra=_COMP_CSS, nav=nav, lang=lang,
+    return head(T["title"], T["desc"], f"{BASE}/{slug}", extra=_COMP_CSS + _CAL_CSS, nav=nav, lang=lang,
                 alternates=(f"{BASE}/{COMP_ALL_SLUG['fr']}", f"{BASE}/{COMP_ALL_SLUG['en']}")) + f"""
 <header class="hero"><div class="wrap">
 <p class="eyebrow">{T["eyebrow"]}</p>
