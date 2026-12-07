@@ -7353,8 +7353,8 @@ _CAL_T = {
 def _cal_when(e, lang):
     d = _cal_dt(e)
     if lang == "fr":
-        return f'{_JOURS_FR[d.weekday()][:3]}. {d.day:02d}/{d.month:02d}<b>{d.hour}h{d.minute:02d}</b>'
-    return f'{_JOURS_L["en"][d.weekday()][:3]} {d.day:02d}/{d.month:02d}<b>{d.hour:02d}:{d.minute:02d}</b>'
+        return f'{_JOURS_FR[d.weekday()][:3]}. {d.day:02d}/{d.month:02d}<b>{"heure à fixer" if e.get("tb") else f"{d.hour}h{d.minute:02d}"}</b>'
+    return f'{_JOURS_L["en"][d.weekday()][:3]} {d.day:02d}/{d.month:02d}<b>{"time TBC" if e.get("tb") else f"{d.hour:02d}:{d.minute:02d}"}</b>'
 def cal_row(e, lang, comp=None):
     T = _CAL_T[lang]; es = html.escape
     teams = f'{es(_cal_tn(e, "h", lang))} – {es(_cal_tn(e, "a", lang))}'
@@ -8462,7 +8462,10 @@ COMP_CAT = [
    ("Bundesliga autrichienne", "Austrian Bundesliga", "🇦🇹"), ("Super League Suisse", "Swiss Super League", "🇨🇭"), ("Superliga Danemark", "Danish Superliga", "🇩🇰"),
    ("Allsvenskan", "Allsvenskan (Sweden)", "🇸🇪"), ("Eliteserien", "Eliteserien (Norway)", "🇳🇴")]),
  ("Afrique", "Africa", [("Ligue des champions CAF", "CAF Champions League", "🌍"), ("Coupe de la Confédération CAF", "CAF Confederation Cup", "🌍"),
-   ("Championnat d'Égypte", "Egyptian Premier League", "🇪🇬"), ("Championnat d'Afrique du Sud", "South African Premiership", "🇿🇦")]),
+   ("Elite One Cameroun", "Elite One (Cameroon)", "🇨🇲"), ("Championnat d'Égypte", "Egyptian Premier League", "🇪🇬"), ("Botola Pro Maroc", "Botola Pro (Morocco)", "🇲🇦"),
+   ("Ligue 1 Algérie", "Algerian Ligue 1", "🇩🇿"), ("Ligue 1 Tunisie", "Tunisian Ligue 1", "🇹🇳"), ("Championnat d'Afrique du Sud", "South African Premiership", "🇿🇦"),
+   ("NPFL Nigeria", "NPFL (Nigeria)", "🇳🇬"), ("Ghana Premier League", "Ghana Premier League", "🇬🇭"), ("Ligue 1 Bénin", "Benin Ligue 1", "🇧🇯"),
+   ("Ligue 1 Burkina Faso", "Burkina Faso Ligue 1", "🇧🇫"), ("Championnat du Gabon", "Gabon National Championship", "🇬🇦"), ("Kenya Premier League", "Kenyan Premier League", "🇰🇪")]),
  ("Amériques", "Americas", [("MLS", "MLS (USA)", "🇺🇸"), ("Brasileirão", "Brasileirão (Brazil)", "🇧🇷"), ("Liga argentine", "Argentine Liga", "🇦🇷"), ("Liga MX", "Liga MX (Mexico)", "🇲🇽"),
    ("Copa Libertadores", "Copa Libertadores", "🌎"), ("Copa Sudamericana", "Copa Sudamericana", "🌎"), ("Ligue des champions CONCACAF", "CONCACAF Champions Cup", "🌎")]),
  ("Asie et Océanie", "Asia and Oceania", [("J1 League", "J1 League (Japan)", "🇯🇵"), ("K League 1", "K League 1 (South Korea)", "🇰🇷"), ("Saudi Pro League", "Saudi Pro League", "🇸🇦"),

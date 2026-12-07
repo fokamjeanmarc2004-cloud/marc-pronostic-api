@@ -2,8 +2,8 @@
 """
 Calendrier automatique de toutes les competitions du site (Cousin Marc).
 
-Tourne chaque jour sur GitHub Actions (.github/workflows/calendrier.yml) :
-  1. recupere sur ESPN tous les matchs deja programmes (jusqu'a 8 mois pour le foot,
+Tourne chaque nuit sur le PC (tache Windows "Cousin Marc - Calendrier", scripts/calendrier-nuit.cmd) :
+  1. recupere sur ESPN (et LiveScore pour les ligues qu'ESPN n'a pas) tous les matchs deja programmes (jusqu'a 8 mois pour le foot,
      2 mois pour NBA / NHL / NFL, debut de saison pour la MLB) ;
   2. calcule un pronostic pour chaque match a partir du classement (buts / points marques
      et encaisses, avantage du terrain) ;
@@ -44,7 +44,7 @@ LEAGUES = [
     ("Serie B", "Serie B (Italy)", "🇮🇹", F, "soccer/ita.2", 240),
     ("2. Bundesliga", "2. Bundesliga (Germany)", "🇩🇪", F, "soccer/ger.2", 240),
     ("Ligue 2", "Ligue 2 (France)", "🇫🇷", F, "soccer/fra.2", 240),
-    ("Liga Portugal 2", "Liga Portugal 2", "🇵🇹", F, "soccer/por.2", 240),
+    ("Liga Portugal 2", "Liga Portugal 2", "🇵🇹", F, "ls:portugal/segunda-liga", 240),
     ("Eerste Divisie", "Eerste Divisie (Netherlands)", "🇳🇱", F, "soccer/ned.2", 240),
     ("Eredivisie", "Eredivisie (Netherlands)", "🇳🇱", F, "soccer/ned.1", 240),
     ("Liga Portugal", "Liga Portugal", "🇵🇹", F, "soccer/por.1", 240),
@@ -52,11 +52,11 @@ LEAGUES = [
     ("Pro League", "Belgian Pro League", "🇧🇪", F, "soccer/bel.1", 240),
     ("Scottish Premiership", "Scottish Premiership", "🏴", F, "soccer/sco.1", 240),
     ("Super League Grèce", "Greek Super League", "🇬🇷", F, "soccer/gre.1", 240),
-    ("Championnat d'Ukraine", "Ukrainian Premier League", "🇺🇦", F, "soccer/ukr.1", 240),
+    ("Championnat d'Ukraine", "Ukrainian Premier League", "🇺🇦", F, "ls:ukraine/premier-league", 240),
     ("Championnat de Russie", "Russian Premier League", "🇷🇺", F, "soccer/rus.1", 240),
-    ("Ekstraklasa", "Ekstraklasa (Poland)", "🇵🇱", F, "soccer/pol.1", 240),
+    ("Ekstraklasa", "Ekstraklasa (Poland)", "🇵🇱", F, "ls:poland/ekstraklasa", 240),
     ("Bundesliga autrichienne", "Austrian Bundesliga", "🇦🇹", F, "soccer/aut.1", 240),
-    ("Super League Suisse", "Swiss Super League", "🇨🇭", F, "soccer/sui.1", 240),
+    ("Super League Suisse", "Swiss Super League", "🇨🇭", F, "ls:switzerland/super-league", 240),
     ("Superliga Danemark", "Danish Superliga", "🇩🇰", F, "soccer/den.1", 240),
     ("Allsvenskan", "Allsvenskan (Sweden)", "🇸🇪", F, "soccer/swe.1", 365),
     ("Eliteserien", "Eliteserien (Norway)", "🇳🇴", F, "soccer/nor.1", 365),
@@ -67,10 +67,20 @@ LEAGUES = [
     ("Coupe de France", "Coupe de France", "🇫🇷", F, "soccer/fra.coupe_de_france", 240),
     ("Coppa Italia", "Coppa Italia", "🇮🇹", F, "soccer/ita.coppa_italia", 240),
     ("DFB-Pokal", "DFB-Pokal (German Cup)", "🇩🇪", F, "soccer/ger.dfb_pokal", 240),
-    ("Ligue des champions CAF", "CAF Champions League", "🌍", F, "soccer/caf.champions", 240),
-    ("Coupe de la Confédération CAF", "CAF Confederation Cup", "🌍", F, "soccer/caf.confed", 240),
-    ("Championnat d'Égypte", "Egyptian Premier League", "🇪🇬", F, "soccer/egy.1", 240),
+    ("Ligue des champions CAF", "CAF Champions League", "🌍", F, "ls:africa/champions-league-group-a+champions-league-group-b+champions-league-group-c+champions-league-group-d|soccer/caf.champions", 240),
+    ("Coupe de la Confédération CAF", "CAF Confederation Cup", "🌍", F, "ls:africa/confederations-cup-group-a+confederations-cup-group-b+confederations-cup-group-c+confederations-cup-group-d|soccer/caf.confed", 240),
+    ("Championnat d'Égypte", "Egyptian Premier League", "🇪🇬", F, "ls:egypt/premier-league", 240),
     ("Championnat d'Afrique du Sud", "South African Premiership", "🇿🇦", F, "soccer/rsa.1", 240),
+    ("Elite One Cameroun", "Elite One (Cameroon)", "🇨🇲", F, "ls:cameroon/elite-1", 240),
+    ("Botola Pro Maroc", "Botola Pro (Morocco)", "🇲🇦", F, "ls:morocco/botola-pro", 240),
+    ("Ligue 1 Algérie", "Algerian Ligue 1", "🇩🇿", F, "ls:algeria/ligue-1-2025", 240),
+    ("Ligue 1 Tunisie", "Tunisian Ligue 1", "🇹🇳", F, "ls:tunisia/ligue-i", 240),
+    ("NPFL Nigeria", "NPFL (Nigeria)", "🇳🇬", F, "ls:nigeria/npfl", 240),
+    ("Ghana Premier League", "Ghana Premier League", "🇬🇭", F, "ls:ghana/premier-league", 240),
+    ("Ligue 1 Bénin", "Benin Ligue 1", "🇧🇯", F, "ls:benin/ligue-1", 240),
+    ("Ligue 1 Burkina Faso", "Burkina Faso Ligue 1", "🇧🇫", F, "ls:burkina-faso/ligue-1", 240),
+    ("Championnat du Gabon", "Gabon National Championship", "🇬🇦", F, "ls:gabon/championnat-division-1", 240),
+    ("Kenya Premier League", "Kenyan Premier League", "🇰🇪", F, "ls:kenya/premier-league", 240),
     ("MLS", "MLS (USA)", "🇺🇸", F, "soccer/usa.1", 365),
     ("Brasileirão", "Brasileirão (Brazil)", "🇧🇷", F, "soccer/bra.1", 365),
     ("Liga argentine", "Argentine Liga", "🇦🇷", F, "soccer/arg.1", 365),
@@ -79,7 +89,7 @@ LEAGUES = [
     ("Copa Sudamericana", "Copa Sudamericana", "🌎", F, "soccer/conmebol.sudamericana", 365),
     ("Ligue des champions CONCACAF", "CONCACAF Champions Cup", "🌎", F, "soccer/concacaf.champions", 365),
     ("J1 League", "J1 League (Japan)", "🇯🇵", F, "soccer/jpn.1", 365),
-    ("K League 1", "K League 1 (South Korea)", "🇰🇷", F, "soccer/kor.1", 365),
+    ("K League 1", "K League 1 (South Korea)", "🇰🇷", F, "ls:korea-republic/k-league-1", 365),
     ("Saudi Pro League", "Saudi Pro League", "🇸🇦", F, "soccer/ksa.1", 240),
     ("Ligue des champions AFC", "AFC Champions League Elite", "🌏", F, "soccer/afc.champions", 365),
     ("Chinese Super League", "Chinese Super League", "🇨🇳", F, "soccer/chn.1", 365),
@@ -154,6 +164,88 @@ def dla(iso):  # "2026-12-12T15:00Z" -> datetime Douala (naif)
     return (d.astimezone(UTC) + datetime.timedelta(hours=1)).replace(tzinfo=None)
 
 
+# ------------------------------------------------------------------ LiveScore (ligues absentes d'ESPN)
+# Chemin "ls:pays/ligue[+ligue2...]" : une requete par ligue donne toute la saison + le classement,
+# heures deja en heure de Douala (dernier parametre = decalage horaire +1).
+# "ls:...|soccer/xxx" : si LiveScore n'a aucun match a venir, on prend ESPN a la place.
+LS_URL = "https://prod-public-api.livescore.com/v1/api/app/stage/soccer/{}/1?MD=1"
+_LS = {}
+def ls_stages(path):
+    if path in _LS: return _LS[path]
+    ccd, scds = path[3:].split("|")[0].split("/")
+    out = []
+    for scd in scds.split("+"):
+        d = None
+        for attempt in range(3):
+            try:
+                req = urllib.request.Request(LS_URL.format(f"{ccd}/{scd}"), headers=HEADERS)
+                with urllib.request.urlopen(req, timeout=40) as r:
+                    d = json.loads(r.read().decode("utf-8")); break
+            except urllib.error.HTTPError as e:
+                if e.code in (400, 404, 410): break
+                time.sleep(3 + attempt * 3)
+            except Exception:
+                time.sleep(3 + attempt * 3)
+        if d is None: log(f"   ! LiveScore {ccd}/{scd} injoignable")
+        out += (d or {}).get("Stages", []) or []
+        time.sleep(0.8)
+    _LS[path] = out
+    return out
+
+
+def ls_standings(path):
+    groups, table = [], {}
+    stages = ls_stages(path)
+    for st in stages:
+        tabs = ((st.get("LeagueTable") or {}).get("L") or [{}])[0].get("Tables", []) or []
+        for tb in tabs:
+            if tb.get("LTT", 1) != 1: continue          # 1 = classement general (2/3 = domicile / exterieur)
+            rows = []
+            for t in tb.get("team", []):
+                row = {"id": "ls" + str(t.get("Tid")), "n": t.get("Tnm", "?"), "gp": int(t.get("pld", 0) or 0),
+                       "w": int(t.get("win", 0) or 0), "d": int(t.get("drw", 0) or 0), "l": int(t.get("lst", 0) or 0), "otl": 0,
+                       "pts": int(t.get("pts", 0) or 0), "pf": float(t.get("gf", 0) or 0), "pa": float(t.get("ga", 0) or 0),
+                       "rk": int(t.get("rnk", 0) or 0)}
+                rows.append(row); table[row["id"]] = row
+            rows.sort(key=lambda r: r["rk"] or 999)
+            n = st.get("Snm", "").split(": ")[-1] if len(stages) > 1 else (tb.get("name") or "")
+            groups.append({"n": n, "rows": rows})
+    return groups, table
+
+
+_LS_POST = {"FT", "AET", "AP", "Pen.", "FT Pen"}
+_LS_OFF = {"Postp.", "Canc.", "Aband.", "Int.", "AAW", "ToFi", "Susp.", "Del.", "WO", "Awarded"}
+def ls_events(path, days):
+    """Matchs LiveScore convertis au format ESPN utilise par main()."""
+    lo = (NOW - datetime.timedelta(days=KEEP_PAST)).replace(tzinfo=None)
+    hi = (NOW + datetime.timedelta(days=days)).replace(tzinfo=None)
+    stages = ls_stages(path); out = []
+    for st in stages:
+        rnd = st.get("Snm", "").split(": ")[-1] if len(stages) > 1 else None
+        for e in st.get("Events", []) or []:
+            try:
+                loc = datetime.datetime.strptime(str(e["Esd"]), "%Y%m%d%H%M%S")       # heure de Douala
+                utc = loc - datetime.timedelta(hours=1)
+                if not (lo <= utc <= hi): continue
+                eps = e.get("Eps", "NS")
+                if eps in _LS_OFF: name, state = "STATUS_POSTPONED", "post"
+                elif eps == "NS": name, state = "STATUS_SCHEDULED", "pre"
+                elif eps in _LS_POST: name, state = "STATUS_FINAL", "post"
+                else: name, state = "STATUS_IN_PROGRESS", "in"
+                t1, t2 = e["T1"][0], e["T2"][0]
+                ev = {"id": "ls" + str(e["Eid"]), "date": utc.strftime("%Y-%m-%dT%H:%MZ"),
+                      "status": {"type": {"state": state, "name": name, "completed": state == "post"}},
+                      "competitions": [{"competitors": [
+                          {"homeAway": "home", "team": {"id": "ls" + str(t1.get("ID")), "displayName": t1.get("Nm")}, "score": e.get("Tr1")},
+                          {"homeAway": "away", "team": {"id": "ls" + str(t2.get("ID")), "displayName": t2.get("Nm")}, "score": e.get("Tr2")}],
+                          "notes": [{"headline": rnd}] if rnd else []}]}
+                if loc.hour == 1 and loc.minute == 0 and state == "pre": ev["_tb"] = 1   # 00:00 UTC = heure pas encore fixee
+                out.append(ev)
+            except (KeyError, IndexError, ValueError, TypeError):
+                continue
+    return out
+
+
 # ------------------------------------------------------------------ classements
 def stat_map(entry):
     out = {}
@@ -167,6 +259,7 @@ def stat_map(entry):
 
 def standings(path, season=None):
     """Renvoie (groupes pour l'affichage, table par id d'equipe)."""
+    if path.startswith("ls:"): return ls_standings(path)
     sport, lg = path.split("/")
     q = f"/apis/v2/sports/{sport}/{lg}/standings" + (f"?season={season}" if season else "")
     d = get(q)
@@ -297,6 +390,7 @@ def verdict(code, hs, as_):
 # ------------------------------------------------------------------ matchs
 def events(path, days):
     """Foot et MLB : un mois par requete. NBA / NHL / NFL : un jour par requete (ESPN coupe les gros mois)."""
+    if path.startswith("ls:"): return ls_events(path, days)
     out, seen = [], set()
     start = (NOW - datetime.timedelta(days=KEEP_PAST)).date()
     end = (NOW + datetime.timedelta(days=days)).date()
@@ -359,6 +453,10 @@ def main():
         if only and fr not in only: continue
         evs = events(path, days)
         g, table = stand[fr]
+        if "|" in path and not any(x["status"]["type"]["state"] == "pre" for x in evs):
+            alt = path.split("|")[1]
+            log(f"   {fr} : rien a venir sur LiveScore, repli sur ESPN {alt}")
+            evs = events(alt, days); g, table = standings(alt)
         gp_all = sum(r["gp"] for r in table.values()) or 0
         mu = (sum(r["pf"] for r in table.values()) / gp_all) if gp_all else 1.35
         if sport == F and not (0.6 < mu < 2.4): mu = 1.35
@@ -371,7 +469,7 @@ def main():
                 hm = next(x for x in cs if x.get("homeAway") == "home"); aw = next(x for x in cs if x.get("homeAway") == "away")
                 ht, at = hm["team"], aw["team"]
                 h, a = ht.get("displayName") or ht.get("name"), at.get("displayName") or at.get("name")
-                if not h or not a or "TBD" in (h + a) or "/" in h + a: continue
+                if not h or not a or "TBD" in (h + a) or ("/" in h + a and not str(ev["id"]).startswith("ls")): continue  # "Vainqueur A/B" ESPN
                 dt = dla(ev["date"])
                 st = ev.get("status", {}).get("type", {})
                 state = st.get("state", "pre")
@@ -382,6 +480,7 @@ def main():
                 if sport == F and fr_name(h) != h: e["hf"] = fr_name(h)
                 if sport == F and fr_name(a) != a: e["af"] = fr_name(a)
                 if c.get("neutralSite"): e["ns"] = 1
+                if ev.get("_tb"): e["tb"] = 1
                 rnd = (c.get("notes") or [{}])[0].get("headline") if c.get("notes") else None
                 if rnd: e["r"] = rnd[:60]
                 # pronostic
@@ -416,7 +515,7 @@ def main():
                 # resultat
                 if state == "post" and st.get("completed"):
                     try:
-                        hs, as_ = int(float(hm.get("score", 0))), int(float(aw.get("score", 0)))
+                        hs, as_ = int(float(hm.get("score") or 0)), int(float(aw.get("score") or 0))
                         e["fs"] = f"{hs}-{as_}"
                         if e.get("k"):
                             v = verdict(e["k"], hs, as_)
@@ -437,7 +536,7 @@ def main():
         disp = []
         for grp in g[:8]:
             disp.append({"n": grp["n"], "rows": [[r["rk"], fr_name(r["n"]) if sport == F else r["n"], r["gp"], r["w"], r["d"], r["l"], r["pts"], round(r["pf"]), round(r["pa"]), r["otl"]] for r in grp["rows"][:30]]})
-        comps[fr] = {"en": en, "fl": fl, "sport": sport, "lg": path.split("/")[1], "ev": past + up, "tab": disp}
+        comps[fr] = {"en": en, "fl": fl, "sport": sport, "lg": path.split("|")[0].split("/")[-1].split("+")[0], "ev": past + up, "tab": disp}
         npk = sum(1 for r in up if r.get("k"))
         total += len(up) if not only else 1000
         if rows: log(f"{fr:35s} {len(up):4d} a venir ({npk} pronostics) · {len(past)} termines · prochain {up[0]['t'] if up else '-'} · dernier {up[-1]['t'] if up else '-'}")

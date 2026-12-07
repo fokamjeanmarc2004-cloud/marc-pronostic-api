@@ -198,6 +198,12 @@
   force = true
 
 [[redirects]]
+  from = "/algerian-ligue-1-predictions"
+  to = "/algerian-ligue-1-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/all-competitions"
   to = "/all-competitions.html"
   status = 301
@@ -278,6 +284,12 @@
 [[redirects]]
   from = "/belgian-pro-league-predictions"
   to = "/belgian-pro-league-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/benin-ligue-1-predictions"
+  to = "/benin-ligue-1-predictions.html"
   status = 301
   force = true
 
@@ -378,6 +390,12 @@
   force = true
 
 [[redirects]]
+  from = "/botola-pro-predictions"
+  to = "/botola-pro-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/boutique-ar"
   to = "/boutique-ar.html"
   status = 301
@@ -404,6 +422,12 @@
 [[redirects]]
   from = "/bundesliga-predictions"
   to = "/bundesliga-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/burkina-faso-ligue-1-predictions"
+  to = "/burkina-faso-ligue-1-predictions.html"
   status = 301
   force = true
 
@@ -750,6 +774,24 @@
   force = true
 
 [[redirects]]
+  from = "/egyptian-premier-league-predictions"
+  to = "/egyptian-premier-league-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ekstraklasa-predictions"
+  to = "/ekstraklasa-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/elite-one-predictions"
+  to = "/elite-one-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/eliteserien-predictions"
   to = "/eliteserien-predictions.html"
   status = 301
@@ -828,6 +870,12 @@
   force = true
 
 [[redirects]]
+  from = "/gabon-national-championship-predictions"
+  to = "/gabon-national-championship-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/galatasaray-predictions"
   to = "/galatasaray-predictions.html"
   status = 301
@@ -836,6 +884,12 @@
 [[redirects]]
   from = "/getafe-predictions"
   to = "/getafe-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ghana-premier-league-predictions"
+  to = "/ghana-premier-league-predictions.html"
   status = 301
   force = true
 
@@ -942,6 +996,12 @@
   force = true
 
 [[redirects]]
+  from = "/kenyan-premier-league-predictions"
+  to = "/kenyan-premier-league-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/la-clippers-predictions"
   to = "/la-clippers-predictions.html"
   status = 301
@@ -980,6 +1040,12 @@
 [[redirects]]
   from = "/liga-mx-predictions"
   to = "/liga-mx-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/liga-portugal-2-predictions"
+  to = "/liga-portugal-2-predictions.html"
   status = 301
   force = true
 
@@ -1208,6 +1274,12 @@
 [[redirects]]
   from = "/nottingham-forest-predictions"
   to = "/nottingham-forest-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/npfl-predictions"
+  to = "/npfl-predictions.html"
   status = 301
   force = true
 
@@ -3756,6 +3828,12 @@
   force = true
 
 [[redirects]]
+  from = "/pronostic-botola-pro-maroc"
+  to = "/pronostic-botola-pro-maroc.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronostic-botswana-ouganda-2026-11-17"
   to = "/pronostic-botswana-ouganda-2026-11-17.html"
   status = 301
@@ -3930,8 +4008,26 @@
   force = true
 
 [[redirects]]
+  from = "/pronostic-championnat-d-egypte"
+  to = "/pronostic-championnat-d-egypte.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-championnat-d-ukraine"
+  to = "/pronostic-championnat-d-ukraine.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronostic-championnat-de-russie"
   to = "/pronostic-championnat-de-russie.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-championnat-du-gabon"
+  to = "/pronostic-championnat-du-gabon.html"
   status = 301
   force = true
 
@@ -4242,6 +4338,12 @@
   force = true
 
 [[redirects]]
+  from = "/pronostic-ekstraklasa"
+  to = "/pronostic-ekstraklasa.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronostic-elche-atletico-madrid-2026-11-28"
   to = "/pronostic-elche-atletico-madrid-2026-11-28.html"
   status = 301
@@ -4256,6 +4358,12 @@
 [[redirects]]
   from = "/pronostic-eliminatoires-can-2027"
   to = "/pronostic-eliminatoires-can-2027.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-elite-one-cameroun"
+  to = "/pronostic-elite-one-cameroun.html"
   status = 301
   force = true
 
@@ -4466,6 +4574,12 @@
 [[redirects]]
   from = "/pronostic-getafe"
   to = "/pronostic-getafe.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-ghana-premier-league"
+  to = "/pronostic-ghana-premier-league.html"
   status = 301
   force = true
 
@@ -4722,6 +4836,12 @@
   force = true
 
 [[redirects]]
+  from = "/pronostic-kenya-premier-league"
+  to = "/pronostic-kenya-premier-league.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronostic-la-clippers"
   to = "/pronostic-la-clippers.html"
   status = 301
@@ -4848,6 +4968,12 @@
   force = true
 
 [[redirects]]
+  from = "/pronostic-liga-portugal-2"
+  to = "/pronostic-liga-portugal-2.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronostic-liga-portugal"
   to = "/pronostic-liga-portugal.html"
   status = 301
@@ -4856,6 +4982,30 @@
 [[redirects]]
   from = "/pronostic-liga"
   to = "/pronostic-liga.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-ligue-1-algerie"
+  to = "/pronostic-ligue-1-algerie.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-ligue-1-benin"
+  to = "/pronostic-ligue-1-benin.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-ligue-1-burkina-faso"
+  to = "/pronostic-ligue-1-burkina-faso.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-ligue-1-tunisie"
+  to = "/pronostic-ligue-1-tunisie.html"
   status = 301
   force = true
 
@@ -5432,6 +5582,12 @@
 [[redirects]]
   from = "/pronostic-nottingham-forest"
   to = "/pronostic-nottingham-forest.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-npfl-nigeria"
+  to = "/pronostic-npfl-nigeria.html"
   status = 301
   force = true
 
@@ -6078,6 +6234,12 @@
   force = true
 
 [[redirects]]
+  from = "/pronostic-super-league-suisse"
+  to = "/pronostic-super-league-suisse.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronostic-super-lig"
   to = "/pronostic-super-lig.html"
   status = 301
@@ -6528,6 +6690,12 @@
   force = true
 
 [[redirects]]
+  from = "/swiss-super-league-predictions"
+  to = "/swiss-super-league-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/team-to-score-predictions"
   to = "/team-to-score-predictions.html"
   status = 301
@@ -6594,8 +6762,20 @@
   force = true
 
 [[redirects]]
+  from = "/tunisian-ligue-1-predictions"
+  to = "/tunisian-ligue-1-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/uefa-nations-league-predictions"
   to = "/uefa-nations-league-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/ukrainian-premier-league-predictions"
+  to = "/ukrainian-premier-league-predictions.html"
   status = 301
   force = true
 
