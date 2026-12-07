@@ -202,6 +202,12 @@
   force = true
 
 [[redirects]]
+  from = "/algerian-ligue-2-predictions"
+  to = "/algerian-ligue-2-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/all-competitions"
   to = "/all-competitions.html"
   status = 301
@@ -394,6 +400,12 @@
   force = true
 
 [[redirects]]
+  from = "/botola-2-predictions"
+  to = "/botola-2-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/botola-pro-predictions"
   to = "/botola-pro-predictions.html"
   status = 301
@@ -456,6 +468,12 @@
 [[redirects]]
   from = "/carabao-cup-predictions"
   to = "/carabao-cup-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/carling-knockout-predictions"
+  to = "/carling-knockout-predictions.html"
   status = 301
   force = true
 
@@ -802,8 +820,26 @@
   force = true
 
 [[redirects]]
+  from = "/egypt-cup-predictions"
+  to = "/egypt-cup-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/egyptian-league-cup-predictions"
+  to = "/egyptian-league-cup-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/egyptian-premier-league-predictions"
   to = "/egyptian-premier-league-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/egyptian-second-division-predictions"
+  to = "/egyptian-second-division-predictions.html"
   status = 301
   force = true
 
@@ -1026,12 +1062,6 @@
 [[redirects]]
   from = "/juventus-predictions"
   to = "/juventus-predictions.html"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/k-league-1-predictions"
-  to = "/k-league-1-predictions.html"
   status = 301
   force = true
 
@@ -3874,6 +3904,12 @@
   force = true
 
 [[redirects]]
+  from = "/pronostic-botola-2-maroc"
+  to = "/pronostic-botola-2-maroc.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronostic-botola-pro-maroc"
   to = "/pronostic-botola-pro-maroc.html"
   status = 301
@@ -3996,6 +4032,12 @@
 [[redirects]]
   from = "/pronostic-carabao-cup"
   to = "/pronostic-carabao-cup.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-carling-knockout"
+  to = "/pronostic-carling-knockout.html"
   status = 301
   force = true
 
@@ -4258,6 +4300,12 @@
   force = true
 
 [[redirects]]
+  from = "/pronostic-coupe-d-egypte"
+  to = "/pronostic-coupe-d-egypte.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronostic-coupe-de-france"
   to = "/pronostic-coupe-de-france.html"
   status = 301
@@ -4266,6 +4314,12 @@
 [[redirects]]
   from = "/pronostic-coupe-de-la-confederation-caf"
   to = "/pronostic-coupe-de-la-confederation-caf.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-coupe-de-la-ligue-egyptienne"
+  to = "/pronostic-coupe-de-la-ligue-egyptienne.html"
   status = 301
   force = true
 
@@ -4882,12 +4936,6 @@
   force = true
 
 [[redirects]]
-  from = "/pronostic-k-league-1"
-  to = "/pronostic-k-league-1.html"
-  status = 301
-  force = true
-
-[[redirects]]
   from = "/pronostic-kaa-gent-red-star-belgrade-2026-11-26"
   to = "/pronostic-kaa-gent-red-star-belgrade-2026-11-26.html"
   status = 301
@@ -5106,6 +5154,30 @@
 [[redirects]]
   from = "/pronostic-ligue-1"
   to = "/pronostic-ligue-1.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-ligue-2-afrique-du-sud"
+  to = "/pronostic-ligue-2-afrique-du-sud.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-ligue-2-algerie"
+  to = "/pronostic-ligue-2-algerie.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-ligue-2-egypte"
+  to = "/pronostic-ligue-2-egypte.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-ligue-2-tunisie"
+  to = "/pronostic-ligue-2-tunisie.html"
   status = 301
   force = true
 
@@ -6766,6 +6838,12 @@
   force = true
 
 [[redirects]]
+  from = "/south-african-championship-predictions"
+  to = "/south-african-championship-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/south-african-premiership-predictions"
   to = "/south-african-premiership-predictions.html"
   status = 301
@@ -6864,6 +6942,12 @@
 [[redirects]]
   from = "/tunisian-ligue-1-predictions"
   to = "/tunisian-ligue-1-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tunisian-ligue-2-predictions"
+  to = "/tunisian-ligue-2-predictions.html"
   status = 301
   force = true
 

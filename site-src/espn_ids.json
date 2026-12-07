@@ -109,6 +109,26 @@
 "t1": "174",
 "t2": "172"
 },
+"pronostic-as-monaco-angers-2026-12-05": {
+"d": "20261205",
+"e": "401876382",
+"f1": "2",
+"f2": "1",
+"g1": "logos/eq/soccer-174.png",
+"g2": "logos/eq/soccer-7868.png",
+"l": "soccer/fra.1",
+"t1": "174",
+"t2": "7868"
+},
+"pronostic-aston-villa-paris-saint-germain-2026-12-08": {
+"d": "20261208",
+"e": "401915286",
+"g1": "logos/eq/soccer-362.png",
+"g2": "logos/eq/soccer-160.png",
+"l": "soccer/uefa.champions",
+"t1": "362",
+"t2": "160"
+},
 "pronostic-aston-villa-sunderland-2026-11-21": {
 "d": "20261121",
 "e": "401878756",
@@ -164,6 +184,17 @@
 "t1": "93",
 "t2": "88"
 },
+"pronostic-athletic-club-real-madrid-2026-12-06": {
+"d": "20261206",
+"e": "401882785",
+"f1": "1",
+"f2": "1",
+"g1": "logos/eq/soccer-93.png",
+"g2": "logos/eq/soccer-86.png",
+"l": "soccer/esp.1",
+"t1": "93",
+"t2": "86"
+},
 "pronostic-atlanta-hawks-detroit-pistons-2026-11-22": {
 "d": "20261122",
 "e": "401910029",
@@ -185,6 +216,17 @@
 "l": "basketball/nba",
 "t1": "1",
 "t2": "13"
+},
+"pronostic-atlanta-hawks-philadelphia-76ers-2026-12-05": {
+"d": "20261204",
+"e": "401909450",
+"f1": "107",
+"f2": "98",
+"g1": "logos/eq/basketball-1.png",
+"g2": "logos/eq/basketball-20.png",
+"l": "basketball/nba",
+"t1": "1",
+"t2": "20"
 },
 "pronostic-atletico-madrid-barcelone-2026-11-08": {
 "d": "20261108",
@@ -218,6 +260,17 @@
 "l": "soccer/uefa.champions",
 "t1": "1068",
 "t2": "360"
+},
+"pronostic-atletico-madrid-real-betis-2026-12-06": {
+"d": "20261206",
+"e": "401882784",
+"f1": "5",
+"f2": "6",
+"g1": "logos/eq/soccer-1068.png",
+"g2": "logos/eq/soccer-244.png",
+"l": "soccer/esp.1",
+"t1": "1068",
+"t2": "244"
 },
 "pronostic-atletico-madrid-viking-fk-2026-11-25": {
 "d": "20261125",
@@ -285,6 +338,26 @@
 "t1": "83",
 "t2": "1068"
 },
+"pronostic-barcelone-celta-vigo-2026-12-05": {
+"d": "20261205",
+"e": "401882783",
+"f1": "4",
+"f2": "1",
+"g1": "logos/eq/soccer-83.png",
+"g2": "logos/eq/soccer-85.png",
+"l": "soccer/esp.1",
+"t1": "83",
+"t2": "85"
+},
+"pronostic-barcelone-manchester-city-2026-12-08": {
+"d": "20261208",
+"e": "401915285",
+"g1": "logos/eq/soccer-83.png",
+"g2": "logos/eq/soccer-382.png",
+"l": "soccer/uefa.champions",
+"t1": "83",
+"t2": "382"
+},
 "pronostic-barcelone-real-madrid-2026-10-25": {
 "d": "20261025",
 "e": "401882832",
@@ -306,6 +379,17 @@
 "l": "soccer/esp.1",
 "t1": "83",
 "t2": "102"
+},
+"pronostic-bayer-leverkusen-borussia-monchengladbach-2026-12-05": {
+"d": "20261205",
+"e": "401884716",
+"f1": "3",
+"f2": "1",
+"g1": "logos/eq/soccer-131.png",
+"g2": "logos/eq/soccer-268.png",
+"l": "soccer/ger.1",
+"t1": "131",
+"t2": "268"
 },
 "pronostic-bayer-leverkusen-marseille-2026-11-05": {
 "d": "20261105",
@@ -361,6 +445,26 @@
 "l": "soccer/ger.1",
 "t1": "132",
 "t2": "122"
+},
+"pronostic-bayern-munich-paderborn-07-2026-12-04": {
+"d": "20261204",
+"e": "401884718",
+"f1": "1",
+"f2": "0",
+"g1": "logos/eq/soccer-132.png",
+"g2": "logos/eq/soccer-3307.png",
+"l": "soccer/ger.1",
+"t1": "132",
+"t2": "3307"
+},
+"pronostic-bayern-munich-slavia-prague-2026-12-08": {
+"d": "20261208",
+"e": "401915284",
+"g1": "logos/eq/soccer-132.png",
+"g2": "logos/eq/soccer-494.png",
+"l": "soccer/uefa.champions",
+"t1": "132",
+"t2": "494"
 },
 "pronostic-belgique-italie-2026-11-15": {
 "d": "20261115",
@@ -537,6 +641,17 @@
 "l": "soccer/eng.1",
 "t1": "337",
 "t2": "368"
+},
+"pronostic-brentford-manchester-city-2026-12-05": {
+"d": "20261205",
+"e": "401879214",
+"f1": "1",
+"f2": "1",
+"g1": "logos/eq/soccer-337.png",
+"g2": "logos/eq/soccer-382.png",
+"l": "soccer/eng.1",
+"t1": "337",
+"t2": "382"
 },
 "pronostic-brest-paris-fc-2026-11-27": {
 "d": "20261127",
@@ -747,6 +862,17 @@
 "t1": "363",
 "t2": "357"
 },
+"pronostic-chelsea-liverpool-2026-12-05": {
+"d": "20261205",
+"e": "401879213",
+"f1": "3",
+"f2": "0",
+"g1": "logos/eq/soccer-363.png",
+"g2": "logos/eq/soccer-364.png",
+"l": "soccer/eng.1",
+"t1": "363",
+"t2": "364"
+},
 "pronostic-chelsea-manchester-united-2026-10-31": {
 "d": "20261031",
 "e": "401879248",
@@ -790,6 +916,17 @@
 "l": "soccer/uefa.nations",
 "t1": "445",
 "t2": "6775"
+},
+"pronostic-cleveland-cavaliers-orlando-magic-2026-12-07": {
+"d": "20261206",
+"e": "401937098",
+"f1": "105",
+"f2": "118",
+"g1": "logos/eq/basketball-5.png",
+"g2": "logos/eq/basketball-19.png",
+"l": "basketball/nba",
+"t1": "5",
+"t2": "19"
 },
 "pronostic-club-brugge-liverpool-2026-11-25": {
 "d": "20261125",
@@ -945,6 +1082,17 @@
 "t1": "6",
 "t2": "12"
 },
+"pronostic-dallas-mavericks-san-antonio-spurs-2026-12-05": {
+"d": "20261204",
+"e": "401909451",
+"f1": "122",
+"f2": "129",
+"g1": "logos/eq/basketball-6.png",
+"g2": "logos/eq/basketball-24.png",
+"l": "basketball/nba",
+"t1": "6",
+"t2": "24"
+},
 "pronostic-danemark-norvege-2026-11-17": {
 "d": "20261117",
 "e": "401861194",
@@ -966,6 +1114,17 @@
 "l": "soccer/esp.1",
 "t1": "90",
 "t2": "83"
+},
+"pronostic-detroit-pistons-boston-celtics-2026-12-06": {
+"d": "20261205",
+"e": "401909452",
+"f1": "103",
+"f2": "117",
+"g1": "logos/eq/basketball-8.png",
+"g2": "logos/eq/basketball-2.png",
+"l": "basketball/nba",
+"t1": "8",
+"t2": "2"
 },
 "pronostic-detroit-pistons-washington-wizards-2026-11-10": {
 "d": "20261109",
@@ -1241,6 +1400,17 @@
 "l": "soccer/uefa.europa.conf",
 "t1": "126",
 "t2": "152"
+},
+"pronostic-frosinone-internazionale-2026-12-05": {
+"d": "20261205",
+"e": "401875023",
+"f1": "4",
+"f2": "4",
+"g1": "logos/eq/soccer-4057.png",
+"g2": "logos/eq/soccer-110.png",
+"l": "soccer/ita.1",
+"t1": "4057",
+"t2": "110"
 },
 "pronostic-galatasaray-aston-villa-2026-11-24": {
 "d": "20261124",
@@ -1825,6 +1995,17 @@
 "t1": "2621",
 "t2": "659"
 },
+"pronostic-lille-aj-auxerre-2026-12-05": {
+"d": "20261205",
+"e": "401876384",
+"f1": "1",
+"f2": "1",
+"g1": "logos/eq/soccer-166.png",
+"g2": "logos/eq/soccer-172.png",
+"l": "soccer/fra.1",
+"t1": "166",
+"t2": "172"
+},
 "pronostic-lille-bayern-munich-2026-11-25": {
 "d": "20261125",
 "e": "401915377",
@@ -2045,6 +2226,26 @@
 "t1": "360",
 "t2": "337"
 },
+"pronostic-manchester-united-coventry-city-2026-12-05": {
+"d": "20261205",
+"e": "401879210",
+"f1": "3",
+"f2": "1",
+"g1": "logos/eq/soccer-360.png",
+"g2": "logos/eq/soccer-388.png",
+"l": "soccer/eng.1",
+"t1": "360",
+"t2": "388"
+},
+"pronostic-manchester-united-rb-leipzig-2026-12-08": {
+"d": "20261208",
+"e": "401915371",
+"g1": "logos/eq/soccer-360.png",
+"g2": "logos/eq/soccer-11420.png",
+"l": "soccer/uefa.champions",
+"t1": "360",
+"t2": "11420"
+},
 "pronostic-manchester-united-roma-2026-11-03": {
 "d": "20261103",
 "e": "401915308",
@@ -2154,6 +2355,17 @@
 "l": "soccer/ita.1",
 "t1": "103",
 "t2": "110"
+},
+"pronostic-milan-parma-2026-12-06": {
+"d": "20261206",
+"e": "401874995",
+"f1": "1",
+"f2": "0",
+"g1": "logos/eq/soccer-103.png",
+"g2": "logos/eq/soccer-115.png",
+"l": "soccer/ita.1",
+"t1": "103",
+"t2": "115"
 },
 "pronostic-minnesota-timberwolves-brooklyn-nets-2026-11-24": {
 "d": "20261123",
@@ -2375,6 +2587,17 @@
 "t1": "18",
 "t2": "22"
 },
+"pronostic-new-york-knicks-washington-wizards-2026-12-07": {
+"d": "20261206",
+"e": "401937099",
+"f1": "112",
+"f2": "115",
+"g1": "logos/eq/basketball-18.png",
+"g2": "logos/eq/basketball-27.png",
+"l": "basketball/nba",
+"t1": "18",
+"t2": "27"
+},
 "pronostic-new-york-rangers-san-jose-sharks-2026-12-04": {
 "d": "20261203",
 "e": "401892846",
@@ -2485,6 +2708,17 @@
 "t1": "25",
 "t2": "17"
 },
+"pronostic-oklahoma-city-thunder-los-angeles-lakers-2026-12-07": {
+"d": "20261206",
+"e": "401937101",
+"f1": "113",
+"f2": "117",
+"g1": "logos/eq/basketball-25.png",
+"g2": "logos/eq/basketball-13.png",
+"l": "basketball/nba",
+"t1": "25",
+"t2": "13"
+},
 "pronostic-olympiacos-milan-2026-11-26": {
 "d": "20261126",
 "e": "401915521",
@@ -2550,6 +2784,17 @@
 "l": "soccer/fra.1",
 "t1": "6851",
 "t2": "7868"
+},
+"pronostic-paris-fc-le-mans-2026-12-05": {
+"d": "20261205",
+"e": "401876381",
+"f1": "0",
+"f2": "0",
+"g1": "logos/eq/soccer-6851.png",
+"g2": "logos/eq/soccer-2697.png",
+"l": "soccer/fra.1",
+"t1": "6851",
+"t2": "2697"
 },
 "pronostic-parma-as-roma-2026-11-21": {
 "d": "20261121",
@@ -2660,6 +2905,17 @@
 "l": "soccer/uefa.nations",
 "t1": "471",
 "t2": "466"
+},
+"pronostic-portland-trail-blazers-memphis-grizzlies-2026-12-06": {
+"d": "20261205",
+"e": "401909453",
+"f1": "88",
+"f2": "102",
+"g1": "logos/eq/basketball-22.png",
+"g2": "logos/eq/basketball-29.png",
+"l": "basketball/nba",
+"t1": "22",
+"t2": "29"
 },
 "pronostic-portland-trail-blazers-oklahoma-city-thunder-2026-11-11": {
 "d": "20261111",
@@ -3332,6 +3588,15 @@
 "t1": "21",
 "t2": "26"
 },
+"pronostic-toronto-raptors-charlotte-hornets-2026-12-08": {
+"d": "20261207",
+"e": "401937104",
+"g1": "logos/eq/basketball-28.png",
+"g2": "logos/eq/basketball-30.png",
+"l": "basketball/nba",
+"t1": "28",
+"t2": "30"
+},
 "pronostic-toronto-raptors-milwaukee-bucks-2026-11-24": {
 "d": "20261123",
 "e": "401910039",
@@ -3354,6 +3619,17 @@
 "t1": "21615",
 "t2": "256"
 },
+"pronostic-tottenham-hotspur-arsenal-2026-12-06": {
+"d": "20261206",
+"e": "401879209",
+"f1": "1",
+"f2": "1",
+"g1": "logos/eq/soccer-367.png",
+"g2": "logos/eq/soccer-359.png",
+"l": "soccer/eng.1",
+"t1": "367",
+"t2": "359"
+},
 "pronostic-tottenham-hotspur-fulham-2026-12-03": {
 "d": "20261203",
 "e": "401878749",
@@ -3375,6 +3651,17 @@
 "l": "soccer/eng.1",
 "t1": "367",
 "t2": "373"
+},
+"pronostic-toulouse-paris-saint-germain-2026-12-04": {
+"d": "20261204",
+"e": "401876378",
+"f1": "0",
+"f2": "2",
+"g1": "logos/eq/soccer-179.png",
+"g2": "logos/eq/soccer-160.png",
+"l": "soccer/fra.1",
+"t1": "179",
+"t2": "160"
 },
 "pronostic-troyes-le-havre-ac-2026-11-20": {
 "d": "20261120",
@@ -3540,6 +3827,15 @@
 "l": "soccer/uefa.champions",
 "t1": "102",
 "t2": "160"
+},
+"pronostic-villarreal-sabah-fk-2026-12-08": {
+"d": "20261208",
+"e": "401915372",
+"g1": "logos/eq/soccer-102.png",
+"g2": "logos/eq/soccer-21922.png",
+"l": "soccer/uefa.champions",
+"t1": "102",
+"t2": "21922"
 },
 "pronostic-washington-wizards-detroit-pistons-2026-11-13": {
 "d": "20261112",

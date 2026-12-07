@@ -83,6 +83,24 @@ LEAGUES = [
     ("Ligue 1 Burkina Faso", "Burkina Faso Ligue 1", "🇧🇫", F, "ls:burkina-faso/ligue-1", 240),
     ("Championnat du Gabon", "Gabon National Championship", "🇬🇦", F, "ls:gabon/championnat-division-1", 240),
     ("Kenya Premier League", "Kenyan Premier League", "🇰🇪", F, "ls:kenya/premier-league", 240),
+    # deuxiemes divisions africaines
+    ("Ligue 2 Égypte", "Egyptian Second Division", "🇪🇬", F, "ls:egypt/2-division-a", 240),
+    ("Ligue 2 Afrique du Sud", "South African Championship (2nd div.)", "🇿🇦", F, "ls:south-africa/1st-division", 240),
+    ("Ligue 2 Algérie", "Algerian Ligue 2", "🇩🇿", F, "s365:5802", 240),
+    ("Botola 2 Maroc", "Botola 2 (Morocco)", "🇲🇦", F, "s365:5651", 240),
+    ("Ligue 2 Tunisie", "Tunisian Ligue 2", "🇹🇳", F, "s365:555", 240),
+    # coupes africaines (nationales et continentales)
+    ("Supercoupe CAF", "CAF Super Cup", "🌍", F, "s365:5581", 365),
+    ("CHAN", "African Nations Championship (CHAN)", "🌍", F, "s365:6265", 365),
+    ("Coupe d'Égypte", "Egypt Cup", "🇪🇬", F, "ls:egypt/cup", 240),
+    ("Coupe de la Ligue égyptienne", "Egyptian League Cup", "🇪🇬", F, "s365:7808", 240),
+    ("Coupe d'Algérie", "Algerian Cup", "🇩🇿", F, "s365:558", 240),
+    ("Coupe du Trône", "Moroccan Throne Cup", "🇲🇦", F, "s365:5420", 240),
+    ("Coupe de Tunisie", "Tunisian Cup", "🇹🇳", F, "s365:5558", 240),
+    ("Nedbank Cup", "Nedbank Cup (South Africa)", "🇿🇦", F, "s365:5084", 240),
+    ("Carling Knockout", "Carling Knockout (South Africa)", "🇿🇦", F, "s365:415", 240),
+    ("Coupe du Ghana", "Ghana FA Cup", "🇬🇭", F, "s365:6098", 240),
+    ("Coupe du Kenya", "Kenya FA Cup", "🇰🇪", F, "s365:5811", 240),
     ("MLS", "MLS (USA)", "🇺🇸", F, "soccer/usa.1", 365),
     ("Brasileirão", "Brasileirão (Brazil)", "🇧🇷", F, "soccer/bra.1", 365),
     ("Liga argentine", "Argentine Liga", "🇦🇷", F, "soccer/arg.1", 365),
@@ -136,7 +154,9 @@ PAYS_FR = {"Cameroon": "Cameroun", "Ivory Coast": "Côte d'Ivoire", "Senegal": "
 def log(msg):
     print(msg)
     LOGLINES.append(msg)
+    if "echec" in msg or "injoignable" in msg: FAILS[0] += 1   # panne reseau pendant la competition en cours
 LOGLINES = []
+FAILS = [0]
 
 
 def get(path):
@@ -252,10 +272,10 @@ def ls_events(path, days):
 # Chemin "s365:<id competition>". Ces ligues publient leur programme journee par journee :
 # les matchs apparaissent ici des que la ligue les annonce.
 S365 = "https://webws.365scores.com/web/{}/?appTypeId=5&langId=1&timezoneName=Africa/Douala&competitions={}"
-def s365_get(kind, cid):
+def s365_get(kind, cid, url=None):
     for attempt in range(3):
         try:
-            req = urllib.request.Request(S365.format(kind, cid), headers=HEADERS)
+            req = urllib.request.Request(url or S365.format(kind, cid), headers=HEADERS)
             with urllib.request.urlopen(req, timeout=40) as r:
                 return json.loads(r.read().decode("utf-8"))
         except urllib.error.HTTPError as e:
@@ -271,24 +291,42 @@ def s365_standings(path):
     d = s365_get("standings", path[5:]) or {}
     groups, table = [], {}
     for st in d.get("standings", [])[:1]:
-        rows = []
+        byg = {}
         for r in st.get("rows", []):
+            byg.setdefault(r.get("groupNum", 0), []).append(r)
+        gnames = {x.get("num"): x.get("name") for x in st.get("groups", []) or []}
+        for gn, grows in byg.items():
+          rows = []
+          for r in grows:
             c = r.get("competitor", {})
             row = {"id": "s" + str(c.get("id")), "n": c.get("name", "?"), "gp": int(r.get("gamePlayed", 0) or 0),
                    "w": int(r.get("gamesWon", 0) or 0), "d": int(r.get("gamesEven", 0) or 0), "l": int(r.get("gamesLost", 0) or 0), "otl": 0,
                    "pts": int(r.get("points", 0) or 0), "pf": float(r.get("for", 0) or 0), "pa": float(r.get("against", 0) or 0),
                    "rk": int(r.get("position", 0) or 0)}
             rows.append(row); table[row["id"]] = row
-        rows.sort(key=lambda r: r["rk"] or 999)
-        groups.append({"n": "", "rows": rows})
+          rows.sort(key=lambda r: r["rk"] or 999)
+          groups.append({"n": gnames.get(gn, "") if len(byg) > 1 else "", "rows": rows})
     return groups, table
+
+
+def s365_pages(kind, cid, maxp=15):
+    """fixtures : on suit les pages suivantes (20 matchs par page)."""
+    d = s365_get(kind, cid); out = list((d or {}).get("games", []) or [])
+    n = 0
+    while kind.endswith("fixtures") and d and (d.get("paging") or {}).get("nextPage") and n < maxp:
+        time.sleep(0.6)
+        d = s365_get(kind, cid, "https://webws.365scores.com" + d["paging"]["nextPage"]); n += 1
+        g = (d or {}).get("games") or []
+        if not g: break
+        out += g
+    return out
 
 
 def s365_events(path, days):
     cid = path[5:]; out, seen = [], set()
     lo = NOW - datetime.timedelta(days=KEEP_PAST); hi = NOW + datetime.timedelta(days=days)
     for kind in ("games/results", "games/fixtures"):
-        for g in (s365_get(kind, cid) or {}).get("games", []) or []:
+        for g in s365_pages(kind, cid):
             try:
                 if g["id"] in seen: continue
                 seen.add(g["id"])
@@ -448,6 +486,13 @@ def us_pick(sport, th, ta, h, a, neutral=False):
 def fr_name(n): return PAYS_FR.get(n, n)
 
 
+def norm_team(n):
+    import unicodedata, re
+    n = unicodedata.normalize("NFD", n or "").encode("ascii", "ignore").decode().lower()
+    n = re.sub(r"\b(fc|sc|cf|club|ac|as|el|al)\b", " ", n)
+    return re.sub(r"[^a-z0-9]", "", n)
+
+
 def verdict(code, hs, as_):
     t = hs + as_
     return {"H": hs > as_, "A": as_ > hs, "1X": hs >= as_, "X2": as_ >= hs, "O25": t >= 3, "O15": t >= 2, "U35": t <= 3,
@@ -488,15 +533,17 @@ def events(path, days):
 
 
 def main():
-    old = {}
+    old, old_comps = {}, {}
     if os.path.exists(OUT):
         try:
-            for comp, c in json.load(open(OUT, encoding="utf-8")).get("comps", {}).items():
+            old_comps = json.load(open(OUT, encoding="utf-8")).get("comps", {})
+            for comp, c in old_comps.items():
                 for e in c.get("ev", []):
                     old[e["id"]] = e
         except Exception as e:
             log(f"ancien calendrier illisible : {e}")
     comps, team_tables, total = {}, {}, 0
+    team_names = {}
     # 1) classements (sert aussi pour les coupes : force de chaque equipe dans son championnat)
     stand = {}
     for fr, en, fl, sport, path, days in LEAGUES:
@@ -512,6 +559,8 @@ def main():
                 if r["gp"] >= 4 and (tid not in team_tables or r["gp"] > team_tables[tid][0]["gp"]):
                     gpall = sum(x["gp"] for x in t.values()) or 1
                     team_tables[tid] = (r, sum(x["pf"] for x in t.values()) / gpall)
+                    k = norm_team(r["n"])          # meme club, autre source (coupes 365scores <-> championnat LiveScore)
+                    team_names[k] = None if (k in team_names and team_names[k] != tid) else tid
     # 2) matchs + pronostics
     only = set(sys.argv[1:])
     if only:
@@ -519,6 +568,7 @@ def main():
         except Exception: pass
     for fr, en, fl, sport, path, days in LEAGUES:
         if only and fr not in only: continue
+        FAILS[0] = 0
         evs = events(path, days)
         g, table = stand[fr]
         if "|" in path and not any(x["status"]["type"]["state"] == "pre" for x in evs):
@@ -563,6 +613,8 @@ def main():
                         th, ta = table.get(hid), table.get(aid)
                         m_h, m_a = mu, mu
                         if not (th and ta and th["gp"] >= 3 and ta["gp"] >= 3):
+                            if hid not in team_tables and team_names.get(norm_team(h)): hid = team_names[norm_team(h)]
+                            if aid not in team_tables and team_names.get(norm_team(a)): aid = team_names[norm_team(a)]
                             th = team_tables.get(hid, (None,))[0]; ta = team_tables.get(aid, (None,))[0]
                             if th and ta:
                                 m_h = team_tables[hid][1]; m_a = team_tables[aid][1]
@@ -602,8 +654,12 @@ def main():
         if not rows and not g:
             log(f"{fr:35s} 0 match")
         disp = []
+        if not rows and path.startswith(("ls:", "s365:")): g = []   # competition finie : pas de vieux classement
         for grp in g[:8]:
             disp.append({"n": grp["n"], "rows": [[r["rk"], fr_name(r["n"]) if sport == F else r["n"], r["gp"], r["w"], r["d"], r["l"], r["pts"], round(r["pf"]), round(r["pa"]), r["otl"]] for r in grp["rows"][:30]]})
+        if FAILS[0] and fr in old_comps:
+            log(f"   {fr} : source injoignable, calendrier precedent garde")
+            comps[fr] = old_comps[fr]; continue
         comps[fr] = {"en": en, "fl": fl, "sport": sport, "lg": path.split("|")[0].split("/")[-1].split("+")[0], "ev": past + up, "tab": disp}
         npk = sum(1 for r in up if r.get("k"))
         total += len(up) if not only else 1000
