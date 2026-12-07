@@ -9138,6 +9138,7 @@ pronostic_en: Over 1.5 goals
 pronostic_es: Más de 1,5 goles
 cote:
 bookmaker: 1xbet
+resultat: perdu
 proba: 80-12-8
 score: 3-0
 analyse_en: Kick-off Sunday 6 December at 20:45 in Douala and Lagos, 19:45 in Accra and Dakar.
@@ -9145,11 +9146,13 @@ Milan are 4th with 30 points (29 scored, 14 conceded), recent form W-W-W-W-L. Pa
 Bookmakers make Milan big favourites (about 80% to win) and Parma concede almost 2 goals per game, so at least 2 goals in the match is very likely.
 My pick: over 1.5 goals. Bigger odds: Milan to win.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: AC Milan 1-0 Parma. Prediction lost ❌.
 analyse: Coup d'envoi dimanche 6 décembre à 20h45 à Douala, 19h45 à Abidjan et Dakar.
 Milan est 4e avec 30 points (29 buts marqués, 14 encaissés), forme récente V-V-V-V-D. Parma est 19e avec 8 points (10 buts marqués, 25 encaissés), forme récente D-D-D-V-N.
 Les bookmakers donnent Milan grand favori (environ 80 % de victoire) et Parma encaisse presque 2 buts par match : au moins 2 buts dans le match est très probable.
 Mon choix : plus de 1,5 buts. Option plus grosse cote : victoire de Milan.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Milan 1-0 Parma. Pronostic perdu ❌.
 ---
 date: 2026-12-06 21:00
 competition: Liga
@@ -9160,6 +9163,7 @@ pronostic_en: Atlético Madrid or draw
 pronostic_es: Atlético de Madrid o empate
 cote:
 bookmaker: 1xbet
+resultat: perdu
 proba: 64-22-14
 score: 2-1
 analyse_en: Kick-off Sunday 6 December at 21:00 in Douala and Lagos, 20:00 in Accra and Dakar.
@@ -9167,11 +9171,13 @@ Atlético Madrid are 3rd with 34 points (30 scored, 14 conceded), recent form L-
 Atlético start as favourites (about 64% to win): adding the draw covers two results out of three.
 My pick: Atlético Madrid or draw. Bigger odds: Atlético Madrid to win.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Atlético Madrid 5-6 Real Betis. Prediction lost ❌.
 analyse: Coup d'envoi dimanche 6 décembre à 21h00 à Douala, 20h00 à Abidjan et Dakar.
 Atlético Madrid est 3e avec 34 points (30 buts marqués, 14 encaissés), forme récente D-V-V-V-D. Le Real Betis est 4e avec 27 points (21 buts marqués, 17 encaissés), forme récente V-D-V-N-V.
 L'Atlético part favori (environ 64 % de victoire) : avec le match nul en plus, ce pari couvre deux résultats sur trois.
 Mon choix : Atlético Madrid ou match nul. Option plus grosse cote : victoire de l'Atlético.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Atlético Madrid 5-6 Real Betis. Pronostic perdu ❌.
 ---
 date: 2026-12-06 17:30
 competition: Premier League
@@ -9233,6 +9239,7 @@ pronostic_en: New York Knicks to win
 pronostic_es: Gana New York Knicks
 cote:
 bookmaker: 1xbet
+resultat: perdu
 proba: 78-22
 score: 113-103
 analyse_en: Tip-off Monday 7 December at 00:00 in Douala and Lagos (Sunday 18:00 in New York), 23:00 in Accra and Dakar.
@@ -9240,11 +9247,13 @@ New York Knicks (12-10) score 109.4 points per game and allow 106.1, and they ar
 Bookmakers favour New York by 10.5 points, so a home win is very likely.
 My pick: New York Knicks to win. Bigger odds: Knicks -10.5 points (handicap).
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: New York Knicks 112-115 Washington Wizards. Prediction lost ❌ (New York Knicks to win).
 analyse: Début du match lundi 7 décembre à 0h à Douala (dimanche 18h à New York), 23h à Abidjan et Dakar.
 New York Knicks (12-10) marque 109,4 points par match et en encaisse 106,1, avec un bilan de 7-5 à domicile. Washington Wizards (7-15) marque 109,9 mais encaisse 116,5 points par match, 4-8 à l'extérieur, et reste sur 4 défaites de suite.
 Les bookmakers donnent New York favori de 10,5 points : une victoire à domicile est très probable.
 Mon choix : victoire des New York Knicks. Option plus grosse cote : Knicks -10,5 points (handicap).
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : New York Knicks 112-115 Washington Wizards. Pronostic perdu ❌ (New York Knicks gagnent).
 ---
 date: 2026-12-07 01:00
 competition: NBA
@@ -9256,6 +9265,7 @@ pronostic_en: Lakers over 108.5 points
 pronostic_es: Lakers más de 108,5 puntos
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 45-55
 score: 111-115
 analyse_en: Tip-off Monday 7 December at 01:00 in Douala and Lagos (Sunday 19:00 in Oklahoma City), 00:00 in Accra and Dakar.
@@ -9263,11 +9273,13 @@ Los Angeles Lakers (17-5) score 117.4 points per game and are 9-3 on the road; O
 The Lakers are slight favourites (-2.5), and their scoring average is well above 108.5, so this is a safe margin.
 My pick: Lakers over 108.5 points. Bigger odds: Lakers to win.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Oklahoma City Thunder 113-117 Los Angeles Lakers. Prediction won ✅: Lakers over 108.5 points.
 analyse: Début du match lundi 7 décembre à 1h à Douala (dimanche 19h à Oklahoma City), 0h à Abidjan et Dakar.
 Los Angeles Lakers (17-5) marque 117,4 points par match et est à 9-3 à l'extérieur ; Oklahoma City Thunder (11-11) encaisse 110,7 points par match.
 Les Lakers sont légers favoris (-2,5) et leur moyenne de points est bien au-dessus de 108,5 : la marge est confortable.
 Mon choix : Lakers plus de 108,5 points. Option plus grosse cote : victoire des Lakers.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Oklahoma City Thunder 113-117 Los Angeles Lakers. Pronostic gagné ✅ : Lakers plus de 108,5 points.
 ---
 date: 2026-12-07 00:00
 competition: NBA
@@ -9279,6 +9291,7 @@ pronostic_en: Over 214.5 points
 pronostic_es: Más de 214,5 puntos
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 52-48
 score: 114-111
 analyse_en: Tip-off Monday 7 December at 00:00 in Douala and Lagos (Sunday 18:00 in Cleveland), 23:00 in Accra and Dakar.
@@ -9286,8 +9299,10 @@ Cleveland Cavaliers (10-12) score 116.9 points per game and allow 117.0. Orlando
 The bookmakers set the total at 223.5 points and the two teams' averages point to about 225, so over 214.5 keeps a comfortable margin.
 My pick: over 214.5 points. Bigger odds: over 223.5 points.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Cleveland Cavaliers 105-118 Orlando Magic. Prediction won ✅: Over 214.5 points.
 analyse: Début du match lundi 7 décembre à 0h à Douala (dimanche 18h à Cleveland), 23h à Abidjan et Dakar.
 Cleveland Cavaliers (10-12) marque 116,9 points par match et en encaisse 117,0. Orlando Magic (10-10) en marque 107,7 et en encaisse 109,9, avec 3 victoires de suite.
 Les bookmakers fixent le total à 223,5 points et les moyennes des deux équipes donnent environ 225 : plus de 214,5 laisse une belle marge.
 Mon choix : plus de 214,5 points. Option plus grosse cote : plus de 223,5 points.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Cleveland Cavaliers 105-118 Orlando Magic. Pronostic gagné ✅ : Plus de 214,5 points dans le match.
