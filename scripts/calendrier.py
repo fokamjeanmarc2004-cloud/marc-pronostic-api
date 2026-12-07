@@ -72,6 +72,8 @@ LEAGUES = [
     ("Championnat d'Égypte", "Egyptian Premier League", "🇪🇬", F, "ls:egypt/premier-league", 240),
     ("Championnat d'Afrique du Sud", "South African Premiership", "🇿🇦", F, "soccer/rsa.1", 240),
     ("Elite One Cameroun", "Elite One (Cameroon)", "🇨🇲", F, "ls:cameroon/elite-1", 240),
+    ("Ligue 1 Côte d'Ivoire", "Ivory Coast Ligue 1", "🇨🇮", F, "s365:7302", 240),
+    ("Ligue 1 Sénégal", "Senegal Ligue 1", "🇸🇳", F, "s365:7700", 240),
     ("Botola Pro Maroc", "Botola Pro (Morocco)", "🇲🇦", F, "ls:morocco/botola-pro", 240),
     ("Ligue 1 Algérie", "Algerian Ligue 1", "🇩🇿", F, "ls:algeria/ligue-1-2025", 240),
     ("Ligue 1 Tunisie", "Tunisian Ligue 1", "🇹🇳", F, "ls:tunisia/ligue-i", 240),
@@ -246,6 +248,70 @@ def ls_events(path, days):
     return out
 
 
+# ------------------------------------------------------------------ 365scores (Cote d'Ivoire, Senegal)
+# Chemin "s365:<id competition>". Ces ligues publient leur programme journee par journee :
+# les matchs apparaissent ici des que la ligue les annonce.
+S365 = "https://webws.365scores.com/web/{}/?appTypeId=5&langId=1&timezoneName=Africa/Douala&competitions={}"
+def s365_get(kind, cid):
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(S365.format(kind, cid), headers=HEADERS)
+            with urllib.request.urlopen(req, timeout=40) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            if e.code in (400, 404, 410): break
+        except Exception:
+            pass
+        time.sleep(3 + attempt * 3)
+    log(f"   ! 365scores {kind} {cid} injoignable")
+    return None
+
+
+def s365_standings(path):
+    d = s365_get("standings", path[5:]) or {}
+    groups, table = [], {}
+    for st in d.get("standings", [])[:1]:
+        rows = []
+        for r in st.get("rows", []):
+            c = r.get("competitor", {})
+            row = {"id": "s" + str(c.get("id")), "n": c.get("name", "?"), "gp": int(r.get("gamePlayed", 0) or 0),
+                   "w": int(r.get("gamesWon", 0) or 0), "d": int(r.get("gamesEven", 0) or 0), "l": int(r.get("gamesLost", 0) or 0), "otl": 0,
+                   "pts": int(r.get("points", 0) or 0), "pf": float(r.get("for", 0) or 0), "pa": float(r.get("against", 0) or 0),
+                   "rk": int(r.get("position", 0) or 0)}
+            rows.append(row); table[row["id"]] = row
+        rows.sort(key=lambda r: r["rk"] or 999)
+        groups.append({"n": "", "rows": rows})
+    return groups, table
+
+
+def s365_events(path, days):
+    cid = path[5:]; out, seen = [], set()
+    lo = NOW - datetime.timedelta(days=KEEP_PAST); hi = NOW + datetime.timedelta(days=days)
+    for kind in ("games/results", "games/fixtures"):
+        for g in (s365_get(kind, cid) or {}).get("games", []) or []:
+            try:
+                if g["id"] in seen: continue
+                seen.add(g["id"])
+                t = datetime.datetime.fromisoformat(g["startTime"]).astimezone(UTC)
+                if not (lo <= t <= hi): continue
+                sg, txt = g.get("statusGroup"), (g.get("statusText") or "").lower()
+                if any(w in txt for w in ("postp", "cancel", "abandon", "suspend", "delay")): name, state = "STATUS_POSTPONED", "post"
+                elif sg == 4: name, state = "STATUS_FINAL", "post"
+                elif sg == 3: name, state = "STATUS_IN_PROGRESS", "in"
+                else: name, state = "STATUS_SCHEDULED", "pre"
+                hc, ac = g["homeCompetitor"], g["awayCompetitor"]
+                sc = lambda c: c.get("score") if (c.get("score") is not None and c.get("score") >= 0) else None
+                out.append({"id": "s" + str(g["id"]), "date": t.strftime("%Y-%m-%dT%H:%MZ"),
+                            "status": {"type": {"state": state, "name": name, "completed": state == "post"}},
+                            "competitions": [{"competitors": [
+                                {"homeAway": "home", "team": {"id": "s" + str(hc.get("id")), "displayName": hc.get("name")}, "score": sc(hc)},
+                                {"homeAway": "away", "team": {"id": "s" + str(ac.get("id")), "displayName": ac.get("name")}, "score": sc(ac)}]}]})
+            except (KeyError, ValueError, TypeError):
+                continue
+        time.sleep(0.8)
+    return out
+
+
 # ------------------------------------------------------------------ classements
 def stat_map(entry):
     out = {}
@@ -260,6 +326,7 @@ def stat_map(entry):
 def standings(path, season=None):
     """Renvoie (groupes pour l'affichage, table par id d'equipe)."""
     if path.startswith("ls:"): return ls_standings(path)
+    if path.startswith("s365:"): return s365_standings(path)
     sport, lg = path.split("/")
     q = f"/apis/v2/sports/{sport}/{lg}/standings" + (f"?season={season}" if season else "")
     d = get(q)
@@ -391,6 +458,7 @@ def verdict(code, hs, as_):
 def events(path, days):
     """Foot et MLB : un mois par requete. NBA / NHL / NFL : un jour par requete (ESPN coupe les gros mois)."""
     if path.startswith("ls:"): return ls_events(path, days)
+    if path.startswith("s365:"): return s365_events(path, days)
     out, seen = [], set()
     start = (NOW - datetime.timedelta(days=KEEP_PAST)).date()
     end = (NOW + datetime.timedelta(days=days)).date()
@@ -469,7 +537,7 @@ def main():
                 hm = next(x for x in cs if x.get("homeAway") == "home"); aw = next(x for x in cs if x.get("homeAway") == "away")
                 ht, at = hm["team"], aw["team"]
                 h, a = ht.get("displayName") or ht.get("name"), at.get("displayName") or at.get("name")
-                if not h or not a or "TBD" in (h + a) or ("/" in h + a and not str(ev["id"]).startswith("ls")): continue  # "Vainqueur A/B" ESPN
+                if not h or not a or "TBD" in (h + a) or ("/" in h + a and not str(ev["id"]).startswith(("ls", "s"))): continue  # "Vainqueur A/B" ESPN
                 dt = dla(ev["date"])
                 st = ev.get("status", {}).get("type", {})
                 state = st.get("state", "pre")

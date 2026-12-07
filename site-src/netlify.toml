@@ -168,6 +168,12 @@
   force = true
 
 [[redirects]]
+  from = "/africa-cup-of-nations-2027-predictions"
+  to = "/africa-cup-of-nations-2027-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/afroparie-codigo-promocional"
   to = "/afroparie-codigo-promocional.html"
   status = 301
@@ -206,6 +212,12 @@
 [[redirects]]
   from = "/all-competitions"
   to = "/all-competitions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/allsvenskan-predictions"
+  to = "/allsvenskan-predictions.html"
   status = 301
   force = true
 
@@ -402,6 +414,12 @@
   force = true
 
 [[redirects]]
+  from = "/brasileirao-predictions"
+  to = "/brasileirao-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/brentford-predictions"
   to = "/brentford-predictions.html"
   status = 301
@@ -488,6 +506,12 @@
 [[redirects]]
   from = "/chicago-bulls-predictions"
   to = "/chicago-bulls-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/chinese-super-league-predictions"
+  to = "/chinese-super-league-predictions.html"
   status = 301
   force = true
 
@@ -680,6 +704,18 @@
 [[redirects]]
   from = "/copa-del-rey-predictions"
   to = "/copa-del-rey-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/copa-libertadores-predictions"
+  to = "/copa-libertadores-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/copa-sudamericana-predictions"
+  to = "/copa-sudamericana-predictions.html"
   status = 301
   force = true
 
@@ -966,6 +1002,12 @@
   force = true
 
 [[redirects]]
+  from = "/ivory-coast-ligue-1-predictions"
+  to = "/ivory-coast-ligue-1-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/j1-league-predictions"
   to = "/j1-league-predictions.html"
   status = 301
@@ -992,6 +1034,12 @@
 [[redirects]]
   from = "/juventus-predictions"
   to = "/juventus-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/k-league-1-predictions"
+  to = "/k-league-1-predictions.html"
   status = 301
   force = true
 
@@ -3450,6 +3498,12 @@
   force = true
 
 [[redirects]]
+  from = "/pronostic-allsvenskan"
+  to = "/pronostic-allsvenskan.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronostic-andorra-leganes-2026-11-20"
   to = "/pronostic-andorra-leganes-2026-11-20.html"
   status = 301
@@ -3852,6 +3906,12 @@
   force = true
 
 [[redirects]]
+  from = "/pronostic-brasileirao"
+  to = "/pronostic-brasileirao.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronostic-brentford-arsenal-2026-12-02"
   to = "/pronostic-brentford-arsenal-2026-12-02.html"
   status = 301
@@ -4104,6 +4164,12 @@
   force = true
 
 [[redirects]]
+  from = "/pronostic-chinese-super-league"
+  to = "/pronostic-chinese-super-league.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronostic-chypre-montenegro-2026-11-15"
   to = "/pronostic-chypre-montenegro-2026-11-15.html"
   status = 301
@@ -4170,6 +4236,18 @@
   force = true
 
 [[redirects]]
+  from = "/pronostic-copa-libertadores"
+  to = "/pronostic-copa-libertadores.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-copa-sudamericana"
+  to = "/pronostic-copa-sudamericana.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronostic-coppa-italia"
   to = "/pronostic-coppa-italia.html"
   status = 301
@@ -4178,6 +4256,12 @@
 [[redirects]]
   from = "/pronostic-cordoba-real-oviedo-2026-11-22"
   to = "/pronostic-cordoba-real-oviedo-2026-11-22.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-coupe-d-afrique-des-nations-2027"
+  to = "/pronostic-coupe-d-afrique-des-nations-2027.html"
   status = 301
   force = true
 
@@ -4806,6 +4890,12 @@
   force = true
 
 [[redirects]]
+  from = "/pronostic-k-league-1"
+  to = "/pronostic-k-league-1.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronostic-kaa-gent-red-star-belgrade-2026-11-26"
   to = "/pronostic-kaa-gent-red-star-belgrade-2026-11-26.html"
   status = 301
@@ -5000,6 +5090,18 @@
 [[redirects]]
   from = "/pronostic-ligue-1-burkina-faso"
   to = "/pronostic-ligue-1-burkina-faso.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-ligue-1-cote-d-ivoire"
+  to = "/pronostic-ligue-1-cote-d-ivoire.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-ligue-1-senegal"
+  to = "/pronostic-ligue-1-senegal.html"
   status = 301
   force = true
 
@@ -6638,6 +6740,12 @@
 [[redirects]]
   from = "/segunda-division-predictions"
   to = "/segunda-division-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/senegal-ligue-1-predictions"
+  to = "/senegal-ligue-1-predictions.html"
   status = 301
   force = true
 

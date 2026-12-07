@@ -7402,7 +7402,8 @@ def cal_table(comp, lang):
 def cal_section(comp, lang, limit=None, link=None):
     if comp not in CAL: return ""
     T = _CAL_T[lang]; up = cal_up(comp); won = cal_won(comp)
-    if not up and not won: return ""
+    past = [] if (up or won) else sorted([e for e in CAL[comp].get("ev", []) if e.get("fs")], key=lambda e: e["t"], reverse=True)[:12]
+    if not up and not won and not (limit is None and (past or CAL[comp].get("tab"))): return ""
     nm = comp if lang == "fr" else COMP_L.get(comp, {}).get("en", CAL[comp].get("en", comp))
     sp = _CAL_SP.get(CAL[comp].get("sport"), "⚽")
     if limit:
@@ -7413,6 +7414,9 @@ def cal_section(comp, lang, limit=None, link=None):
     h += _cal_months(up, lang) if up else ""
     if won:
         h += f'<h3>{T["won"]}</h3><div class="calmo">' + "".join(cal_row(e, lang) for e in won) + "</div>"
+    if past:
+        h += (f'<h3>{"Derniers résultats" if lang == "fr" else "Latest results"}</h3><div class="calmo">'
+              + "".join(f'<div class="calr"><span class="calt">{_cal_when(e, lang)}</span><span class="calm"><b>{html.escape(_cal_tn(e, "h", lang))} {html.escape(e["fs"])} {html.escape(_cal_tn(e, "a", lang))}</b></span><span class="calc"></span></div>' for e in past) + "</div>")
     h += cal_table(comp, lang) + f'<p class="calnote">{T["note"]}</p></section>'
     return h
 def cal_day_html(d, lang, foot_only=True):
@@ -7440,6 +7444,11 @@ def _cal_intro(comp, lang):
     nm = comp if fr else COMP_L.get(comp, {}).get("en", c.get("en", comp))
     lead = [r[1] for t in (c.get("tab") or [])[:1] for r in t["rows"][:3]]
     up = cal_up(comp)
+    if not up:
+        s = (f"Résultats et classement de {nm}. La ligue publie son programme journée par journée : les prochains matchs et mon pronostic pour chacun ({_CAL_MK[sp][0]}) apparaissent ici dès leur annonce." if fr
+             else f"{nm} results and table. The league publishes its fixtures one matchday at a time: the next games and my prediction for each one ({_CAL_MK[sp][1]}) appear here as soon as they are announced.")
+        if lead: s += (f" En tête du classement : {', '.join(lead)}." if fr else f" Top of the table: {', '.join(lead)}.")
+        return s
     if fr:
         s = f"Tous les matchs de {nm} déjà programmés ({len(up)} à venir), avec mon pronostic pour chacun : {_CAL_MK[sp][0]}. Le calendrier se met à jour chaque jour et les résultats sont ajoutés après chaque match."
         if lead: s += f" En tête du classement : {', '.join(lead[:-1])} et {lead[-1]}." if len(lead) > 1 else f" En tête du classement : {lead[0]}."
@@ -7451,7 +7460,7 @@ def _cal_intro(comp, lang):
     return s
 _used = {v[0] for v in COMP_PAGES.values()} | {v[1] for v in COMP_PAGES.values()}
 for _c, _v in CAL.items():
-    if _c in COMP_PAGES or not (cal_up(_c) or cal_won(_c)): continue
+    if _c in COMP_PAGES or not (cal_up(_c) or cal_won(_c) or _v.get("tab")): continue
     _en = re.sub(r"\s*\(.*?\)", "", _v.get("en", _c))
     _fs, _es = "pronostic-" + _cal_slug(_c), _cal_slug(_en) + "-predictions"
     if _fs in _used: _fs += "-calendrier"
@@ -7461,7 +7470,7 @@ for _c, _v in CAL.items():
     COMP_L.setdefault(_c, {}).setdefault("en", _v.get("en", _c))
 
 def _comp_ms(comp): return [m for m in MATCHS if m.get("competition") == comp]
-def comp_page_ok(comp): return comp in COMP_PAGES and (len(_comp_ms(comp)) >= 3 or bool(cal_up(comp)) or bool(cal_won(comp)))
+def comp_page_ok(comp): return comp in COMP_PAGES and (len(_comp_ms(comp)) >= 3 or bool(cal_up(comp)) or bool(cal_won(comp)) or bool((CAL.get(comp) or {}).get("tab")))
 def comp_link(comp, lang="fr"):
     if not comp_page_ok(comp):
         return html.escape(COMP_L.get(comp, {}).get(lang, comp) if lang != "fr" else comp)
@@ -8462,7 +8471,8 @@ COMP_CAT = [
    ("Bundesliga autrichienne", "Austrian Bundesliga", "🇦🇹"), ("Super League Suisse", "Swiss Super League", "🇨🇭"), ("Superliga Danemark", "Danish Superliga", "🇩🇰"),
    ("Allsvenskan", "Allsvenskan (Sweden)", "🇸🇪"), ("Eliteserien", "Eliteserien (Norway)", "🇳🇴")]),
  ("Afrique", "Africa", [("Ligue des champions CAF", "CAF Champions League", "🌍"), ("Coupe de la Confédération CAF", "CAF Confederation Cup", "🌍"),
-   ("Elite One Cameroun", "Elite One (Cameroon)", "🇨🇲"), ("Championnat d'Égypte", "Egyptian Premier League", "🇪🇬"), ("Botola Pro Maroc", "Botola Pro (Morocco)", "🇲🇦"),
+   ("Elite One Cameroun", "Elite One (Cameroon)", "🇨🇲"), ("Ligue 1 Côte d'Ivoire", "Ivory Coast Ligue 1", "🇨🇮"), ("Ligue 1 Sénégal", "Senegal Ligue 1", "🇸🇳"),
+   ("Championnat d'Égypte", "Egyptian Premier League", "🇪🇬"), ("Botola Pro Maroc", "Botola Pro (Morocco)", "🇲🇦"),
    ("Ligue 1 Algérie", "Algerian Ligue 1", "🇩🇿"), ("Ligue 1 Tunisie", "Tunisian Ligue 1", "🇹🇳"), ("Championnat d'Afrique du Sud", "South African Premiership", "🇿🇦"),
    ("NPFL Nigeria", "NPFL (Nigeria)", "🇳🇬"), ("Ghana Premier League", "Ghana Premier League", "🇬🇭"), ("Ligue 1 Bénin", "Benin Ligue 1", "🇧🇯"),
    ("Ligue 1 Burkina Faso", "Burkina Faso Ligue 1", "🇧🇫"), ("Championnat du Gabon", "Gabon National Championship", "🇬🇦"), ("Kenya Premier League", "Kenyan Premier League", "🇰🇪")]),
