@@ -9467,6 +9467,7 @@ pronostic_en: Over 1.5 goals
 pronostic_es: Más de 1,5 goles
 cote:
 bookmaker: 1xbet
+resultat: perdu
 proba: 40-27-33
 score: 2-1
 analyse_en: Kick-off Wednesday 9 December: 18:45 in Douala and Lagos, 17:45 in London, Accra and Dakar.
@@ -9474,11 +9475,13 @@ Real Betis are 6th (4-0-1) with 10 goals scored and 6 conceded in 5 games, recen
 The bookmakers set the total at 3.5 goals and Como score 4 goals per game, so at least 2 goals in the match is very likely.
 My pick: Over 1.5 goals. Bigger odds: Over 2.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Real Betis 0-0 Como. Prediction lost ❌.
 analyse: Coup d'envoi mercredi 9 décembre : 18h45 à Douala, 17h45 à Londres, Abidjan et Dakar.
 Le Real Betis est 6e (4-0-1) avec 10 buts marqués et 6 encaissés en 5 matchs, forme récente V-V-D-V-N. Como est 3e (4-0-1) avec 20 buts marqués en 5 matchs (4 par match), forme récente D-D-V-V-V.
 Les bookmakers fixent le total à 3,5 buts et Como marque 4 buts par match : au moins 2 buts dans le match est très probable.
 Mon choix : Plus de 1,5 but dans le match. Option plus grosse cote : Plus de 2,5 buts.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Real Betis 0-0 Como. Pronostic perdu ❌.
 ---
 date: 2026-12-09 21:00
 competition: Ligue des Champions
