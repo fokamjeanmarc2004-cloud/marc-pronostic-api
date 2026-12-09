@@ -10206,8 +10206,7 @@ print(f"  rappels 18+ allégés dans {_n18} page(s)")
 APPLI_SLUG = "appli.html"
 # Fichiers APK deposes par Marc dans son canal Telegram d'applis : colle ici le lien du message de chaque appli
 # (clic droit / appui long sur le message -> « Copier le lien », ex. https://t.me/cousinmarc_applis/5). Vide = bouton cache.
-APK_TG = {"1xBet": "", "Melbet": "", "Paripesa": "", "Megapari": "", "WinWin": "", "BetAndYou": "", "Betwiner": "",
-          "Linebet": "", "1xBit": "", "Fastparie": "", "Afroparie": "", "1win": "", "GoldPari": ""}
+APK_TG = {"1xBet": "https://t.me/APPK_CM/11", "Melbet": "https://t.me/APPK_CM/9", "Paripesa": "https://t.me/APPK_CM/4", "Megapari": "https://t.me/APPK_CM/5", "WinWin": "https://t.me/APPK_CM/10", "BetAndYou": "https://t.me/APPK_CM/3", "Betwiner": "https://t.me/APPK_CM/7", "Linebet": "https://t.me/APPK_CM/8", "1xBit": "", "Fastparie": "", "Afroparie": "", "1win": "", "GoldPari": ""}
 def appli_page():
     bks = []
     for b in BOOKMAKERS:
