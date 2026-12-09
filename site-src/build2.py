@@ -10307,13 +10307,13 @@ var T=EN?{sub:"Betting apps + today's picks",share:"📤 Share",code:"My promo c
  soon:"Upcoming",live:"In play",win:"✅ Won",lose:"❌ Lost",vh:"Cousin Marc VIP",vl:"Higher odds every day, sent privately on Telegram. Pay with Mobile Money or crypto.",
  plans:{w1:"7 days",m1:"1 month",m3:"3 months",y1:"1 year"},best:"Best price",vipgo:"Join the VIP on Telegram",vipmore:"See the VIP page (payment, proof)",
  foot:"18+ · Bet responsibly, only what you can afford to lose.",ta:"Apps",tp:"Picks",tv:"VIP",none:"No match found.",nom:"New picks are coming soon.",
- msg:"All betting apps with the FFN promo code + Cousin Marc's picks of the day 👉 "}
+ msg:"All betting apps with the FFN promo code + Cousin Marc's picks of the day. Open the bot and tap 📱 Applis & Pronos 👉 "}
 :{sub:"Applis de paris + pronos du jour",share:"📤 Partager",code:"Mon code promo sur toutes les applis",copy:"Copier",copied:"Code copié ✔",q:"Chercher un bookmaker…",
  join:"S'inscrire",app:"Télécharger",tga:"📥 Avoir l'appli (Android) dans Telegram",site:"Ouvrir le site",guide:"Comment s'inscrire avec le code",ph:"Pronos du jour",pl:"Mes pronostics d'aujourd'hui et de demain. Touche un match pour l'analyse complète.",
  soon:"À venir",live:"En cours",win:"✅ Gagné",lose:"❌ Perdu",vh:"VIP Cousin Marc",vl:"Des cotes plus fortes chaque jour, envoyées en privé sur Telegram. Paiement Mobile Money ou crypto.",
  plans:{w1:"7 jours",m1:"1 mois",m3:"3 mois",y1:"1 an"},best:"Meilleur prix",vipgo:"Rejoindre le VIP sur Telegram",vipmore:"Voir la page VIP (paiement, preuves)",
  foot:"18+ · Parie de façon responsable, seulement ce que tu peux te permettre de perdre.",ta:"Applis",tp:"Pronos",tv:"VIP",none:"Aucun bookmaker trouvé.",nom:"Les prochains pronos arrivent bientôt.",
- msg:"Toutes les applis de paris avec le code promo FFN + les pronos du jour de Cousin Marc 👉 "};
+ msg:"Toutes les applis de paris avec le code promo FFN + les pronos du jour de Cousin Marc. Ouvre le bot et touche 📱 Applis & Pronos 👉 "};
 document.documentElement.lang=EN?"en":"fr";
 function $(i){return document.getElementById(i)}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
@@ -10355,7 +10355,8 @@ function show(p){document.querySelectorAll(".tabs button").forEach(function(b){b
  document.querySelectorAll(".pane").forEach(function(s){s.classList.toggle("on",s.id==="p-"+p)});scrollTo(0,0);
  if(inTg&&tg.HapticFeedback)tg.HapticFeedback.selectionChanged();try{history.replaceState(null,"","#"+p)}catch(e){}}
 var h=(location.hash||"").slice(1)||(inTg&&tg.initDataUnsafe.start_param)||"";if(/^(apps|pronos|vip)$/.test(h))show(h);
-$("share").addEventListener("click",function(){var url=D.base+"/appli.html",txt=T.msg+url;
+$("share").addEventListener("click",function(){var url="https://t.me/CousinMarcProno_bot",txt=T.msg+url+"
+🌐 "+D.base+"/appli.html";
  if(inTg){open("https://t.me/share/url?url="+encodeURIComponent(url)+"&text="+encodeURIComponent(T.msg.trim()))}
  else if(navigator.share){navigator.share({title:"Cousin Marc",text:T.msg,url:url}).catch(function(){})}
  else open("https://wa.me/?text="+encodeURIComponent(txt))});
