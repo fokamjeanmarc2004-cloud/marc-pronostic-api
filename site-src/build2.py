@@ -10354,8 +10354,7 @@ function show(p){document.querySelectorAll(".tabs button").forEach(function(b){b
  document.querySelectorAll(".pane").forEach(function(s){s.classList.toggle("on",s.id==="p-"+p)});scrollTo(0,0);
  if(inTg&&tg.HapticFeedback)tg.HapticFeedback.selectionChanged();try{history.replaceState(null,"","#"+p)}catch(e){}}
 var h=(location.hash||"").slice(1)||(inTg&&tg.initDataUnsafe.start_param)||"";if(/^(apps|pronos|vip)$/.test(h))show(h);
-$("share").addEventListener("click",function(){var url="https://t.me/CousinMarcProno_bot",txt=T.msg+url+"
-🌐 "+D.base+"/appli.html";
+$("share").addEventListener("click",function(){var url="https://t.me/CousinMarcProno_bot",txt=T.msg+url+" · 🌐 "+D.base+"/appli.html";
  if(inTg){open("https://t.me/share/url?url="+encodeURIComponent(url)+"&text="+encodeURIComponent(T.msg.trim()))}
  else if(navigator.share){navigator.share({title:"Cousin Marc",text:T.msg,url:url}).catch(function(){})}
  else open("https://wa.me/?text="+encodeURIComponent(txt))});
