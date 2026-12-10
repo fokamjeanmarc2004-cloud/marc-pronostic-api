@@ -1,0 +1,130 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cousin Marc · Applis de paris + pronos du jour</title>
+<meta name="description" content="Toutes les applis de paris avec le code promo FFN, les pronostics du jour et le VIP Cousin Marc, dans une seule page.">
+<meta name="robots" content="noindex,follow"><link rel="canonical" href="https://cousinmarc-pronostic.com/codes-promo.html">
+<meta property="og:title" content="Cousin Marc · toutes les applis de paris + pronos du jour">
+<meta property="og:description" content="Télécharge les applis avec le code FFN, vois les pronos du jour, rejoins le VIP.">
+<meta property="og:image" content="https://cousinmarc-pronostic.com/logo-cm-96.png">
+<meta name="theme-color" content="#0b0f14"><link rel="icon" href="logo-cm-96.png">
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0b0f14;--card:#141a22;--line:#232c38;--tx:#eef2f6;--mu:#9aa6b5;--gold:#fbbf24;--act:#f97316;--ok:#22c55e;--ko:#ef4444}
+html,body{background:var(--bg);color:var(--tx);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body{padding:0 0 calc(76px + env(safe-area-inset-bottom))}
+a{color:inherit;text-decoration:none}
+.top{display:flex;align-items:center;gap:10px;padding:14px 16px 8px}
+.top img{width:40px;height:40px;border-radius:50%}
+.top b{display:block;font-size:16px}.top small{color:var(--mu);font-size:13px}
+.share{margin-left:auto;border:1px solid var(--line);background:var(--card);color:var(--tx);border-radius:999px;padding:8px 12px;font-size:13px;cursor:pointer}
+.pane{display:none;padding:6px 14px 10px}.pane.on{display:block}
+h2{font-size:18px;margin:8px 2px 4px}.lead{color:var(--mu);font-size:13.5px;margin:0 2px 12px}
+.ffn{display:flex;align-items:center;justify-content:space-between;gap:10px;background:linear-gradient(135deg,#1d1606,#141a22);border:1px solid #5b4310;border-radius:14px;padding:12px 14px;margin-bottom:12px}
+.ffn span{font-size:13px;color:var(--mu)}.ffn strong{display:block;color:var(--gold);font-size:26px;letter-spacing:2px}
+.search{width:100%;background:var(--card);border:1px solid var(--line);color:var(--tx);border-radius:12px;padding:11px 13px;font-size:15px;margin-bottom:10px}
+.bk{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:10px}
+.bkh{display:flex;align-items:center;gap:10px}
+.lg{width:44px;height:44px;border-radius:10px;flex:none;display:grid;place-items:center;font-weight:800;font-size:15px;overflow:hidden}
+.lg img{width:44px;height:44px;object-fit:cover}
+.bkh b{font-size:16px}.bkh p{color:var(--mu);font-size:13px}
+.code{display:flex;align-items:center;gap:8px;margin:10px 0}
+.code em{font-style:normal;color:var(--mu);font-size:13px}
+.code strong{color:var(--gold);font-size:18px;letter-spacing:1px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;border-radius:11px;padding:0 14px;font-weight:700;font-size:14.5px;border:0;cursor:pointer}
+.cp{margin-left:auto;background:transparent;border:1.5px solid var(--gold);color:var(--gold);min-height:38px;padding:0 12px}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row .btn{flex:1 1 120px}
+.go{background:var(--act);color:#fff}.tga{flex:1 1 100%;background:#229ED9;color:#fff}.dl{background:#1f2937;color:var(--tx);border:1px solid var(--line)}
+.mini{display:block;text-align:center;color:var(--mu);font-size:12.5px;margin-top:8px;text-decoration:underline}
+.m{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:10px}
+.mt{color:var(--mu);font-size:12.5px;display:flex;justify-content:space-between;gap:8px}
+.mn{font-weight:700;font-size:15.5px;margin:5px 0}
+.mp{display:flex;align-items:center;gap:8px;background:#0f141b;border-radius:10px;padding:8px 10px}
+.mp span{flex:1}.mp b{color:var(--gold)}
+.st{font-size:12px;font-weight:700;border-radius:999px;padding:2px 8px;background:#1f2937;color:var(--mu)}
+.st.win{background:#0f2e1b;color:var(--ok)}.st.lose{background:#2e1212;color:var(--ko)}.st.live{background:#2e1f07;color:var(--gold)}
+.plan{display:flex;align-items:center;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px;margin-bottom:9px}
+.plan b{font-size:15.5px}.plan span{color:var(--mu);font-size:13px;display:block}.plan strong{color:var(--gold);font-size:16px;text-align:right}
+.plan.best{border-color:#5b4310}
+.tabs{position:fixed;left:0;right:0;bottom:0;display:flex;background:#0e131a;border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom));z-index:5}
+.tabs button{flex:1;background:none;border:0;color:var(--mu);font-size:12px;font-weight:600;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 0;border-radius:10px;cursor:pointer}
+.tabs button i{font-style:normal;font-size:21px}.tabs button.on{color:var(--gold);background:#161d27}
+.foot{color:var(--mu);font-size:12px;text-align:center;padding:14px 10px 4px}
+.toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);background:var(--gold);color:#111;font-weight:700;border-radius:999px;padding:9px 16px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
+.toast.on{opacity:1}
+.empty{color:var(--mu);text-align:center;padding:20px}
+</style></head><body>
+<header class="top"><img src="logo-cm-96.png" alt="" width="40" height="40"><div><b id="hi">Cousin Marc</b><small id="sub"></small></div>
+<button class="share" id="share" type="button"></button></header>
+<section class="pane on" id="p-apps"><div class="ffn"><div><span id="t-code"></span><strong>FFN</strong></div><button class="btn cp" type="button" data-copy="FFN" id="t-copyffn"></button></div>
+<input class="search" id="q" type="search" autocomplete="off"><div id="bks"></div></section>
+<section class="pane" id="p-pronos"><h2 id="t-ph"></h2><p class="lead" id="t-pl"></p><div id="ms"></div></section>
+<section class="pane" id="p-vip"><h2 id="t-vh"></h2><p class="lead" id="t-vl"></p><div id="plans"></div>
+<div class="row" style="margin-top:6px"><a class="btn go" id="vipgo" href="#"></a></div><a class="mini" id="vipmore" href="#"></a></section>
+<p class="foot" id="t-foot"></p>
+<nav class="tabs"><button type="button" class="on" data-p="apps"><i>📱</i><span id="t-ta"></span></button><button type="button" data-p="pronos"><i>⚽</i><span id="t-tp"></span></button><button type="button" data-p="vip"><i>👑</i><span id="t-tv"></span></button></nav>
+<div class="toast" id="toast"></div>
+<script>var D={"bk": [{"n": "1xBet", "c": "FFN", "s": "https://tinyurl.com/3vptk7a4", "a": [["Application", "https://tinyurl.com/7vucc2fu"]], "bf": "300% jusqu'à 300 000 FCFA", "be": "300% up to 300,000 FCFA", "l": "logos/1xbet.png", "col": "#3b8ef0", "gf": "code-promo-1xbet.html", "ge": "1xbet-promo-code.html", "tg": "https://t.me/APPK_CM/11"}, {"n": "Melbet", "c": "FFN", "s": "https://tinyurl.com/48f3ukrb", "a": [["Application", "https://tinyurl.com/4nsmfukc"]], "bf": "300% jusqu'à 300 000 FCFA", "be": "300% up to 300,000 FCFA", "l": "logos/melbet.png", "col": "#ffd23f", "gf": "code-promo-melbet.html", "ge": "melbet-promo-code.html", "tg": "https://t.me/APPK_CM/9"}, {"n": "Paripesa", "c": "FFN", "s": "https://paripesa.bet/flex4", "a": [["Application", "https://paripesa.bet/cousinmarc"]], "bf": "300% jusqu'à 300 000 FCFA", "be": "300% up to 300,000 FCFA", "l": "logos/paripesa.png", "col": "#ff7a2f", "gf": "code-promo-paripesa.html", "ge": "paripesa-promo-code.html", "tg": "https://t.me/APPK_CM/4"}, {"n": "Megapari", "c": "FFN", "s": "https://4646532.megapari-359310.net", "a": [], "bf": "300% jusqu'à 300 000 FCFA", "be": "300% up to 300,000 FCFA", "l": "logos/megapari.png", "col": "#e23b4e", "gf": "code-promo-megapari.html", "ge": "megapari-promo-code.html", "tg": "https://t.me/APPK_CM/5"}, {"n": "WinWin", "c": "FFN", "s": "https://slim.link/FFN", "a": [["Android", "https://slim.link/FFN_APK"], ["iPhone", "https://apps.apple.com/sc/app/win-win-sports-betting/id6747608407"]], "bf": "300% jusqu'à 300 000 FCFA", "be": "300% up to 300,000 FCFA", "l": "logos/winwin.png", "col": "#1fc7a0", "gf": "code-promo-winwin.html", "ge": "winwin-promo-code.html", "tg": "https://t.me/APPK_CM/10"}, {"n": "BetAndYou", "c": "FJM", "s": "https://betandyouafrica.com", "a": [], "bf": "100% sur le 1er dépôt", "be": "100% on 1st deposit", "l": "logos/betandyou.png", "col": "#6c7bff", "gf": "code-promo-betandyou.html", "ge": "betandyou-promo-code.html", "tg": "https://t.me/APPK_CM/3"}, {"n": "Betwiner", "c": "CMF", "s": "https://betwinner2.com/fr", "a": [], "bf": "100% sur le 1er dépôt", "be": "100% on 1st deposit", "l": "logos/betwiner.png", "col": "#2fc46b", "gf": "code-promo-betwiner.html", "ge": "betwiner-promo-code.html", "tg": "https://t.me/APPK_CM/7"}, {"n": "Linebet", "c": "ESS22", "s": "https://linebet.press/ess22", "a": [], "bf": "100% sur le 1er dépôt", "be": "100% on 1st deposit", "l": "logos/linebet.png", "col": "#ff4757", "gf": "code-promo-linebet.html", "ge": "linebet-promo-code.html", "tg": "https://t.me/APPK_CM/8"}, {"n": "1xBit", "c": "FFN", "s": "https://refpa04636.pro/L?tag=b_5738120m_3429c_&site=5738120&ad=3429", "a": [], "bf": "Bonus crypto jusqu'à 7 BTC", "be": "Crypto bonus up to 7 BTC", "l": "logos/1xbit.png", "col": "#0fb9c4", "gf": "code-promo-1xbit.html", "ge": "1xbit-promo-code.html", "tg": ""}, {"n": "Fastparie", "c": "FJM", "s": "https://refpa15124.com/L?tag=d_4221683m_77525c_&site=4221683&ad=77525", "a": [], "bf": "100% sur le 1er dépôt", "be": "100% on 1st deposit", "l": "logos/fastparie.png", "col": "#c026d3", "gf": "code-promo-fastparie.html", "ge": "fastparie-promo-code.html", "tg": ""}, {"n": "Afroparie", "c": "FFN", "s": "https://refpa84423.com/L?tag=d_3630898m_73229c_&site=3630898&ad=73229", "a": [], "bf": "300% jusqu'à 300 000 FCFA", "be": "300% up to 300,000 FCFA", "l": "logos/afroparie.png", "col": "#16a34a", "gf": "code-promo-afroparie.html", "ge": "afroparie-promo-code.html", "tg": ""}, {"n": "1win", "c": "ESS22", "s": "https://1win.com/", "a": [], "bf": "Jusqu'à 500% sur les 1ers dépôts", "be": "Up to 500% on first deposits", "l": "logos/1win.png", "col": "#2563eb", "gf": "code-promo-1win.html", "ge": "1win-promo-code.html", "tg": ""}, {"n": "GoldPari", "c": "FFN", "s": "https://slim.link/yHtzWdS", "a": [["Application", "https://slim.link/5gRZnVB"]], "bf": "300% jusqu'à 300 000 FCFA", "be": "300% up to 300,000 FCFA", "l": "logos/goldpari.png", "col": "#b8860b", "gf": "code-promo-goldpari.html", "ge": "goldpari-promo-code.html", "tg": ""}], "m": [{"t": 1796924700000, "cf": "Ligue Europa", "ce": "Europa League", "e1": "Anderlecht", "e2": "TSG Hoffenheim", "e1e": "Anderlecht", "e2e": "TSG Hoffenheim", "pf": "Plus de 1,5 but dans le match", "pe": "Over 1.5 goals", "o": "", "r": "", "u": "pronostic-anderlecht-tsg-hoffenheim-2026-12-10.html", "sp": "", "bk": "1xBet"}, {"t": 1796924700000, "cf": "Ligue Europa", "ce": "Europa League", "e1": "Hapoel Be'er", "e2": "Juventus", "e1e": "Hapoel Be'er", "e2e": "Juventus", "pf": "Plus de 1,5 but dans le match", "pe": "Over 1.5 goals", "o": "", "r": "", "u": "pronostic-hapoel-be-er-juventus-2026-12-10.html", "sp": "", "bk": "1xBet"}, {"t": 1796932800000, "cf": "Ligue Europa", "ce": "Europa League", "e1": "Benfica", "e2": "OFI Crète", "e1e": "Benfica", "e2e": "OFI Crète", "pf": "Benfica gagne et plus de 1,5 but", "pe": "Benfica to win and over 1.5 goals", "o": "", "r": "", "u": "pronostic-benfica-ofi-crete-2026-12-10.html", "sp": "", "bk": "1xBet"}, {"t": 1796932800000, "cf": "Ligue Europa", "ce": "Europa League", "e1": "Bournemouth", "e2": "Viktoria Plzen", "e1e": "Bournemouth", "e2e": "Viktoria Plzen", "pf": "Bournemouth gagne et plus de 1,5 but", "pe": "Bournemouth to win and over 1.5 goals", "o": "", "r": "", "u": "pronostic-bournemouth-viktoria-plzen-2026-12-10.html", "sp": "", "bk": "1xBet"}, {"t": 1796932800000, "cf": "Ligue Europa", "ce": "Europa League", "e1": "Bayer Leverkusen", "e2": "Besiktas", "e1e": "Bayer Leverkusen", "e2e": "Besiktas", "pf": "Plus de 1,5 but dans le match", "pe": "Over 1.5 goals", "o": "", "r": "", "u": "pronostic-bayer-leverkusen-besiktas-2026-12-10.html", "sp": "", "bk": "1xBet"}, {"t": 1796958000000, "cf": "NBA", "ce": "NBA", "e1": "Los Angeles Lakers", "e2": "Utah Jazz", "e1e": "Los Angeles Lakers", "e2e": "Utah Jazz", "pf": "Victoire des Lakers", "pe": "Lakers to win", "o": "", "r": "", "u": "pronostic-los-angeles-lakers-utah-jazz-2026-12-11.html", "sp": "🏀", "bk": "1xBet"}, {"t": 1796958000000, "cf": "NBA", "ce": "NBA", "e1": "Sacramento Kings", "e2": "Minnesota Timberwolves", "e1e": "Sacramento Kings", "e2e": "Minnesota Timberwolves", "pf": "Victoire des Timberwolves", "pe": "Timberwolves to win", "o": "", "r": "", "u": "pronostic-sacramento-kings-minnesota-timberwolves-2026-12-11.html", "sp": "🏀", "bk": "1xBet"}, {"t": 1796959800000, "cf": "NBA", "ce": "NBA", "e1": "LA Clippers", "e2": "Houston Rockets", "e1e": "LA Clippers", "e2e": "Houston Rockets", "pf": "Houston Rockets gagnent", "pe": "Houston Rockets to win", "o": "", "r": "", "u": "pronostic-la-clippers-houston-rockets-2026-12-11.html", "sp": "🏀", "bk": "1xBet"}, {"t": 1797018300000, "cf": "Serie A", "ce": "Serie A", "e1": "Udinese", "e2": "Frosinone", "e1e": "Udinese", "e2e": "Frosinone", "pf": "Plus de 1,5 but dans le match", "pe": "Over 1.5 goals", "o": "", "r": "", "u": "pronostic-udinese-frosinone-2026-12-11.html", "sp": "", "bk": "1xBet"}], "vip": [{"k": "w1", "u": "18 $", "x": "10 000 FCFA"}, {"k": "m1", "u": "45 $", "x": "25 000 FCFA"}, {"k": "m3", "u": "108 $", "x": "65 000 FCFA"}, {"k": "y1", "u": "400 $", "x": "240 000 FCFA"}], "tg": "https://t.me/Barcilone", "vf": "vip.html", "ve": "vip-en.html", "base": "https://cousinmarc-pronostic.com"};
+(function(){
+var tg=window.Telegram&&Telegram.WebApp,inTg=!!(tg&&tg.initData);
+var lc=((inTg&&tg.initDataUnsafe.user&&tg.initDataUnsafe.user.language_code)||navigator.language||"fr").slice(0,2);
+var EN=lc!=="fr"&&!/^(ar|wo|ln|sw)$/.test(lc)?1:0;if(/[?&]lang=en/.test(location.search))EN=1;if(/[?&]lang=fr/.test(location.search))EN=0;
+var T=EN?{sub:"Betting apps + today's picks",share:"📤 Share",code:"My promo code on every app",copy:"Copy",copied:"Code copied ✔",q:"Search a bookmaker…",
+ join:"Sign up",app:"Download",tga:"📥 Get the app (Android) in Telegram",site:"Open site",guide:"How to sign up with the code",ph:"Today's picks",pl:"My predictions for today and tomorrow. Tap a match for the full analysis.",
+ soon:"Upcoming",live:"In play",win:"✅ Won",lose:"❌ Lost",vh:"Cousin Marc VIP",vl:"Higher odds every day, sent privately on Telegram. Pay with Mobile Money or crypto.",
+ plans:{w1:"7 days",m1:"1 month",m3:"3 months",y1:"1 year"},best:"Best price",vipgo:"Join the VIP on Telegram",vipmore:"See the VIP page (payment, proof)",
+ foot:"18+ · Bet responsibly, only what you can afford to lose.",ta:"Apps",tp:"Picks",tv:"VIP",none:"No match found.",nom:"New picks are coming soon.",
+ msg:"All betting apps with the FFN promo code + Cousin Marc's picks of the day. Open the bot and tap 📱 Applis & Pronos 👉 "}
+:{sub:"Applis de paris + pronos du jour",share:"📤 Partager",code:"Mon code promo sur toutes les applis",copy:"Copier",copied:"Code copié ✔",q:"Chercher un bookmaker…",
+ join:"S'inscrire",app:"Télécharger",tga:"📥 Avoir l'appli (Android) dans Telegram",site:"Ouvrir le site",guide:"Comment s'inscrire avec le code",ph:"Pronos du jour",pl:"Mes pronostics d'aujourd'hui et de demain. Touche un match pour l'analyse complète.",
+ soon:"À venir",live:"En cours",win:"✅ Gagné",lose:"❌ Perdu",vh:"VIP Cousin Marc",vl:"Des cotes plus fortes chaque jour, envoyées en privé sur Telegram. Paiement Mobile Money ou crypto.",
+ plans:{w1:"7 jours",m1:"1 mois",m3:"3 mois",y1:"1 an"},best:"Meilleur prix",vipgo:"Rejoindre le VIP sur Telegram",vipmore:"Voir la page VIP (paiement, preuves)",
+ foot:"18+ · Parie de façon responsable, seulement ce que tu peux te permettre de perdre.",ta:"Applis",tp:"Pronos",tv:"VIP",none:"Aucun bookmaker trouvé.",nom:"Les prochains pronos arrivent bientôt.",
+ msg:"Toutes les applis de paris avec le code promo FFN + les pronos du jour de Cousin Marc. Ouvre le bot et touche 📱 Applis & Pronos 👉 "};
+document.documentElement.lang=EN?"en":"fr";
+function $(i){return document.getElementById(i)}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+var name=inTg&&tg.initDataUnsafe.user&&tg.initDataUnsafe.user.first_name;
+$("hi").textContent=name?(EN?"Hi ":"Salut ")+name+" 👋":"Cousin Marc";$("sub").textContent=T.sub;
+["share","code","ph","pl","vh","vl","foot","ta","tp","tv"].forEach(function(k){var e=$(k==="share"?"share":"t-"+k);if(e)e.textContent=T[k]});
+$("t-copyffn").textContent=T.copy;$("q").placeholder=T.q;
+function abs(u){return /^https?:/.test(u)?u:D.base+"/"+u}
+function open(u){u=abs(u);if(inTg){if(/^https:\/\/t\.me\//.test(u))tg.openTelegramLink(u);else tg.openLink(u)}else window.open(u,"_blank","noopener")}
+function toast(t){var e=$("toast");e.textContent=t;e.classList.add("on");clearTimeout(e._t);e._t=setTimeout(function(){e.classList.remove("on")},1600)}
+function copy(t){var ok=function(){toast(T.copied);if(inTg&&tg.HapticFeedback)tg.HapticFeedback.notificationOccurred("success")};
+ var fb=function(){var a=document.createElement("textarea");a.value=t;a.setAttribute("readonly","");a.style.position="fixed";a.style.opacity="0";document.body.appendChild(a);a.select();try{document.execCommand("copy")}catch(e){}a.remove();ok()};
+ if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(ok,fb);else fb()}
+function bkHtml(b){var lg=b.l?'<img src="'+b.l+'" alt="" loading="lazy" width="44" height="44">':esc(b.n.slice(0,2).toUpperCase());
+ var apps=b.a.map(function(a){var lab=b.a.length>1?a[0]:T.app;return '<a class="btn dl" data-u="'+esc(a[1])+'" href="'+esc(a[1])+'">⬇️ '+esc(lab)+'</a>'}).join("");
+ if(!apps)apps='<a class="btn dl" data-u="'+esc(b.s)+'" href="'+esc(b.s)+'">🌐 '+T.site+'</a>';
+ return '<article class="bk" data-n="'+esc(b.n.toLowerCase())+'"><div class="bkh"><span class="lg" style="background:'+b.col+'">'+lg+'</span><div><b translate="no">'+esc(b.n)+'</b><p>'+esc(EN?b.be:b.bf)+'</p></div></div>'
+ +'<div class="code"><em>Code</em><strong translate="no">'+esc(b.c)+'</strong><button class="btn cp" type="button" data-copy="'+esc(b.c)+'">'+T.copy+'</button></div>'
+ +(b.tg?'<div class="row" style="margin-bottom:8px"><a class="btn tga" data-u="'+esc(b.tg)+'" href="'+esc(b.tg)+'">'+T.tga+'</a></div>':'')
+ +'<div class="row"><a class="btn go" data-u="'+esc(b.s)+'" href="'+esc(b.s)+'">'+T.join+'</a>'+apps+'</div>'
+ +'<a class="mini" data-u="'+esc(EN?b.ge:b.gf)+'" href="'+esc(EN?b.ge:b.gf)+'">'+T.guide+'</a></article>'}
+$("bks").innerHTML=D.bk.map(bkHtml).join("");
+$("q").addEventListener("input",function(){var v=this.value.trim().toLowerCase(),n=0;document.querySelectorAll(".bk").forEach(function(e){var s=!v||e.dataset.n.indexOf(v)>-1;e.hidden=!s;if(s)n++});
+ var em=$("bkempty");if(!n&&!em){em=document.createElement("p");em.id="bkempty";em.className="empty";em.textContent=T.none;$("bks").appendChild(em)}else if(n&&em)em.remove()});
+var now=Date.now(),days=EN?["Sun","Mon","Tue","Wed","Thu","Fri","Sat"]:["dim.","lun.","mar.","mer.","jeu.","ven.","sam."];
+function when(t){var d=new Date(t),td=new Date();var same=d.toDateString()===td.toDateString();var tm=new Date(td.getTime()+864e5).toDateString()===d.toDateString();
+ var h=("0"+d.getHours()).slice(-2)+":"+("0"+d.getMinutes()).slice(-2);return (same?(EN?"Today":"Aujourd'hui"):tm?(EN?"Tomorrow":"Demain"):days[d.getDay()]+" "+d.getDate())+" · "+h}
+var mh=D.m.map(function(m){var st=m.r==="win"?'<span class="st win">'+T.win+'</span>':m.r==="lose"?'<span class="st lose">'+T.lose+'</span>':now>m.t?'<span class="st live">'+T.live+'</span>':'<span class="st">'+T.soon+'</span>';
+ return '<a class="m" href="'+esc(m.u)+'" data-u="'+esc(m.u)+'"><div class="mt"><span>'+(m.sp?m.sp+" ":"")+esc(EN?m.ce:m.cf)+'</span><span>'+when(m.t)+'</span></div>'
+ +'<div class="mn">'+esc(EN?m.e1e:m.e1)+' – '+esc(EN?m.e2e:m.e2)+'</div><div class="mp"><span>'+esc(EN?m.pe:m.pf)+'</span>'+(m.o?'<b>@'+esc(m.o)+'</b>':'')+st+'</div></a>'}).join("");
+$("ms").innerHTML=mh||'<p class="empty">'+T.nom+'</p>';
+$("plans").innerHTML=D.vip.map(function(p){return '<div class="plan'+(p.k==="y1"?" best":"")+'"><div><b>'+T.plans[p.k]+'</b>'+(p.k==="y1"?'<span>⭐ '+T.best+'</span>':'')+'</div><strong>'+esc(p.x)+'<span>'+esc(p.u)+'</span></strong></div>'}).join("");
+$("vipgo").textContent=T.vipgo;$("vipgo").dataset.u=D.tg;$("vipgo").href=D.tg;
+$("vipmore").textContent=T.vipmore;$("vipmore").dataset.u=EN?D.ve:D.vf;$("vipmore").href=EN?D.ve:D.vf;
+document.addEventListener("click",function(e){var c=e.target.closest("[data-copy]");if(c){e.preventDefault();copy(c.dataset.copy);return}
+ var a=e.target.closest("[data-u]");if(a){e.preventDefault();open(a.dataset.u);return}
+ var t=e.target.closest(".tabs button");if(t){show(t.dataset.p);return}});
+function show(p){document.querySelectorAll(".tabs button").forEach(function(b){b.classList.toggle("on",b.dataset.p===p)});
+ document.querySelectorAll(".pane").forEach(function(s){s.classList.toggle("on",s.id==="p-"+p)});scrollTo(0,0);
+ if(inTg&&tg.HapticFeedback)tg.HapticFeedback.selectionChanged();try{history.replaceState(null,"","#"+p)}catch(e){}}
+var h=(location.hash||"").slice(1)||(inTg&&tg.initDataUnsafe.start_param)||"";if(/^(apps|pronos|vip)$/.test(h))show(h);
+$("share").addEventListener("click",function(){var url="https://t.me/CousinMarcProno_bot",txt=T.msg+url+" · 🌐 "+D.base+"/appli.html";
+ if(inTg){open("https://t.me/share/url?url="+encodeURIComponent(url)+"&text="+encodeURIComponent(T.msg.trim()))}
+ else if(navigator.share){navigator.share({title:"Cousin Marc",text:T.msg,url:url}).catch(function(){})}
+ else open("https://wa.me/?text="+encodeURIComponent(txt))});
+if(inTg){tg.ready();tg.expand();try{tg.setHeaderColor("#0b0f14");tg.setBackgroundColor("#0b0f14")}catch(e){}}
+})();</script></body></html>
