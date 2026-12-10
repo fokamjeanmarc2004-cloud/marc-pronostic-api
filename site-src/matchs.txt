@@ -9492,6 +9492,7 @@ pronostic_en: Over 1.5 goals
 pronostic_es: Más de 1,5 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 40-30-30
 score: 1-1
 analyse_en: Kick-off Wednesday 9 December: 21:00 in Douala and Lagos, 20:00 in London, Accra and Dakar.
@@ -9499,11 +9500,13 @@ Arsenal are 7th (3-2-0) with 9 goals scored and 4 conceded in 5 games. Real Madr
 Madrid score more than 3 goals per game and the bookmakers set the total at 2.5 goals: at least 2 goals in the match is the most solid option.
 My pick: Over 1.5 goals. Bigger odds: Real Madrid to score 2+ goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Arsenal 2-4 Real Madrid. Prediction won ✅.
 analyse: Coup d'envoi mercredi 9 décembre : 21h à Douala, 20h à Londres, Abidjan et Dakar.
 Arsenal est 7e (3-2-0) avec 9 buts marqués et 4 encaissés en 5 matchs. Le Real Madrid est 1er (5-0-0) avec 18 buts marqués en 5 matchs (3,6 par match), forme récente N-V-D-V-V.
 Madrid marque plus de 3 buts par match et les bookmakers fixent le total à 2,5 buts : au moins 2 buts dans le match est l'option la plus solide.
 Mon choix : Plus de 1,5 but dans le match. Option plus grosse cote : le Real Madrid marque au moins 2 buts.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Arsenal 2-4 Real Madrid. Pronostic gagné ✅.
 ---
 date: 2026-12-09 21:00
 competition: Ligue des Champions
@@ -9514,6 +9517,7 @@ pronostic_en: Over 1.5 goals
 pronostic_es: Más de 1,5 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 38-27-35
 score: 2-1
 analyse_en: Kick-off Wednesday 9 December: 21:00 in Douala and Lagos, 20:00 in London, Accra and Dakar.
@@ -9521,11 +9525,13 @@ Borussia Dortmund are 10th (3-1-1) with 8 goals scored and 6 conceded in 5 games
 Both teams are well placed and the bookmakers set the total at 3.5 goals, so at least 2 goals in the match is the safest choice.
 My pick: Over 1.5 goals. Bigger odds: Over 2.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Borussia Dortmund 2-1 Internazionale. Prediction won ✅.
 analyse: Coup d'envoi mercredi 9 décembre : 21h à Douala, 20h à Londres, Abidjan et Dakar.
 Dortmund est 10e (3-1-1) avec 8 buts marqués et 6 encaissés en 5 matchs, forme récente V-D-D-N-V. L'Inter est 12e (3-0-2) avec 10 buts marqués et 6 encaissés, forme récente N-V-V-V-N.
 Les deux équipes sont bien classées et les bookmakers fixent le total à 3,5 buts : au moins 2 buts dans le match est le choix le plus sûr.
 Mon choix : Plus de 1,5 but dans le match. Option plus grosse cote : Plus de 2,5 buts.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Borussia Dortmund 2-1 Inter. Pronostic gagné ✅.
 ---
 date: 2026-12-09 21:00
 competition: Ligue des Champions
@@ -9536,6 +9542,7 @@ pronostic_en: Over 1.5 goals
 pronostic_es: Más de 1,5 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 66-20-14
 score: 2-0
 analyse_en: Kick-off Wednesday 9 December: 21:00 in Douala and Lagos, 20:00 in London, Accra and Dakar.
@@ -9543,11 +9550,13 @@ Liverpool are 5th (4-0-1) with 17 goals scored in 5 games (3.4 per game), recent
 The bookmakers make Liverpool clear favourites and set the total at 3.5 goals, so at least 2 goals in the match is very likely.
 My pick: Over 1.5 goals. Bigger odds: Liverpool to win.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Liverpool 1-2 FC Porto. Prediction won ✅.
 analyse: Coup d'envoi mercredi 9 décembre : 21h à Douala, 20h à Londres, Abidjan et Dakar.
 Liverpool est 5e (4-0-1) avec 17 buts marqués en 5 matchs (3,4 par match), forme récente D-V-N-V-V. Porto est 22e (2-0-3) avec 7 buts marqués et 7 encaissés, forme récente N-V-V-V-V.
 Les bookmakers font de Liverpool le net favori et fixent le total à 3,5 buts : au moins 2 buts dans le match est très probable.
 Mon choix : Plus de 1,5 but dans le match. Option plus grosse cote : victoire de Liverpool.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Liverpool 1-2 Porto. Pronostic gagné ✅.
 ---
 date: 2026-12-10 21:00
 competition: Ligue Europa
