@@ -9593,6 +9593,7 @@ pronostic_en: Lakers to win
 pronostic_es: Victoria de los Lakers
 cote:
 bookmaker: 1xbet
+resultat: perdu
 proba: 82-18
 score: 118-106
 analyse_en: Tip-off Friday 11 December at 04:00 in Douala and Lagos (Thursday 19:00 in Los Angeles), 03:00 in Accra and Dakar.
@@ -9600,11 +9601,13 @@ Los Angeles Lakers are 18-5, score 117.3 points per game, allow 111.7 and are 8-
 A clear gap between a top team at home and a team in difficulty away: the Lakers are the safe pick.
 My pick: Lakers to win. Bigger odds: Lakers -7.5 points.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Los Angeles Lakers 119-120 Utah Jazz. Prediction lost ❌ (Lakers to win).
 analyse: Début du match vendredi 11 décembre à 4h à Douala (jeudi 19h à Los Angeles), 3h à Abidjan et Dakar.
 Les Lakers de Los Angeles ont 18 victoires et 5 défaites, marquent 117,3 points par match, en encaissent 111,7 et sont 8-2 à domicile. Utah (6-18) marque 109,5 points, en encaisse 114,8 et n'a gagné que 3 matchs sur 11 à l'extérieur (3-8).
 Un net écart entre une équipe du haut de tableau à domicile et une équipe en difficulté à l'extérieur : les Lakers sont le choix sûr.
 Mon choix : victoire des Lakers. Option plus grosse cote : Lakers -7,5 points.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Los Angeles Lakers 119-120 Utah Jazz. Pronostic perdu ❌ (Victoire des Lakers).
 ---
 date: 2026-12-11 04:00
 competition: NBA
@@ -9616,6 +9619,7 @@ pronostic_en: Timberwolves to win
 pronostic_es: Victoria de los Timberwolves
 cote:
 bookmaker: 1xbet
+resultat: perdu
 proba: 14-86
 score: 103-117
 analyse_en: Tip-off Friday 11 December at 04:00 in Douala and Lagos (Thursday 19:00 in Sacramento), 03:00 in Accra and Dakar.
@@ -9623,11 +9627,13 @@ Minnesota Timberwolves are 18-6, score 115.6 points per game, allow only 106.3 a
 Sacramento have the worst record in the league and the biggest gap in points scored and allowed: Minnesota are the safe pick.
 My pick: Timberwolves to win. Bigger odds: Timberwolves -9.5 points.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Sacramento Kings 109-106 Minnesota Timberwolves. Prediction lost ❌ (Timberwolves to win).
 analyse: Début du match vendredi 11 décembre à 4h à Douala (jeudi 19h à Sacramento), 3h à Abidjan et Dakar.
 Minnesota a 18 victoires et 6 défaites, marque 115,6 points par match, n'en encaisse que 106,3 et est 8-2 à l'extérieur. Sacramento (2-20) marque 106,0 points, en encaisse 119,0 et n'a gagné qu'un match sur 13 à domicile (1-12).
 Sacramento a le pire bilan de la ligue et le plus gros écart entre points marqués et encaissés : Minnesota est le choix sûr.
 Mon choix : victoire des Timberwolves. Option plus grosse cote : Timberwolves -9,5 points.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Sacramento Kings 109-106 Minnesota Timberwolves. Pronostic perdu ❌ (Victoire des Timberwolves).
 ---
 date: 2026-12-11 04:30
 competition: NBA
@@ -9639,6 +9645,7 @@ pronostic_en: Houston Rockets to win
 pronostic_es: Houston Rockets ganan
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 14-86
 score: 104-118
 analyse_en: Tip-off Friday 11 December at 04:30 in Douala and Lagos (Thursday 19:30 in Los Angeles), 03:30 in Accra and Dakar.
@@ -9646,11 +9653,13 @@ Houston Rockets are 18-5, score 118.4 points per game and allow 109.1. LA Clippe
 The bookmakers make Houston 9.5-point favourites on the road: the gap in the standings and in points scored and allowed is huge.
 My pick: Rockets to win. Bigger odds: Rockets -9.5 points.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: LA Clippers 113-127 Houston Rockets. Prediction won ✅: Houston Rockets to win.
 analyse: Début du match vendredi 11 décembre à 4h30 à Douala (jeudi 19h30 à Los Angeles), 3h30 à Abidjan et Dakar.
 Houston a 18 victoires et 5 défaites, marque 118,4 points par match et en encaisse 109,1. Les Clippers (5-17) marquent 109,3 points, en encaissent 114,9 et sont 4-6 à domicile.
 Les bookmakers donnent Houston favori de 9,5 points à l'extérieur : l'écart au classement et entre points marqués et encaissés est énorme.
 Mon choix : victoire des Rockets. Option plus grosse cote : Rockets -9,5 points.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : LA Clippers 113-127 Houston Rockets. Pronostic gagné ✅ : Houston Rockets gagnent.
 ---
 date: 2026-12-10 18:45
 competition: Ligue Europa
