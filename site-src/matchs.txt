@@ -9935,3 +9935,83 @@ analyse: Début du match dimanche 13 décembre à 1h30 à Douala (samedi 19h30 �
 Philadelphie (18-6) reçoit Orlando (11-10) : un des meilleurs bilans de la ligue à domicile face à une équipe moyenne. Les cotes NBA du jour ne sont pas encore publiées : ce choix repose sur les bilans.
 Mon choix : victoire des 76ers. Option plus grosse cote : 76ers -5,5 points.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-12 20:45
+competition: Serie A
+equipe1: Como
+equipe2: Bologna
+pronostic: Como ou match nul
+pronostic_en: Como or draw
+pronostic_es: Como o empate
+cote:
+bookmaker: 1xbet
+analyse_en: Kick-off Saturday 12 December at 20:45 in Douala and Lagos, 19:45 in Accra and Dakar.
+Como are 5th with 29 points (23 scored, 12 conceded), recent form D-L-L-W-W. Bologna are 8th with 22 points (18 scored, 15 conceded), recent form W-D-D-W-W.
+Como start as favourites (about 64% to win): adding the draw covers two results out of three.
+My pick: Como or draw.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi samedi 12 décembre à 20h45 à Douala, 19h45 à Abidjan et Dakar.
+Como est 5e avec 29 points (23 buts marqués, 12 encaissés), forme récente N-D-D-V-V. Bologna est 8e avec 22 points (18 buts marqués, 15 encaissés), forme récente V-N-N-V-V.
+Como part favori (environ 64 % de victoire) : avec le match nul en plus, ce pari couvre deux résultats sur trois.
+Mon choix : Como ou match nul.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-12 18:30
+competition: Premier League
+equipe1: Manchester City
+equipe2: Chelsea
+pronostic: Manchester City ou match nul
+pronostic_en: Manchester City or draw
+pronostic_es: Manchester City o empate
+cote:
+bookmaker: 1xbet
+analyse_en: Kick-off Saturday 12 December at 18:30 in Douala and Lagos, 17:30 in Accra and Dakar.
+Manchester City are 2nd with 27 points (27 scored, 17 conceded), recent form L-D-W-D-D. Chelsea are 7th with 22 points (27 scored, 24 conceded), recent form W-W-L-L-L.
+Manchester City start as favourites (about 60% to win): adding the draw covers two results out of three.
+My pick: Manchester City or draw.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi samedi 12 décembre à 18h30 à Douala, 17h30 à Abidjan et Dakar.
+Manchester City est 2e avec 27 points (27 buts marqués, 17 encaissés), forme récente D-N-V-N-N. Chelsea est 7e avec 22 points (27 buts marqués, 24 encaissés), forme récente V-V-D-D-D.
+Manchester City part favori (environ 60 % de victoire) : avec le match nul en plus, ce pari couvre deux résultats sur trois.
+Mon choix : Manchester City ou match nul.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-12 20:45
+competition: Ligue 1
+equipe1: Brest
+equipe2: Troyes
+pronostic: Brest ou match nul
+pronostic_en: Brest or draw
+pronostic_es: Brest o empate
+cote:
+bookmaker: 1xbet
+analyse_en: Kick-off Saturday 12 December at 20:45 in Douala and Lagos, 19:45 in Accra and Dakar.
+Brest are 7th with 21 points (23 scored, 16 conceded), recent form L-W-W-W-W. Troyes are 16th with 11 points (12 scored, 24 conceded), recent form L-L-W-L-W.
+Brest start as favourites (about 57% to win): adding the draw covers two results out of three.
+My pick: Brest or draw.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi samedi 12 décembre à 20h45 à Douala, 19h45 à Abidjan et Dakar.
+Brest est 7e avec 21 points (23 buts marqués, 16 encaissés), forme récente D-V-V-V-V. Troyes est 16e avec 11 points (12 buts marqués, 24 encaissés), forme récente D-D-V-D-V.
+Brest part favori (environ 57 % de victoire) : avec le match nul en plus, ce pari couvre deux résultats sur trois.
+Mon choix : Brest ou match nul.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-12 18:30
+competition: Bundesliga
+equipe1: Borussia Mönchengladbach
+equipe2: Eintracht Frankfurt
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+cote:
+bookmaker: 1xbet
+analyse_en: Kick-off Saturday 12 December at 18:30 in Douala and Lagos, 17:30 in Accra and Dakar.
+Borussia Mönchengladbach are 18th with 5 points (16 scored, 32 conceded), recent form D-L-D-L-L. Eintracht Frankfurt are 7th with 19 points (20 scored, 23 conceded), recent form W-W-D-W-D.
+This one is expected to be open (goal line at 3.5): two goals or more is the most likely scenario.
+My pick: Over 1.5 goals.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi samedi 12 décembre à 18h30 à Douala, 17h30 à Abidjan et Dakar.
+Borussia Mönchengladbach est 18e avec 5 points (16 buts marqués, 32 encaissés), forme récente N-D-N-D-D. Eintracht Frankfurt est 7e avec 19 points (20 buts marqués, 23 encaissés), forme récente V-V-N-V-N.
+Le match est annoncé ouvert (ligne de buts à 3,5) : 2 buts ou plus, c'est le scénario le plus probable.
+Mon choix : Plus de 1,5 but dans le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
