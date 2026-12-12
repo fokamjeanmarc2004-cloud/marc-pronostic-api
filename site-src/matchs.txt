@@ -9770,6 +9770,7 @@ pronostic_en: Over 1.5 goals
 pronostic_es: Más de 1,5 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 27-28-45
 score: 1-2
 analyse_en: Kick-off Friday 11 December: 20:45 in Douala and Lagos, 19:45 in London, Accra and Dakar.
@@ -9777,11 +9778,13 @@ Frosinone are 6th with 7 wins, 3 draws and 4 defeats in 14 games, 32 goals score
 That is 56 goals in Frosinone's games and 44 in Udinese's, and the bookmakers set the total at 3.5 goals: at least 2 goals is the most solid option.
 My pick: over 1.5 goals. Bigger odds: over 2.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Udinese 2-3 Frosinone. Prediction won ✅.
 analyse: Coup d'envoi vendredi 11 décembre : 20h45 à Douala, 19h45 à Londres, Abidjan et Dakar.
 Frosinone est 6e avec 7 victoires, 3 nuls et 4 défaites en 14 matchs, 32 buts marqués et 24 encaissés. Udinese est 19e avec 2 victoires, 3 nuls et 9 défaites, 14 buts marqués et 30 encaissés.
 Cela fait 56 buts dans les matchs de Frosinone et 44 dans ceux d'Udinese, et les bookmakers fixent le total à 3,5 buts : au moins 2 buts est l'option la plus solide.
 Mon choix : plus de 1,5 but dans le match. Option plus grosse cote : plus de 2,5 buts.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Udinese 2-3 Frosinone. Pronostic gagné ✅.
 ---
 date: 2026-12-12 18:30
 competition: Liga
