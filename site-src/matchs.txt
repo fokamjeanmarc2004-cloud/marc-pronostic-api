@@ -9795,6 +9795,7 @@ pronostic_en: Barcelona to score 2+ goals
 pronostic_es: Barcelona marca al menos 2 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 6-9-85
 score: 0-3
 analyse_en: Kick-off Saturday 12 December: 18:30 in Douala and Lagos, 17:30 in London, Accra and Dakar.
@@ -9802,11 +9803,13 @@ Málaga are 20th with 5 points (13 scored, 34 conceded). Barcelone are 1st with 
 Bookmakers make Barcelona huge favourites (about 85% to win) and expect plenty of goals (line at 4.5). Barcelona have won 15 of their 16 games, while Málaga are still without a win (0-5-10).
 My pick: Barcelona to score 2+ goals. Bigger odds: Barcelona to win and over 3.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Málaga 0-6 Barcelona. Prediction won ✅.
 analyse: Coup d'envoi samedi 12 décembre : 18h30 à Douala, 17h30 à Londres, Abidjan et Dakar.
 Málaga est 20e avec 5 points (13 buts marqués, 34 encaissés). Barcelone est 1er avec 45 points (62 buts marqués, 18 encaissés).
 Les bookmakers donnent Barcelone ultra-favori (environ 85 % de chances de gagner) et annoncent beaucoup de buts (ligne à 4,5). Barcelone a gagné 15 de ses 16 matchs, Málaga n'a encore gagné aucun match (0-5-10).
 Mon choix : Barcelone marque au moins 2 buts. Option plus grosse cote : Barcelone gagne et plus de 3,5 buts.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Málaga 0-6 Barcelone. Pronostic gagné ✅.
 ---
 date: 2026-12-12 15:30
 competition: Bundesliga
@@ -9817,6 +9820,7 @@ pronostic_en: Over 1.5 goals
 pronostic_es: Más de 1,5 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 61-21-18
 score: 2-1
 analyse_en: Kick-off Saturday 12 December: 15:30 in Douala and Lagos, 14:30 in London, Accra and Dakar.
@@ -9824,11 +9828,13 @@ Borussia Dortmund are 1st with 27 points (19 scored, 9 conceded). Augsburg are 8
 Dortmund have lost only one game in 12 (8-3-1) and bookmakers expect an open game (line at 3.5 goals): two goals or more is the most likely scenario.
 My pick: over 1.5 goals. Bigger odds: over 2.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Borussia Dortmund 4-2 FC Augsburg. Prediction won ✅.
 analyse: Coup d'envoi samedi 12 décembre : 15h30 à Douala, 14h30 à Londres, Abidjan et Dakar.
 Borussia Dortmund est 1er avec 27 points (19 buts marqués, 9 encaissés). Augsburg est 8e avec 18 points (29 buts marqués, 21 encaissés).
 Dortmund n'a perdu qu'un match sur 12 (8-3-1) et les bookmakers annoncent un match ouvert (ligne à 3,5 buts) : 2 buts ou plus est le scénario le plus probable.
 Mon choix : plus de 1,5 but dans le match. Option plus grosse cote : plus de 2,5 buts.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Borussia Dortmund 4-2 Augsburg. Pronostic gagné ✅.
 ---
 date: 2026-12-12 15:30
 competition: Bundesliga
@@ -9839,6 +9845,7 @@ pronostic_en: VfB Stuttgart or draw
 pronostic_es: VfB Stuttgart o empate
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 68-18-14
 score: 2-1
 analyse_en: Kick-off Saturday 12 December: 15:30 in Douala and Lagos, 14:30 in London, Accra and Dakar.
@@ -9846,11 +9853,13 @@ VfB Stuttgart are 12th with 14 points (19 scored, 22 conceded). Union Berlin are
 Stuttgart start as home favourites (about 68% to win according to bookmakers) against Union Berlin, who have won only one game in 12 (1-4-7). Adding the draw covers two results out of three.
 My pick: VfB Stuttgart or draw. Bigger odds: VfB Stuttgart to win.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: VfB Stuttgart 2-1 1. FC Union Berlin. Prediction won ✅.
 analyse: Coup d'envoi samedi 12 décembre : 15h30 à Douala, 14h30 à Londres, Abidjan et Dakar.
 VfB Stuttgart est 12e avec 14 points (19 buts marqués, 22 encaissés). Union Berlin est 17e avec 7 points (10 buts marqués, 30 encaissés).
 Stuttgart part favori à domicile (environ 68 % de victoire selon les bookmakers) face à Union Berlin, qui n'a gagné qu'un match sur 12 (1-4-7). Avec le nul en plus, ce pari couvre deux résultats sur trois.
 Mon choix : VfB Stuttgart ou match nul. Option plus grosse cote : victoire de VfB Stuttgart.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : VfB Stuttgart 2-1 Union Berlin. Pronostic gagné ✅.
 ---
 date: 2026-12-12 17:15
 competition: Ligue 1
@@ -9861,6 +9870,7 @@ pronostic_en: Over 1.5 goals
 pronostic_es: Más de 1,5 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 67-18-15
 score: 3-1
 analyse_en: Kick-off Saturday 12 December: 17:15 in Douala and Lagos, 16:15 in London, Accra and Dakar.
@@ -9868,11 +9878,13 @@ Paris Saint-Germain are 1st with 32 points (29 scored, 12 conceded). Paris FC ar
 PSG have won 10 of their 13 games (10-2-1) and bookmakers expect an open game (line at 3.5 goals): at least 2 goals is the most solid option.
 My pick: over 1.5 goals. Bigger odds: over 2.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Paris Saint-Germain 2-0 Paris FC. Prediction won ✅.
 analyse: Coup d'envoi samedi 12 décembre : 17h15 à Douala, 16h15 à Londres, Abidjan et Dakar.
 Paris Saint-Germain est 1er avec 32 points (29 buts marqués, 12 encaissés). Paris FC est 3e avec 24 points (21 buts marqués, 11 encaissés).
 Le PSG a gagné 10 de ses 13 matchs (10-2-1) et les bookmakers annoncent un match ouvert (ligne à 3,5 buts) : au moins 2 buts est l'option la plus solide.
 Mon choix : plus de 1,5 but dans le match. Option plus grosse cote : plus de 2,5 buts.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Paris Saint-Germain 2-0 Paris FC. Pronostic gagné ✅.
 ---
 date: 2026-12-12 21:00
 competition: Liga
@@ -9965,16 +9977,19 @@ pronostic_en: Manchester City or draw
 pronostic_es: Manchester City o empate
 cote:
 bookmaker: 1xbet
+resultat: gagne
 analyse_en: Kick-off Saturday 12 December at 18:30 in Douala and Lagos, 17:30 in Accra and Dakar.
 Manchester City are 2nd with 27 points (27 scored, 17 conceded), recent form L-D-W-D-D. Chelsea are 7th with 22 points (27 scored, 24 conceded), recent form W-W-L-L-L.
 Manchester City start as favourites (about 60% to win): adding the draw covers two results out of three.
 My pick: Manchester City or draw.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Manchester City 3-3 Chelsea. Prediction won ✅.
 analyse: Coup d'envoi samedi 12 décembre à 18h30 à Douala, 17h30 à Abidjan et Dakar.
 Manchester City est 2e avec 27 points (27 buts marqués, 17 encaissés), forme récente D-N-V-N-N. Chelsea est 7e avec 22 points (27 buts marqués, 24 encaissés), forme récente V-V-D-D-D.
 Manchester City part favori (environ 60 % de victoire) : avec le match nul en plus, ce pari couvre deux résultats sur trois.
 Mon choix : Manchester City ou match nul.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Manchester City 3-3 Chelsea. Pronostic gagné ✅.
 ---
 date: 2026-12-12 20:45
 competition: Ligue 1
@@ -10005,13 +10020,16 @@ pronostic_en: Over 1.5 goals
 pronostic_es: Más de 1,5 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 analyse_en: Kick-off Saturday 12 December at 18:30 in Douala and Lagos, 17:30 in Accra and Dakar.
 Borussia Mönchengladbach are 18th with 5 points (16 scored, 32 conceded), recent form D-L-D-L-L. Eintracht Frankfurt are 7th with 19 points (20 scored, 23 conceded), recent form W-W-D-W-D.
 This one is expected to be open (goal line at 3.5): two goals or more is the most likely scenario.
 My pick: Over 1.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Borussia Mönchengladbach 2-2 Eintracht Frankfurt. Prediction won ✅.
 analyse: Coup d'envoi samedi 12 décembre à 18h30 à Douala, 17h30 à Abidjan et Dakar.
 Borussia Mönchengladbach est 18e avec 5 points (16 buts marqués, 32 encaissés), forme récente N-D-N-D-D. Eintracht Frankfurt est 7e avec 19 points (20 buts marqués, 23 encaissés), forme récente V-V-N-V-N.
 Le match est annoncé ouvert (ligne de buts à 3,5) : 2 buts ou plus, c'est le scénario le plus probable.
 Mon choix : Plus de 1,5 but dans le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Borussia Mönchengladbach 2-2 Eintracht Frankfurt. Pronostic gagné ✅.
