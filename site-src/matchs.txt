@@ -10048,3 +10048,133 @@ Le match est annoncé ouvert (ligne de buts à 3,5) : 2 buts ou plus, c'est le s
 Mon choix : Plus de 1,5 but dans le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
 Score final : Borussia Mönchengladbach 2-2 Eintracht Frankfurt. Pronostic gagné ✅.
+---
+date: 2026-12-13 14:00
+competition: Liga
+equipe1: Atlético Madrid
+equipe2: Valencia
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+cote:
+bookmaker: 1xbet
+proba: 68-18-14
+score: 2-1
+analyse_en: Kick-off Sunday 13 December at 14:00 in Douala and Lagos, 13:00 in London, Accra and Dakar.
+Atlético Madrid are 3rd with 34 points (35 scored in 16 games), recent form D-L-L-W-W. Valencia are 15th with 16 points (13 scored, 21 conceded), recent form W-W-D-W-W.
+Atlético are clear favourites at home (ESPN line ATM -260) and score more than 2 goals per game: two goals or more is the most likely scenario.
+My pick: Over 1.5 goals. Bigger odds: Atlético to win and over 1.5 goals.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi dimanche 13 décembre à 14h à Douala, 13h à Londres, Abidjan et Dakar.
+L'Atlético Madrid est 3e avec 34 points (35 buts marqués en 16 matchs), forme récente N-D-D-V-V. Valence est 15e avec 16 points (13 buts marqués, 21 encaissés), forme récente V-V-N-V-V.
+L'Atlético est grand favori à domicile (cote ESPN ATM -260) et marque plus de 2 buts par match : 2 buts ou plus, c'est le scénario le plus probable.
+Mon choix : Plus de 1,5 but dans le match. Option plus grosse cote : l'Atlético gagne et plus de 1,5 but.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-13 15:00
+competition: Serie A
+equipe1: Inter
+equipe2: Torino
+pronostic: Inter gagne et plus de 1,5 but
+pronostic_en: Inter to win and over 1.5 goals
+pronostic_es: Inter gana y más de 1,5 goles
+cote:
+bookmaker: 1xbet
+proba: 78-14-8
+score: 3-1
+analyse_en: Kick-off Sunday 13 December at 15:00 in Douala and Lagos, 14:00 in London, Accra and Dakar.
+Inter are 3rd with 33 points (40 scored in 14 games), recent form L-D-W-W-W. Torino are 13th with 15 points (18 scored, 22 conceded), recent form D-L-L-D-L.
+Inter are huge favourites at home (ESPN line INT -380) and the goal line is set at 3.5: a home win with at least two goals is the most likely scenario.
+My pick: Inter to win and over 1.5 goals. Bigger odds: Inter to score 3+ goals.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi dimanche 13 décembre à 15h à Douala, 14h à Londres, Abidjan et Dakar.
+L'Inter est 3e avec 33 points (40 buts marqués en 14 matchs), forme récente D-N-V-V-V. Torino est 13e avec 15 points (18 buts marqués, 22 encaissés), forme récente N-D-D-N-D.
+L'Inter est très grand favori à domicile (cote ESPN INT -380) et la ligne de buts est à 3,5 : une victoire avec au moins 2 buts, c'est le scénario le plus probable.
+Mon choix : Inter gagne et plus de 1,5 but. Option plus grosse cote : l'Inter marque 3 buts ou plus.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-13 21:00
+competition: Liga
+equipe1: Real Madrid
+equipe2: Osasuna
+pronostic: Real Madrid gagne et plus de 1,5 but
+pronostic_en: Real Madrid to win and over 1.5 goals
+pronostic_es: Real Madrid gana y más de 1,5 goles
+cote:
+bookmaker: 1xbet
+proba: 85-10-5
+score: 3-0
+analyse_en: Kick-off Sunday 13 December at 21:00 in Douala and Lagos, 20:00 in London, Accra and Dakar.
+Real Madrid are 2nd with 37 points (39 scored, 14 conceded in 16 games), recent form W-D-W-L-W. Osasuna are 11th with 19 points (16 scored, 24 conceded), recent form D-W-D-W-D.
+Real Madrid are massive favourites at home (ESPN line RMA -900) and the goal line is set at 3.5: a home win with at least two goals is the most likely scenario.
+My pick: Real Madrid to win and over 1.5 goals. Bigger odds: Real Madrid to score 3+ goals.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi dimanche 13 décembre à 21h à Douala, 20h à Londres, Abidjan et Dakar.
+Le Real Madrid est 2e avec 37 points (39 buts marqués, 14 encaissés en 16 matchs), forme récente V-N-V-D-V. Osasuna est 11e avec 19 points (16 buts marqués, 24 encaissés), forme récente N-V-N-V-N.
+Le Real Madrid est immense favori à domicile (cote ESPN RMA -900) et la ligne de buts est à 3,5 : une victoire avec au moins 2 buts, c'est le scénario le plus probable.
+Mon choix : Real Madrid gagne et plus de 1,5 but. Option plus grosse cote : le Real marque 3 buts ou plus.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-14 20:45
+competition: Serie A
+equipe1: Juventus
+equipe2: Monza
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+cote:
+bookmaker: 1xbet
+proba: 72-16-12
+score: 2-1
+analyse_en: Kick-off Monday 14 December at 20:45 in Douala and Lagos, 19:45 in London, Accra and Dakar.
+Juventus are 7th with 24 points (23 scored, 15 conceded in 14 games), recent form W-W-W-L-W. Monza are 14th with 13 points (22 scored, 29 conceded), recent form W-L-W-L-L.
+Juventus are big favourites at home (ESPN line JUV -270) and Monza concede more than 2 goals per game: two goals or more is the most likely scenario.
+My pick: Over 1.5 goals. Bigger odds: Juventus to win and over 1.5 goals.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi lundi 14 décembre à 20h45 à Douala, 19h45 à Londres, Abidjan et Dakar.
+La Juventus est 7e avec 24 points (23 buts marqués, 15 encaissés en 14 matchs), forme récente V-V-V-D-V. Monza est 14e avec 13 points (22 buts marqués, 29 encaissés), forme récente V-D-V-D-D.
+La Juventus est grande favorite à domicile (cote ESPN JUV -270) et Monza encaisse plus de 2 buts par match : 2 buts ou plus, c'est le scénario le plus probable.
+Mon choix : Plus de 1,5 but dans le match. Option plus grosse cote : la Juventus gagne et plus de 1,5 but.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-14 00:00
+competition: NBA
+sport: basket
+equipe1: Chicago Bulls
+equipe2: Houston Rockets
+pronostic: Victoire des Rockets
+pronostic_en: Rockets to win
+pronostic_es: Victoria de los Rockets
+cote:
+bookmaker: 1xbet
+proba: 18-82
+score: 108-120
+analyse_en: Tip-off Monday 14 December at 00:00 in Douala and Lagos (Sunday 17:00 in Chicago), 23:00 in London, Accra and Dakar.
+Houston (19-5, 7-game winning streak, 118.8 points scored and 109.3 conceded per game) visit Chicago (9-14, 114.2 scored and 120.2 conceded per game). ESPN has Houston as 10.5-point favourites.
+My pick: Rockets to win. Bigger odds: Rockets -7.5 points.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Début du match lundi 14 décembre à 0h à Douala (dimanche 17h à Chicago), 23h à Londres, Abidjan et Dakar.
+Houston (19-5, 7 victoires de suite, 118,8 points marqués et 109,3 encaissés par match) se déplace à Chicago (9-14, 114,2 marqués et 120,2 encaissés par match). ESPN voit Houston favori de 10,5 points.
+Mon choix : victoire des Rockets. Option plus grosse cote : Rockets -7,5 points.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-14 01:00
+competition: NBA
+sport: basket
+equipe1: San Antonio Spurs
+equipe2: LA Clippers
+pronostic: Victoire des Spurs
+pronostic_en: Spurs to win
+pronostic_es: Victoria de los Spurs
+cote:
+bookmaker: 1xbet
+proba: 82-18
+score: 119-107
+analyse_en: Tip-off Monday 14 December at 01:00 in Douala and Lagos (Sunday 18:00 in San Antonio), 00:00 in London, Accra and Dakar.
+San Antonio (20-5, 10-3 at home, 117.4 points scored and 106.8 conceded per game) host the Clippers (5-18, 1-11 on the road, 3 losses in a row). ESPN has San Antonio as 6.5-point favourites.
+My pick: Spurs to win. Bigger odds: Spurs -6.5 points.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Début du match lundi 14 décembre à 1h à Douala (dimanche 18h à San Antonio), 0h à Londres, Abidjan et Dakar.
+San Antonio (20-5, 10-3 à domicile, 117,4 points marqués et 106,8 encaissés par match) reçoit les Clippers (5-18, 1-11 à l'extérieur, 3 défaites de suite). ESPN voit San Antonio favori de 6,5 points.
+Mon choix : victoire des Spurs. Option plus grosse cote : Spurs -6,5 points.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.

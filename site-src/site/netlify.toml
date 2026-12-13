@@ -382,6 +382,12 @@
   force = true
 
 [[redirects]]
+  from = "/bologna-predictions"
+  to = "/bologna-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/bookmaker-promo-codes"
   to = "/bookmaker-promo-codes.html"
   status = 301
@@ -390,6 +396,12 @@
 [[redirects]]
   from = "/borussia-dortmund-predictions"
   to = "/borussia-dortmund-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/borussia-monchengladbach-predictions"
+  to = "/borussia-monchengladbach-predictions.html"
   status = 301
   force = true
 
@@ -436,6 +448,12 @@
   force = true
 
 [[redirects]]
+  from = "/brest-predictions"
+  to = "/brest-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/brooklyn-nets-predictions"
   to = "/brooklyn-nets-predictions.html"
   status = 301
@@ -474,12 +492,6 @@
 [[redirects]]
   from = "/carabao-cup-predictions"
   to = "/carabao-cup-predictions.html"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/carling-knockout-predictions"
-  to = "/carling-knockout-predictions.html"
   status = 301
   force = true
 
@@ -1684,6 +1696,12 @@
   force = true
 
 [[redirects]]
+  from = "/prediction-atletico-madrid-valencia-2026-12-13"
+  to = "/prediction-atletico-madrid-valencia-2026-12-13.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/prediction-atletico-madrid-viking-fk-2026-11-25"
   to = "/prediction-atletico-madrid-viking-fk-2026-11-25.html"
   status = 301
@@ -1840,6 +1858,12 @@
   force = true
 
 [[redirects]]
+  from = "/prediction-borussia-monchengladbach-eintracht-frankfurt-2026-12-12"
+  to = "/prediction-borussia-monchengladbach-eintracht-frankfurt-2026-12-12.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/prediction-bosnie-herzegovine-roumanie-2026-11-17"
   to = "/prediction-bosnie-herzegovine-roumanie-2026-11-17.html"
   status = 301
@@ -1896,6 +1920,12 @@
 [[redirects]]
   from = "/prediction-brest-paris-fc-2026-11-27"
   to = "/prediction-brest-paris-fc-2026-11-27.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/prediction-brest-troyes-2026-12-12"
+  to = "/prediction-brest-troyes-2026-12-12.html"
   status = 301
   force = true
 
@@ -2026,6 +2056,12 @@
   force = true
 
 [[redirects]]
+  from = "/prediction-chicago-bulls-houston-rockets-2026-12-14"
+  to = "/prediction-chicago-bulls-houston-rockets-2026-12-14.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/prediction-chypre-montenegro-2026-11-15"
   to = "/prediction-chypre-montenegro-2026-11-15.html"
   status = 301
@@ -2046,6 +2082,12 @@
 [[redirects]]
   from = "/prediction-como-aek-athens-2026-11-24"
   to = "/prediction-como-aek-athens-2026-11-24.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/prediction-como-bologna-2026-12-12"
+  to = "/prediction-como-bologna-2026-12-12.html"
   status = 301
   force = true
 
@@ -2452,6 +2494,12 @@
   force = true
 
 [[redirects]]
+  from = "/prediction-inter-milan-torino-2026-12-13"
+  to = "/prediction-inter-milan-torino-2026-12-13.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/prediction-inter-milan-vfb-stuttgart-2026-11-25"
   to = "/prediction-inter-milan-vfb-stuttgart-2026-11-25.html"
   status = 301
@@ -2478,6 +2526,12 @@
 [[redirects]]
   from = "/prediction-jablonec-lugano-2026-11-26"
   to = "/prediction-jablonec-lugano-2026-11-26.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/prediction-juventus-monza-2026-12-14"
+  to = "/prediction-juventus-monza-2026-12-14.html"
   status = 301
   force = true
 
@@ -2688,6 +2742,12 @@
 [[redirects]]
   from = "/prediction-malawi-egypte-2026-11-17"
   to = "/prediction-malawi-egypte-2026-11-17.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/prediction-manchester-city-chelsea-2026-12-12"
+  to = "/prediction-manchester-city-chelsea-2026-12-12.html"
   status = 301
   force = true
 
@@ -3160,6 +3220,12 @@
   force = true
 
 [[redirects]]
+  from = "/prediction-real-madrid-osasuna-2026-12-13"
+  to = "/prediction-real-madrid-osasuna-2026-12-13.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/prediction-real-sociedad-ii-cadiz-2026-11-21"
   to = "/prediction-real-sociedad-ii-cadiz-2026-11-21.html"
   status = 301
@@ -3234,6 +3300,12 @@
 [[redirects]]
   from = "/prediction-san-antonio-spurs-golden-state-warriors-2026-11-14"
   to = "/prediction-san-antonio-spurs-golden-state-warriors-2026-11-14.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/prediction-san-antonio-spurs-la-clippers-2026-12-14"
+  to = "/prediction-san-antonio-spurs-la-clippers-2026-12-14.html"
   status = 301
   force = true
 
@@ -3838,6 +3910,12 @@
   force = true
 
 [[redirects]]
+  from = "/pronostic-atletico-madrid-valencia-2026-12-13"
+  to = "/pronostic-atletico-madrid-valencia-2026-12-13.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronostic-atletico-madrid-viking-fk-2026-11-25"
   to = "/pronostic-atletico-madrid-viking-fk-2026-11-25.html"
   status = 301
@@ -4024,6 +4102,12 @@
   force = true
 
 [[redirects]]
+  from = "/pronostic-bologna"
+  to = "/pronostic-bologna.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronostic-borac-banja-luka-atalanta-2026-11-26"
   to = "/pronostic-borac-banja-luka-atalanta-2026-11-26.html"
   status = 301
@@ -4062,6 +4146,18 @@
 [[redirects]]
   from = "/pronostic-borussia-dortmund"
   to = "/pronostic-borussia-dortmund.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-borussia-monchengladbach-eintracht-frankfurt-2026-12-12"
+  to = "/pronostic-borussia-monchengladbach-eintracht-frankfurt-2026-12-12.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-borussia-monchengladbach"
+  to = "/pronostic-borussia-monchengladbach.html"
   status = 301
   force = true
 
@@ -4162,6 +4258,18 @@
   force = true
 
 [[redirects]]
+  from = "/pronostic-brest-troyes-2026-12-12"
+  to = "/pronostic-brest-troyes-2026-12-12.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-brest"
+  to = "/pronostic-brest.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronostic-brighton-brentford-2026-11-08"
   to = "/pronostic-brighton-brentford-2026-11-08.html"
   status = 301
@@ -4224,12 +4332,6 @@
 [[redirects]]
   from = "/pronostic-carabao-cup"
   to = "/pronostic-carabao-cup.html"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/pronostic-carling-knockout"
-  to = "/pronostic-carling-knockout.html"
   status = 301
   force = true
 
@@ -4384,6 +4486,12 @@
   force = true
 
 [[redirects]]
+  from = "/pronostic-chicago-bulls-houston-rockets-2026-12-14"
+  to = "/pronostic-chicago-bulls-houston-rockets-2026-12-14.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronostic-chicago-bulls"
   to = "/pronostic-chicago-bulls.html"
   status = 301
@@ -4422,6 +4530,12 @@
 [[redirects]]
   from = "/pronostic-como-aek-athens-2026-11-24"
   to = "/pronostic-como-aek-athens-2026-11-24.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-como-bologna-2026-12-12"
+  to = "/pronostic-como-bologna-2026-12-12.html"
   status = 301
   force = true
 
@@ -5074,6 +5188,12 @@
   force = true
 
 [[redirects]]
+  from = "/pronostic-inter-torino-2026-12-13"
+  to = "/pronostic-inter-torino-2026-12-13.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronostic-inter-vfb-stuttgart-2026-11-25"
   to = "/pronostic-inter-vfb-stuttgart-2026-11-25.html"
   status = 301
@@ -5112,6 +5232,12 @@
 [[redirects]]
   from = "/pronostic-jablonec-lugano-2026-11-26"
   to = "/pronostic-jablonec-lugano-2026-11-26.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-juventus-monza-2026-12-14"
+  to = "/pronostic-juventus-monza-2026-12-14.html"
   status = 301
   force = true
 
@@ -5574,6 +5700,12 @@
 [[redirects]]
   from = "/pronostic-malawi-egypte-2026-11-17"
   to = "/pronostic-malawi-egypte-2026-11-17.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-manchester-city-chelsea-2026-12-12"
+  to = "/pronostic-manchester-city-chelsea-2026-12-12.html"
   status = 301
   force = true
 
@@ -6358,6 +6490,12 @@
   force = true
 
 [[redirects]]
+  from = "/pronostic-real-madrid-osasuna-2026-12-13"
+  to = "/pronostic-real-madrid-osasuna-2026-12-13.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronostic-real-madrid-rb-leipzig-2026-10-21"
   to = "/pronostic-real-madrid-rb-leipzig-2026-10-21.html"
   status = 301
@@ -6474,6 +6612,12 @@
 [[redirects]]
   from = "/pronostic-san-antonio-spurs-golden-state-warriors-2026-11-14"
   to = "/pronostic-san-antonio-spurs-golden-state-warriors-2026-11-14.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-san-antonio-spurs-la-clippers-2026-12-14"
+  to = "/pronostic-san-antonio-spurs-la-clippers-2026-12-14.html"
   status = 301
   force = true
 
@@ -6798,6 +6942,12 @@
 [[redirects]]
   from = "/pronostic-troyes-le-havre-ac-2026-11-20"
   to = "/pronostic-troyes-le-havre-ac-2026-11-20.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-troyes"
+  to = "/pronostic-troyes.html"
   status = 301
   force = true
 
@@ -7236,6 +7386,12 @@
 [[redirects]]
   from = "/track-record"
   to = "/track-record.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/troyes-predictions"
+  to = "/troyes-predictions.html"
   status = 301
   force = true
 
