@@ -9895,6 +9895,7 @@ pronostic_en: Real Betis or draw
 pronostic_es: Real Betis o empate
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 68-17-15
 score: 2-1
 analyse_en: Kick-off Saturday 12 December: 21:00 in Douala and Lagos, 20:00 in London, Accra and Dakar.
@@ -9902,11 +9903,13 @@ Real Betis are 4th with 30 points (27 scored, 22 conceded). Racing Santander are
 Betis start as home favourites (about 68% to win according to bookmakers) with 9 wins in 15 games (9-3-3). Adding the draw covers two results out of three.
 My pick: Real Betis or draw. Bigger odds: Real Betis to win.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Real Betis 1-1 Racing Santander. Prediction won ✅.
 analyse: Coup d'envoi samedi 12 décembre : 21h à Douala, 20h à Londres, Abidjan et Dakar.
 Real Betis est 4e avec 30 points (27 buts marqués, 22 encaissés). Racing Santander est 10e avec 20 points (24 buts marqués, 35 encaissés).
 Le Betis part favori à domicile (environ 68 % de victoire selon les bookmakers) avec 9 victoires en 15 matchs (9-3-3). Avec le nul en plus, ce pari couvre deux résultats sur trois.
 Mon choix : Real Betis ou match nul. Option plus grosse cote : victoire du Real Betis.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Real Betis 1-1 Racing Santander. Pronostic gagné ✅.
 ---
 date: 2026-12-12 23:00
 competition: NBA
@@ -9918,15 +9921,18 @@ pronostic_en: Grizzlies to win
 pronostic_es: Victoria de los Grizzlies
 cote:
 bookmaker: 1xbet
+resultat: gagne
 score: 122-108
 analyse_en: Tip-off Saturday 12 December at 23:00 in Douala and Lagos (Saturday 16:00 in Memphis), 22:00 in Accra and Dakar.
 Memphis (16-9) host Milwaukee (5-19), who have lost 19 of their 24 games: a clear gap between a top team at home and a team in big trouble. Today's NBA odds are not out yet: this pick is based on the records.
 My pick: Grizzlies to win. Bigger odds: Grizzlies -7.5 points.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Memphis Grizzlies 136-103 Milwaukee Bucks. Prediction won ✅: Grizzlies to win.
 analyse: Début du match samedi 12 décembre à 23h à Douala (samedi 16h à Memphis), 22h à Abidjan et Dakar.
 Memphis (16-9) reçoit Milwaukee (5-19), qui a perdu 19 de ses 24 matchs : un net écart entre une équipe du haut de tableau à domicile et une équipe en grande difficulté. Les cotes NBA du jour ne sont pas encore publiées : ce choix repose sur les bilans.
 Mon choix : victoire des Grizzlies. Option plus grosse cote : Grizzlies -7,5 points.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Memphis Grizzlies 136-103 Milwaukee Bucks. Pronostic gagné ✅ : Victoire des Grizzlies.
 ---
 date: 2026-12-13 01:30
 competition: NBA
@@ -9938,15 +9944,18 @@ pronostic_en: 76ers to win
 pronostic_es: Victoria de los 76ers
 cote:
 bookmaker: 1xbet
+resultat: perdu
 score: 113-106
 analyse_en: Tip-off Sunday 13 December at 01:30 in Douala and Lagos (Saturday 19:30 in Philadelphia), 00:30 in Accra and Dakar.
 Philadelphia (18-6) host Orlando (11-10): one of the best records in the league at home against an average team. Today's NBA odds are not out yet: this pick is based on the records.
 My pick: 76ers to win. Bigger odds: 76ers -5.5 points.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Philadelphia 76ers 100-118 Orlando Magic. Prediction lost ❌ (76ers to win).
 analyse: Début du match dimanche 13 décembre à 1h30 à Douala (samedi 19h30 à Philadelphie), 0h30 à Abidjan et Dakar.
 Philadelphie (18-6) reçoit Orlando (11-10) : un des meilleurs bilans de la ligue à domicile face à une équipe moyenne. Les cotes NBA du jour ne sont pas encore publiées : ce choix repose sur les bilans.
 Mon choix : victoire des 76ers. Option plus grosse cote : 76ers -5,5 points.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Philadelphia 76ers 100-118 Orlando Magic. Pronostic perdu ❌ (Victoire des 76ers).
 ---
 date: 2026-12-12 20:45
 competition: Serie A
@@ -9957,16 +9966,19 @@ pronostic_en: Como or draw
 pronostic_es: Como o empate
 cote:
 bookmaker: 1xbet
+resultat: gagne
 analyse_en: Kick-off Saturday 12 December at 20:45 in Douala and Lagos, 19:45 in Accra and Dakar.
 Como are 5th with 29 points (23 scored, 12 conceded), recent form D-L-L-W-W. Bologna are 8th with 22 points (18 scored, 15 conceded), recent form W-D-D-W-W.
 Como start as favourites (about 64% to win): adding the draw covers two results out of three.
 My pick: Como or draw.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Como 2-1 Bologna. Prediction won ✅.
 analyse: Coup d'envoi samedi 12 décembre à 20h45 à Douala, 19h45 à Abidjan et Dakar.
 Como est 5e avec 29 points (23 buts marqués, 12 encaissés), forme récente N-D-D-V-V. Bologna est 8e avec 22 points (18 buts marqués, 15 encaissés), forme récente V-N-N-V-V.
 Como part favori (environ 64 % de victoire) : avec le match nul en plus, ce pari couvre deux résultats sur trois.
 Mon choix : Como ou match nul.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Como 2-1 Bologna. Pronostic gagné ✅.
 ---
 date: 2026-12-12 18:30
 competition: Premier League
@@ -10000,16 +10012,19 @@ pronostic_en: Brest or draw
 pronostic_es: Brest o empate
 cote:
 bookmaker: 1xbet
+resultat: perdu
 analyse_en: Kick-off Saturday 12 December at 20:45 in Douala and Lagos, 19:45 in Accra and Dakar.
 Brest are 7th with 21 points (23 scored, 16 conceded), recent form L-W-W-W-W. Troyes are 16th with 11 points (12 scored, 24 conceded), recent form L-L-W-L-W.
 Brest start as favourites (about 57% to win): adding the draw covers two results out of three.
 My pick: Brest or draw.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Brest 0-1 Troyes. Prediction lost ❌.
 analyse: Coup d'envoi samedi 12 décembre à 20h45 à Douala, 19h45 à Abidjan et Dakar.
 Brest est 7e avec 21 points (23 buts marqués, 16 encaissés), forme récente D-V-V-V-V. Troyes est 16e avec 11 points (12 buts marqués, 24 encaissés), forme récente D-D-V-D-V.
 Brest part favori (environ 57 % de victoire) : avec le match nul en plus, ce pari couvre deux résultats sur trois.
 Mon choix : Brest ou match nul.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Brest 0-1 Troyes. Pronostic perdu ❌.
 ---
 date: 2026-12-12 18:30
 competition: Bundesliga
