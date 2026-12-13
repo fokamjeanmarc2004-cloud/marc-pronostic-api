@@ -10058,6 +10058,7 @@ pronostic_en: Over 1.5 goals
 pronostic_es: Más de 1,5 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 68-18-14
 score: 2-1
 analyse_en: Kick-off Sunday 13 December at 14:00 in Douala and Lagos, 13:00 in London, Accra and Dakar.
@@ -10065,11 +10066,13 @@ Atlético Madrid are 3rd with 34 points (35 scored in 16 games), recent form D-L
 Atlético are clear favourites at home (ESPN line ATM -260) and score more than 2 goals per game: two goals or more is the most likely scenario.
 My pick: Over 1.5 goals. Bigger odds: Atlético to win and over 1.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Atlético Madrid 2-2 Valencia. Prediction won ✅.
 analyse: Coup d'envoi dimanche 13 décembre à 14h à Douala, 13h à Londres, Abidjan et Dakar.
 L'Atlético Madrid est 3e avec 34 points (35 buts marqués en 16 matchs), forme récente N-D-D-V-V. Valence est 15e avec 16 points (13 buts marqués, 21 encaissés), forme récente V-V-N-V-V.
 L'Atlético est grand favori à domicile (cote ESPN ATM -260) et marque plus de 2 buts par match : 2 buts ou plus, c'est le scénario le plus probable.
 Mon choix : Plus de 1,5 but dans le match. Option plus grosse cote : l'Atlético gagne et plus de 1,5 but.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Atlético Madrid 2-2 Valencia. Pronostic gagné ✅.
 ---
 date: 2026-12-13 15:00
 competition: Serie A
@@ -10080,6 +10083,7 @@ pronostic_en: Inter to win and over 1.5 goals
 pronostic_es: Inter gana y más de 1,5 goles
 cote:
 bookmaker: 1xbet
+resultat: perdu
 proba: 78-14-8
 score: 3-1
 analyse_en: Kick-off Sunday 13 December at 15:00 in Douala and Lagos, 14:00 in London, Accra and Dakar.
@@ -10087,11 +10091,13 @@ Inter are 3rd with 33 points (40 scored in 14 games), recent form L-D-W-W-W. Tor
 Inter are huge favourites at home (ESPN line INT -380) and the goal line is set at 3.5: a home win with at least two goals is the most likely scenario.
 My pick: Inter to win and over 1.5 goals. Bigger odds: Inter to score 3+ goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Internazionale 3-3 Torino. Prediction lost ❌.
 analyse: Coup d'envoi dimanche 13 décembre à 15h à Douala, 14h à Londres, Abidjan et Dakar.
 L'Inter est 3e avec 33 points (40 buts marqués en 14 matchs), forme récente D-N-V-V-V. Torino est 13e avec 15 points (18 buts marqués, 22 encaissés), forme récente N-D-D-N-D.
 L'Inter est très grand favori à domicile (cote ESPN INT -380) et la ligne de buts est à 3,5 : une victoire avec au moins 2 buts, c'est le scénario le plus probable.
 Mon choix : Inter gagne et plus de 1,5 but. Option plus grosse cote : l'Inter marque 3 buts ou plus.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Inter 3-3 Torino. Pronostic perdu ❌.
 ---
 date: 2026-12-13 21:00
 competition: Liga
