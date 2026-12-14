@@ -10108,6 +10108,7 @@ pronostic_en: Real Madrid to win and over 1.5 goals
 pronostic_es: Real Madrid gana y más de 1,5 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 85-10-5
 score: 3-0
 analyse_en: Kick-off Sunday 13 December at 21:00 in Douala and Lagos, 20:00 in London, Accra and Dakar.
@@ -10115,11 +10116,13 @@ Real Madrid are 2nd with 37 points (39 scored, 14 conceded in 16 games), recent 
 Real Madrid are massive favourites at home (ESPN line RMA -900) and the goal line is set at 3.5: a home win with at least two goals is the most likely scenario.
 My pick: Real Madrid to win and over 1.5 goals. Bigger odds: Real Madrid to score 3+ goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Real Madrid 5-0 Osasuna. Prediction won ✅.
 analyse: Coup d'envoi dimanche 13 décembre à 21h à Douala, 20h à Londres, Abidjan et Dakar.
 Le Real Madrid est 2e avec 37 points (39 buts marqués, 14 encaissés en 16 matchs), forme récente V-N-V-D-V. Osasuna est 11e avec 19 points (16 buts marqués, 24 encaissés), forme récente N-V-N-V-N.
 Le Real Madrid est immense favori à domicile (cote ESPN RMA -900) et la ligne de buts est à 3,5 : une victoire avec au moins 2 buts, c'est le scénario le plus probable.
 Mon choix : Real Madrid gagne et plus de 1,5 but. Option plus grosse cote : le Real marque 3 buts ou plus.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Real Madrid 5-0 Osasuna. Pronostic gagné ✅.
 ---
 date: 2026-12-14 20:45
 competition: Serie A
@@ -10153,16 +10156,19 @@ pronostic_en: Rockets to win
 pronostic_es: Victoria de los Rockets
 cote:
 bookmaker: 1xbet
+resultat: perdu
 proba: 18-82
 score: 108-120
 analyse_en: Tip-off Monday 14 December at 00:00 in Douala and Lagos (Sunday 17:00 in Chicago), 23:00 in London, Accra and Dakar.
 Houston (19-5, 7-game winning streak, 118.8 points scored and 109.3 conceded per game) visit Chicago (9-14, 114.2 scored and 120.2 conceded per game). ESPN has Houston as 10.5-point favourites.
 My pick: Rockets to win. Bigger odds: Rockets -7.5 points.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Chicago Bulls 115-107 Houston Rockets. Prediction lost ❌ (Rockets to win).
 analyse: Début du match lundi 14 décembre à 0h à Douala (dimanche 17h à Chicago), 23h à Londres, Abidjan et Dakar.
 Houston (19-5, 7 victoires de suite, 118,8 points marqués et 109,3 encaissés par match) se déplace à Chicago (9-14, 114,2 marqués et 120,2 encaissés par match). ESPN voit Houston favori de 10,5 points.
 Mon choix : victoire des Rockets. Option plus grosse cote : Rockets -7,5 points.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Chicago Bulls 115-107 Houston Rockets. Pronostic perdu ❌ (Victoire des Rockets).
 ---
 date: 2026-12-14 01:00
 competition: NBA
@@ -10174,13 +10180,16 @@ pronostic_en: Spurs to win
 pronostic_es: Victoria de los Spurs
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 82-18
 score: 119-107
 analyse_en: Tip-off Monday 14 December at 01:00 in Douala and Lagos (Sunday 18:00 in San Antonio), 00:00 in London, Accra and Dakar.
 San Antonio (20-5, 10-3 at home, 117.4 points scored and 106.8 conceded per game) host the Clippers (5-18, 1-11 on the road, 3 losses in a row). ESPN has San Antonio as 6.5-point favourites.
 My pick: Spurs to win. Bigger odds: Spurs -6.5 points.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: San Antonio Spurs 111-106 LA Clippers. Prediction won ✅: Spurs to win.
 analyse: Début du match lundi 14 décembre à 1h à Douala (dimanche 18h à San Antonio), 0h à Londres, Abidjan et Dakar.
 San Antonio (20-5, 10-3 à domicile, 117,4 points marqués et 106,8 encaissés par match) reçoit les Clippers (5-18, 1-11 à l'extérieur, 3 défaites de suite). ESPN voit San Antonio favori de 6,5 points.
 Mon choix : victoire des Spurs. Option plus grosse cote : Spurs -6,5 points.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : San Antonio Spurs 111-106 LA Clippers. Pronostic gagné ✅ : Victoire des Spurs.
