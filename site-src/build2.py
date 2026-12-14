@@ -3581,6 +3581,19 @@ def vip_page(lang):
 </body></html>'''
     return head(L["title"], L["desc"], canonical, extra=f'<script type="application/ld+json">{faq_ld}</script>', nav=navmap[lang], lang=lang, alternates=alternates) + body
 
+TEAM_PAGES = set()
+
+def _words(path):
+    try:
+        t = open(path, encoding="utf-8").read()
+    except OSError:
+        return 0
+    m = re.search(r"(?is)<main\b.*?</main>", t)  # contenu propre a la page, sans menu ni pied de page
+    t = m[0] if m else t
+    t = re.sub(r"(?is)<(script|style|head)\b.*?</\1>", " ", t)
+    t = html.unescape(re.sub(r"<[^>]+>", " ", t))
+    return len(re.findall(r"\w+", t))
+
 def sitemap():
     pages = ["", "promo-codes.html", "codigos-promocionales.html", "promo-codes-ar.html",
              "cote-de-2.html", "odds-of-2.html", "cuota-de-2.html", "cote-2-ar.html",
@@ -3595,6 +3608,20 @@ def sitemap():
             + [f"{cty_hub_slug(c)}.html" for c in COUNTRIES] + [f"{cty_en_slug(c)}.html" for c in COUNTRIES_EN] + [f"{TCHAD_AR_SLUG}.html"] \
             + [f"{cty_bk_slug(_bk(s), c)}.html" for c in COUNTRIES for s in c["books"] if (s, c["slug"]) in KEEP_COUNTRY_BK] \
             + [CODES_SLUG["fr"], CODES_SLUG["en"], CODES_SLUG["es"], CODES_SLUG["ar"]] + [COMPARE_SLUG, COMPARE_SLUG_EN, HELP_SLUG, HELP_SLUG_EN, "affiche.html", "bilan.html", "track-record.html", "livre-analyse-match.html", "livres.html", "shop.html", "tienda.html", "boutique-ar.html", "competitions.html", "all-competitions.html"] + NEW_PAGES + [m["slug"] + ".html" for m in MATCHS] + [m["slug_en"] + ".html" for m in MATCHS if m.get("slug_en")] + [m["slug_ar"] + ".html" for m in MATCHS if m.get("slug_ar")]
+    # SEO (dec 2026) : on garde les pages en ligne mais on ne soumet a Google que les pages utiles
+    # -> pas les matchs passes depuis plus de 7 jours, pas les pages equipe trop minces (< 300 mots de contenu)
+    _limit = _NOW - datetime.timedelta(days=7)
+    def _keep(p):
+        m = re.search(r"-(\d{4})-(\d{2})-(\d{2})(?:-ar)?\.html$", p)
+        if m:
+            try:
+                return datetime.date(int(m[1]), int(m[2]), int(m[3])) >= _limit
+            except ValueError:
+                return True
+        if p in TEAM_PAGES:
+            return _words(os.path.join(OUT, p)) >= 300
+        return True
+    pages = [p for p in dict.fromkeys(pages) if _keep(p)]
     items = "\n".join(f"  <url><loc>{BASE}/{p}</loc><changefreq>weekly</changefreq></url>" for p in pages)
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{items}\n</urlset>'
 
@@ -7647,7 +7674,7 @@ for _lang in ("fr", "en"):
     for _team in ALL_TEAMS:
         if team_page_ok(_team):
             _sl = _team_slugs(_team)[0 if _lang == "fr" else 1]
-            open(os.path.join(OUT, _sl + ".html"), "w", encoding="utf-8").write(team_page(_team, _lang)); written.append(_sl + ".html"); NEW_PAGES.append(_sl + ".html")
+            open(os.path.join(OUT, _sl + ".html"), "w", encoding="utf-8").write(team_page(_team, _lang)); written.append(_sl + ".html"); NEW_PAGES.append(_sl + ".html"); TEAM_PAGES.add(_sl + ".html")
     for _mk in MARKET_PAGES:
         if len(_market_ms(_mk[0])) >= 3:
             _sl = _mk[1] if _lang == "fr" else _mk[2]
