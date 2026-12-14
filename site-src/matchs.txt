@@ -10203,6 +10203,7 @@ pronostic_en: Over 1.5 goals
 pronostic_es: Más de 1,5 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 52-24-24
 score: 2-1
 analyse_en: Kick-off Monday 14 December at 18:30 in Douala and Lagos, 17:30 in London, Accra and Dakar.
@@ -10210,11 +10211,13 @@ Atalanta are 10th with 19 points (25 scored, 27 conceded in 14 games), recent fo
 Atalanta's matches are open (52 goals in 14 games, almost 3.7 per game) and ESPN has Atalanta slight favourites at home (ATA -120) with the goal line at 2.5: two goals or more is the most likely scenario.
 My pick: Over 1.5 goals. Bigger odds: Atalanta to win.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Atalanta 3-0 Genoa. Prediction won ✅.
 analyse: Coup d'envoi lundi 14 décembre à 18h30 à Douala, 17h30 à Londres, Abidjan et Dakar.
 L'Atalanta est 10e avec 19 points (25 buts marqués, 27 encaissés en 14 matchs), forme récente V-N-V-V-N. Genoa est 11e avec 17 points (15 buts marqués, 22 encaissés), forme récente N-D-D-V-D.
 Les matchs de l'Atalanta sont ouverts (52 buts en 14 matchs, presque 3,7 par match) et ESPN voit l'Atalanta légèrement favorite à domicile (ATA -120) avec une ligne de buts à 2,5 : 2 buts ou plus, c'est le scénario le plus probable.
 Mon choix : Plus de 1,5 but dans le match. Option plus grosse cote : l'Atalanta gagne.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Atalanta 3-0 Genoa. Pronostic gagné ✅.
 ---
 date: 2026-12-15 01:00
 competition: NBA
