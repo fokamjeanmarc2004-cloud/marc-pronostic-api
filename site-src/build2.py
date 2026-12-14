@@ -6885,7 +6885,78 @@ MARKET_PAGES += [
 ]
 def _market_ms(rx): return [m for m in MATCHS if re.search(rx, m["pronostic"], re.I)]
 
-def topic_page(lang, slug, alt_slugs, h1, title, desc, intro, ms, chips):
+def _fs_tuple(t):
+    r = re.search(r"(\d+)\s*-\s*(\d+)", t or "")
+    return (int(r.group(1)), int(r.group(2))) if r else None
+def _final_sc(m):
+    r = re.search(r"Score final\s*:\s*.*?(\d+)\s*-\s*(\d+)", m.get("analyse", ""))
+    return (int(r.group(1)), int(r.group(2))) if r else None
+def _mlink(m, lang):
+    sl = m["slug"] if lang == "fr" else (m.get("slug_en") or m["slug"])
+    e1, e2 = (m["equipe1"], m["equipe2"]) if lang == "fr" else (_team_l(m["equipe1"], "en"), _team_l(m["equipe2"], "en"))
+    return f'<a href="{sl}.html">{html.escape(e1)} – {html.escape(e2)}</a>'
+def _dshort(dt, lang):
+    return f'{dt:%d/%m}' if lang == "fr" else f'{dt:%m/%d}'
+
+def team_extra_html(team, lang):
+    """Contenu propre a chaque page equipe (dec 2026) : chiffres reels + historique de mes analyses.
+    Tout vient des donnees du site (scores finaux publies), rien n'est invente."""
+    fr = lang == "fr"; es = html.escape
+    nm = team if fr else _team_l(team, "en")
+    past = sorted([m for m in _team_ms(team) if _final_sc(m)], key=lambda m: m["dt"], reverse=True)
+    out = ""
+    foot = [m for m in past if is_foot(m)]
+    if len(foot) >= 3:
+        n = len(foot); gf = ga = btts = o25 = cs = w = d = l = 0
+        for m in foot:
+            a, b = _final_sc(m)
+            f_, c_ = (a, b) if m["equipe1"] == team else (b, a)
+            gf += f_; ga += c_; btts += (a > 0 and b > 0); o25 += (a + b >= 3); cs += (c_ == 0)
+            w += f_ > c_; d += f_ == c_; l += f_ < c_
+        pc = lambda x: round(100 * x / n)
+        avg = lambda x: (f"{x / n:.1f}".replace(".", ",") if fr else f"{x / n:.1f}")
+        if fr:
+            de = ("d'" if nm[:1].lower() in "aeiouyéèêàâîôûh" else "de ") + es(nm)
+            bil = (f"a gagné {w} fois et perdu {l} fois, sans match nul" if d == 0 else
+                   f"a gagné {w} fois, fait {d} nul{'s' if d > 1 else ''} et perdu {l} fois")
+            txt = (f"Sur les {n} matchs {de} que j'ai analysés, l'équipe {bil}. "
+                   f"Elle a marqué en moyenne {avg(gf)} but{'s' if gf / n >= 2 else ''} et en a encaissé {avg(ga)} par match. "
+                   f"Les deux équipes ont marqué dans {pc(btts)} % de ces matchs et il y a eu au moins 3 buts dans {pc(o25)} % d'entre eux. "
+                   + (f"{es(nm)} a encaissé au moins un but à chaque fois. " if cs == 0 else f"{es(nm)} n'a pas encaissé de but dans {pc(cs)} % des cas. "))
+            txt += ("Ces chiffres m'aident à choisir le bon type de pari : "
+                    + ("des matchs avec beaucoup de buts, donc plutôt « plus de 2,5 buts » ou « les deux équipes marquent »." if pc(o25) >= 60 else
+                       "des matchs plutôt fermés, donc plutôt « moins de 3,5 buts » ou la double chance." if pc(o25) <= 40 else
+                       "des matchs équilibrés, où je regarde surtout la forme du moment et l'adversaire."))
+            rows_h = ("Date", "Match", "Compétition", "Score")
+            h_st, h_hist = f"{es(nm)} en chiffres", f"Tous mes matchs {de} analysés"
+        else:
+            txt = (f"Across the {n} {es(nm)} games I have analysed, the team won {w}, drew {d} and lost {l}. "
+                   f"They scored {avg(gf)} goals and conceded {avg(ga)} per game on average. "
+                   f"Both teams scored in {pc(btts)}% of those games and {pc(o25)}% had 3 goals or more. "
+                   + (f"{es(nm)} conceded in every one of them. " if cs == 0 else f"{es(nm)} kept a clean sheet in {pc(cs)}% of them. "))
+            txt += ("These numbers help me pick the right market: "
+                    + ("high-scoring games, so over 2.5 goals or both teams to score." if pc(o25) >= 60 else
+                       "rather tight games, so under 3.5 goals or double chance." if pc(o25) <= 40 else
+                       "balanced games, where I mostly look at current form and the opponent."))
+            rows_h = ("Date", "Game", "Competition", "Score")
+            h_st, h_hist = f"{es(nm)} in numbers", f"All my {es(nm)} games analysed"
+        tiles = [(f"{avg(gf)}", "buts marqués / match" if fr else "goals scored / game"),
+                 (f"{pc(btts)} %" if fr else f"{pc(btts)}%", "les 2 marquent" if fr else "both teams scored"),
+                 (f"{pc(o25)} %" if fr else f"{pc(o25)}%", "+ de 2,5 buts" if fr else "over 2.5 goals")]
+        out += (f'<section><h2><span class="num">📈</span> {h_st}</h2><div class="astats">'
+                + "".join(f"<div><b>{v}</b>{k}</div>" for v, k in tiles) + f"</div><p>{txt}</p></section>")
+    else:
+        rows_h = ("Date", "Match", "Compétition", "Score") if fr else ("Date", "Game", "Competition", "Score")
+        h_hist = f"Tous mes matchs {(chr(100)+chr(39)) if nm[:1].lower() in 'aeiouyéèêàâîôûh' else 'de '}{es(nm)} analysés" if fr else f"All my {es(nm)} games analysed"
+    if past:
+        trs = "".join(f'<tr><td>{_dshort(m["dt"], lang)}/{m["dt"]:%y}</td><td>{_mlink(m, lang)}</td><td>{comp_link(m.get("competition", "Football"), lang)}</td>'
+                      f'<td class="sc">{"%d-%d" % _final_sc(m)}</td></tr>' for m in past[:30])
+        out += (f'<section><h2><span class="num">🗂</span> {h_hist}</h2><div style="overflow-x:auto"><table class="tmtab" style="width:100%;border-collapse:collapse">'
+                f'<thead><tr>{"".join(f"<th style=text-align:start>{x}</th>" for x in rows_h)}</tr></thead><tbody>{trs}</tbody></table></div>'
+                '<style>.tmtab th,.tmtab td{padding:9px 8px;border-bottom:1px solid var(--line);font-size:15px;white-space:nowrap}.tmtab td.sc{font-weight:800}</style></section>')
+    return out
+
+def topic_page(lang, slug, alt_slugs, h1, title, desc, intro, ms, chips, extra=""):
     now = datetime.datetime.now()
     up = sorted([m for m in ms if not m.get("resultat") and m["dt"] >= now - datetime.timedelta(hours=3)], key=lambda m: m["dt"])
     done = sorted([m for m in ms if m not in up and _RES_FR.get(m.get("resultat", "").lower(), (0, ""))[1] == "win"], key=lambda m: m["dt"], reverse=True)[:12]
@@ -6902,7 +6973,7 @@ def topic_page(lang, slug, alt_slugs, h1, title, desc, intro, ms, chips):
 {nav_links_html(lang, slug)}
 </div></header>
 <main class="wrap">
-{uph}{doneh}
+{uph}{doneh}{extra}
 {f'<section><h2><span class="num">+</span> {"Autres équipes" if fr else "Other teams"}</h2>{chips}</section>' if chips else ""}
 <div class="note">{note}</div>
 </main>
@@ -6920,13 +6991,13 @@ def team_page(team, lang):
                           f"Pronostic {nm} : mes analyses et résultats | Cousin Marc",
                           f"Tous mes pronostics {nm} : analyse de chaque grand match, mon choix, le score probable et le résultat. Code promo FFN.",
                           intro[0] or f"Toutes mes analyses des matchs de {html.escape(nm)}, avec le résultat de chaque pronostic.", ms,
-                          _team_chips(ALL_TEAMS, "fr", sls[0]))
+                          _team_chips(ALL_TEAMS, "fr", sls[0]), team_extra_html(team, "fr"))
     nm = _team_l(team, "en")
     return topic_page("en", sls[1], sls, f'<span class="hl">{html.escape(nm)}</span> predictions',
                       f"{nm} Predictions: Analysis & Results | Cousin Marc",
                       f"All my {nm} predictions: analysis of every big game, my pick, the predicted score and the result. Promo code FFN.",
                       intro[1] or f"All my analyses of {html.escape(nm)} games, with the result of every prediction.", ms,
-                      _team_chips(ALL_TEAMS, "en", sls[1]))
+                      _team_chips(ALL_TEAMS, "en", sls[1]), team_extra_html(team, "en"))
 
 def market_page(mk, lang):
     rx, sfr, sen, tfr, ten, ifr, ien = mk
@@ -7790,19 +7861,6 @@ _JEUX_CSS = """<style>
 details.hday{border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin-top:10px;background:rgba(255,255,255,.03)}
 details.hday summary{cursor:pointer;font-weight:700}
 </style>"""
-
-def _fs_tuple(t):
-    r = re.search(r"(\d+)\s*-\s*(\d+)", t or "")
-    return (int(r.group(1)), int(r.group(2))) if r else None
-def _final_sc(m):
-    r = re.search(r"Score final\s*:\s*.*?(\d+)\s*-\s*(\d+)", m.get("analyse", ""))
-    return (int(r.group(1)), int(r.group(2))) if r else None
-def _mlink(m, lang):
-    sl = m["slug"] if lang == "fr" else (m.get("slug_en") or m["slug"])
-    e1, e2 = (m["equipe1"], m["equipe2"]) if lang == "fr" else (_team_l(m["equipe1"], "en"), _team_l(m["equipe2"], "en"))
-    return f'<a href="{sl}.html">{html.escape(e1)} – {html.escape(e2)}</a>'
-def _dshort(dt, lang):
-    return f'{dt:%d/%m}' if lang == "fr" else f'{dt:%m/%d}'
 
 def _simple_page(lang, slug, alt_slugs, title, desc, h1, sub, inner, eyebrow):
     fr = lang == "fr"
