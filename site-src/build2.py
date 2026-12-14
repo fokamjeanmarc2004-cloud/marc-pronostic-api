@@ -6589,6 +6589,7 @@ def matchs_list_html(limit=6, exclude=None):
 # ---------------------------------------------------------------- Fiche Google des matchs (SportsEvent)
 # Stade de l'equipe qui recoit : (stade, ville, code pays). Ajoute une ligne pour chaque nouvelle equipe a domicile.
 HOME_VENUE = {
+    "Atalanta": ("Gewiss Stadium", "Bergame", "IT"),
     "Benfica": ("Estádio da Luz", "Lisbonne", "PT"),
     "Arsenal": ("Emirates Stadium", "Londres", "GB"),
     "Galatasaray": ("RAMS Park", "Istanbul", "TR"), "Atlético Madrid": ("Riyadh Air Metropolitano", "Madrid", "ES"),
