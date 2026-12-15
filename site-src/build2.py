@@ -1518,7 +1518,7 @@ CODES_SLUG = {"fr": "codes-promo.html", "en": "bookmaker-promo-codes.html", "es"
 NAV_L = {
   "fr": {"title": "Menu", "items": [("accueil", _I["home"], "Accueil", "index.html"), ("codes", _I["codes"], "Codes promo", "codes-promo.html"),
          ("analyses", _I["prono"], "Pronostics", "pronostics.html"), ("comps", _I["comps"], "Compétitions", "competitions.html"), ("cote2", _I["cote2"], "Côte de 2", "cote-de-2.html"),
-         ("tpi", _I["tpi"], "Total Pair/Impair", "total-pair-impair.html"), ("resultats", _I["res"], "Résultats", "resultats.html"),
+         ("tpi", _I["tpi"], "Total Pair/Impair", "total-pair-impair.html"), ("guide", "📖", "Guide des paris", "guide-paris-sportifs.html"), ("resultats", _I["res"], "Résultats", "resultats.html"),
          ("livres", _I["shop"], "Boutique", "livres.html"), ("vip", _I["vip"], "VIP", "vip.html")]},
   "en": {"title": "Menu", "items": [("accueil", _I["home"], "Home", "promo-codes.html"), ("codes", _I["codes"], "Promo codes", "bookmaker-promo-codes.html"),
          ("analyses", _I["prono"], "Predictions", "predictions.html"), ("comps", _I["comps"], "All competitions", "all-competitions.html"), ("cote2", _I["cote2"], "Odds of 2", "odds-of-2.html"),
@@ -1548,7 +1548,7 @@ def navpanel_html(lang="fr", lang_links=""):
 
 VIP_SLUG = {"fr":"vip.html","en":"vip-en.html","es":"vip-es.html","ar":"vip-ar.html"}
 TOPLINKS_L = {
-  "fr": [("Codes promo","codes-promo.html"),("Pronostics","pronostics.html"),("Côte de 2","cote-de-2.html"),("Résultats","resultats.html"),("Boutique","livres.html")],
+  "fr": [("Codes promo","codes-promo.html"),("Pronostics","pronostics.html"),("Côte de 2","cote-de-2.html"),("Guide des paris","guide-paris-sportifs.html"),("Résultats","resultats.html"),("Boutique","livres.html")],
   "en": [("Promo codes","bookmaker-promo-codes.html"),("Predictions","predictions.html"),("Odds of 2","odds-of-2.html"),("Results","results.html"),("Shop","shop.html")],
   "es": [("Códigos","codigos-promocionales-casas.html"),("Pronósticos","pronosticos.html"),("Cuota de 2","cuota-de-2.html"),("Resultados","resultados.html"),("Tienda","tienda.html")],
   "ar": [("الرموز","codes-promo-ar.html"),("التوقعات","pronostics-ar.html"),("رهان بضعف 2","cote-2-ar.html"),("النتائج","resultats-ar.html"),("المتجر","boutique-ar.html")],
@@ -8401,6 +8401,84 @@ open(os.path.join(OUT,"pronostics.html"),"w",encoding="utf-8").write(pronostics_
 open(os.path.join(OUT,COMPARE_SLUG),"w",encoding="utf-8").write(compare_page()); written.append(COMPARE_SLUG)
 open(os.path.join(OUT,COMPARE_SLUG_EN),"w",encoding="utf-8").write(compare_page_en()); written.append(COMPARE_SLUG_EN)
 open(os.path.join(OUT,HELP_SLUG),"w",encoding="utf-8").write(help_page()); written.append(HELP_SLUG)
+
+# ---------------------------------------------------------------- Guide : toutes les options de paris (dec 2026)
+from guide_paris import GUIDE_SLUG, GUIDE_BASES, GUIDE_TICKETS, GUIDE_FOOT, GUIDE_SPORTS, GUIDE_OUTILS, GUIDE_ERREURS, GUIDE_FAQ
+_GUIDE_CORE = {"cote-de-2.html", "total-pair-impair.html", "codes-promo.html"}
+_GUIDE_CSS = """<style>
+.gtoc{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.gtoc a{padding:8px 13px;border-radius:999px;border:1px solid var(--line);font-weight:700;font-size:14px;text-decoration:none}
+.gopt{margin-top:16px;padding:18px 18px 14px;border:1px solid var(--line);border-radius:16px;scroll-margin-top:90px}
+.gopt h3{margin:0 0 4px;font-size:19px}.gopt .gal{margin:0 0 10px;font-size:13.5px;opacity:.75}
+.gopt .gex{margin-top:10px;padding:12px 14px;border-radius:12px;background:rgba(148,163,184,.12);font-size:15px}
+.gopt .gwl{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:6px;font-size:15px}
+.gopt .gmore{display:inline-block;margin-top:10px;font-weight:700;font-size:14px}
+.gcalc{margin-top:14px;padding:18px;border:1px solid var(--line);border-radius:16px;display:grid;gap:10px}
+.gcalc label{font-weight:700;font-size:14px}.gcalc input{width:100%;padding:11px 12px;border-radius:10px;border:1px solid var(--line);font-size:16px;background:transparent;color:inherit}
+.gcalc .gres{font-size:18px;font-weight:800}
+.gerr{padding-left:20px}.gerr li{margin:8px 0}
+</style>"""
+
+def _guide_cards(items):
+    out = ""
+    for gid, titre, alias, expl, ex, win, lose, link in items:
+        out += f'<article class="gopt" id="{gid}"><h3>{titre}</h3>'
+        if alias: out += f'<p class="gal">Aussi appelé : {alias}</p>'
+        out += f'<p>{expl}</p>'
+        if ex: out += f'<div class="gex"><b>Exemple :</b> {ex}</div>'
+        if win or lose:
+            out += '<ul class="gwl">' + (f'<li>✅ <b>Gagné si</b> {win}</li>' if win else "") + (f'<li>❌ <b>Perdu si</b> {lose}</li>' if lose else "") + '</ul>'
+        if link and (link in written or link in _GUIDE_CORE):
+            lab = {"cote-de-2.html": "Voir mon coupon du jour →", "codes-promo.html": "Voir tous les codes promo →"}.get(link, "Voir mes pronostics de ce type →")
+            out += f'<a class="gmore" href="{link}">{lab}</a>'
+        out += '</article>'
+    return out
+
+def guide_page():
+    secs = [("bases", "Les bases à connaître", GUIDE_BASES), ("tickets", "Les types de tickets", GUIDE_TICKETS),
+            ("foot", "Tous les paris sur le football", GUIDE_FOOT), ("sports", "Les autres sports", GUIDE_SPORTS),
+            ("outils", "Les outils du bookmaker", GUIDE_OUTILS)]
+    toc = "".join(f'<a href="#{sid}">{t}</a>' for sid, t, _ in secs) + '<a href="#calcul">Calculer mon gain</a><a href="#erreurs">Erreurs à éviter</a><a href="#faq">Questions</a>'
+    foot_toc = "".join(f'<a href="#{o[0]}">{re.sub("<[^>]+>", "", o[1])}</a>' for o in GUIDE_FOOT)
+    body = ""
+    for i, (sid, t, items) in enumerate(secs, 1):
+        extra = f'<p>Clique sur une option pour aller directement à son explication :</p><div class="gtoc">{foot_toc}</div>' if sid == "foot" else ""
+        body += f'<section id="{sid}"><h2><span class="num">{i:02d}</span> {t}</h2>{extra}{_guide_cards(items)}</section>'
+    calc = """<section id="calcul"><h2><span class="num">06</span> Calcule ton gain</h2>
+<p>Entre ta mise et les cotes de ton ticket (une seule cote pour un pari simple, plusieurs pour un combiné, séparées par un espace).</p>
+<div class="gcalc"><label for="gm">Mise (F CFA)</label><input id="gm" type="number" inputmode="decimal" min="0" value="1000">
+<label for="gc">Cote(s)</label><input id="gc" type="text" inputmode="decimal" value="1,5 2,1" placeholder="ex. 1,5 2,1 1,8">
+<div class="gres" id="gr"></div></div>
+<script>(function(){var m=document.getElementById("gm"),c=document.getElementById("gc"),r=document.getElementById("gr");
+function f(n){return Math.round(n).toLocaleString("fr-FR")}
+function go(){var s=parseFloat(m.value)||0,cs=(c.value.match(/\d+(?:[.,]\d+)?/g)||[]).map(function(x){return parseFloat(x.replace(",","."))}).filter(function(x){return x>=1});
+if(!cs.length||!s){r.textContent="";return}var k=cs.reduce(function(a,b){return a*b},1);
+r.innerHTML="Cote totale : "+k.toFixed(2).replace(".",",")+"<br>Gain possible : "+f(s*k)+" F <span style=\\"font-weight:600;opacity:.75\\">(bénéfice "+f(s*k-s)+" F)</span>"}
+m.oninput=c.oninput=go;go()})();</script></section>"""
+    errs = '<section id="erreurs"><h2><span class="num">07</span> Les erreurs de débutant à éviter</h2><ul class="gerr">' + "".join(f"<li>{e}</li>" for e in GUIDE_ERREURS) + "</ul></section>"
+    faq = '<section id="faq"><h2><span class="num">08</span> Questions fréquentes</h2>' + "".join(f'<details{" open" if i == 0 else ""}><summary>{q}</summary><p>{a}</p></details>' for i, (q, a) in enumerate(GUIDE_FAQ)) + "</section>"
+    jsonld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in GUIDE_FAQ]}, ensure_ascii=False)
+    cta = ('<div class="note">Prêt à essayer ? Crée ton compte avec le code promo <b>FFN</b> sur '
+           '<a href="code-promo-1xbet.html">1xBet</a>, <a href="code-promo-melbet.html">Melbet</a> ou <a href="code-promo-paripesa.html">Paripesa</a> '
+           'pour recevoir le bonus de bienvenue, puis commence petit avec mes <a href="pronostics.html">pronostics du jour</a>. '
+           'Réservé aux 18 ans et plus. Ne mise que ce que tu peux te permettre de perdre : <a href="jeu-responsable.html">jeu responsable</a>.</div>')
+    return head("Toutes les options de paris expliquées simplement | Cousin Marc",
+        "1X2, double chance, handicap, plus/moins de buts, combiné, système, cash out… Toutes les options d'un bookmaker expliquées simplement, avec des exemples, pour débutants.",
+        f"{BASE}/{GUIDE_SLUG}", extra=_GUIDE_CSS + f'<script type="application/ld+json">{jsonld}</script>', nav=nav_fr()) + f"""
+<header class="hero"><div class="wrap">
+<p class="eyebrow">📖 Guide pour débutants · Mis à jour {MAJ_FR}</p>
+<h1>Toutes les options de paris <span class="hl">expliquées simplement</span></h1>
+<p class="sub">Tu ouvres 1xBet, Melbet ou Paripesa et tu ne comprends rien aux options ? Ici, chaque pari est expliqué avec des mots simples et un exemple de vrai match : ce que ça veut dire, quand tu gagnes, quand tu perds.</p>
+<div class="gtoc">{toc}</div>
+</div></header>
+<main class="wrap">
+{body}{calc}{errs}{faq}
+{cta}
+</main>
+{footer_html()}
+</body></html>"""
+
+open(os.path.join(OUT, GUIDE_SLUG), "w", encoding="utf-8").write(guide_page()); written.append(GUIDE_SLUG); NEW_PAGES.append(GUIDE_SLUG)
 open(os.path.join(OUT,HELP_SLUG_EN),"w",encoding="utf-8").write(help_page_en()); written.append(HELP_SLUG_EN)
 open(os.path.join(OUT,AFFICHE_SLUG),"w",encoding="utf-8").write(affiche_page()); written.append(AFFICHE_SLUG)
 for _m in MATCHS:
