@@ -10133,6 +10133,7 @@ pronostic_en: Over 1.5 goals
 pronostic_es: Más de 1,5 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 72-16-12
 score: 2-1
 analyse_en: Kick-off Monday 14 December at 20:45 in Douala and Lagos, 19:45 in London, Accra and Dakar.
@@ -10140,11 +10141,13 @@ Juventus are 7th with 24 points (23 scored, 15 conceded in 14 games), recent for
 Juventus are big favourites at home (ESPN line JUV -270) and Monza concede more than 2 goals per game: two goals or more is the most likely scenario.
 My pick: Over 1.5 goals. Bigger odds: Juventus to win and over 1.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Juventus 1-2 Monza. Prediction won ✅.
 analyse: Coup d'envoi lundi 14 décembre à 20h45 à Douala, 19h45 à Londres, Abidjan et Dakar.
 La Juventus est 7e avec 24 points (23 buts marqués, 15 encaissés en 14 matchs), forme récente V-V-V-D-V. Monza est 14e avec 13 points (22 buts marqués, 29 encaissés), forme récente V-D-V-D-D.
 La Juventus est grande favorite à domicile (cote ESPN JUV -270) et Monza encaisse plus de 2 buts par match : 2 buts ou plus, c'est le scénario le plus probable.
 Mon choix : Plus de 1,5 but dans le match. Option plus grosse cote : la Juventus gagne et plus de 1,5 but.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Juventus 1-2 Monza. Pronostic gagné ✅.
 ---
 date: 2026-12-14 00:00
 competition: NBA
@@ -10229,16 +10232,19 @@ pronostic_en: Pistons to win
 pronostic_es: Victoria de los Pistons
 cote:
 bookmaker: 1xbet
+resultat: perdu
 proba: 78-22
 score: 114-105
 analyse_en: Tip-off Tuesday 15 December at 01:00 in Douala and Lagos (Monday 19:00 in Detroit), 00:00 in London, Accra and Dakar.
 Detroit (15-9, 9-4 on the road, 110.9 points scored and 106.2 conceded per game) host Brooklyn (8-16, 2-8 at home, 111.0 scored and 116.8 conceded per game). ESPN has Detroit as 8.5-point favourites.
 My pick: Pistons to win. Bigger odds: Pistons -8.5 points.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Detroit Pistons 106-108 Brooklyn Nets. Prediction lost ❌ (Pistons to win).
 analyse: Début du match mardi 15 décembre à 1h à Douala (lundi 19h à Detroit), 0h à Londres, Abidjan et Dakar.
 Detroit (15-9, 9-4 à l'extérieur, 110,9 points marqués et 106,2 encaissés par match) reçoit Brooklyn (8-16, 2-8 à domicile, 111,0 marqués et 116,8 encaissés par match). ESPN voit Detroit favori de 8,5 points.
 Mon choix : victoire des Pistons. Option plus grosse cote : Pistons -8,5 points.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Detroit Pistons 106-108 Brooklyn Nets. Pronostic perdu ❌ (Victoire des Pistons).
 ---
 date: 2026-12-15 01:30
 competition: NBA
@@ -10250,16 +10256,19 @@ pronostic_en: Celtics to win
 pronostic_es: Victoria de los Celtics
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 82-18
 score: 112-101
 analyse_en: Tip-off Tuesday 15 December at 01:30 in Douala and Lagos (Monday 19:30 in Boston), 00:30 in London, Accra and Dakar.
 Boston (17-8, 5 wins in a row, 7-2 at home, 111.4 points scored and 102.8 conceded per game) host Washington (9-16, 5-8 on the road, 109.1 scored and 115.1 conceded per game). ESPN has Boston as 10.5-point favourites.
 My pick: Celtics to win. Bigger odds: Celtics -10.5 points.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Boston Celtics 134-103 Washington Wizards. Prediction won ✅: Celtics to win.
 analyse: Début du match mardi 15 décembre à 1h30 à Douala (lundi 19h30 à Boston), 0h30 à Londres, Abidjan et Dakar.
 Boston (17-8, 5 victoires de suite, 7-2 à domicile, 111,4 points marqués et 102,8 encaissés par match) reçoit Washington (9-16, 109,1 marqués et 115,1 encaissés par match, 5-8 à l'extérieur). ESPN voit Boston favori de 10,5 points.
 Mon choix : victoire des Celtics. Option plus grosse cote : Celtics -10,5 points.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Boston Celtics 134-103 Washington Wizards. Pronostic gagné ✅ : Victoire des Celtics.
 ---
 date: 2026-12-15 04:00
 competition: NBA
