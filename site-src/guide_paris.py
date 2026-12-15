@@ -59,7 +59,7 @@ GUIDE_FOOT = [
   "« Manchester City plus de 1,5 but » : City gagne 2-3 → City a marqué 2 buts.", "l'équipe marque au moins 2 buts.", "elle marque 0 ou 1 but, même si elle gagne 1-0.", "pronostic-equipe-qui-marque.html"),
  ("btts", "Les deux équipes marquent", "« BTTS », « Les 2 équipes marquent : Oui/Non »",
   "« Oui » = chaque équipe marque au moins un but. « Non » = au moins une équipe ne marque pas. Le vainqueur ne compte pas.",
-  "« Les deux équipes marquent : Oui » à 1,75. Score final 1-1.", "Oui : 1-1, 2-1, 3-2… (chaque équipe a marqué).", "Oui : 0-0, 1-0, 3-0 (une équipe n'a pas marqué).", "pronostic-les-deux-equipes-marquent.html"),
+  "« Les deux équipes marquent : Oui » à 1,75. Score final 1-1.", "tu as pris « Oui » et chaque équipe a marqué (1-1, 2-1, 3-2…).", "tu as pris « Oui » et une équipe n'a pas marqué (0-0, 1-0, 3-0).", "pronostic-les-deux-equipes-marquent.html"),
  ("score-exact", "Score exact", "« Correct score »",
   "Tu devines le score final exact. C'est très dur, donc les cotes sont grandes (souvent 6 à 15, parfois plus).",
   "« 2-1 pour le Sénégal » à 8,50 avec 500 F.", "le match finit exactement 2-1 : 4 250 F.", "tout autre score, même 3-1.", ""),
