@@ -496,6 +496,12 @@
   force = true
 
 [[redirects]]
+  from = "/carling-knockout-predictions"
+  to = "/carling-knockout-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/celta-vigo-predictions"
   to = "/celta-vigo-predictions.html"
   status = 301
@@ -822,6 +828,12 @@
 [[redirects]]
   from = "/detroit-pistons-predictions"
   to = "/detroit-pistons-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/dfb-pokal-predictions"
+  to = "/dfb-pokal-predictions.html"
   status = 301
   force = true
 
@@ -2088,6 +2100,12 @@
 [[redirects]]
   from = "/prediction-cleveland-cavaliers-orlando-magic-2026-12-07"
   to = "/prediction-cleveland-cavaliers-orlando-magic-2026-12-07.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/prediction-cleveland-cavaliers-san-antonio-spurs-2026-12-16"
+  to = "/prediction-cleveland-cavaliers-san-antonio-spurs-2026-12-16.html"
   status = 301
   force = true
 
@@ -4378,6 +4396,12 @@
   force = true
 
 [[redirects]]
+  from = "/pronostic-carling-knockout"
+  to = "/pronostic-carling-knockout.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronostic-carolina-hurricanes-columbus-blue-jackets-2026-12-04"
   to = "/pronostic-carolina-hurricanes-columbus-blue-jackets-2026-12-04.html"
   status = 301
@@ -4554,6 +4578,12 @@
 [[redirects]]
   from = "/pronostic-cleveland-cavaliers-orlando-magic-2026-12-07"
   to = "/pronostic-cleveland-cavaliers-orlando-magic-2026-12-07.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-cleveland-cavaliers-san-antonio-spurs-2026-12-16"
+  to = "/pronostic-cleveland-cavaliers-san-antonio-spurs-2026-12-16.html"
   status = 301
   force = true
 
@@ -4776,6 +4806,12 @@
 [[redirects]]
   from = "/pronostic-detroit-red-wings-colorado-avalanche-2026-12-04"
   to = "/pronostic-detroit-red-wings-colorado-avalanche-2026-12-04.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-dfb-pokal"
+  to = "/pronostic-dfb-pokal.html"
   status = 301
   force = true
 
