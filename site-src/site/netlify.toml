@@ -1030,6 +1030,12 @@
   force = true
 
 [[redirects]]
+  from = "/guide-paris-sportifs"
+  to = "/guide-paris-sportifs.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/houston-rockets-predictions"
   to = "/houston-rockets-predictions.html"
   status = 301
@@ -1642,6 +1648,12 @@
   force = true
 
 [[redirects]]
+  from = "/prediction-as-monaco-lincoln-red-imps-2026-12-17"
+  to = "/prediction-as-monaco-lincoln-red-imps-2026-12-17.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/prediction-aston-villa-paris-saint-germain-2026-12-08"
   to = "/prediction-aston-villa-paris-saint-germain-2026-12-08.html"
   status = 301
@@ -1668,6 +1680,12 @@
 [[redirects]]
   from = "/prediction-atalanta-kairat-almaty-2026-11-05"
   to = "/prediction-atalanta-kairat-almaty-2026-11-05.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/prediction-atalanta-mjallby-aif-2026-12-17"
+  to = "/prediction-atalanta-mjallby-aif-2026-12-17.html"
   status = 301
   force = true
 
@@ -1902,6 +1920,12 @@
 [[redirects]]
   from = "/prediction-boston-celtics-washington-wizards-2026-12-15"
   to = "/prediction-boston-celtics-washington-wizards-2026-12-15.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/prediction-boston-celtics-washington-wizards-2026-12-17"
+  to = "/prediction-boston-celtics-washington-wizards-2026-12-17.html"
   status = 301
   force = true
 
@@ -2478,6 +2502,12 @@
 [[redirects]]
   from = "/prediction-houston-rockets-la-clippers-2026-11-24"
   to = "/prediction-houston-rockets-la-clippers-2026-11-24.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/prediction-houston-rockets-milwaukee-bucks-2026-12-17"
+  to = "/prediction-houston-rockets-milwaukee-bucks-2026-12-17.html"
   status = 301
   force = true
 
@@ -3060,6 +3090,12 @@
 [[redirects]]
   from = "/prediction-oklahoma-city-thunder-los-angeles-lakers-2026-12-07"
   to = "/prediction-oklahoma-city-thunder-los-angeles-lakers-2026-12-07.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/prediction-oklahoma-city-thunder-sacramento-kings-2026-12-17"
+  to = "/prediction-oklahoma-city-thunder-sacramento-kings-2026-12-17.html"
   status = 301
   force = true
 
@@ -3844,6 +3880,12 @@
   force = true
 
 [[redirects]]
+  from = "/pronostic-as-monaco-lincoln-red-imps-2026-12-17"
+  to = "/pronostic-as-monaco-lincoln-red-imps-2026-12-17.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronostic-as-monaco"
   to = "/pronostic-as-monaco.html"
   status = 301
@@ -3888,6 +3930,12 @@
 [[redirects]]
   from = "/pronostic-atalanta-kairat-almaty-2026-11-05"
   to = "/pronostic-atalanta-kairat-almaty-2026-11-05.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-atalanta-mjallby-aif-2026-12-17"
+  to = "/pronostic-atalanta-mjallby-aif-2026-12-17.html"
   status = 301
   force = true
 
@@ -4230,6 +4278,12 @@
 [[redirects]]
   from = "/pronostic-boston-celtics-washington-wizards-2026-12-15"
   to = "/pronostic-boston-celtics-washington-wizards-2026-12-15.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-boston-celtics-washington-wizards-2026-12-17"
+  to = "/pronostic-boston-celtics-washington-wizards-2026-12-17.html"
   status = 301
   force = true
 
@@ -5202,6 +5256,12 @@
 [[redirects]]
   from = "/pronostic-houston-rockets-la-clippers-2026-11-24"
   to = "/pronostic-houston-rockets-la-clippers-2026-11-24.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-houston-rockets-milwaukee-bucks-2026-12-17"
+  to = "/pronostic-houston-rockets-milwaukee-bucks-2026-12-17.html"
   status = 301
   force = true
 
@@ -6234,6 +6294,12 @@
 [[redirects]]
   from = "/pronostic-oklahoma-city-thunder-los-angeles-lakers-2026-12-07"
   to = "/pronostic-oklahoma-city-thunder-los-angeles-lakers-2026-12-07.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-oklahoma-city-thunder-sacramento-kings-2026-12-17"
+  to = "/pronostic-oklahoma-city-thunder-sacramento-kings-2026-12-17.html"
   status = 301
   force = true
 
