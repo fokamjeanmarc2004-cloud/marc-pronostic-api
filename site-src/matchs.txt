@@ -10445,16 +10445,19 @@ pronostic_en: Over 1.5 goals
 pronostic_es: Más de 1,5 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 30-27-43
 score: 1-2
 analyse_en: Kick-off Friday 18 December: 6:30pm in Douala and Lagos, 5:30pm in London, Accra and Dakar, 6:30pm in Paris.
 Frosinone (8-3-4, 6th, form WDWLL) host Lazio (12-3-0, 1st, form WDWWD). Frosinone have scored 35 and conceded 26 in 15 games, Lazio have scored 34: ESPN puts the goal line at 3.5 and makes Lazio slight favourites (+115).
 My pick: over 1.5 goals. Bigger odds: Lazio to win and over 1.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Frosinone 2-6 Lazio. Prediction won ✅.
 analyse: Coup d'envoi vendredi 18 décembre : 18h30 à Douala et à Paris, 17h30 à Londres, Abidjan et Dakar.
 Frosinone (8 victoires, 3 nuls, 4 défaites, 6e, forme WDWLL) reçoit la Lazio (12 victoires, 3 nuls, 0 défaite, 1re, forme WDWWD). Frosinone a marqué 35 buts et en a encaissé 26 en 15 matchs, la Lazio a marqué 34 buts : ESPN met la ligne à 3,5 buts et la Lazio légèrement favorite (+115).
 Mon choix : plus de 1,5 but dans le match. Option plus grosse cote : la Lazio gagne et plus de 1,5 but.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Frosinone 2-6 Lazio. Pronostic gagné ✅.
 ---
 date: 2026-12-18 20:30
 competition: Bundesliga
