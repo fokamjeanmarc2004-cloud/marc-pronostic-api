@@ -10327,16 +10327,19 @@ pronostic_en: Monaco to win and over 1.5 goals
 pronostic_es: Gana el Mónaco y más de 1,5 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 88-8-4
 score: 3-0
 analyse_en: Kick-off Thursday 17 December: 9:00pm in Douala, Lagos and Paris, 8:00pm in London, Accra and Dakar.
 Monaco (4 wins out of 5 in this Conference League phase, form LDWWW, 3 wins in a row) host Lincoln Red Imps (1 win in 5, form LLWLL). ESPN makes Monaco huge favourites (-2500) with a goal line of 4.5.
 My pick: Monaco to win and over 1.5 goals. Bigger odds: Monaco win and over 2.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: AS Monaco 6-0 Lincoln Red Imps. Prediction won ✅.
 analyse: Coup d'envoi jeudi 17 décembre : 21h à Douala et à Paris, 20h à Londres, Abidjan et Dakar.
 Monaco (4 victoires en 5 matchs dans cette phase, forme LDWWW, 3 victoires de suite) reçoit Lincoln Red Imps (1 victoire en 5, forme LLWLL). ESPN voit Monaco ultra-favori (-2500) avec une ligne de 4,5 buts.
 Mon choix : victoire de Monaco et plus de 1,5 but. Option plus grosse cote : Monaco gagne et plus de 2,5 buts.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : AS Monaco 6-0 Lincoln Red Imps. Pronostic gagné ✅.
 ---
 date: 2026-12-17 21:00
 competition: Ligue Conférence
@@ -10347,16 +10350,19 @@ pronostic_en: Atalanta to win and over 1.5 goals
 pronostic_es: Gana el Atalanta y más de 1,5 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 80-13-7
 score: 3-0
 analyse_en: Kick-off Thursday 17 December: 9:00pm in Douala, Lagos and Paris, 8:00pm in London, Accra and Dakar.
 Atalanta (3-1-1, form WWDWW) host Mjällby (2-1-2, form LLLDD, 3 games without a win). ESPN has Atalanta at -500 with a goal line of 3.5.
 My pick: Atalanta to win and over 1.5 goals. Bigger odds: Atalanta win and over 2.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Atalanta 4-0 Mjällby AIF. Prediction won ✅.
 analyse: Coup d'envoi jeudi 17 décembre : 21h à Douala et à Paris, 20h à Londres, Abidjan et Dakar.
 L'Atalanta (3 victoires, 1 nul, 1 défaite, forme WWDWW) reçoit Mjällby (2 victoires, 1 nul, 2 défaites, forme LLLDD, 3 matchs sans victoire). ESPN met l'Atalanta à -500 avec une ligne de 3,5 buts.
 Mon choix : victoire de l'Atalanta et plus de 1,5 but. Option plus grosse cote : l'Atalanta gagne et plus de 2,5 buts.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Atalanta 4-0 Mjällby AIF. Pronostic gagné ✅.
 ---
 date: 2026-12-17 02:30
 competition: NBA
