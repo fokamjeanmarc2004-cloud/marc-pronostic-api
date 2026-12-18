@@ -10495,3 +10495,89 @@ analyse: Coup d'envoi vendredi 18 décembre : 20h45 à Douala et à Paris, 19h45
 Lecce (4 victoires, 1 nul, 10 défaites, 15e, forme LWLLD) reçoit l'Inter (10 victoires, 4 nuls, 1 défaite, 2e, forme DLDWW). L'Inter a marqué 43 buts en 15 matchs, alors que Lecce en a encaissé 28. ESPN met l'Inter à -370 avec une ligne de 3,5 buts.
 Mon choix : plus de 1,5 but dans le match. Option plus grosse cote : l'Inter marque au moins 2 buts.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-19 16:00
+competition: Premier League
+equipe1: Manchester City
+equipe2: Hull City
+pronostic: Victoire de Manchester City et plus de 1,5 but
+pronostic_en: Manchester City to win and over 1.5 goals
+pronostic_es: Gana el Manchester City y más de 1,5 goles
+cote:
+bookmaker: 1xbet
+combine: oui
+proba: 76-15-9
+score: 3-1
+analyse_en: Kick-off Saturday 19 December: 4:00pm in Douala, Lagos and Paris, 3:00pm in London, Accra and Dakar.
+Manchester City (8-4-3, 2nd, form WDLDW) host Hull City (6-6-3, 6th, form WWDWW). City have scored 30 goals in 15 games and are at home. ESPN has City at -390 with a goal line of 3.5.
+My pick: Manchester City to win and over 1.5 goals. Bigger odds: Manchester City to win and over 2.5 goals.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi samedi 19 décembre : 16h00 à Douala et à Paris, 15h00 à Londres, Abidjan et Dakar.
+Manchester City (8 victoires, 4 nuls, 3 défaites, 2e, forme WDLDW) reçoit Hull City (6 victoires, 6 nuls, 3 défaites, 6e, forme WWDWW). City a marqué 30 buts en 15 matchs et joue à domicile. ESPN met City à -390 avec une ligne de 3,5 buts.
+Mon choix : victoire de Manchester City et plus de 1,5 but. Option plus grosse cote : Manchester City gagne et plus de 2,5 buts.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-19 16:00
+competition: Premier League
+equipe1: Bournemouth
+equipe2: Coventry City
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+cote:
+bookmaker: 1xbet
+combine: oui
+proba: 66-17-17
+score: 2-1
+analyse_en: Kick-off Saturday 19 December: 4:00pm in Douala, Lagos and Paris, 3:00pm in London, Accra and Dakar.
+Bournemouth (6-4-5, 11th) host Coventry City (5-0-10, 15th). Coventry have conceded 33 goals in 15 games, while Bournemouth have scored 21. ESPN has Bournemouth at -255 with a goal line of 3.5.
+My pick: over 1.5 goals. Bigger odds: Bournemouth to win and over 1.5 goals.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi samedi 19 décembre : 16h00 à Douala et à Paris, 15h00 à Londres, Abidjan et Dakar.
+Bournemouth (6 victoires, 4 nuls, 5 défaites, 11e) reçoit Coventry City (5 victoires, 0 nul, 10 défaites, 15e). Coventry a encaissé 33 buts en 15 matchs, alors que Bournemouth en a marqué 21. ESPN met Bournemouth à -255 avec une ligne de 3,5 buts.
+Mon choix : plus de 1,5 but dans le match. Option plus grosse cote : Bournemouth gagne et plus de 1,5 but.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-19 21:00
+competition: Liga
+equipe1: Barcelone
+equipe2: Real Sociedad
+pronostic: Victoire du Barça et plus de 1,5 but
+pronostic_en: Barcelona to win and over 1.5 goals
+pronostic_es: Gana el Barcelona y más de 1,5 goles
+cote:
+bookmaker: 1xbet
+combine: oui
+proba: 85-9-6
+score: 3-0
+analyse_en: Kick-off Saturday 19 December: 9:00pm in Douala, Lagos and Paris, 8:00pm in London, Accra and Dakar.
+Barcelona (16-0-1, 1st, form WWWWW) host Real Sociedad (8-1-8, 6th, form WWWLL). Barcelona have scored 68 goals in 17 games, Sociedad have conceded 34. ESPN has Barcelona at -800 with a goal line of 4.5.
+My pick: Barcelona to win and over 1.5 goals. Bigger odds: Barcelona to win and over 3.5 goals.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi samedi 19 décembre : 21h00 à Douala et à Paris, 20h00 à Londres, Abidjan et Dakar.
+Barcelone (16 victoires, 0 nul, 1 défaite, 1er, forme WWWWW) reçoit la Real Sociedad (8 victoires, 1 nul, 8 défaites, 6e, forme WWWLL). Barcelone a marqué 68 buts en 17 matchs, la Sociedad en a encaissé 34. ESPN met Barcelone à -800 avec une ligne de 4,5 buts.
+Mon choix : victoire de Barcelone et plus de 1,5 but. Option plus grosse cote : Barcelone gagne et plus de 3,5 buts.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-19 01:30
+competition: NBA
+sport: basket
+equipe1: Boston Celtics
+equipe2: Utah Jazz
+pronostic: Victoire des Celtics
+pronostic_en: Celtics to win
+pronostic_es: Victoria de los Celtics
+cote:
+bookmaker: 1xbet
+proba: 88-12
+score: 118-103
+analyse_en: Tip-off Saturday 19 December at 01:30 in Douala and Lagos (Friday 7:30pm in Boston), 00:30 in Accra and Dakar.
+Boston Celtics are 19-8 with 7 wins in a row, score 112.6 points per game, allow 103.2 and are 9-2 at home. Utah Jazz are 7-21, allow 116.4 points and are 4-9 on the road. ESPN has Boston at -12.5.
+A strong home team against a team in difficulty: the Celtics are the safe pick.
+My pick: Celtics to win. Bigger odds: Celtics -7.5 points.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Début du match samedi 19 décembre à 01h30 à Douala et à Paris (vendredi 19h30 à Boston), 00h30 à Abidjan et Dakar.
+Boston Celtics : 19 victoires, 8 défaites, 7 victoires de suite, 112,6 points marqués par match, 103,2 encaissés, 9-2 à domicile. Utah Jazz : 7 victoires, 21 défaites, 116,4 points encaissés, 4-9 à l'extérieur. ESPN met Boston à -12,5.
+Une très bonne équipe à domicile contre une équipe en difficulté : les Celtics sont le choix sûr.
+Mon choix : victoire des Celtics. Option plus grosse cote : Celtics -7,5 points.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.

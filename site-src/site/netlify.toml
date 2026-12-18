@@ -490,12 +490,6 @@
   force = true
 
 [[redirects]]
-  from = "/carabao-cup-predictions"
-  to = "/carabao-cup-predictions.html"
-  status = 301
-  force = true
-
-[[redirects]]
   from = "/carling-knockout-predictions"
   to = "/carling-knockout-predictions.html"
   status = 301
@@ -736,12 +730,6 @@
   force = true
 
 [[redirects]]
-  from = "/copa-del-rey-predictions"
-  to = "/copa-del-rey-predictions.html"
-  status = 301
-  force = true
-
-[[redirects]]
   from = "/copa-libertadores-predictions"
   to = "/copa-libertadores-predictions.html"
   status = 301
@@ -780,6 +768,12 @@
 [[redirects]]
   from = "/coupe-de-france-predictions"
   to = "/coupe-de-france-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/coventry-city-predictions"
+  to = "/coventry-city-predictions.html"
   status = 301
   force = true
 
@@ -1792,6 +1786,12 @@
   force = true
 
 [[redirects]]
+  from = "/prediction-barcelona-real-sociedad-2026-12-19"
+  to = "/prediction-barcelona-real-sociedad-2026-12-19.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/prediction-barcelona-villarreal-2026-11-22"
   to = "/prediction-barcelona-villarreal-2026-11-22.html"
   status = 301
@@ -1930,6 +1930,12 @@
   force = true
 
 [[redirects]]
+  from = "/prediction-boston-celtics-utah-jazz-2026-12-19"
+  to = "/prediction-boston-celtics-utah-jazz-2026-12-19.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/prediction-boston-celtics-washington-wizards-2026-12-15"
   to = "/prediction-boston-celtics-washington-wizards-2026-12-15.html"
   status = 301
@@ -1944,6 +1950,12 @@
 [[redirects]]
   from = "/prediction-botswana-ouganda-2026-11-17"
   to = "/prediction-botswana-ouganda-2026-11-17.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/prediction-bournemouth-coventry-city-2026-12-19"
+  to = "/prediction-bournemouth-coventry-city-2026-12-19.html"
   status = 301
   force = true
 
@@ -2856,6 +2868,12 @@
 [[redirects]]
   from = "/prediction-manchester-city-fulham-2026-11-21"
   to = "/prediction-manchester-city-fulham-2026-11-21.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/prediction-manchester-city-hull-city-2026-12-19"
+  to = "/prediction-manchester-city-hull-city-2026-12-19.html"
   status = 301
   force = true
 
@@ -4108,6 +4126,12 @@
   force = true
 
 [[redirects]]
+  from = "/pronostic-barcelone-real-sociedad-2026-12-19"
+  to = "/pronostic-barcelone-real-sociedad-2026-12-19.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronostic-barcelone-villarreal-2026-11-22"
   to = "/pronostic-barcelone-villarreal-2026-11-22.html"
   status = 301
@@ -4306,6 +4330,12 @@
   force = true
 
 [[redirects]]
+  from = "/pronostic-boston-celtics-utah-jazz-2026-12-19"
+  to = "/pronostic-boston-celtics-utah-jazz-2026-12-19.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronostic-boston-celtics-washington-wizards-2026-12-15"
   to = "/pronostic-boston-celtics-washington-wizards-2026-12-15.html"
   status = 301
@@ -4338,6 +4368,12 @@
 [[redirects]]
   from = "/pronostic-botswana-ouganda-2026-11-17"
   to = "/pronostic-botswana-ouganda-2026-11-17.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-bournemouth-coventry-city-2026-12-19"
+  to = "/pronostic-bournemouth-coventry-city-2026-12-19.html"
   status = 301
   force = true
 
@@ -4470,12 +4506,6 @@
 [[redirects]]
   from = "/pronostic-cameroun-namibie-2026-11-12"
   to = "/pronostic-cameroun-namibie-2026-11-12.html"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/pronostic-carabao-cup"
-  to = "/pronostic-carabao-cup.html"
   status = 301
   force = true
 
@@ -4726,12 +4756,6 @@
   force = true
 
 [[redirects]]
-  from = "/pronostic-copa-del-rey"
-  to = "/pronostic-copa-del-rey.html"
-  status = 301
-  force = true
-
-[[redirects]]
   from = "/pronostic-copa-libertadores"
   to = "/pronostic-copa-libertadores.html"
   status = 301
@@ -4788,6 +4812,12 @@
 [[redirects]]
   from = "/pronostic-coventry-city-crystal-palace-2026-11-21"
   to = "/pronostic-coventry-city-crystal-palace-2026-11-21.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-coventry-city"
+  to = "/pronostic-coventry-city.html"
   status = 301
   force = true
 
@@ -5916,6 +5946,12 @@
 [[redirects]]
   from = "/pronostic-manchester-city-fulham-2026-11-21"
   to = "/pronostic-manchester-city-fulham-2026-11-21.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-manchester-city-hull-city-2026-12-19"
+  to = "/pronostic-manchester-city-hull-city-2026-12-19.html"
   status = 301
   force = true
 
