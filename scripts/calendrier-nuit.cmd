@@ -1,10 +1,11 @@
 @echo off
-rem Mise a jour nocturne du calendrier du site (tache planifiee Windows "Cousin Marc - Calendrier", 4h40 Douala).
+rem Mise a jour nocturne du calendrier du site (tache planifiee Windows "Cousin Marc - Calendrier",
+rem 22h40 heure du PC = 4h40 a Douala, ou 3h40 pendant l'heure d'ete americaine).
 rem Recupere GitHub, calcule le calendrier, l'enregistre (commit) puis l'envoie sur GitHub (Netlify reconstruit).
 rem Depuis le 19/12/2026 : arret a la premiere erreur, code de sortie non nul pour Windows, jamais de faux succes.
 rem   0 = termine sans erreur
 rem   1 = recuperation GitHub impossible (modifications non enregistrees, conflit, reseau, mauvaise branche)
-rem   2 = calcul du calendrier en echec (scripts\calendrier.py)
+rem   2 = calcul du calendrier en echec, ou aucun nouveau calendrier produit (sources injoignables)
 rem   3 = enregistrement local impossible (git add / git commit)
 rem   4 = envoi GitHub impossible : le calendrier reste enregistre sur le PC, la nuit suivante retente l'envoi
 rem Journaux dates gardes 14 jours + dernier-resultat.txt dans C:\Users\GLC\Documents\journaux-calendrier
@@ -17,6 +18,7 @@ copy /y "%~f0" "%TEMP%\%~n0-copie-en-cours.cmd" >nul 2>&1 || goto debut
 :debut
 setlocal EnableExtensions
 set "GIT_TERMINAL_PROMPT=0"
+set "GCM_INTERACTIVE=never"
 set "PY=C:\Users\GLC\AppData\Local\Programs\Python\Python312\python.exe"
 set GIT="C:\Program Files\Git\cmd\git.exe"
 set "REPO=C:\Users\GLC\Documents\marc-pronostic-api"
@@ -80,6 +82,13 @@ rem ---- Etape 2 : calcul du calendrier
 "%PY%" -I scripts\calendrier.py >>"%LOGF%" 2>&1
 if not "%ERRORLEVEL%"=="0" (
   >>"%LOGF%" echo ECHEC etape 2 : le calcul du calendrier a echoue, code %ERRORLEVEL% - le calendrier en ligne reste celui de la veille.
+  call :remettre_calendrier
+  set CODE=2
+  goto fin
+)
+%GIT% diff --quiet -- site-src/calendrier.json
+if "%ERRORLEVEL%"=="0" (
+  >>"%LOGF%" echo ECHEC etape 2 : le calcul n'a produit aucun nouveau calendrier - sources injoignables ? Le calendrier en ligne reste celui de la veille.
   call :remettre_calendrier
   set CODE=2
   goto fin
