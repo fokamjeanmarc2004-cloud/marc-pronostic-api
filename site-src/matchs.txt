@@ -10514,6 +10514,7 @@ pronostic_en: Manchester City to win and over 1.5 goals
 pronostic_es: Gana el Manchester City y más de 1,5 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 combine: oui
 proba: 76-15-9
 score: 3-1
@@ -10521,10 +10522,12 @@ analyse_en: Kick-off Saturday 19 December: 4:00pm in Douala, Lagos and Paris, 3:
 Manchester City (8-4-3, 2nd, form WDLDW) host Hull City (6-6-3, 6th, form WWDWW). City have scored 30 goals in 15 games and are at home. ESPN has City at -390 with a goal line of 3.5.
 My pick: Manchester City to win and over 1.5 goals. Bigger odds: Manchester City to win and over 2.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Manchester City 2-1 Hull City. Prediction won ✅.
 analyse: Coup d'envoi samedi 19 décembre : 16h00 à Douala et à Paris, 15h00 à Londres, Abidjan et Dakar.
 Manchester City (8 victoires, 4 nuls, 3 défaites, 2e, forme WDLDW) reçoit Hull City (6 victoires, 6 nuls, 3 défaites, 6e, forme WWDWW). City a marqué 30 buts en 15 matchs et joue à domicile. ESPN met City à -390 avec une ligne de 3,5 buts.
 Mon choix : victoire de Manchester City et plus de 1,5 but. Option plus grosse cote : Manchester City gagne et plus de 2,5 buts.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Manchester City 2-1 Hull City. Pronostic gagné ✅.
 ---
 date: 2026-12-19 16:00
 competition: Premier League
@@ -10535,6 +10538,7 @@ pronostic_en: Over 1.5 goals
 pronostic_es: Más de 1,5 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 combine: oui
 proba: 66-17-17
 score: 2-1
@@ -10542,10 +10546,12 @@ analyse_en: Kick-off Saturday 19 December: 4:00pm in Douala, Lagos and Paris, 3:
 Bournemouth (6-4-5, 11th) host Coventry City (5-0-10, 15th). Coventry have conceded 33 goals in 15 games, while Bournemouth have scored 21. ESPN has Bournemouth at -255 with a goal line of 3.5.
 My pick: over 1.5 goals. Bigger odds: Bournemouth to win and over 1.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: AFC Bournemouth 1-1 Coventry City. Prediction won ✅.
 analyse: Coup d'envoi samedi 19 décembre : 16h00 à Douala et à Paris, 15h00 à Londres, Abidjan et Dakar.
 Bournemouth (6 victoires, 4 nuls, 5 défaites, 11e) reçoit Coventry City (5 victoires, 0 nul, 10 défaites, 15e). Coventry a encaissé 33 buts en 15 matchs, alors que Bournemouth en a marqué 21. ESPN met Bournemouth à -255 avec une ligne de 3,5 buts.
 Mon choix : plus de 1,5 but dans le match. Option plus grosse cote : Bournemouth gagne et plus de 1,5 but.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Bournemouth 1-1 Coventry City. Pronostic gagné ✅.
 ---
 date: 2026-12-19 21:00
 competition: Liga
