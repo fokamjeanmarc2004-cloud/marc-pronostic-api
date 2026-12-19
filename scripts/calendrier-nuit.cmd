@@ -86,13 +86,16 @@ if not "%ERRORLEVEL%"=="0" (
   set CODE=2
   goto fin
 )
-%GIT% diff --quiet -- site-src/calendrier.json
-if "%ERRORLEVEL%"=="0" (
-  >>"%LOGF%" echo ECHEC etape 2 : le calcul n'a produit aucun nouveau calendrier - sources injoignables ? Le calendrier en ligne reste celui de la veille.
-  call :remettre_calendrier
-  set CODE=2
-  goto fin
-)
+rem Le calcul a-t-il produit un nouveau calendrier ? 1 = oui ; 0 = non ; autre = git n'a pas pu le dire - echec dans les deux derniers cas.
+%GIT% diff --quiet -- site-src/calendrier.json >>"%LOGF%" 2>&1
+set "CHG=%ERRORLEVEL%"
+if "%CHG%"=="1" goto calendrier_nouveau
+if "%CHG%"=="0" >>"%LOGF%" echo ECHEC etape 2 : le calcul n'a produit aucun nouveau calendrier - sources injoignables ? Le calendrier en ligne reste celui de la veille.
+if not "%CHG%"=="0" >>"%LOGF%" echo ECHEC etape 2 : impossible de verifier que le calendrier a change - erreur git, code %CHG%. Rien n'est enregistre ni envoye.
+call :remettre_calendrier
+set CODE=2
+goto fin
+:calendrier_nouveau
 >>"%LOGF%" echo   OK
 
 rem ---- Etape 3 : enregistrement local
