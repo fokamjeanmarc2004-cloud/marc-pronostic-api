@@ -10688,3 +10688,105 @@ San Antonio Spurs : 23 victoires, 6 défaites, 116,4 points marqués par match, 
 La meilleure défense de ce match et un super bilan à l'extérieur face à une équipe en difficulté à domicile : les Spurs sont le choix sûr.
 Mon choix : victoire des Spurs. Option plus grosse cote : Spurs -7,5 points.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-20 17:30
+competition: Bundesliga
+equipe1: 1. FC Union Berlin
+equipe2: TSG Hoffenheim
+pronostic: TSG Hoffenheim ou match nul
+pronostic_en: TSG Hoffenheim or draw
+pronostic_es: TSG Hoffenheim o empate
+cote:
+bookmaker: 1xbet
+analyse_en: Kick-off Sunday 20 December at 17:30 in Douala and Lagos, 16:30 in Accra and Dakar.
+1. FC Union Berlin are 17th with 7 points (11 scored, 32 conceded), recent form D-L-L-L-L. TSG Hoffenheim are 14th with 16 points (20 scored, 24 conceded), recent form W-W-D-L-W.
+TSG Hoffenheim start as favourites (about 57% to win): adding the draw covers two results out of three.
+My pick: TSG Hoffenheim or draw.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi dimanche 20 décembre à 17h30 à Douala, 16h30 à Abidjan et Dakar.
+1. FC Union Berlin est 17e avec 7 points (11 buts marqués, 32 encaissés), forme récente N-D-D-D-D. TSG Hoffenheim est 14e avec 16 points (20 buts marqués, 24 encaissés), forme récente V-V-N-D-V.
+TSG Hoffenheim part favori (environ 57 % de victoire) : avec le match nul en plus, ce pari couvre deux résultats sur trois.
+Mon choix : TSG Hoffenheim ou match nul.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-20 20:45
+competition: Serie A
+equipe1: Atalanta
+equipe2: Napoli
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+cote:
+bookmaker: 1xbet
+analyse_en: Kick-off Sunday 20 December at 20:45 in Douala and Lagos, 19:45 in Accra and Dakar.
+Atalanta are 9th with 22 points (28 scored, 27 conceded), recent form W-W-W-D-W. Napoli are 10th with 20 points (20 scored, 16 conceded), recent form L-D-W-L-D.
+This one is expected to be open (goal line at 3.5): two goals or more is the most likely scenario.
+My pick: Over 1.5 goals.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi dimanche 20 décembre à 20h45 à Douala, 19h45 à Abidjan et Dakar.
+Atalanta est 9e avec 22 points (28 buts marqués, 27 encaissés), forme récente V-V-V-N-V. Napoli est 10e avec 20 points (20 buts marqués, 16 encaissés), forme récente D-N-V-D-N.
+Le match est annoncé ouvert (ligne de buts à 3,5) : 2 buts ou plus, c'est le scénario le plus probable.
+Mon choix : Plus de 1,5 but dans le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-20 18:30
+competition: Liga
+equipe1: Alavés
+equipe2: Elche
+pronostic: Alavés ou match nul
+pronostic_en: Alavés or draw
+pronostic_es: Alavés o empate
+cote:
+bookmaker: 1xbet
+analyse_en: Kick-off Sunday 20 December at 18:30 in Douala and Lagos, 17:30 in Accra and Dakar.
+Alavés are 10th with 21 points (25 scored, 24 conceded), recent form W-D-D-W-W. Elche are 19th with 12 points (17 scored, 26 conceded), recent form D-L-L-L-D.
+Alavés start as favourites (about 56% to win): adding the draw covers two results out of three.
+My pick: Alavés or draw.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi dimanche 20 décembre à 18h30 à Douala, 17h30 à Abidjan et Dakar.
+Alavés est 10e avec 21 points (25 buts marqués, 24 encaissés), forme récente V-N-N-V-V. Elche est 19e avec 12 points (17 buts marqués, 26 encaissés), forme récente N-D-D-D-N.
+Alavés part favori (environ 56 % de victoire) : avec le match nul en plus, ce pari couvre deux résultats sur trois.
+Mon choix : Alavés ou match nul.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-20 21:30
+competition: NBA
+sport: basket
+equipe1: Toronto Raptors
+equipe2: Houston Rockets
+pronostic: Victoire des Houston Rockets
+pronostic_en: Houston Rockets to win
+pronostic_es: Gana Houston Rockets
+cote:
+bookmaker: 1xbet
+analyse_en: Tip-off Sunday 20 December at 21:30 in Douala and Lagos, 20:30 in Accra and Dakar.
+Toronto Raptors (11-16) score 112.0 points per game and allow 111.7. Houston Rockets (21-7) score 118.5 points per game and allow 109.5.
+Bookmakers make Houston Rockets 7.5-point favourites (expected total: 223.5): a big enough gap to back the straight win.
+My pick: Houston Rockets to win.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Début du match dimanche 20 décembre à 21h30 à Douala, 20h30 à Abidjan et Dakar.
+Toronto Raptors (11-16) marque 112,0 points par match et en encaisse 111,7. Houston Rockets (21-7) marque 118,5 points par match et en encaisse 109,5.
+Les bookmakers donnent Houston Rockets favori de 7,5 points (total attendu : 223,5 points) : un écart assez grand pour jouer la victoire simple.
+Mon choix : Victoire des Houston Rockets.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-21 00:00
+competition: NBA
+sport: basket
+equipe1: Cleveland Cavaliers
+equipe2: Utah Jazz
+pronostic: Victoire des Cleveland Cavaliers
+pronostic_en: Cleveland Cavaliers to win
+pronostic_es: Gana Cleveland Cavaliers
+cote:
+bookmaker: 1xbet
+analyse_en: Tip-off Monday 21 December at 00:00 in Douala and Lagos, 23:00 in Accra and Dakar.
+Cleveland Cavaliers (11-17) score 115.1 points per game and allow 117.7. Utah Jazz (7-22) score 110.7 points per game and allow 117.4.
+Bookmakers make Cleveland Cavaliers 7.5-point favourites (expected total: 237.5): a big enough gap to back the straight win.
+My pick: Cleveland Cavaliers to win.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Début du match lundi 21 décembre à 0h00 à Douala, 23h00 à Abidjan et Dakar.
+Cleveland Cavaliers (11-17) marque 115,1 points par match et en encaisse 117,7. Utah Jazz (7-22) marque 110,7 points par match et en encaisse 117,4.
+Les bookmakers donnent Cleveland Cavaliers favori de 7,5 points (total attendu : 237,5 points) : un écart assez grand pour jouer la victoire simple.
+Mon choix : Victoire des Cleveland Cavaliers.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
