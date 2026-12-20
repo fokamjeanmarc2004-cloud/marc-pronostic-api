@@ -63,14 +63,16 @@ MESSAGES = [
   + B_1XBET + "\n\n" + B_PARIPESA + "\n\n" + B_MELBET + "\n" + B_WINWIN + pied()),
 
  # 2 - preuve VIP
- (f"{IMG}/promo-vip.jpg",
+ (f"{IMG}/promo-vip.jpg?v=2",
   entete("⭐ REJOINS LE VIP COUSIN MARC")
   + "🎯 Côte de 2 VIP tous les jours\n"
   "🚀 Grosses cotes plusieurs fois par semaine\n"
   "⚡ Pronostics en live pendant les matchs\n"
   "💬 Canal privé + questions directes\n\n"
-  "💳 1 mois 30 $ · 3 mois 75 $ · 1 an 250 $\n"
-  "📲 Paiement Orange Money, MTN ou crypto\n\n"
+  "💳 1 mois : 25 000 FCFA / 45 $\n"
+  "💳 3 mois : 65 000 FCFA / 108 $\n"
+  "💳 1 an : 240 000 FCFA / 400 $\n"
+  "📲 Paiement : Orange Money, MTN, Wave ou crypto.\n\n"
   f"👉 {SITE}/vip.html\n"
   f"{SEP}\n"
   "Aucun gain n'est garanti."),
@@ -129,13 +131,14 @@ MESSAGES = [
          "100% sur ton 1er dépôt") + pied()),
 
  # 10 - preuve VIP 2
- (f"{IMG}/promo-vip.jpg",
+ (f"{IMG}/promo-vip.jpg?v=2",
   entete("🚀 LES GROSSES COTES, C'EST DANS LE VIP")
   + "Les cotes à 5, 8, 10 et plus que vous aimez 🔥\n"
   "sont partagées en priorité dans le canal VIP,\n"
   "avec la côte de 2 du jour et le live.\n\n"
   f"🏆 Mes derniers tickets gagnants : {SITE}/vip.html#preuves\n\n"
-  "💳 Dès 30 $/mois · Orange Money, MTN ou crypto\n"
+  "💳 Dès 25 000 FCFA / 45 $ par mois\n"
+  "📲 Paiement : Orange Money, MTN, Wave ou crypto.\n"
   f"👉 {SITE}/vip.html\n"
   f"{SEP}\n"
   "Aucun gain n'est garanti."),
