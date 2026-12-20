@@ -10562,6 +10562,7 @@ pronostic_en: Barcelona to win and over 1.5 goals
 pronostic_es: Gana el Barcelona y más de 1,5 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 combine: oui
 proba: 85-9-6
 score: 3-0
@@ -10569,10 +10570,12 @@ analyse_en: Kick-off Saturday 19 December: 9:00pm in Douala, Lagos and Paris, 8:
 Barcelona (16-0-1, 1st, form WWWWW) host Real Sociedad (8-1-8, 6th, form WWWLL). Barcelona have scored 68 goals in 17 games, Sociedad have conceded 34. ESPN has Barcelona at -800 with a goal line of 4.5.
 My pick: Barcelona to win and over 1.5 goals. Bigger odds: Barcelona to win and over 3.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Barcelona 3-0 Real Sociedad. Prediction won ✅.
 analyse: Coup d'envoi samedi 19 décembre : 21h00 à Douala et à Paris, 20h00 à Londres, Abidjan et Dakar.
 Barcelone (16 victoires, 0 nul, 1 défaite, 1er, forme WWWWW) reçoit la Real Sociedad (8 victoires, 1 nul, 8 défaites, 6e, forme WWWLL). Barcelone a marqué 68 buts en 17 matchs, la Sociedad en a encaissé 34. ESPN met Barcelone à -800 avec une ligne de 4,5 buts.
 Mon choix : victoire de Barcelone et plus de 1,5 but. Option plus grosse cote : Barcelone gagne et plus de 3,5 buts.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Barcelone 3-0 Real Sociedad. Pronostic gagné ✅.
 ---
 date: 2026-12-19 01:30
 competition: NBA
