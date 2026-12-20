@@ -10612,16 +10612,19 @@ pronostic_en: Arsenal to win and over 1.5 goals
 pronostic_es: Gana el Arsenal y más de 1,5 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 72-17-11
 score: 2-0
 analyse_en: Kick-off Sunday 20 December: 5:30pm in Douala, Lagos and Paris, 4:30pm in London, Accra and Dakar.
 Arsenal (10-4-1, 1st, form DLDDD) host Manchester United (2-5-8, 19th, form LDWLL). Arsenal have scored 25 goals in 15 games, while United have conceded 32. ESPN has Arsenal at -270 with a goal line of 3.5.
 My pick: Arsenal to win and over 1.5 goals. Bigger odds: Arsenal to win and over 2.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Arsenal 3-2 Manchester United. Prediction won ✅.
 analyse: Coup d'envoi dimanche 20 décembre : 17h30 à Douala et à Paris, 16h30 à Londres, Abidjan et Dakar.
 Arsenal (10 victoires, 4 nuls, 1 défaite, 1er, forme DLDDD) reçoit Manchester United (2 victoires, 5 nuls, 8 défaites, 19e, forme LDWLL). Arsenal a marqué 25 buts en 15 matchs, alors que United en a encaissé 32. ESPN met Arsenal à -270 avec une ligne de 3,5 buts.
 Mon choix : victoire d'Arsenal et plus de 1,5 but. Option plus grosse cote : Arsenal gagne et plus de 2,5 buts.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Arsenal 3-2 Manchester United. Pronostic gagné ✅.
 ---
 date: 2026-12-20 21:00
 competition: Liga
@@ -10698,16 +10701,19 @@ pronostic_en: TSG Hoffenheim or draw
 pronostic_es: TSG Hoffenheim o empate
 cote:
 bookmaker: 1xbet
+resultat: gagne
 analyse_en: Kick-off Sunday 20 December at 17:30 in Douala and Lagos, 16:30 in Accra and Dakar.
 1. FC Union Berlin are 17th with 7 points (11 scored, 32 conceded), recent form D-L-L-L-L. TSG Hoffenheim are 14th with 16 points (20 scored, 24 conceded), recent form W-W-D-L-W.
 TSG Hoffenheim start as favourites (about 57% to win): adding the draw covers two results out of three.
 My pick: TSG Hoffenheim or draw.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: 1. FC Union Berlin 1-5 TSG Hoffenheim. Prediction won ✅.
 analyse: Coup d'envoi dimanche 20 décembre à 17h30 à Douala, 16h30 à Abidjan et Dakar.
 1. FC Union Berlin est 17e avec 7 points (11 buts marqués, 32 encaissés), forme récente N-D-D-D-D. TSG Hoffenheim est 14e avec 16 points (20 buts marqués, 24 encaissés), forme récente V-V-N-D-V.
 TSG Hoffenheim part favori (environ 57 % de victoire) : avec le match nul en plus, ce pari couvre deux résultats sur trois.
 Mon choix : TSG Hoffenheim ou match nul.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : 1. FC Union Berlin 1-5 TSG Hoffenheim. Pronostic gagné ✅.
 ---
 date: 2026-12-20 20:45
 competition: Serie A
@@ -10738,16 +10744,19 @@ pronostic_en: Alavés or draw
 pronostic_es: Alavés o empate
 cote:
 bookmaker: 1xbet
+resultat: gagne
 analyse_en: Kick-off Sunday 20 December at 18:30 in Douala and Lagos, 17:30 in Accra and Dakar.
 Alavés are 10th with 21 points (25 scored, 24 conceded), recent form W-D-D-W-W. Elche are 19th with 12 points (17 scored, 26 conceded), recent form D-L-L-L-D.
 Alavés start as favourites (about 56% to win): adding the draw covers two results out of three.
 My pick: Alavés or draw.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Alavés 2-0 Elche. Prediction won ✅.
 analyse: Coup d'envoi dimanche 20 décembre à 18h30 à Douala, 17h30 à Abidjan et Dakar.
 Alavés est 10e avec 21 points (25 buts marqués, 24 encaissés), forme récente V-N-N-V-V. Elche est 19e avec 12 points (17 buts marqués, 26 encaissés), forme récente N-D-D-D-N.
 Alavés part favori (environ 56 % de victoire) : avec le match nul en plus, ce pari couvre deux résultats sur trois.
 Mon choix : Alavés ou match nul.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Alavés 2-0 Elche. Pronostic gagné ✅.
 ---
 date: 2026-12-20 21:30
 competition: NBA
