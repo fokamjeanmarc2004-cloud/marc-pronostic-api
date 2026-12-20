@@ -2031,7 +2031,7 @@ if(navigator.clipboard&&window.isSecureContext){{navigator.clipboard.writeText(t
   }}
 }}catch(err){{}}}});
 document.addEventListener("keydown",function(e){{var f=e.target.closest&&e.target.closest(".yt-facade");if(f&&(e.key==="Enter"||e.key===" ")){{e.preventDefault();f.click();}}}});</script>
-<link rel="stylesheet" href="style.css?v=2026-12m"><script>
+<link rel="stylesheet" href="style.css?v=2026-12n"><script>
 document.addEventListener("DOMContentLoaded",function(){{
   try{{
     var b=Math.floor(Date.now()/600000); /* recharge les coupons toutes les 10 min */
@@ -7248,6 +7248,23 @@ def share_html(url, text, lang="fr"):
             f'<a href="{html.escape(tg)}" target="_blank" rel="noopener" style="{btn};background:#1A74A8">✈️ {lab[2]}</a></div></div>')
 
 
+# Lot A (20/12/2026, audit ordinateur, constat 22) : sur un match TERMINÉ, le bandeau ne propose plus de « jouer » le pronostic ;
+# il renvoie aux prochains pronostics. Match à venir : bouton strictement identique à avant.
+_BTN_MATCH = {"fr": ("Jouer ce pronostic sur {name}", "Voir mes prochains pronostics", "pronostics.html"),
+              "en": ("Play this prediction on {name}", "See my next predictions", "predictions.html"),
+              "ar": ("العب هذا التوقع على {name}", "شاهد توقعاتي القادمة", "pronostics-ar.html")}
+def match_termine(m):
+    """Vrai si le match a un résultat, un score final, ou si son coup d'envoi (heure de Douala) date de plus de 2 heures."""
+    E = m.get("espn") or {}
+    if (m.get("resultat") or "").strip(): return True
+    if E.get("f1") is not None and E.get("f2") is not None: return True
+    return m["dt"] < datetime.datetime.utcnow() + datetime.timedelta(hours=1) - datetime.timedelta(hours=2)   # heure de Douala - 2 h
+def bouton_match(m, b, lang):
+    jouer, suite, page = _BTN_MATCH[lang]
+    if match_termine(m):
+        return f'<a class="cta" href="{page}">{suite}</a>'
+    return f'<a class="cta" href="{b["site"]}" rel="sponsored nofollow">{jouer.format(name=b["name"])}</a>'
+
 def match_page(m):
     b = m["bk"]; e1, e2 = m["equipe1"], m["equipe2"]
     title = f'Pronostic {e1} vs {e2} ({m["dt"]:%d/%m}) | Cousin Marc'   # court : Google coupe vers 60 caracteres
@@ -7272,7 +7289,7 @@ def match_page(m):
 <p class="eyebrow"><a href="pronostics.html" style="color:inherit">📊 Toutes les analyses</a> · {comp_link(m.get("competition", "Football"))} · {_date_fr(m["dt"])}{en_link}</p>
 <h1>Pronostic {html.escape(e1)} <span class="hl">vs</span> {html.escape(e2)}</h1>
 {match_card(m, link=False)}
-<div class="btnrow"><a class="cta" href="{b["site"]}" rel="sponsored nofollow">Jouer ce pronostic sur {b["name"]}</a><button class="cta alt" onclick="copyCode(this,'{b["code"]}')">📋 Code promo {b["code"]}</button></div>
+<div class="btnrow">{bouton_match(m, b, "fr")}<button class="cta alt" onclick="copyCode(this,'{b["code"]}')">📋 Code promo {b["code"]}</button></div>
 </div></header>
 <main class="wrap">
 <section>
@@ -7326,7 +7343,7 @@ def match_page_en(m):
 <div class="mcard big"><div class="mmeta">{html.escape(comp)} · {d:%H:%M} Lagos / Douala time</div>
 {mteams_html(m, e1, e2, big=True, lang="en")}
 <div class="mpick"><span>My prediction: {html.escape(pick)}</span>{f'<b>@{html.escape(m["cote"])}</b>' if m.get("cote") else ""}</div>{f'<span class="mstatus">{res}</span>' if res else ""}</div>
-<div class="btnrow"><a class="cta" href="{b["site"]}" rel="sponsored nofollow">Play this prediction on {b["name"]}</a><button class="cta alt" onclick="copyCode(this,'{b["code"]}')">📋 Code promo {b["code"]}</button></div>
+<div class="btnrow">{bouton_match(m, b, "en")}<button class="cta alt" onclick="copyCode(this,'{b["code"]}')">📋 Code promo {b["code"]}</button></div>
 </div></header>
 <main class="wrap">
 <section>
@@ -7380,7 +7397,7 @@ def match_page_ar(m):
 <div class="mcard big"><div class="mmeta">{html.escape(comp)} · {d:%H:%M} بتوقيت الجزائر وتونس والمغرب</div>
 {mteams_html(m, e1, e2, "ضد", big=True, lang="ar")}
 <div class="mpick"><span>توقعي: {html.escape(pick)}</span>{f'<b>@{html.escape(m["cote"])}</b>' if m.get("cote") else ""}</div>{f'<span class="mstatus">{res}</span>' if res else ""}</div>
-<div class="btnrow"><a class="cta" href="{b["site"]}" rel="sponsored nofollow">العب هذا التوقع على {b["name"]}</a><button class="cta alt" onclick="copyCode(this,'{b["code"]}')">📋 الرمز الترويجي {b["code"]}</button></div>
+<div class="btnrow">{bouton_match(m, b, "ar")}<button class="cta alt" onclick="copyCode(this,'{b["code"]}')">📋 الرمز الترويجي {b["code"]}</button></div>
 </div></header>
 <main class="wrap">
 <section>
@@ -10737,6 +10754,35 @@ CSS += "\n/*==THEME-CLAIR==*/\n" + open(os.path.join(os.path.dirname(os.path.abs
 # Identité visuelle (étape A, 18/12/2026) : icônes 3D du menu, plaques de logos, couleurs hors palette. Source : site-src/theme/identite.css
 CSS += "\n/*==IDENTITE==*/\n" + open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "theme", "identite.css"), encoding="utf-8").read()
 
+# Lot A (20/12/2026, audit ordinateur) : corrections d'affichage ajoutées en DERNIÈRE couche. Aucune règle existante n'est modifiée.
+CSS += "\n/*==LOT-A==*/\n" + """
+/* Constat 1 - la video est maintenant entre le bandeau du titre et le contenu : la regle existante
+   header.hero+main.wrap>p:first-child (un peu de marge au-dessus du texte qui ouvre la page) garde le meme effet */
+header.hero+.vidhero+main.wrap>p:first-child{margin-top:28px}
+/* ... et son ombre portee ne deborde plus sur le contenu clair qui suit (le bandeau du titre la recouvrait auparavant) */
+.vidhero{overflow:hidden}
+/* Constat 28 - pages code promo et A propos : la reserve de 300 px du ballon est levee quand une carte de code occupe deja la droite du bandeau */
+@media(min-width:900px){.hero .wrap:has(.codebox)>h1,.hero .wrap:has(.codebox)>p,.hero .wrap:has(.codebox)>.sub,.hero .wrap:has(.codebox)>.lead,.hero .wrap:has(.codebox)>.btnrow{max-width:none}}
+/* Constat 23 - calendrier des championnats : place reservee au signe + / - a droite du nombre de matchs */
+.calmo>summary{padding-right:48px}
+[dir="rtl"] .calmo>summary{padding-right:16px;padding-left:48px}
+/* Constat 30 - coupon de la page Cote de 2 : la hauteur ne vient plus de la balise, le coupon garde ses proportions ;
+   la place est reservee des le depart (rapport 768/1280), la page ne saute donc pas quand le coupon du jour arrive */
+section>img.couponimg[height]{height:auto;aspect-ratio:768/1280;object-fit:contain}
+/* ... et sur ordinateur : coupon limite a 400 px de large (un ecran de haut), note et boutons a cote plutot que dessous */
+@media(min-width:900px){
+ section>img.couponimg[height]{max-width:400px}
+ main>section:has(>img.couponimg[height]){display:grid;grid-template-columns:minmax(0,400px) minmax(0,420px);grid-template-rows:1fr auto auto auto 1fr;column-gap:48px;justify-content:center}
+ main>section:has(>img.couponimg[height])>*{grid-column:2}
+ main>section:has(>img.couponimg[height])>img.couponimg{grid-column:1;grid-row:1 / span 5;margin:0}
+ main>section:has(>img.couponimg[height])>.cdj{grid-row:2}
+ main>section:has(>img.couponimg[height])>p{grid-row:3}
+ main>section:has(>img.couponimg[height])>.btnrow{grid-row:4}
+}
+/* Constat 27 - VIP : les trois prix tiennent sur une seule ligne quand les formules sont cote a cote (les montants ne changent pas) */
+@media(min-width:760px){.vplans .vp-price{white-space:nowrap;font-size:clamp(24px,3.4vw,30px)}}
+"""
+
 def _mini_css(css):
     """Retire commentaires et espaces inutiles (hors chaines de caracteres) : -10 a -15 % de poids, aucun changement de rendu."""
     parts = re.split(r'("(?:[^"\\]|\\.)*"|\'(?:[^\'\\]|\\.)*\')', css)
@@ -10817,6 +10863,46 @@ for _b in BOOKMAKERS:
         if _t != _t0:
             open(_p, "w", encoding="utf-8").write(_t); _nvn += 1
 print(f"  code propre au bookmaker (pied de page + note video) : {_nvn} page(s)")
+
+
+# ---------------------------------------------------------------- Lot A (20/12/2026, audit ordinateur, constat 1) : la vidéo passe SOUS le bandeau du titre
+# Avant : menu + vidéo + bandeau (titre). Sur ordinateur, la vidéo occupait le premier écran et le titre de la page était hors de vue.
+# Après : menu + bandeau (titre) + vidéo, comme sur les pages d'accueil. Le bloc est déplacé tel quel : même vidéo, même texte, même note de code.
+_VH_RX = re.compile(r'(<section class="vidhero" id="video">(?:(?!</section>).)*</section>)((?:\s*<style>(?:(?!</style>).)*</style>)?\s*<header\b(?:(?!</header>).)*</header>)', re.S)
+# Décision du 20/12/2026 (B) : pas de vidéo du tout sur six pages - VIP, Bilan, Résultats, Jeu responsable, Mentions légales, page d'erreur -
+# dans toutes leurs langues (19 fichiers). Le bloc est retiré tel quel ; le reste de la page ne change pas.
+_VH_SANS = {"vip.html", "vip-en.html", "vip-es.html", "vip-ar.html",
+            "bilan.html", "track-record.html",
+            "resultats.html", "results.html", "resultados.html", "resultats-ar.html",
+            "jeu-responsable.html", "responsible-gambling.html", "juego-responsable.html", "jeu-responsable-ar.html",
+            "mentions-legales.html", "legal-notice.html", "aviso-legal.html", "mentions-legales-ar.html",
+            "404.html"}
+_VH_BLOC = re.compile(r'<section class="vidhero" id="video">(?:(?!</section>).)*</section>', re.S)
+_nvh = 0; _vh_reste = []; _vh_otee = set()
+for _f in sorted(os.listdir(OUT)):
+    if not _f.endswith(".html"):
+        continue
+    _p = os.path.join(OUT, _f)
+    _t0 = open(_p, encoding="utf-8").read()
+    if _f in _VH_SANS:
+        _t = _VH_BLOC.sub("", _t0, count=1)
+        if _t != _t0 and "vidhero" not in _t:
+            _vh_otee.add(_f)
+    else:
+        _t = _VH_RX.sub(lambda m: m.group(2) + m.group(1), _t0, count=1)
+        if _t != _t0:
+            _nvh += 1
+    if _t != _t0:
+        open(_p, "w", encoding="utf-8").write(_t)
+    _iv, _ih = _t.find('<section class="vidhero"'), _t.find("<h1")
+    if -1 < _iv < _ih:
+        _vh_reste.append(_f)
+print(f"  video placee sous le bandeau du titre : {_nvh} page(s)")
+print(f"  video retiree (six pages, toutes langues) : {len(_vh_otee)} page(s) sur {len(_VH_SANS)}")
+if _vh_otee != _VH_SANS:      # garde-fou : une page de la liste absente, renommée, ou dont la vidéo n'a pas pu être retirée
+    print(f"  ATTENTION : video non retiree sur : {', '.join(sorted(_VH_SANS - _vh_otee))}")
+if _vh_reste:      # garde-fou : une page dont la structure a changé garderait la vidéo au-dessus du titre sans que rien ne le dise
+    print(f"  ATTENTION : la video est restee avant le titre sur {len(_vh_reste)} page(s) : {', '.join(_vh_reste[:10])}")
 
 
 
