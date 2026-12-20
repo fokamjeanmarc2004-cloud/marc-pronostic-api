@@ -1,4 +1,4 @@
-Calendrier 2026-12-19 03:40 UTC
+Calendrier 2026-12-20 03:40 UTC
 Éliminatoires CAN 2027                48 a venir (48 pronostics) · 0 termines · prochain 2027-03-24 19:00 · dernier 2027-03-28 19:00
 Ligue des nations UEFA                24 a venir (24 pronostics) · 0 termines · prochain 2027-03-25 18:00 · dernier 2027-03-30 19:45
 Matchs amicaux                         6 a venir (0 pronostics) · 2 termines · prochain 2027-01-02 16:00 · dernier 2027-03-30 19:00
@@ -6,59 +6,59 @@ Ligue des nations CONCACAF             6 a venir (4 pronostics) · 0 termines ·
 Ligue des Champions                   34 a venir (34 pronostics) · 17 termines · prochain 2027-01-19 18:45 · dernier 2027-01-27 21:00
 Ligue Europa                          36 a venir (36 pronostics) · 18 termines · prochain 2027-01-21 18:45 · dernier 2027-01-28 21:00
 Ligue Conférence                       0 a venir (0 pronostics) · 36 termines · prochain - · dernier -
-Premier League                       230 a venir (230 pronostics) · 30 termines · prochain 2026-12-19 13:30 · dernier 2027-05-30 16:00
-Liga                                 218 a venir (218 pronostics) · 23 termines · prochain 2026-12-19 14:00 · dernier 2027-05-30 19:00
-Serie A                              228 a venir (228 pronostics) · 22 termines · prochain 2026-12-19 15:00 · dernier 2027-05-30 19:00
-Bundesliga                           188 a venir (188 pronostics) · 19 termines · prochain 2026-12-19 15:30 · dernier 2027-05-22 14:30
+Premier League                       225 a venir (225 pronostics) · 35 termines · prochain 2026-12-20 15:00 · dernier 2027-05-30 16:00
+Liga                                 214 a venir (214 pronostics) · 27 termines · prochain 2026-12-20 14:00 · dernier 2027-05-30 19:00
+Serie A                              225 a venir (225 pronostics) · 25 termines · prochain 2026-12-20 12:30 · dernier 2027-05-30 19:00
+Bundesliga                           183 a venir (183 pronostics) · 24 termines · prochain 2026-12-20 15:30 · dernier 2027-05-22 14:30
 Ligue 1                              180 a venir (180 pronostics) · 18 termines · prochain 2027-01-02 17:00 · dernier 2027-05-29 19:00
-Championship                         299 a venir (299 pronostics) · 37 termines · prochain 2026-12-19 13:30 · dernier 2027-05-01 12:30
-Liga 2                               264 a venir (264 pronostics) · 25 termines · prochain 2026-12-19 14:00 · dernier 2027-06-06 19:00
-Serie B                              209 a venir (209 pronostics) · 31 termines · prochain 2026-12-19 15:00 · dernier 2027-05-14 19:00
-2. Bundesliga                        169 a venir (169 pronostics) · 20 termines · prochain 2026-12-19 13:00 · dernier 2027-05-23 19:00
+Championship                         288 a venir (288 pronostics) · 48 termines · prochain 2026-12-26 13:30 · dernier 2027-05-01 12:30
+Liga 2                               259 a venir (259 pronostics) · 30 termines · prochain 2026-12-20 14:00 · dernier 2027-06-06 19:00
+Serie B                              202 a venir (202 pronostics) · 38 termines · prochain 2026-12-20 15:00 · dernier 2027-05-14 19:00
+2. Bundesliga                        165 a venir (165 pronostics) · 24 termines · prochain 2026-12-20 13:30 · dernier 2027-05-23 19:00
 Ligue 2                              171 a venir (171 pronostics) · 18 termines · prochain 2027-01-02 19:00 · dernier 2027-05-22 19:00
-Liga Portugal 2                      180 a venir (180 pronostics) · 10 termines · prochain 2026-12-19 15:00 · dernier 2027-05-16 17:00
-Eerste Divisie                       182 a venir (182 pronostics) · 34 termines · prochain 2026-12-19 16:30 · dernier 2027-05-14 19:00
-Eredivisie                           163 a venir (163 pronostics) · 17 termines · prochain 2026-12-19 16:30 · dernier 2027-05-23 13:30
-Liga Portugal                        181 a venir (181 pronostics) · 18 termines · prochain 2026-12-19 19:00 · dernier 2027-05-16 19:00
-Süper Lig                            169 a venir (169 pronostics) · 20 termines · prochain 2026-12-19 11:30 · dernier 2027-05-23 19:00
-Pro League                           179 a venir (179 pronostics) · 10 termines · prochain 2026-12-19 16:00 · dernier 2027-05-22 19:00
-Scottish Premiership                  93 a venir (93 pronostics) · 16 termines · prochain 2026-12-19 16:00 · dernier 2027-04-10 15:00
-Super League Grèce                    85 a venir (85 pronostics) · 14 termines · prochain 2026-12-19 16:00 · dernier 2027-03-20 19:00
-Championnat d'Ukraine                112 a venir (112 pronostics) · 11 termines · prochain 2027-02-27 01:00 · dernier 2027-06-04 16:00
+Liga Portugal 2                      179 a venir (179 pronostics) · 11 termines · prochain 2026-12-20 12:00 · dernier 2027-05-16 17:00
+Eerste Divisie                       180 a venir (180 pronostics) · 36 termines · prochain 2027-01-08 20:00 · dernier 2027-05-14 19:00
+Eredivisie                           160 a venir (160 pronostics) · 20 termines · prochain 2026-12-20 12:15 · dernier 2027-05-23 13:30
+Liga Portugal                        179 a venir (179 pronostics) · 20 termines · prochain 2026-12-20 16:30 · dernier 2027-05-16 19:00
+Süper Lig                            166 a venir (166 pronostics) · 23 termines · prochain 2026-12-20 11:30 · dernier 2027-05-23 19:00
+Pro League                           175 a venir (175 pronostics) · 14 termines · prochain 2026-12-20 13:30 · dernier 2027-05-22 19:00
+Scottish Premiership                  89 a venir (89 pronostics) · 20 termines · prochain 2026-12-20 13:00 · dernier 2027-04-10 15:00
+Super League Grèce                    82 a venir (82 pronostics) · 17 termines · prochain 2026-12-20 16:00 · dernier 2027-03-20 19:00
+Championnat d'Ukraine                112 a venir (112 pronostics) · 8 termines · prochain 2027-02-27 01:00 · dernier 2027-06-04 16:00
 Championnat de Russie                104 a venir (104 pronostics) · 8 termines · prochain 2027-02-27 11:00 · dernier 2027-05-29 19:00
 Ekstraklasa                          144 a venir (144 pronostics) · 11 termines · prochain 2027-01-29 18:00 · dernier 2027-05-22 01:00
 Bundesliga autrichienne               36 a venir (36 pronostics) · 12 termines · prochain 2027-01-22 19:30 · dernier 2027-02-28 17:00
-Super League Suisse                   30 a venir (30 pronostics) · 6 termines · prochain 2026-12-19 18:00 · dernier 2027-02-07 16:30
+Super League Suisse                   27 a venir (27 pronostics) · 8 termines · prochain 2026-12-20 14:00 · dernier 2027-02-07 16:30
 Superliga Danemark                    30 a venir (30 pronostics) · 6 termines · prochain 2027-02-19 19:00 · dernier 2027-03-21 16:00
 Eliteserien                            0 a venir (0 pronostics) · 14 termines · prochain - · dernier -
 FA Cup                                32 a venir (17 pronostics) · 20 termines · prochain 2027-01-08 20:30 · dernier 2027-01-11 20:30
 Carabao Cup                            4 a venir (4 pronostics) · 4 termines · prochain 2027-01-12 21:00 · dernier 2027-02-02 21:00
 Copa del Rey                           8 a venir (5 pronostics) · 44 termines · prochain 2027-01-06 21:00 · dernier 2027-01-06 21:00
 Supercoupe d'Espagne                   2 a venir (2 pronostics) · 0 termines · prochain 2027-02-02 20:00 · dernier 2027-02-03 20:00
-Coupe de France                       23 a venir (2 pronostics) · 9 termines · prochain 2026-12-19 13:00 · dernier 2026-12-20 21:00
+Coupe de France                       11 a venir (2 pronostics) · 21 termines · prochain 2026-12-20 14:45 · dernier 2026-12-20 21:00
 Coppa Italia                           4 a venir (4 pronostics) · 5 termines · prochain 2027-01-12 21:00 · dernier 2027-02-03 21:00
 DFB-Pokal                              4 a venir (4 pronostics) · 8 termines · prochain 2027-02-02 20:45 · dernier 2027-02-10 20:45
-Ligue des champions CAF               30 a venir (11 pronostics) · 2 termines · prochain 2026-12-19 17:00 · dernier 2027-01-23 17:00
-Coupe de la Confédération CAF         31 a venir (5 pronostics) · 2 termines · prochain 2026-12-19 14:00 · dernier 2027-01-27 17:00
-Championnat d'Égypte                  80 a venir (80 pronostics) · 16 termines · prochain 2026-12-22 16:00 · dernier 2027-02-20 20:30
-Championnat d'Afrique du Sud         136 a venir (136 pronostics) · 15 termines · prochain 2026-12-19 14:30 · dernier 2027-05-22 14:00
+Ligue des champions CAF               26 a venir (18 pronostics) · 6 termines · prochain 2026-12-20 17:00 · dernier 2027-01-23 17:00
+Coupe de la Confédération CAF         27 a venir (17 pronostics) · 6 termines · prochain 2026-12-20 17:00 · dernier 2027-01-27 17:00
+Championnat d'Égypte                  80 a venir (80 pronostics) · 14 termines · prochain 2026-12-22 16:00 · dernier 2027-02-20 20:30
+Championnat d'Afrique du Sud         132 a venir (132 pronostics) · 17 termines · prochain 2026-12-20 10:00 · dernier 2027-05-22 14:00
 Elite One Cameroun                   115 a venir (115 pronostics) · 10 termines · prochain 2026-12-20 15:30 · dernier 2027-05-16 16:00
-Ligue 1 Côte d'Ivoire                  7 a venir (7 pronostics) · 7 termines · prochain 2026-12-19 16:30 · dernier 2026-12-20 16:30
-Ligue 1 Sénégal                        8 a venir (8 pronostics) · 8 termines · prochain 2026-12-19 17:30 · dernier 2026-12-20 17:30
-Botola Pro Maroc                      19 a venir (19 pronostics) · 10 termines · prochain 2026-12-19 17:00 · dernier 2026-12-30 21:00
-Ligue 1 Algérie                      144 a venir (144 pronostics) · 7 termines · prochain 2026-12-19 14:00 · dernier 2027-05-29 16:00
-Ligue 1 Tunisie                       37 a venir (37 pronostics) · 6 termines · prochain 2026-12-19 14:00 · dernier 2027-01-09 17:30
-NPFL Nigeria                         210 a venir (210 pronostics) · 11 termines · prochain 2026-12-19 18:00 · dernier 2027-05-30 16:00
-Ghana Premier League                 171 a venir (171 pronostics) · 9 termines · prochain 2026-12-20 16:00 · dernier 2027-04-25 16:30
-Ligue 1 Bénin                        198 a venir (198 pronostics) · 9 termines · prochain 2026-12-19 16:00 · dernier 2027-06-06 16:00
-Ligue 1 Burkina Faso                 135 a venir (135 pronostics) · 9 termines · prochain 2026-12-19 16:30 · dernier 2027-05-15 18:00
-Championnat du Gabon                  98 a venir (0 pronostics) · 4 termines · prochain 2026-12-19 15:30 · dernier 2027-03-13 15:30
-Kenya Premier League                 162 a venir (162 pronostics) · 17 termines · prochain 2026-12-20 13:00 · dernier 2027-05-16 13:00
+Ligue 1 Côte d'Ivoire                  5 a venir (5 pronostics) · 7 termines · prochain 2026-12-20 16:30 · dernier 2026-12-20 16:30
+Ligue 1 Sénégal                        5 a venir (5 pronostics) · 11 termines · prochain 2026-12-20 17:30 · dernier 2026-12-20 17:30
+Botola Pro Maroc                      18 a venir (18 pronostics) · 10 termines · prochain 2026-12-20 17:00 · dernier 2026-12-30 21:00
+Ligue 1 Algérie                      142 a venir (142 pronostics) · 9 termines · prochain 2026-12-22 20:00 · dernier 2027-05-29 16:00
+Ligue 1 Tunisie                       36 a venir (36 pronostics) · 5 termines · prochain 2026-12-20 14:00 · dernier 2027-01-09 17:30
+NPFL Nigeria                         209 a venir (209 pronostics) · 11 termines · prochain 2026-12-20 16:00 · dernier 2027-05-30 16:00
+Ghana Premier League                 180 a venir (180 pronostics) · 9 termines · prochain 2026-12-20 16:00 · dernier 2027-04-25 16:30
+Ligue 1 Bénin                        194 a venir (194 pronostics) · 13 termines · prochain 2026-12-20 16:00 · dernier 2027-06-06 16:00
+Ligue 1 Burkina Faso                 131 a venir (131 pronostics) · 13 termines · prochain 2026-12-20 16:30 · dernier 2027-05-15 18:00
+Championnat du Gabon                  94 a venir (5 pronostics) · 8 termines · prochain 2026-12-20 15:30 · dernier 2027-03-13 15:30
+Kenya Premier League                 162 a venir (162 pronostics) · 17 termines · prochain 2026-12-20 12:00 · dernier 2027-05-16 13:00
 Ligue 2 Égypte                       212 a venir (212 pronostics) · 20 termines · prochain 2026-12-24 13:30 · dernier 2027-05-27 15:00
 Ligue 2 Afrique du Sud               120 a venir (120 pronostics) · 16 termines · prochain 2027-01-12 14:30 · dernier 2027-05-09 14:00
-Ligue 2 Algérie                       44 a venir (44 pronostics) · 4 termines · prochain 2026-12-19 14:00 · dernier 2026-12-29 14:00
-Botola 2 Maroc                         8 a venir (8 pronostics) · 8 termines · prochain 2026-12-19 15:30 · dernier 2026-12-20 18:00
-Ligue 2 Tunisie                       14 a venir (14 pronostics) · 14 termines · prochain 2026-12-21 14:00 · dernier 2026-12-22 14:00
+Ligue 2 Algérie                       33 a venir (33 pronostics) · 15 termines · prochain 2026-12-20 14:00 · dernier 2026-12-29 14:00
+Botola 2 Maroc                         4 a venir (4 pronostics) · 8 termines · prochain 2026-12-20 15:30 · dernier 2026-12-20 18:00
+Ligue 2 Tunisie                       15 a venir (15 pronostics) · 14 termines · prochain 2026-12-21 14:00 · dernier 2026-12-26 14:00
 Supercoupe CAF                      0 match
 Coupe d'Égypte                         3 a venir (3 pronostics) · 0 termines · prochain 2026-12-31 16:00 · dernier 2027-01-01 16:00
 Coupe de la Ligue égyptienne          17 a venir (10 pronostics) · 0 termines · prochain 2027-01-12 16:00 · dernier 2027-01-21 19:00
@@ -69,20 +69,20 @@ Nedbank Cup                         0 match
 Carling Knockout                       0 a venir (0 pronostics) · 1 termines · prochain - · dernier -
 Coupe du Ghana                      0 match
 Coupe du Kenya                      0 match
-MLS                                  211 a venir (211 pronostics) · 9 termines · prochain 2026-12-19 03:00 · dernier 2027-05-09 01:00
-Brasileirão                            0 a venir (0 pronostics) · 10 termines · prochain - · dernier -
+MLS                                  210 a venir (210 pronostics) · 10 termines · prochain 2027-02-20 02:00 · dernier 2027-05-09 01:00
+Brasileirão                          380 a venir (240 pronostics) · 10 termines · prochain 2027-01-27 21:00 · dernier 2027-12-01 21:00
 Liga argentine                         0 a venir (0 pronostics) · 3 termines · prochain - · dernier -
 Liga MX                              153 a venir (153 pronostics) · 6 termines · prochain 2027-01-09 02:00 · dernier 2027-05-10 04:00
 Copa Libertadores                     16 a venir (4 pronostics) · 0 termines · prochain 2027-02-03 01:30 · dernier 2027-02-26 01:00
 Copa Sudamericana                     32 a venir (2 pronostics) · 0 termines · prochain 2027-02-23 23:00 · dernier 2027-03-05 03:00
 Ligue des champions CONCACAF        0 match
-J1 League                            188 a venir (188 pronostics) · 22 termines · prochain 2026-12-19 05:00 · dernier 2027-06-06 06:00
+J1 League                            178 a venir (178 pronostics) · 32 termines · prochain 2027-02-13 05:00 · dernier 2027-06-06 06:00
 Saudi Pro League                     164 a venir (164 pronostics) · 28 termines · prochain 2026-12-21 15:45 · dernier 2027-05-28 19:00
 Ligue des champions AFC               33 a venir (33 pronostics) · 16 termines · prochain 2026-12-27 17:00 · dernier 2027-02-16 11:00
 Indian Super League                   99 a venir (99 pronostics) · 18 termines · prochain 2026-12-20 12:30 · dernier 2027-04-18 15:00
-A-League                             115 a venir (115 pronostics) · 11 termines · prochain 2026-12-19 05:00 · dernier 2027-05-09 06:00
-NBA                                  380 a venir (380 pronostics) · 69 termines · prochain 2026-12-20 00:00 · dernier 2027-02-07 21:30
-NHL                                  380 a venir (380 pronostics) · 69 termines · prochain 2026-12-19 03:00 · dernier 2027-02-17 03:00
+A-League                             112 a venir (112 pronostics) · 14 termines · prochain 2026-12-20 09:00 · dernier 2027-05-09 06:00
+NBA                                  380 a venir (380 pronostics) · 72 termines · prochain 2026-12-20 03:00 · dernier 2027-02-08 01:00
+NHL                                  380 a venir (380 pronostics) · 76 termines · prochain 2026-12-20 04:00 · dernier 2027-02-19 01:00
 MLB                                  380 a venir (380 pronostics) · 0 termines · prochain 2027-03-25 01:10 · dernier 2027-04-23 23:40
-NFL                                   63 a venir (63 pronostics) · 16 termines · prochain 2026-12-19 23:00 · dernier 2027-01-10 06:00
-TOTAL 8307 matchs a venir · 1732 Ko
+NFL                                   62 a venir (62 pronostics) · 17 termines · prochain 2026-12-20 02:20 · dernier 2027-01-10 06:00
+TOTAL 8552 matchs a venir · 1790 Ko
