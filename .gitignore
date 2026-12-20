@@ -1,1 +1,4 @@
 .wrangler/
+# journaux de build et resultats de tests locaux : jamais publies (decision du 20/12/2026)
+/*.log
+site-src/tests/resultats/

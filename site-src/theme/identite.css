@@ -1,0 +1,68 @@
+/* ==========================================================
+   IDENTITÉ VISUELLE 2026 — étape A (dernier calque, après clair.css)
+   Palette : marine #14243A · blanc / gris clair #F1F4F8 · or #F2B544 (premium, VIP) · vert #16A36A (actions positives, validations)
+   1. Menu : icônes 3D (ico/menu-icons.svg), mêmes dimensions, même relief.
+   2. Plaques de logos : un seul cadre blanc pour tous les logos de marques, les couleurs d'origine ne sont JAMAIS modifiées.
+   3. Couleurs restées hors palette (jaune pâle, vert néon, brun, orange).
+   Les textes, liens et la structure ne changent pas. Retour arrière : tag git « identite-avant-etape-A ».
+   Remarque : l'icône « Résultats » (tableau « 2-1 ») est un SYMBOLE graphique, pas un résultat réel.
+   ========================================================== */
+
+/* ---------- 1. Menu latéral : icônes 3D de 44 px ---------- */
+.navpanel-links{gap:6px!important}
+.navpanel-links a{min-height:56px;padding:5px 10px!important;gap:12px!important;border-radius:14px!important}
+.navpanel-links .ic{flex:none;width:44px!important;height:44px!important;display:flex!important;align-items:center;justify-content:center;
+  background:none!important;border:0!important;border-radius:0!important;overflow:visible!important;box-shadow:none!important}
+.navpanel-links .ic svg{display:block;width:44px;height:44px}
+.navpanel-links a.active{box-shadow:inset 0 0 0 1px var(--green),inset 4px 0 0 var(--green)!important}
+[dir="rtl"] .navpanel-links a.active{box-shadow:inset 0 0 0 1px var(--green),inset -4px 0 0 var(--green)!important}
+/* barre du bas (code conservé, elle n'est pas affichée sur le site : .tabbar{display:none}) */
+.tabbar a .ti{line-height:0;filter:none;opacity:1}
+.tabbar a .ti-i{display:block;width:30px;height:30px}
+.tabbar a:not(.on) .ti-i{opacity:.9}
+
+/* ---------- 2. Plaques de logos : même cadre, même ombre, logo entier (jamais rogné ni recoloré) ---------- */
+:root{--plate-line:#DDE4EE;--plate-sh:0 1px 2px rgba(20,36,58,.10),0 6px 12px -8px rgba(20,36,58,.35)}
+img.blogo,img.cblogo,img.rlogo{background:#fff!important;object-fit:contain!important;border:1px solid var(--plate-line)!important;
+  box-shadow:var(--plate-sh)!important;border-radius:11px!important;padding:3px!important}
+img.cblogo{border-radius:17px!important;padding:6px!important}
+img.rlogo{border-radius:8px!important;padding:2px!important}
+.clogo{background:#fff!important;border:1px solid var(--plate-line);box-shadow:var(--plate-sh)!important;border-radius:12px}
+.cmpsec h2 .clogo{border-radius:14px;box-shadow:var(--plate-sh)!important}
+.tlogo{background:#fff!important;border:1px solid var(--plate-line);box-shadow:var(--plate-sh)!important}
+
+/* ---------- 3. Couleurs hors palette ---------- */
+.mstatus.soon{background:var(--gold-l)!important;color:var(--gold-d)!important}
+/* bandeaux marine : or de la palette (au lieu du jaune pâle), vert clair dérivé du vert de la palette (au lieu du vert néon) */
+.gainsband b,.gvip b,.vpaywrap p.muted b,.hero .eyebrow a{color:#F2B544!important}
+.reslink b{color:#4FDDA0!important}
+/* pastilles / boutons ronds numérotés : or de la palette (au lieu du dégradé jaune → orange) */
+.lvlh .n,.vdown i,.vcbox>summary::after,.topico.ct{background:var(--brand)!important;background-image:none!important;color:var(--navy)!important;box-shadow:var(--lift)!important}
+/* badge « N livres » : l'ancien jaune pâle était invisible sur fond clair (ordinateur) */
+.lvlh .cnt{color:var(--gold-d)!important;background:var(--gold-l)!important;border:1px solid rgba(242,181,68,.6)!important}
+/* textes posés sur marine : or de la palette */
+.shkpi b,.tot,.reslink i{color:#F2B544!important}
+/* 3e carte du classement : gris de la palette (au lieu de l'orange) ; cadre de marque inline -> bordure neutre */
+.tcard:nth-child(3){border-top-color:var(--bd2)!important}
+div[style*="solid #3b8ef0"]{border-color:var(--bd2)!important}
+/* ===== CORRECTIFS MOBILE SAMSUNG (18/12/2026) ===== */
+/* En-tête fixe de 64 px : ancres, focus clavier et scrollIntoView s'arrêtent 20 px sous l'en-tête (les pages sans <main> n'étaient pas protégées)  */
+html{scroll-padding-top:84px}
+/* pastille « Installer l'appli » : réserve de place sous le pied de page pour qu'elle ne couvre pas le dernier texte */
+body:has(#cm-inst) footer{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}
+/* S'inscrire (cartes du haut de l'accueil et comparateur) : texte centré dans le bouton, quel que soit le nombre de lignes du bouton voisin */
+.tcard .tactions a,.cmp-card .tactions a{display:flex;flex-wrap:wrap;align-items:center;align-content:center;justify-content:center;column-gap:.3em}
+/* VIP : espace entre « Le prix dans ta monnaie » et « Payer en 2 minutes » */
+.vpaywrap section+section{margin-top:36px}
+/* étapes en arabe : même largeur qu'en français */
+[dir="rtl"] ol.steps{padding-right:0}
+/* QR codes jamais déformés ; noms et prix qui tiennent sur 320 px */
+.vcrypto img{width:min(164px,100%);height:auto;aspect-ratio:1/1}
+.vm-row b{overflow-wrap:anywhere}
+@media(max-width:480px){.vp-price{font-size:clamp(28px,8.6vw,34px)}}
+/* liste des bookmakers en espagnol à 320 px : « Copiar » ne passe plus sous « Registrarse » */
+@media(max-width:719px){.bkrow{grid-template-columns:auto minmax(0,1fr) auto}.bkcodebox{min-width:0}}
+/* codes-promo : libellés de boutons longs sur 2 lignes au lieu d'être coupés */
+.ccact .cta{white-space:normal;min-height:49px;flex-wrap:wrap;align-content:center;justify-content:center;text-align:center;padding-left:0!important;padding-right:0!important}
+/* boutique : un lien atteint au clavier ne passe pas sous les puces de filtre collées */
+.lvsec a[href],.lvsec button{scroll-margin-top:62px}

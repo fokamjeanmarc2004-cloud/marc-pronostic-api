@@ -5,19 +5,28 @@ function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorag
 var standalone=(window.matchMedia&&matchMedia("(display-mode: standalone)").matches)||navigator.standalone;
 if(!standalone&&Date.now()>(+ls("cm_inst")||0)){
  var deferred=null,ios=/iphone|ipad|ipod/i.test(navigator.userAgent)&&!/crios|fxios/i.test(navigator.userAgent);
- var show=function(){if(document.getElementById("cm-inst"))return;var d=document.createElement("div");d.id="cm-inst";
+ var show=function(){if(document.getElementById("cm-inst")||document.getElementById("shcart")||/^\/(vip|vip-en|vip-es|vip-ar|livres|shop|tienda|boutique-ar)(\.html)?\/?$/.test(location.pathname)||Date.now()<=(+ls("cm_inst")||0))return;var d=document.createElement("div");d.id="cm-inst";d.setAttribute("role","region");d.setAttribute("aria-label",t.inst);
   var go=document.createElement("button");go.type="button";go.className="ci-go";go.textContent=t.inst;
   var x=document.createElement("button");x.type="button";x.className="ci-x";x.setAttribute("aria-label",t.later);x.textContent="×";
   var tip=document.createElement("p");tip.className="ci-tip";tip.textContent=t.ios;tip.hidden=true;
-  go.onclick=function(){if(deferred){deferred.prompt();(deferred.userChoice||Promise.resolve()).then(function(){d.remove()});deferred=null}else{tip.hidden=!tip.hidden}};
+  var busy=false;
+  go.onclick=function(){if(deferred){var p=deferred;deferred=null;busy=true;try{p.prompt()}catch(e){busy=false;deferred=p;return}(p.userChoice||Promise.resolve()).then(function(r){if(r&&r.outcome==="dismissed")ls("cm_inst",Date.now()+3*864e5);d.remove()})}else if(!busy&&ios){tip.hidden=!tip.hidden}};
   x.onclick=function(){ls("cm_inst",Date.now()+14*864e5);d.remove()};
-  d.appendChild(go);d.appendChild(x);d.appendChild(tip);document.body.appendChild(d)};
+  d.appendChild(go);d.appendChild(x);d.appendChild(tip);document.body.appendChild(d);
+  /* pastille visible seulement en haut de page (<= 80 px) et en bas de page ; masquée pendant la lecture */
+  var raf=0,upd=function(){raf=0;if(!d.isConnected)return;var y=window.pageYOffset||0,h=document.documentElement.scrollHeight;var off=!(y<=80||window.innerHeight+y>=h-24);d.classList.toggle("ci-off",off);if(off)tip.hidden=true};
+  var sched=function(){if(!raf)raf=requestAnimationFrame(upd)};
+  addEventListener("scroll",sched,{passive:true});addEventListener("resize",sched);upd()};
  addEventListener("beforeinstallprompt",function(e){e.preventDefault();deferred=e;setTimeout(show,6000)});
  if(ios)setTimeout(show,9000);
  addEventListener("appinstalled",function(){var d=document.getElementById("cm-inst");if(d)d.remove();ls("cm_inst",Date.now()+3650*864e5)});
 }
 /* ---- Alertes (OneSignal) : actif seulement si l'App ID est rempli dans build2.py */
-if(APP){window.OneSignalDeferred=window.OneSignalDeferred||[];var s=document.createElement("script");s.src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";s.defer=true;document.head.appendChild(s);
+if(APP){window.OneSignalDeferred=window.OneSignalDeferred||[];
+ /* le SDK (47 Ko) n'est charge qu'apres la page : premiere interaction ou 6 s apres le chargement ; la file OneSignalDeferred garde l'init */
+ var osDone=0,loadOS=function(){if(osDone)return;osDone=1;var s=document.createElement("script");s.src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";s.defer=true;document.head.appendChild(s)};
+ ["pointerdown","keydown","scroll","touchstart"].forEach(function(e){addEventListener(e,loadOS,{once:true,passive:true})});
+ if(document.readyState==="complete")setTimeout(loadOS,6000);else addEventListener("load",function(){setTimeout(loadOS,6000)});
  OneSignalDeferred.push(function(OneSignal){return OneSignal.init({appId:APP,serviceWorkerPath:"sw.js",serviceWorkerParam:{scope:"/"},
   promptOptions:{slidedown:{prompts:[{type:"push",autoPrompt:true,text:{actionMessage:t.push,acceptButton:t.yes,cancelButton:t.no},delay:{pageViews:2,timeDelay:15}}]}}})});}
 /* ---- Vote « Qui va gagner ? » */

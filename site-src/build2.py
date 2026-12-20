@@ -13,7 +13,7 @@ MAJ_AR = f"{_MOIS_AR[_NOW.month-1]} {_NOW.year}"
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "site")
 # ---- Alertes sur le telephone (OneSignal, gratuit) : colle ici l'« App ID » de ton compte OneSignal. Vide = alertes desactivees.
 ONESIGNAL_APP_ID = "305653bb-3d42-470a-a673-57451d48f99d"
-APP_JS_V = "3"
+APP_JS_V = "4"
 SCORE_SLUG = {"fr": "pronostic-score-exact", "en": "correct-score-predictions"}
 HIER_SLUG = {"fr": "pronostic-foot-hier", "en": "football-predictions-yesterday"}
 DIRECT_SLUG = {"fr": "matchs-en-direct", "en": "live-scores"}
@@ -146,7 +146,9 @@ BOOKMAKERS = [
     {
         "slug": "code-promo-goldpari", "name": "GoldPari", "code": "FFN", "reg_code": None,
         "site": "https://slim.link/yHtzWdS",
-        "apps": [("Application", "https://slim.link/5gRZnVB")],
+        # 18/12/2026 : lien d'application definitif fourni par Marc (slim.link/B4GqyFz -> 3 redirections -> goldpari.com ... goldpari.apk, HTTP 200).
+        # L'ancien lien slim.link/5gRZnVB renvoyait 404.
+        "apps": [("Application", "https://slim.link/B4GqyFz")],
         "bonus_max": "300% jusqu'à 200$",
         "countries": [],
     },
@@ -302,6 +304,8 @@ AFFICHE_DIMS_H = {
  "fastparie":400,"goldpari":1402,"linebet":1402,"megapari":1402,"melbet":1402,
  "paripesa":1402,"winwin":1402,"1win":400,
 }
+# Lot 5 (19/12/2026) : affiche Afroparie refaite (bouton dessine « Telecharger l'application »), nouveau nom pour eviter l'ancienne image en cache
+AFFICHE_FICHIER = {"afroparie": "afroparie-2"}
 def affiche_img(b, lang):
     fn = b["slug"].replace("code-promo-", "")
     alts = {
@@ -314,8 +318,8 @@ def affiche_img(b, lang):
     w = AFFICHE_DIMS.get(fn, 520); h = AFFICHE_DIMS_H.get(fn, 520)
     return (f'<div class="wrap" style="padding:6px 20px 0">'
             f'<a href="{b["site"]}" rel="sponsored nofollow" style="display:block;max-width:460px;margin:0 auto">'
-            f'<picture><source srcset="affiche-{fn}.webp" type="image/webp">'
-            f'<img src="affiche-{fn}.jpg" alt="{alt}" loading="lazy" decoding="async" width="{w}" height="{h}" '
+            f'<picture><source srcset="affiche-{AFFICHE_FICHIER.get(fn, fn)}.webp" type="image/webp">'
+            f'<img src="affiche-{AFFICHE_FICHIER.get(fn, fn)}.jpg" alt="{alt}" loading="lazy" decoding="async" width="{w}" height="{h}" '
             f'style="width:100%;height:auto;display:block;border-radius:22px;box-shadow:0 14px 40px rgba(0,0,0,.4)"></picture></a></div>')
 
 
@@ -415,7 +419,7 @@ ARTICLES = [
 </ol>
 <h2>🎥 Le tuto en vidéo</h2>
 <p>Je montre l'inscription complète et comment créer un compte authentique, étape par étape :</p>
-<div class="video yt-facade" data-yt="EnBk9p_Akvc" data-yt-title="Comment s'inscrire - tuto Cousin Marc"><img src="https://img.youtube.com/vi/EnBk9p_Akvc/hqdefault.jpg" alt="Comment s'inscrire - tuto Cousin Marc" loading="lazy"><span class="ytf-play">▶</span></div>
+<div class="video yt-facade" data-yt="EnBk9p_Akvc" data-yt-title="Comment s'inscrire - tuto Cousin Marc"><img src="yt/EnBk9p_Akvc.webp" alt="Comment s'inscrire - tuto Cousin Marc" loading="lazy"><span class="ytf-play">▶</span></div>
 <p style="margin-top:12px"><a href="https://youtu.be/EnBk9p_Akvc" rel="nofollow" style="color:var(--gold);font-weight:700">▶️ Regarder sur YouTube</a> &nbsp;·&nbsp; <a href="https://youtube.com/@prossport" rel="nofollow" style="color:var(--gold);font-weight:700">S'abonner à la chaîne</a></p>
 <p style="margin-top:10px">📱 Nouveau tuto inscription 1xBet (version courte, avec le code <b>FFN</b>), choisis ta langue : <a href="https://youtube.com/shorts/SJKZVnmO65M" rel="nofollow" style="color:var(--gold);font-weight:700">🇫🇷 Français</a> &nbsp;·&nbsp; <a href="https://youtube.com/shorts/Gl9BeZE_FxE" rel="nofollow" style="color:var(--gold);font-weight:700">🇬🇧 English</a> &nbsp;·&nbsp; <a href="https://youtube.com/shorts/vUIsSVGUUEE" rel="nofollow" style="color:var(--gold);font-weight:700"><bdi>🇸🇦 العربية</bdi></a></p>
 <p style="margin-top:6px">🎬 Guide complet en vidéo (3 min, chapitres + 3 erreurs à éviter), choisis ta langue : <a href="https://youtu.be/AbdDsUazc_8" rel="nofollow" style="color:var(--gold);font-weight:700">🇫🇷 Français</a> &nbsp;·&nbsp; <a href="https://youtu.be/mb_spbpV_0s" rel="nofollow" style="color:var(--gold);font-weight:700">🇬🇧 English</a> &nbsp;·&nbsp; <a href="https://youtu.be/r0QYlI6IXww" rel="nofollow" style="color:var(--gold);font-weight:700"><bdi>🇸🇦 العربية</bdi></a></p>
@@ -436,7 +440,7 @@ ARTICLES = [
 <p>En Afrique, la plupart des parieurs utilisent le mobile money. Voici comment alimenter ton compte et récupérer tes gains, simplement.</p>
 <h2>🎥 Le tuto en vidéo</h2>
 <p>Je te montre tout en vidéo : le retrait par Mobile Money (Orange Money, MTN, Moov) et par cryptomonnaie, étape par étape.</p>
-<div class="video yt-facade" data-yt="ogsHWfjycBE" data-yt-title="Comment retirer ses gains - tuto Cousin Marc"><img src="https://img.youtube.com/vi/ogsHWfjycBE/hqdefault.jpg" alt="Comment retirer ses gains - tuto Cousin Marc" loading="lazy"><span class="ytf-play">▶</span></div>
+<div class="video yt-facade" data-yt="ogsHWfjycBE" data-yt-title="Comment retirer ses gains - tuto Cousin Marc"><img src="yt/ogsHWfjycBE.webp" alt="Comment retirer ses gains - tuto Cousin Marc" loading="lazy"><span class="ytf-play">▶</span></div>
 <p style="margin-top:12px"><a href="https://youtu.be/ogsHWfjycBE" rel="nofollow" style="color:var(--gold);font-weight:700">▶️ Regarder sur YouTube</a> &nbsp;·&nbsp; <a href="https://youtube.com/@prossport" rel="nofollow" style="color:var(--gold);font-weight:700">S'abonner à la chaîne</a></p>
 <h2>Les moyens de paiement les plus utilisés</h2>
 <ul>
@@ -535,7 +539,7 @@ ARTICLES_ES = [
 </ol>
 <h2>🎥 El tutorial en vídeo</h2>
 <p>Muestro el registro completo y cómo crear una cuenta auténtica, paso a paso:</p>
-<div class="video yt-facade" data-yt="EnBk9p_Akvc" data-yt-title="Cómo registrarse - tutorial Cousin Marc"><img src="https://img.youtube.com/vi/EnBk9p_Akvc/hqdefault.jpg" alt="Cómo registrarse - tutorial Cousin Marc" loading="lazy"><span class="ytf-play">▶</span></div>
+<div class="video yt-facade" data-yt="EnBk9p_Akvc" data-yt-title="Cómo registrarse - tutorial Cousin Marc"><img src="yt/EnBk9p_Akvc.webp" alt="Cómo registrarse - tutorial Cousin Marc" loading="lazy"><span class="ytf-play">▶</span></div>
 <p style="margin-top:12px"><a href="https://youtu.be/EnBk9p_Akvc" rel="nofollow" style="color:var(--gold);font-weight:700">▶️ Ver en YouTube</a> &nbsp;·&nbsp; <a href="https://youtube.com/@prossport" rel="nofollow" style="color:var(--gold);font-weight:700">Suscribirse al canal</a></p>
 <p style="margin-top:10px">📱 Nuevo tutorial de registro 1xBet (versión corta, con el código <b>FFN</b>), elige tu idioma: <a href="https://youtube.com/shorts/SJKZVnmO65M" rel="nofollow" style="color:var(--gold);font-weight:700">🇫🇷 Français</a> &nbsp;·&nbsp; <a href="https://youtube.com/shorts/Gl9BeZE_FxE" rel="nofollow" style="color:var(--gold);font-weight:700">🇬🇧 English</a> &nbsp;·&nbsp; <a href="https://youtube.com/shorts/vUIsSVGUUEE" rel="nofollow" style="color:var(--gold);font-weight:700"><bdi>🇸🇦 العربية</bdi></a></p>
 <p style="margin-top:6px">🎬 Guía completa en video (3 min, capítulos + 3 errores a evitar), elige tu idioma: <a href="https://youtu.be/AbdDsUazc_8" rel="nofollow" style="color:var(--gold);font-weight:700">🇫🇷 Français</a> &nbsp;·&nbsp; <a href="https://youtu.be/mb_spbpV_0s" rel="nofollow" style="color:var(--gold);font-weight:700">🇬🇧 English</a> &nbsp;·&nbsp; <a href="https://youtu.be/r0QYlI6IXww" rel="nofollow" style="color:var(--gold);font-weight:700"><bdi>🇸🇦 العربية</bdi></a></p>
@@ -556,7 +560,7 @@ ARTICLES_ES = [
 <p>Muchos apostadores usan el mobile money o las criptomonedas. Aquí te explico cómo recargar tu cuenta y recuperar tus ganancias, de forma sencilla.</p>
 <h2>🎥 El tutorial en vídeo</h2>
 <p>Te muestro todo en vídeo: el retiro por Mobile Money (Orange Money, MTN, Moov) y por criptomoneda, paso a paso.</p>
-<div class="video yt-facade" data-yt="ogsHWfjycBE" data-yt-title="Cómo retirar ganancias - tutorial Cousin Marc"><img src="https://img.youtube.com/vi/ogsHWfjycBE/hqdefault.jpg" alt="Cómo retirar ganancias - tutorial Cousin Marc" loading="lazy"><span class="ytf-play">▶</span></div>
+<div class="video yt-facade" data-yt="ogsHWfjycBE" data-yt-title="Cómo retirar ganancias - tutorial Cousin Marc"><img src="yt/ogsHWfjycBE.webp" alt="Cómo retirar ganancias - tutorial Cousin Marc" loading="lazy"><span class="ytf-play">▶</span></div>
 <p style="margin-top:12px"><a href="https://youtu.be/ogsHWfjycBE" rel="nofollow" style="color:var(--gold);font-weight:700">▶️ Ver en YouTube</a> &nbsp;·&nbsp; <a href="https://youtube.com/@prossport" rel="nofollow" style="color:var(--gold);font-weight:700">Suscribirse al canal</a></p>
 <h2>Los métodos de pago más usados</h2>
 <ul>
@@ -648,7 +652,7 @@ ARTICLES_AR = [
 </ol>
 <h2>🎥 الشرح بالفيديو</h2>
 <p>أعرض التسجيل الكامل وكيفية إنشاء حساب صحيح، خطوة بخطوة:</p>
-<div class="video yt-facade" data-yt="EnBk9p_Akvc" data-yt-title="كيفية التسجيل - شرح Cousin Marc"><img src="https://img.youtube.com/vi/EnBk9p_Akvc/hqdefault.jpg" alt="كيفية التسجيل - شرح Cousin Marc" loading="lazy"><span class="ytf-play">▶</span></div>
+<div class="video yt-facade" data-yt="EnBk9p_Akvc" data-yt-title="كيفية التسجيل - شرح Cousin Marc"><img src="yt/EnBk9p_Akvc.webp" alt="كيفية التسجيل - شرح Cousin Marc" loading="lazy"><span class="ytf-play">▶</span></div>
 <p style="margin-top:12px"><a href="https://youtu.be/EnBk9p_Akvc" rel="nofollow" style="color:var(--gold);font-weight:700">▶️ المشاهدة على YouTube</a> &nbsp;·&nbsp; <a href="https://youtube.com/@prossport" rel="nofollow" style="color:var(--gold);font-weight:700">اشترك في القناة</a></p>
 <p style="margin-top:10px">📱 شرح جديد للتسجيل في 1xBet (نسخة قصيرة مع الرمز <b>FFN</b>)، اختر لغتك : <a href="https://youtube.com/shorts/SJKZVnmO65M" rel="nofollow" style="color:var(--gold);font-weight:700">🇫🇷 Français</a> &nbsp;·&nbsp; <a href="https://youtube.com/shorts/Gl9BeZE_FxE" rel="nofollow" style="color:var(--gold);font-weight:700">🇬🇧 English</a> &nbsp;·&nbsp; <a href="https://youtube.com/shorts/vUIsSVGUUEE" rel="nofollow" style="color:var(--gold);font-weight:700"><bdi>🇸🇦 العربية</bdi></a></p>
 <p style="margin-top:6px">🎬 الدليل الكامل بالفيديو (3 دقائق، فصول + 3 أخطاء يجب تجنبها)، اختر لغتك : <a href="https://youtu.be/AbdDsUazc_8" rel="nofollow" style="color:var(--gold);font-weight:700">🇫🇷 Français</a> &nbsp;·&nbsp; <a href="https://youtu.be/mb_spbpV_0s" rel="nofollow" style="color:var(--gold);font-weight:700">🇬🇧 English</a> &nbsp;·&nbsp; <a href="https://youtu.be/r0QYlI6IXww" rel="nofollow" style="color:var(--gold);font-weight:700"><bdi>🇸🇦 العربية</bdi></a></p>
@@ -669,7 +673,7 @@ ARTICLES_AR = [
 <p>يستخدم الكثير من المراهنين المحافظ الإلكترونية أو العملات الرقمية. إليك كيفية شحن حسابك واسترداد أرباحك ببساطة.</p>
 <h2>🎥 الشرح بالفيديو</h2>
 <p>أعرض لك كل شيء بالفيديو: السحب عبر Mobile Money وعبر العملات الرقمية، خطوة بخطوة.</p>
-<div class="video yt-facade" data-yt="ogsHWfjycBE" data-yt-title="كيفية سحب الأرباح - شرح Cousin Marc"><img src="https://img.youtube.com/vi/ogsHWfjycBE/hqdefault.jpg" alt="كيفية سحب الأرباح - شرح Cousin Marc" loading="lazy"><span class="ytf-play">▶</span></div>
+<div class="video yt-facade" data-yt="ogsHWfjycBE" data-yt-title="كيفية سحب الأرباح - شرح Cousin Marc"><img src="yt/ogsHWfjycBE.webp" alt="كيفية سحب الأرباح - شرح Cousin Marc" loading="lazy"><span class="ytf-play">▶</span></div>
 <p style="margin-top:12px"><a href="https://youtu.be/ogsHWfjycBE" rel="nofollow" style="color:var(--gold);font-weight:700">▶️ المشاهدة على YouTube</a> &nbsp;·&nbsp; <a href="https://youtube.com/@prossport" rel="nofollow" style="color:var(--gold);font-weight:700">اشترك في القناة</a></p>
 <h2>وسائل الدفع الأكثر استخدامًا</h2>
 <ul>
@@ -755,7 +759,7 @@ ARTICLES_EN = [
 </ol>
 <h2>🎥 Video tutorial</h2>
 <p>I show the full registration and how to create a genuine account, step by step:</p>
-<div class="video yt-facade" data-yt="mb_spbpV_0s" data-yt-title="How to register - Cousin Marc tutorial"><img src="https://img.youtube.com/vi/mb_spbpV_0s/hqdefault.jpg" alt="How to register - Cousin Marc tutorial" loading="lazy"><span class="ytf-play">▶</span></div>
+<div class="video yt-facade" data-yt="mb_spbpV_0s" data-yt-title="How to register - Cousin Marc tutorial"><img src="yt/mb_spbpV_0s.webp" alt="How to register - Cousin Marc tutorial" loading="lazy"><span class="ytf-play">▶</span></div>
 <p style="margin-top:12px"><a href="https://youtu.be/mb_spbpV_0s" rel="nofollow" style="color:var(--gold);font-weight:700">▶️ Watch on YouTube</a> &nbsp;·&nbsp; <a href="https://youtube.com/@prossport" rel="nofollow" style="color:var(--gold);font-weight:700">Subscribe to the channel</a></p>
 <p style="margin-top:10px">📱 New 1xBet sign-up tutorial (short version, with code <b>FFN</b>), pick your language: <a href="https://youtube.com/shorts/SJKZVnmO65M" rel="nofollow" style="color:var(--gold);font-weight:700">🇫🇷 Français</a> &nbsp;·&nbsp; <a href="https://youtube.com/shorts/Gl9BeZE_FxE" rel="nofollow" style="color:var(--gold);font-weight:700">🇬🇧 English</a> &nbsp;·&nbsp; <a href="https://youtube.com/shorts/vUIsSVGUUEE" rel="nofollow" style="color:var(--gold);font-weight:700"><bdi>🇸🇦 العربية</bdi></a></p>
 <p style="margin-top:6px">🎬 Full video guide (3 min, chapters + 3 mistakes to avoid), pick your language: <a href="https://youtu.be/AbdDsUazc_8" rel="nofollow" style="color:var(--gold);font-weight:700">🇫🇷 Français</a> &nbsp;·&nbsp; <a href="https://youtu.be/mb_spbpV_0s" rel="nofollow" style="color:var(--gold);font-weight:700">🇬🇧 English</a> &nbsp;·&nbsp; <a href="https://youtu.be/r0QYlI6IXww" rel="nofollow" style="color:var(--gold);font-weight:700"><bdi>🇸🇦 العربية</bdi></a></p>
@@ -776,7 +780,7 @@ ARTICLES_EN = [
 <p>In Africa, most bettors use mobile money. Here's how to fund your account and get your winnings out, simply.</p>
 <h2>🎥 Video tutorial</h2>
 <p>I show you everything on video: withdrawal by Mobile Money (Orange Money, MTN, Moov) and by cryptocurrency, step by step.</p>
-<div class="video yt-facade" data-yt="ogsHWfjycBE" data-yt-title="How to withdraw winnings - Cousin Marc tutorial"><img src="https://img.youtube.com/vi/ogsHWfjycBE/hqdefault.jpg" alt="How to withdraw winnings - Cousin Marc tutorial" loading="lazy"><span class="ytf-play">▶</span></div>
+<div class="video yt-facade" data-yt="ogsHWfjycBE" data-yt-title="How to withdraw winnings - Cousin Marc tutorial"><img src="yt/ogsHWfjycBE.webp" alt="How to withdraw winnings - Cousin Marc tutorial" loading="lazy"><span class="ytf-play">▶</span></div>
 <p style="margin-top:12px"><a href="https://youtu.be/ogsHWfjycBE" rel="nofollow" style="color:var(--gold);font-weight:700">▶️ Watch on YouTube</a> &nbsp;·&nbsp; <a href="https://youtube.com/@prossport" rel="nofollow" style="color:var(--gold);font-weight:700">Subscribe to the channel</a></p>
 <h2>The most used payment methods</h2>
 <ul>
@@ -858,8 +862,8 @@ CSS = """
   --red:#e5322d;--radius:18px;
   --shadow:0 1px 2px rgba(10,13,11,.04),0 8px 24px rgba(10,13,11,.06);
   --shadow-lg:0 2px 4px rgba(10,13,11,.04),0 24px 60px rgba(10,13,11,.10);
-  --display:"Bricolage Grotesque","Inter",-apple-system,"Segoe UI",sans-serif;
-  --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  --display:"Bricolage Grotesque",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  --sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   /* anciens noms (styles en ligne du generateur) remappes sur le theme clair */
   --pitch:#ffffff;--pitch-deep:var(--soft);--gold:var(--green-ink);--gold-deep:var(--green-d);
   --orange:#ff6b2c;--mist:var(--muted);--floodlight:var(--ink);--turf:var(--green-soft);
@@ -1360,10 +1364,13 @@ button.cta{font:inherit;font-weight:700;cursor:pointer}
 .vote.shown .vote-btns button::before{content:"";position:absolute;left:0;top:0;bottom:0;width:var(--p,0%);background:rgba(245,179,1,.28)}
 .vote-btns button.mine{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold) inset}.vote-btns button:disabled{cursor:default}
 .vote-n{margin:8px 0 0;font-size:13px;color:var(--muted);min-height:1em}
-#cm-inst{position:fixed;right:12px;bottom:calc(92px + env(safe-area-inset-bottom,0px));z-index:80;display:flex;flex-wrap:wrap;align-items:center;gap:6px;max-width:min(330px,calc(100vw - 24px));background:#0f1a33;color:#fff;border:2px solid var(--gold);border-radius:16px;padding:8px 8px 8px 10px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
-#cm-inst .ci-go{font:inherit;font-weight:800;font-size:14px;background:var(--gold);color:#1a1205;border:0;border-radius:12px;padding:9px 14px;cursor:pointer}
-#cm-inst .ci-x{font:inherit;font-size:20px;line-height:1;background:transparent;color:#fff;border:0;cursor:pointer;padding:4px 8px}
-#cm-inst .ci-tip{flex-basis:100%;margin:2px 2px 2px;font-size:13px;color:#dfe6f3}
+/* Installer l'appli : pastille compacte, visible seulement en haut et en bas de page (jamais au milieu du contenu), masquée sur VIP / boutique */
+#cm-inst{position:fixed;inset-inline-end:12px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:80;display:flex;align-items:center;max-width:calc(100vw - 24px);background:#0f1a33;color:#fff;border:2px solid var(--gold);border-radius:999px;padding:3px;padding-inline-start:14px;box-shadow:0 8px 24px rgba(0,0,0,.28);transition:transform .2s ease,opacity .2s ease}
+#cm-inst.ci-off{transform:translateY(calc(100% + 32px));opacity:0;visibility:hidden;pointer-events:none;transition:transform .2s ease,opacity .2s ease,visibility 0s linear .2s}
+#cm-inst .ci-go{font:inherit;font-weight:800;font-size:14px;min-height:40px;flex:1 1 auto;min-width:0;white-space:normal;line-height:1.15;background:var(--gold);color:#1a1205;border:0;border-radius:999px;padding:4px 14px;cursor:pointer}
+#cm-inst .ci-x{font:inherit;font-size:22px;line-height:1;flex:none;min-width:44px;min-height:44px;background:transparent;color:#fff;border:0;cursor:pointer}
+#cm-inst .ci-tip{position:absolute;bottom:calc(100% + 8px);inset-inline-end:0;width:min(300px,calc(100vw - 24px));margin:0;padding:8px 12px;font-size:13px;color:#dfe6f3;background:#0f1a33;border:2px solid var(--gold);border-radius:12px}
+@media(prefers-reduced-motion:reduce){#cm-inst,#cm-inst.ci-off{transition:none}}
 .vwarn{color:#9b1c1c}
 p.vwarn[style]{background:var(--green-soft);color:var(--green-ink);font-weight:600}
 /* ---------- BARRE D'ONGLETS MOBILE ---------- */
@@ -1409,8 +1416,7 @@ body.has-sticky .tabbar{display:none}
 .vproof-card figcaption em{font-style:normal;font-size:12px;font-weight:800;color:#fff;background:var(--red);border-radius:6px;padding:2px 7px}
 .vproof-card figcaption strong{flex-basis:100%;color:#0f7a3d;font-size:15px}
 .vplans{display:grid;gap:12px;margin-top:8px}
-@media(min-width:760px){.vplans{grid-template-columns:repeat(2,1fr);align-items:stretch}}
-@media(min-width:1000px){.vplans{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:760px){.vplans{grid-template-columns:repeat(3,1fr);align-items:stretch}}
 .vplan{position:relative;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 18px 18px;text-align:center;display:flex;flex-direction:column}
 .vplan.best{border:2px solid var(--green);box-shadow:var(--shadow-lg)}
 @media(max-width:759px){.vplan.best{order:-1;margin-top:10px}}
@@ -1428,8 +1434,8 @@ body.has-sticky .tabbar{display:none}
 [dir="rtl"] .vincluded li{padding-left:0;padding-right:28px}
 [dir="rtl"] .vincluded li::before{left:auto;right:0}
 /* ---------- RTL ---------- */
-[dir="rtl"] body{font-family:"IBM Plex Sans Arabic","Inter",sans-serif}
-[dir="rtl"] h1,[dir="rtl"] h2,[dir="rtl"] h3{font-family:"IBM Plex Sans Arabic",var(--display);letter-spacing:0}
+[dir="rtl"] body{font-family:system-ui,"Noto Naskh Arabic","Segoe UI",Tahoma,sans-serif}
+[dir="rtl"] h1,[dir="rtl"] h2,[dir="rtl"] h3{font-family:system-ui,"Noto Naskh Arabic","Segoe UI",Tahoma,sans-serif;letter-spacing:0}
 [dir="rtl"] th{text-align:right}
 [dir="rtl"] .code,[dir="rtl"] .bk,[dir="rtl"] .hero h1 .hl,[dir="rtl"] .tcode span,[dir="rtl"] .bkcode,[dir="rtl"] .sb-code{direction:ltr;unicode-bidi:embed}
 
@@ -1511,14 +1517,19 @@ _DICE = ('<svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><de
          '<g fill="#1a1205"><circle cx="11" cy="11" r="2.3"/><circle cx="21" cy="21" r="2.3"/><circle cx="16" cy="16" r="2.3"/><circle cx="21" cy="11" r="2.3"/><circle cx="11" cy="21" r="2.3"/></g></svg>')
 _FFN = '<span class="icffn" translate="no">FFN</span>'
 _I_LIVE = '<img src="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 34 34%27%3E%3Ccircle cx=%2717%27 cy=%2717%27 r=%2715%27 fill=%27%23ef4444%27 opacity=%27.25%27/%3E%3Ccircle cx=%2717%27 cy=%2717%27 r=%278%27 fill=%27%23ef4444%27/%3E%3C/svg%3E" alt="" width="34" height="34">'
-_I = {"home": _ic("logo-cm-96.png?v=1"), "codes": _FFN, "prono": _ic("ico/multisport.webp"), "comps": _ic("logos/comp-uefa-champions-d.webp"),
-      "cote2": _ic("ico/ballon.webp"), "tpi": _DICE, "res": _ic("ico/trophee.webp"), "shop": _ic("livre-cv-multi.webp"), "vip": _crown("cgm")}
+# Identité visuelle (étape A, 18/12/2026) : 10 icônes 3D en SVG (pastille marine, VIP en or) dans UN fichier ico/menu-icons.svg, mis en cache une seule fois.
+# Générateur : refonte-2026-12/identite/gen_icons.py. Les anciennes images (logo CM rond, ballons, étiquette FFN, emoji) ne sont plus utilisées dans le menu.
+def _svgi(name, size=44, cls="mi"):
+    return (f'<svg class="{cls}" width="{size}" height="{size}" viewBox="0 0 64 64" aria-hidden="true" focusable="false">'
+            f'<use href="/ico/menu-icons.svg#i-{name}"/></svg>')
+_I = {"home": _svgi("home"), "codes": _svgi("codes"), "prono": _svgi("prono"), "comps": _svgi("comps"), "cote2": _svgi("cote2"),
+      "tpi": _svgi("tpi"), "guide": _svgi("guide"), "res": _svgi("res"), "shop": _svgi("shop"), "vip": _svgi("vip")}
 SHOP_SLUG = {"fr": "livres.html", "en": "shop.html", "es": "tienda.html", "ar": "boutique-ar.html"}
 CODES_SLUG = {"fr": "codes-promo.html", "en": "bookmaker-promo-codes.html", "es": "codigos-promocionales-casas.html", "ar": "codes-promo-ar.html"}
 NAV_L = {
   "fr": {"title": "Menu", "items": [("accueil", _I["home"], "Accueil", "index.html"), ("codes", _I["codes"], "Codes promo", "codes-promo.html"),
          ("analyses", _I["prono"], "Pronostics", "pronostics.html"), ("comps", _I["comps"], "Compétitions", "competitions.html"), ("cote2", _I["cote2"], "Côte de 2", "cote-de-2.html"),
-         ("tpi", _I["tpi"], "Total Pair/Impair", "total-pair-impair.html"), ("guide", "📖", "Guide des paris", "guide-paris-sportifs.html"), ("resultats", _I["res"], "Résultats", "resultats.html"),
+         ("tpi", _I["tpi"], "Total Pair/Impair", "total-pair-impair.html"), ("guide", _I["guide"], "Guide des paris", "guide-paris-sportifs.html"), ("resultats", _I["res"], "Résultats", "resultats.html"),
          ("livres", _I["shop"], "Boutique", "livres.html"), ("vip", _I["vip"], "VIP", "vip.html")]},
   "en": {"title": "Menu", "items": [("accueil", _I["home"], "Home", "promo-codes.html"), ("codes", _I["codes"], "Promo codes", "bookmaker-promo-codes.html"),
          ("analyses", _I["prono"], "Predictions", "predictions.html"), ("comps", _I["comps"], "All competitions", "all-competitions.html"), ("cote2", _I["cote2"], "Odds of 2", "odds-of-2.html"),
@@ -1572,11 +1583,11 @@ def tabbar_html(lang):
     home, codes, copy, coupon, vip, ok, cslug = TABBAR_L[lang]
     h = HOME_L[lang]
     return (f'<nav class="tabbar" aria-label="Navigation rapide">'
-            f'<a href="{h}" data-p="{h}"><span class="ti">🏠</span>{home}</a>'
-            f'<a href="{h}#bookmakers"><span class="ti">🎟️</span>{codes}</a>'
+            f'<a href="{h}" data-p="{h}"><span class="ti">{_svgi("home", 30, "ti-i")}</span>{home}</a>'
+            f'<a href="{h}#bookmakers"><span class="ti">{_svgi("codes", 30, "ti-i")}</span>{codes}</a>'
             f'<button type="button" class="tb-ffn" data-ok="{ok}" aria-label="{copy} FFN"><b translate="no">FFN</b><small>{copy}</small></button>'
-            f'<a href="{cslug}" data-p="{cslug}"><span class="ti">{"📚" if lang == "fr" else "⚽"}</span>{coupon}</a>'
-            f'<a href="{VIP_SLUG[lang]}" data-p="{VIP_SLUG[lang]}" class="tb-vip"><span class="ti">⭐</span>{vip}</a>'
+            f'<a href="{cslug}" data-p="{cslug}"><span class="ti">{_svgi("shop" if lang == "fr" else "cote2", 30, "ti-i")}</span>{coupon}</a>'
+            f'<a href="{VIP_SLUG[lang]}" data-p="{VIP_SLUG[lang]}" class="tb-vip"><span class="ti">{_svgi("vip", 30, "ti-i")}</span>{vip}</a>'
             f'</nav>' + TABBAR_SCRIPT)
 
 TICKER_L = {
@@ -1639,7 +1650,7 @@ def topnav(lang, langs_html, top_langs):
 
 def _top_langs(current, **kw):
     items = "".join(f'<a href="{kw[k]}" hreflang="{k}" lang="{k}"><b>{k.upper()}</b>{LANG_NAMES[k]}</a>' for k in ("fr","en","es","ar") if k != current and kw.get(k))
-    return (f'<details class="langdd"><summary aria-label="{LANG_ARIA[current]}" title="{LANG_ARIA[current]}">{GLOBE_SVG}<b>{current.upper()}</b></summary>'
+    return (f'<details class="langdd"><summary aria-label="{current.upper()} : {LANG_ARIA[current]}" title="{LANG_ARIA[current]}">{GLOBE_SVG}<b>{current.upper()}</b></summary>'
             f'<div class="langmenu"><span class="cur"><b>{current.upper()}</b>{LANG_NAMES[current]}<i>✓</i></span>{items}</div></details>')
 
 def nav_fr(en="promo-codes.html", es=None, ar="promo-codes-ar.html"):
@@ -1740,7 +1751,7 @@ def sticky_bar(b, lang="fr"):
     cp, go = STICKY_L.get(lang, STICKY_L["fr"])
     return (f'<div class="stickybar"><span class="sb-code">{b["code"]}</span>'
             f'<button class="sb-copy" aria-label="Copier le code promo {b["code"]}" onclick="copyCode(this,\'{b["code"]}\')">{cp}</button>'
-            f'<a class="sb-go" href="{b["site"]}" rel="sponsored nofollow">{go} {b["name"]}</a></div>'
+            f'<a class="sb-go" href="{b["site"]}" rel="sponsored nofollow">{joinlab(b,lang,go+" "+b["name"]) if b["name"] in JOIN_APK else go+" "+b["name"]}</a></div>'
             f'<script>document.body.classList.add("has-sticky")</script>')
 
 FEAT_L = {"fr":("Recommande du moment","Voir le code"),"en":("Featured pick","See code"),
@@ -1760,8 +1771,13 @@ def featured_html(lang):
             f'<div class="fbonus">{bonus} · {b["code"]}</div></div>'
             f'<span class="fgo">{cta}</span></a>')
 
+# Afroparie : le lien partenaire mene a un telechargement d'APK (pas a une page d'inscription) -> libelles honnetes
+JOIN_APK = {"Afroparie": {"fr": "Télécharger l'appli", "en": "Get the app", "es": "Descargar la app", "ar": "تحميل التطبيق"}}
+def joinlab(b, lang, default):
+    return JOIN_APK.get(b["name"], {}).get(lang, default)
+
 def buttons(b):
-    out = f'<a class="cta" href="{b["site"]}" rel="sponsored nofollow">🌐 S\'inscrire sur le site</a>'
+    out = f'<a class="cta" href="{b["site"]}" rel="sponsored nofollow">🌐 {joinlab(b,"fr",chr(83)+"\'inscrire sur le site")}</a>'
     for label, url in b["apps"]:
         icon = "🤖" if label in ("Android","Application") else "🍏"
         out += f'<a class="cta alt" href="{url}" rel="sponsored nofollow">{icon} {label}</a>'
@@ -1809,7 +1825,7 @@ def video_block(lang):
     vid = YT_VID_L.get(lang, YT_VID)
     return (f'<section class="vidhero" id="video"><div class="wrap vidgrid">'
       f'<div class="yt-facade" data-yt="{vid}" data-yt-title="{title}" role="button" tabindex="0" aria-label="{play} : {title}">'
-      f'<img src="https://i.ytimg.com/vi/{vid}/hqdefault.jpg" alt="{title} — Cousin Marc" width="480" height="360" fetchpriority="high">'
+      f'<img src="yt/{vid}.webp" alt="{title} — Cousin Marc" width="480" height="360" loading="lazy" decoding="async">'
       f'<span class="ytf-play" aria-hidden="true">▶</span></div>'
       f'<div class="vidtext"><p class="kicker">🎥 {kick}</p><h2>{title}</h2><p>{sub}</p>'
       f'<a class="ytsub" href="{YT_CHAN}" target="_blank" rel="nofollow">▶ {subscribe}</a></div>'
@@ -1821,7 +1837,7 @@ def youtube_banner(lang):
     css = ""
     return (f'{css}<div class="ytbar wrap">'
       f'<a class="ytthumb" href="https://youtu.be/{vid}" target="_blank" rel="nofollow">'
-      f'<img src="https://img.youtube.com/vi/{vid}/hqdefault.jpg" alt="{title} - Cousin Marc" loading="lazy" width="132" height="78">'
+      f'<img src="yt/{vid}.webp" alt="{title} - Cousin Marc" loading="lazy" width="132" height="78">'
       f'<span class="ytplay">▶</span></a>'
       f'<div class="ytinfo"><div class="yttitle">🎥 {title}</div>'
       f'<a class="ytsub" href="{YT_CHAN}" target="_blank" rel="nofollow">▶ {sub}</a></div>'
@@ -1928,7 +1944,26 @@ _ORG_LD = '<script type="application/ld+json">' + json.dumps({"@context": "https
     "alternateName": ["Cousin Marc", "كوزين مارك"], "url": BASE + "/", "logo": BASE + "/logo-cousin-marc.png",
     "sameAs": [u for _, u in SOCIAL]}, ensure_ascii=False) + '</script>'
 
-def head(title, desc, canonical, extra="", nav=None, lang="fr", alternates=None, image=None, show_youtube=True):
+# Police des titres integree en base64 dans le <head> (18/12/2026) : une police en fichier separe, meme prechargee, ouvre une connexion
+# de plus et retardait l'affichage principal d'environ 0,5 s en simulation mobile. Texte courant = police systeme (aucun telechargement).
+import base64 as _b64
+_FONT_TITRES = _b64.b64encode(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "theme", "polices", "BricolageGrotesque-titres.woff2"), "rb").read()).decode()
+FONT_FACE_HTML = (
+ '<style>@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:700 800;font-display:swap;'
+ 'src:url(data:font/woff2;base64,' + _FONT_TITRES + ') format("woff2");'
+ 'unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}</style>')
+# Google Analytics : le stub gtag() et la file dataLayer restent en ligne (aucun evenement perdu : ils sont rejoues au chargement),
+# seul le gros fichier gtag/js (184 Ko) est charge APres la page : premiere interaction (toucher, defilement, clavier), OU GA_DELAY_MS
+# apres la fin du chargement, OU quand le visiteur quitte/cache la page. Mettre GA_DELAY_MS = 0 pour revenir au chargement immediat.
+GA_DELAY_MS = 3500
+GTAG_HEAD = """<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-4LDDTEQ1GB');
+(function(){var done=0,D=__D__;function go(){if(done)return;done=1;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-4LDDTEQ1GB';document.head.appendChild(s)}
+if(!D){go();return}
+['pointerdown','keydown','scroll','touchstart'].forEach(function(e){addEventListener(e,go,{once:true,passive:true})});
+addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')go()});addEventListener('pagehide',go);
+if(document.readyState==='complete')setTimeout(go,D);else addEventListener('load',function(){setTimeout(go,D)})})();</script>""".replace("__D__", str(GA_DELAY_MS))
+
+def head(title, desc, canonical, extra="", nav=None, lang="fr", alternates=None, image=None, show_youtube=True, preload_img=None):
     if nav is None: nav = NAV
     hreflang = ""
     if alternates:
@@ -1946,11 +1981,14 @@ def head(title, desc, canonical, extra="", nav=None, lang="fr", alternates=None,
     if lang == "ar" and "كوزين مارك" not in title:   # les gens cherchent aussi le nom en lettres arabes
         title = title.replace("| Cousin Marc", "| كوزين مارك Cousin Marc")
     ogimg = image if image else f"{BASE}/og-cousinmarc-v3.jpg"
-    FONTS_Q = "family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;600;700;800" + ("&family=IBM+Plex+Sans+Arabic:wght@400;600;700" if lang == "ar" else "") + "&display=swap"
+    # Polices hebergees (17-18/12/2026) : plus de feuille Google bloquante ni de 2 origines a joindre. Fichiers OFL dans site/fonts/.
+    # L'arabe garde la feuille Google pour IBM Plex Sans Arabic seulement.
+    FONTS_AR = ""  # phase 3 : plus de police Google pour l'arabe (police systeme Android, page plus rapide)
+    PRELOAD_HERO = "".join(f'<link rel="preload" as="image" href="{u}" fetchpriority="high"{(" media=" + chr(34) + m + chr(34)) if m else ""}>' for u, m in (preload_img or ()))
     return f"""<!DOCTYPE html>
 <html lang="{lang}"{diratt}><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><!-- Preload critical fonts for faster LCP --><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?{FONTS_Q}" /><link rel="stylesheet" href="https://fonts.googleapis.com/css2?{FONTS_Q}" media="print" onload="this.media='all'" /><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?{FONTS_Q}" /></noscript>
+{PRELOAD_HERO}{FONT_FACE_HTML}{FONTS_AR}
 <title>{title}</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{canonical}">
@@ -1968,8 +2006,7 @@ def head(title, desc, canonical, extra="", nav=None, lang="fr", alternates=None,
 <meta name="twitter:title" content="{title}"><meta name="twitter:description" content="{desc}">
 <meta name="twitter:image" content="{ogimg}">
 {extra}
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-4LDDTEQ1GB"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-4LDDTEQ1GB');</script>
+{GTAG_HEAD}
 <script>/* copie avec secours : les navigateurs intégrés (Facebook, Telegram, vieux Android) n'ont pas toujours navigator.clipboard */
 function cmCopy(t){{return new Promise(function(ok){{function fb(){{var a=document.createElement("textarea");a.value=t;a.setAttribute("readonly","");a.style.position="fixed";a.style.top="0";a.style.opacity="0";document.body.appendChild(a);a.select();a.setSelectionRange(0,t.length);try{{document.execCommand("copy");}}catch(_){{}}a.remove();ok();}}
 if(navigator.clipboard&&window.isSecureContext){{navigator.clipboard.writeText(t).then(ok,fb);}}else{{fb();}}}});}}</script>
@@ -1994,13 +2031,18 @@ if(navigator.clipboard&&window.isSecureContext){{navigator.clipboard.writeText(t
   }}
 }}catch(err){{}}}});
 document.addEventListener("keydown",function(e){{var f=e.target.closest&&e.target.closest(".yt-facade");if(f&&(e.key==="Enter"||e.key===" ")){{e.preventDefault();f.click();}}}});</script>
-<link rel="stylesheet" href="style.css?v=2026-12k"><script>
+<link rel="stylesheet" href="style.css?v=2026-12m"><script>
 document.addEventListener("DOMContentLoaded",function(){{
   try{{
     var b=Math.floor(Date.now()/600000); /* recharge les coupons toutes les 10 min */
     document.querySelectorAll("[data-gh]").forEach(function(e){{
       var u=e.getAttribute("data-gh")+"?t="+b;
-      if(e.tagName==="IMG"){{ e.src=u; }}
+      if(e.tagName==="IMG"){{
+        /* image lointaine (coupon GitHub, 100 Ko) : on ne la charge qu'a ~400 px de l'ecran, pas au demarrage */
+        if(e.loading==="lazy"&&"IntersectionObserver" in window){{
+          new IntersectionObserver(function(en,ob){{en.forEach(function(x){{if(x.isIntersecting){{e.src=u;ob.disconnect();}}}});}},{{rootMargin:"400px 0px"}}).observe(e);
+        }} else {{ e.src=u; }}
+      }}
       else if(e.tagName==="SOURCE"){{ e.src=u; var v=e.closest("video"); if(v){{ v.load(); }} }}
     }});
   }}catch(e){{}}
@@ -2136,7 +2178,7 @@ def bk_extra(b, lang):
     if b["slug"] == "code-promo-winwin":
         vlab = {"fr":"Tuto vidéo : télécharger WinWin et créer ton compte","en":"Video tutorial: download WinWin and create your account","es":"Tutorial en vídeo: descargar WinWin y crear tu cuenta","ar":"شرح بالفيديو: تحميل WinWin وإنشاء حسابك"}.get(lang, "Tuto WinWin")
         vid_html = (f'<p style="font-weight:800;margin-top:18px">\U0001F3A5 {vlab}</p>'
-                    f'<div class="video yt-facade" data-yt="_ZuV0yzf95g" data-yt-title="{vlab}"><img src="https://img.youtube.com/vi/_ZuV0yzf95g/hqdefault.jpg" alt="{vlab}" loading="lazy"><span class="ytf-play">▶</span></div>')
+                    f'<div class="video yt-facade" data-yt="_ZuV0yzf95g" data-yt-title="{vlab}"><img src="yt/_ZuV0yzf95g.webp" alt="{vlab}" loading="lazy"><span class="ytf-play">▶</span></div>')
     return (f'<section style="border-bottom:none">'
             f'<h2><span class="num">★</span> {lab["avis"]} {b["name"]}</h2>'
             f'{revs}'
@@ -2207,7 +2249,6 @@ BK_GUIDE_FR = {
 <tr><td>Pays</td><td>Cameroun, Côte d'Ivoire, Sénégal, Burkina Faso, Bénin, Mali, Togo, RDC et la plupart des pays d'Afrique</td></tr>
 <tr><td>Paiement</td><td>MTN Mobile Money, Orange Money, Moov Money, Wave, M-Pesa, Airtel Money, crypto (selon le pays)</td></tr>
 <tr><td>Application</td><td>Android et iPhone (le code promo FFN marche aussi dans l'application)</td></tr>
-<tr><td>Dernière vérification</td><td>{VERIF_FR}, par Cousin Marc</td></tr>
 </tbody></table></div>
 </section>
 <section id="meilleur-code">
@@ -2255,7 +2296,7 @@ BK_GUIDE_FR = {
 </section>
 <section id="par-pays">
 <h2>Code promo Melbet par pays : la liste 2026</h2>
-<p>Bonne nouvelle : <b>le code promo Melbet est le même dans tous les pays</b>, c'est <b>FFN</b>. Il est valable aujourd'hui (dernière vérification : {VERIF_FR}). Ce qui change d'un pays à l'autre, c'est la devise du bonus et les moyens de paiement.</p>
+<p>Bonne nouvelle : <b>le code promo Melbet est le même dans tous les pays</b>, c'est <b>FFN</b>. Il est valable aujourd'hui. Ce qui change d'un pays à l'autre, c'est la devise du bonus et les moyens de paiement.</p>
 <h3>Code promo Melbet Cameroun</h3>
 <p>Au Cameroun, inscris-toi en francs CFA (XAF) avec le code <b>FFN</b>, puis dépose avec MTN Mobile Money ou Orange Money. Le guide complet : <a href="code-promo-melbet-cameroun.html">code promo Melbet Cameroun</a>.</p>
 <h3>Code promo Melbet Côte d'Ivoire</h3>
@@ -2320,7 +2361,6 @@ def _ffn_common(b, links=None):
 <tr><td>Pays</td><td>Cameroun, Côte d'Ivoire, Sénégal, Burkina Faso, Bénin, Mali, Togo, RDC et la plupart des pays d'Afrique</td></tr>
 <tr><td>Paiement</td><td>MTN Mobile Money, Orange Money, Moov Money, Wave, M-Pesa, Airtel Money, crypto (selon le pays)</td></tr>
 {('<tr><td>Application</td><td>Android et iPhone (' + code + " marche aussi dans l'application)</td></tr>") if b.get("apps") else ""}
-<tr><td>Dernière vérification</td><td>{VERIF_FR}, par Cousin Marc</td></tr>
 </tbody></table></div>
 </section>
 <section id="calcul-bonus">
@@ -2374,13 +2414,13 @@ BK_GUIDE_FR["code-promo-1xbet"] = lambda b: f"""
 </ul>
 </section>
 <section id="facultatif">
-<h2>Le champ « Code promo (facultatif) » sur 1xBet</h2>
-<p>Dans le formulaire d'inscription 1xBet, le champ code promo est marqué « facultatif » : tu peux créer ton compte sans le remplir. <b>Mais si tu le laisses vide, tu n'auras pas le bonus de 300%.</b> Et après l'inscription, il est trop tard pour l'ajouter.</p>
+<h2>Le champ « Code promo (si vous en avez un) » sur 1xBet</h2>
+<p>Dans le formulaire d'inscription 1xBet, le champ code promo (« Code promo (si vous en avez un) ») est facultatif : tu peux créer ton compte sans le remplir. <b>Mais si tu le laisses vide, tu n'auras pas le bonus de 300%.</b> Et après l'inscription, il est trop tard pour l'ajouter.</p>
 <p>Avant de valider, vérifie donc que <b>FFN</b> est bien écrit dans ce champ, en majuscules, sans espace. Le guide en images : <a href="comment-sinscrire-1xbet-2026.html">comment s'inscrire sur 1xBet en 2026</a>.</p>
 </section>
 <section id="par-pays">
 <h2>Code promo 1xBet par pays : la liste 2026</h2>
-<p><b>Le code promo 1xBet est le même partout : FFN.</b> Il est valable aujourd'hui (dernière vérification : {VERIF_FR}). Seuls la devise du bonus et les moyens de paiement changent selon ton pays.</p>
+<p><b>Le code promo 1xBet est le même partout : FFN.</b> Il est valable aujourd'hui. Seuls la devise du bonus et les moyens de paiement changent selon ton pays.</p>
 <h3>Code promo 1xBet Côte d'Ivoire</h3>
 <p>En Côte d'Ivoire, inscris-toi en francs CFA (XOF) avec <b>FFN</b>. Dépôts et retraits avec Orange Money, MTN, Moov Money ou Wave.</p>
 <h3>Code promo 1xBet Burkina Faso et Mali</h3>
@@ -2508,7 +2548,6 @@ def _other_guide(b, extra=""):
 <tr><td>Bonus de bienvenue</td><td><b>{bonus}</b> (le plafond exact dépend de ta devise)</td></tr>
 <tr><td>Pays</td><td>Afrique francophone (Cameroun, Côte d'Ivoire, Sénégal, Burkina, Mali, Bénin, Togo, RDC…) et de nombreux autres pays</td></tr>
 <tr><td>Paiement</td><td>Mobile Money (MTN, Orange, Moov, Wave, M-Pesa…), carte bancaire, crypto, selon le pays</td></tr>
-<tr><td>Dernière vérification</td><td>{VERIF_FR}, par Cousin Marc</td></tr>
 </tbody></table></div>
 </section>
 <section id="utiliser-code">
@@ -2643,7 +2682,7 @@ def _bookmaker_page(b):
         {"@type": "ListItem", "position": 3, "name": f"Code promo {name}", "item": f"{BASE}/{slug}.html"}]}
     _art = {"@context": "https://schema.org", "@type": "Article", "headline": f"Code promo {name} 2026 : {code}", "inLanguage": "fr",
             "dateModified": _NOW.isoformat(), "datePublished": "2026-06-01", "mainEntityOfPage": f"{BASE}/{slug}.html",
-            "image": f"{BASE}/affiche-" + slug.replace("code-promo-", "") + ".jpg",
+            "image": f"{BASE}/affiche-" + AFFICHE_FICHIER.get(slug.replace("code-promo-", ""), slug.replace("code-promo-", "")) + ".jpg",
             "author": {"@type": "Person", "name": "Cousin Marc", "url": f"{BASE}/a-propos.html"},
             "publisher": {"@type": "Organization", "name": "Cousin Marc Pronostic", "logo": {"@type": "ImageObject", "url": f"{BASE}/logo-cm-512.png"}}}
     extra = (f'<script type="application/ld+json">\n{faq_jsonld(name, code, BK_FAQ_FR.get(slug, ()))}\n</script>'
@@ -2653,10 +2692,10 @@ def _bookmaker_page(b):
         f"Code Promo {name} 2026 : {code} → {bk_bonus(b,'fr')} | Cousin Marc",
         f"Code promo {name} 2026 : utilise {code} à l'inscription et active ton bonus ({bk_bonus(b,'fr')}). Guide d'inscription pas à pas par Cousin Marc.")
     return head(_t, _d,
-        f"{BASE}/{slug}.html", extra, nav=nav_fr(en=f"{en_slug(b)}.html", es=f"{es_slug(b)}.html", ar=f"{ar_slug(b)}.html"), alternates=(f"{BASE}/{slug}.html", f"{BASE}/{en_slug(b)}.html", f"{BASE}/{es_slug(b)}.html", f"{BASE}/{ar_slug(b)}.html"), image=f"{BASE}/affiche-" + slug.replace("code-promo-","") + ".jpg") + f"""
+        f"{BASE}/{slug}.html", extra, nav=nav_fr(en=f"{en_slug(b)}.html", es=f"{es_slug(b)}.html", ar=f"{ar_slug(b)}.html"), alternates=(f"{BASE}/{slug}.html", f"{BASE}/{en_slug(b)}.html", f"{BASE}/{es_slug(b)}.html", f"{BASE}/{ar_slug(b)}.html"), image=f"{BASE}/affiche-" + AFFICHE_FICHIER.get(slug.replace("code-promo-",""), slug.replace("code-promo-","")) + ".jpg") + f"""
 <header class="hero"><div class="wrap">
 <nav class="crumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> › <a href="codes-promo.html">Codes promo</a> › <span>Code promo {name}</span></nav>
-<p class="eyebrow">Cousin Marc Pronostic · Vérifié le {VERIF_FR}</p>
+<p class="eyebrow">Cousin Marc Pronostic · Mis à jour {MAJ_FR}</p>
 <h1>Code Promo <span class="hl" translate="no">{name}</span> 2026</h1>
 <p class="sub">Active ton bonus de bienvenue <b>({bk_bonus(b,'fr')})</b> avec le code officiel ci-dessous. Vérifié et testé par Cousin Marc.</p>
 <div class="codebox">{bk_logo(b, "cblogo", 64)}<div class="stamp"><span class="st-txt">Vérifié par CM</span></div>
@@ -2678,7 +2717,7 @@ def _bookmaker_page(b):
 <section>
 <h2><span class="num">02</span> Comment s'inscrire sur {name}</h2>
 <ol class="steps">
-<li><b>Ouvre {name}</b> via le bouton « S'inscrire sur le site » {"ou l'application" if b["apps"] else ""}.</li>
+<li><b>Ouvre {name}</b> via le bouton « {joinlab(b,"fr","S'inscrire sur le site")} » {"ou l'application" if b["apps"] else ""}.</li>
 <li><b>Choisis ton pays et ta devise</b> — le bonus s'adapte automatiquement.</li>
 <li><b>Colle le code <span style="color:var(--gold)">{code}</span></b> dans le champ « Code promo » avant de valider.</li>
 <li><b>Effectue ton premier dépôt</b> : le bonus de {pct(b)} est crédité immédiatement.</li>
@@ -2834,6 +2873,8 @@ def home_matchs_html(n=6):
     items = nxt + [m for m in MATCHS if id(m) not in ids][:n - len(nxt)]
     return f'<div class="mgrid">{"".join(match_card(m) for m in items)}</div>' if items else ""
 
+HERO_M, HERO_D = "fond-accueil-m.webp?v=3", "fond-accueil.webp?v=3"
+
 def home_page(lang, title, desc, canonical, nav, alternates, footer):
     T = HOME_T[lang]
     maj = {"fr": MAJ_FR, "en": MAJ_EN, "es": MAJ_ES, "ar": MAJ_AR}[lang]
@@ -2846,14 +2887,14 @@ def home_page(lang, title, desc, canonical, nav, alternates, footer):
                 f'<div class="tbonus">{home_bonus(b, lang)}</div>'
                 f'<div class="tcode"><span translate="no">{b["code"]}</span>'
                 f'<button class="copybtn-mini" aria-label="{T["copy_aria"]} {b["code"]}" onclick="copyCode(this,\'{b["code"]}\')">{T["copy"]}</button></div>'
-                f'<div class="tactions"><a class="tgo" href="{b["site"]}" rel="sponsored nofollow">{T["join"]}</a>'
+                f'<div class="tactions"><a class="tgo" href="{b["site"]}" rel="sponsored nofollow">{joinlab(b,lang,T["join"])}</a>'
                 f'<a class="tmore" href="{_home_slug(b, lang)}.html">{"Code promo" if lang == "fr" else T["guide"]} <span translate="no">{b["name"]}</span></a></div></article>')
     rows = "".join(
         f'<div class="bkrow">{bk_logo(b)}'
         f'<a class="bkinfo" href="{_home_slug(b, lang)}.html"><span class="bkname" translate="no">{b["name"]}</span><span class="bkbonus">{home_bonus(b, lang)}</span></a>'
         f'<div class="bkcodebox"><span class="bkcode" translate="no">{b["code"]}</span>'
         f'<button class="copybtn-mini" aria-label="{T["copy_aria"]} {b["code"]}" onclick="copyCode(this,\'{b["code"]}\')">{T["copy"]}</button></div>'
-        f'<a class="bkjoin" href="{b["site"]}" rel="sponsored nofollow">{T["join"]}</a></div>'
+        f'<a class="bkjoin" href="{b["site"]}" rel="sponsored nofollow">{joinlab(b,lang,T["join"])}</a></div>'
         for b in BOOKMAKERS)
     day = {"fr": f"{_NOW.day} {_MOIS_FR[_NOW.month-1]} {_NOW.year}", "en": f"{_MOIS_EN[_NOW.month-1]} {_NOW.day}, {_NOW.year}",
            "es": f"{_NOW.day} de {_MOIS_ES[_NOW.month-1]} de {_NOW.year}", "ar": f"{_NOW.day} {_MOIS_AR[_NOW.month-1]} {_NOW.year}"}[lang]
@@ -2913,7 +2954,8 @@ def home_page(lang, title, desc, canonical, nav, alternates, footer):
             "ar": "+18 · العب بمسؤولية ولا تراهن إلا بما يمكنك خسارته."}[lang]
     more = {"fr": "Voir les {n} bookmakers", "en": "See all {n} bookmakers", "es": "Ver las {n} casas", "ar": "عرض كل المواقع ({n})"}[lang].replace("{n}", str(len(BOOKMAKERS)))
     # accueil : un seul bloc d'ouverture (titre, codes, s'inscrire), la vidéo d'inscription juste après
-    return head(title, desc, canonical, nav=nav, lang=lang, alternates=alternates, show_youtube=False) + f"""
+    return head(title, desc, canonical, nav=nav, lang=lang, alternates=alternates, show_youtube=False,
+                preload_img=((HERO_M, "(max-width:760px)"), (HERO_D, "(min-width:761px)"))) + f"""
 <header class="home-hero hero-photo hero-accueil"><div class="wrap">
 <h1>{T["h1"]}</h1>
 <p class="lead">{T["lead"]}</p>
@@ -2996,10 +3038,11 @@ def pronostics_page():
 
     itemlist = json.dumps({"@context": "https://schema.org", "@type": "ItemList", "name": "Pronostics et analyses foot de Cousin Marc",
         "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f'{BASE}/{m["slug"]}.html', "name": f'Pronostic {m["equipe1"]} vs {m["equipe2"]}'}
-                            for i, m in enumerate(upcoming + done)]}, ensure_ascii=False)
+                            for i, m in enumerate(upcoming + split_done(done)[0])]}, ensure_ascii=False)
     up_html = by_day(upcoming) or '<p class="muted">Les prochaines analyses arrivent bientôt. Rejoins le Telegram pour être prévenu.</p>'
+    recent, old_by_month = split_done(done)
     done_html = (f'<section id="termines"><h2><span class="num">✓</span> Matchs terminés</h2>'
-                 f'<p>Mes analyses restent en ligne après le match, avec le résultat.</p>{by_day(done)}</section>') if done else ""
+                 f'<p>Mes analyses restent en ligne après le match, avec le résultat.</p>{by_day(recent)}{archive_links_html("fr", old_by_month)}</section>') if done else ""
     coupons = (f'<section id="mes-coupons"><h2><span class="num">🎫</span> Mes coupons joués</h2>'
                f'<p>Les combinés que j\'ai joués. Tu peux reprendre les mêmes matchs sur WinWin (inscription avec le code promo FFN).</p>{coupons_ldc_html()}</section>') if coupons_ldc_html() else ""
     return head(
@@ -3085,7 +3128,7 @@ def apropos_page():
 <p>Chaque code promo partagé sur ce site (FFN, et les codes spécifiques par bookmaker) est testé personnellement avant d'être publié. Je vérifie l'inscription, le dépôt et le retrait pour m'assurer que tout fonctionne.</p>
 <h2>Ce que tu trouves sur ce site</h2>
 <ul>
-<li><a href="index.html" style="color:var(--gold);font-weight:700">Les codes promo</a> de 12 bookmakers, avec le bonus par pays.</li>
+<li><a href="index.html" style="color:var(--gold);font-weight:700">Les codes promo</a> de {len(BOOKMAKERS)} bookmakers, avec le bonus par pays.</li>
 <li><a href="cote-de-2.html" style="color:var(--gold);font-weight:700">Le coupon Côte de 2</a> du jour et le <a href="total-pair-impair.html" style="color:var(--gold);font-weight:700">Total Pair/Impair</a>.</li>
 <li><a href="resultats.html" style="color:var(--gold);font-weight:700">Les résultats</a> : preuves de coupons gagnants payés.</li>
 <li><a href="paris-sportifs-cameroun.html" style="color:var(--gold);font-weight:700">Les guides par pays</a> : Cameroun, Côte d'Ivoire, Sénégal, RDC, Bénin, Mali, Togo, Burkina.</li>
@@ -3229,26 +3272,27 @@ def mentions_page_ar():
 # ===== PAGE VIP (abonnement premium crypto) =====
 VIP_TG   = "https://t.me/Barcilone"
 VIP_PRICE = "400 $"  # prix annuel (voir VIP_PLANS pour toutes les formules)
-VIP_PRICE_XAF = "10 000 / 25 000 / 65 000 / 240 000 FCFA"   # montants Mobile Money des 4 formules
+VIP_PRICE_XAF = "25 000 / 65 000 / 240 000 FCFA"   # montants Mobile Money des 3 formules
 # Formules VIP : (cle, prix $, prix FCFA, prix mensuel equivalent, meilleure offre ?)
 VIP_PLANS = [
- ("w1", "18 $", "10 000 FCFA", "", False),   # 7 jours (prix choisi par Marc le 29/11/2026)
  ("m1", "45 $", "25 000 FCFA", "25 000 FCFA", False),
  ("m3", "108 $", "65 000 FCFA", "≈ 21 700 FCFA", False),
  ("y1", "400 $", "240 000 FCFA", "20 000 FCFA", True),
 ]
 
-# ---------------------------------------------------------------- VIP : prix dans chaque monnaie (taux du 15 nov. 2026, arrondis ; mettre a jour VIP_FX si les taux bougent beaucoup)
-VIP_FX = [("🇨🇲 🇬🇦 🇹🇩 🇨🇬", "FCFA (XAF)", 1, 1000), ("🇨🇮 🇸🇳 🇧🇯 🇹🇬 🇲🇱 🇧🇫", "FCFA (XOF)", 1, 1000), ("🇳🇬 Nigeria", "Naira (NGN)", 2.2444, 1000), ("🇬🇭 Ghana", "Cedi (GHS)", 0.019818, 5),
-          ("🇨🇩 RD Congo", "Franc (CDF)", 3.9179, 1000), ("🇬🇳 Guinée", "Franc (GNF)", 14.9209, 5000), ("🇰🇪 Kenya", "Shilling (KES)", 0.21931, 100), ("🇷🇼 Rwanda", "Franc (RWF)", 2.4993, 1000),
-          ("🇹🇿 Tanzanie", "Shilling (TZS)", 4.4207, 1000), ("🇺🇬 Ouganda", "Shilling (UGX)", 6.7418, 1000), ("🇲🇦 Maroc", "Dirham (MAD)", 0.016699, 5), ("🇩🇿 Algérie", "Dinar (DZD)", 0.23123, 100),
-          ("🇹🇳 Tunisie", "Dinar (TND)", 0.005085, 1), ("🇪🇬 Égypte", "Livre (EGP)", 0.08998, 10), ("🇿🇦 Afrique du Sud", "Rand (ZAR)", 0.028472, 5), ("🇿🇲 Zambie", "Kwacha (ZMW)", 0.034451, 5),
-          ("🇦🇴 Angola", "Kwanza (AOA)", 1.5905, 500), ("🇪🇹 Éthiopie", "Birr (ETB)", 0.28678, 100), ("🇲🇬 Madagascar", "Ariary (MGA)", 7.6649, 1000), ("🇧🇮 Burundi", "Franc (BIF)", 5.0767, 1000),
-          ("🇬🇲 Gambie", "Dalasi (GMD)", 0.126135, 50), ("🇲🇷 Mauritanie", "Ouguiya (MRU)", 0.068473, 10), ("🇱🇷 Liberia", "Dollar (LRD)", 0.28868, 100), ("🌍 Crypto / autres pays", "Dollar (USD)", None, 1), ("🇪🇺 Europe", "Euro (EUR)", 0.001524, 1)]
-VIP_FX_L = {"fr": ("💱 Le prix dans ta monnaie", "Montants arrondis au taux du jour. Tu paies par Mobile Money (FCFA) ou en crypto ($) ; ce tableau t'aide à savoir combien ça fait chez toi.", "Pays", "Monnaie", "1 mois", "3 mois", "1 an", "7 jours"),
-            "en": ("💱 The price in your currency", "Rounded amounts at today's rate. You pay by Mobile Money (FCFA) or crypto ($); this table shows what it costs in your country.", "Country", "Currency", "1 month", "3 months", "1 year", "7 days"),
-            "es": ("💱 El precio en tu moneda", "Importes redondeados al tipo de cambio del día. Pagas por Mobile Money (FCFA) o cripto ($).", "País", "Moneda", "1 mes", "3 meses", "1 año", "7 días"),
-            "ar": ("💱 السعر بعملتك", "مبالغ تقريبية بسعر صرف اليوم. الدفع عبر Mobile Money (فرنك) أو العملات الرقمية ($).", "البلد", "العملة", "شهر", "3 أشهر", "سنة", "7 أيام")}
+# ---------------------------------------------------------------- VIP : prix dans chaque monnaie (taux du 18 dec. 2026, arrondis ; mettre a jour VIP_FX si les taux bougent beaucoup)
+# Lot 5 (19/12/2026) : EUR/USD 1.0704 et ZAR = cours de reference BCE du 2026-12-18 ; les 20 autres monnaies = FloatRates (Fri, 18 Dec 2026 22:55:02 GMT).
+# Taux = monnaie pour 1 FCFA = (monnaie pour 1 $) x ($ pour 1 EUR) / 655,957 ; ZAR = (ZAR pour 1 EUR) / 655,957. FCFA et EUR : parite fixe, inchanges.
+VIP_FX = [("🇨🇲 🇬🇦 🇹🇩 🇨🇬", "FCFA (XAF)", 1, 1000), ("🇨🇮 🇸🇳 🇧🇯 🇹🇬 🇲🇱 🇧🇫", "FCFA (XOF)", 1, 1000), ("🇳🇬 Nigeria", "Naira (NGN)", 2.2792, 1000), ("🇬🇭 Ghana", "Cedi (GHS)", 0.019517, 5),
+          ("🇨🇩 RD Congo", "Franc (CDF)", 3.6961, 1000), ("🇬🇳 Guinée", "Franc (GNF)", 14.548, 5000), ("🇰🇪 Kenya", "Shilling (KES)", 0.2128, 100), ("🇷🇼 Rwanda", "Franc (RWF)", 2.4069, 1000),
+          ("🇹🇿 Tanzanie", "Shilling (TZS)", 4.5158, 1000), ("🇺🇬 Ouganda", "Shilling (UGX)", 7.0668, 1000), ("🇲🇦 Maroc", "Dirham (MAD)", 0.016865, 5), ("🇩🇿 Algérie", "Dinar (DZD)", 0.22838, 100),
+          ("🇹🇳 Tunisie", "Dinar (TND)", 0.0050807, 1), ("🇪🇬 Égypte", "Livre (EGP)", 0.088358, 10), ("🇿🇦 Afrique du Sud", "Rand (ZAR)", 0.028916, 5), ("🇿🇲 Zambie", "Kwacha (ZMW)", 0.036078, 5),
+          ("🇦🇴 Angola", "Kwanza (AOA)", 1.5037, 500), ("🇪🇹 Éthiopie", "Birr (ETB)", 0.26412, 100), ("🇲🇬 Madagascar", "Ariary (MGA)", 7.5441, 1000), ("🇧🇮 Burundi", "Franc (BIF)", 4.9285, 1000),
+          ("🇬🇲 Gambie", "Dalasi (GMD)", 0.11812, 50), ("🇲🇷 Mauritanie", "Ouguiya (MRU)", 0.066611, 10), ("🇱🇷 Liberia", "Dollar (LRD)", 0.2636, 100), ("🌍 Crypto / autres pays", "Dollar (USD)", None, 1), ("🇪🇺 Europe", "Euro (EUR)", 0.001524, 1)]
+VIP_FX_L = {"fr": ("💱 Le prix dans ta monnaie", "Montants indicatifs, arrondis au taux du 18 décembre 2026 (les taux ont pu bouger depuis). Tu paies par Mobile Money (FCFA) ou en crypto ($) ; ce tableau t'aide à savoir combien ça fait chez toi.", "Pays", "Monnaie", "1 mois", "3 mois", "1 an", "7 jours"),
+            "en": ("💱 The price in your currency", "Indicative amounts, rounded at the 18 December 2026 rate (rates may have moved since). You pay by Mobile Money (FCFA) or crypto ($); this table shows what it costs in your country.", "Country", "Currency", "1 month", "3 months", "1 year", "7 days"),
+            "es": ("💱 El precio en tu moneda", "Importes orientativos, redondeados al tipo de cambio del 18 de diciembre de 2026 (pueden haber cambiado). Pagas por Mobile Money (FCFA) o cripto ($).", "País", "Moneda", "1 mes", "3 meses", "1 año", "7 días"),
+            "ar": ("💱 السعر بعملتك", "مبالغ إرشادية بسعر صرف 18 ديسمبر 2026 (قد تتغير الأسعار). الدفع عبر Mobile Money (فرنك) أو العملات الرقمية ($).", "البلد", "العملة", "شهر", "3 أشهر", "سنة", "7 أيام")}
 def vip_fx_html(lang):
     import math
     L = VIP_FX_L[lang]
@@ -3256,9 +3300,9 @@ def vip_fx_html(lang):
         if rate is None: return usd
         v = math.ceil(x * rate / step) * step
         return f"{v:,}".replace(",", " ")
-    rows = "".join(f'<tr><td>{c}</td><td>{m}</td><td><b>{f(10000, r, st, "18")}</b></td><td><b>{f(25000, r, st, "45")}</b></td><td>{f(65000, r, st, "108")}</td><td>{f(240000, r, st, "400")}</td></tr>' for c, m, r, st in VIP_FX)
+    rows = "".join(f'<tr><td>{c}</td><td>{m}</td><td><b>{f(25000, r, st, "45")}</b></td><td>{f(65000, r, st, "108")}</td><td>{f(240000, r, st, "400")}</td></tr>' for c, m, r, st in VIP_FX)
     return (f'<details class="vcbox vfx"><summary>{L[0]}</summary><p class="muted" style="margin:0 0 10px">{L[1]}</p>'
-            f'<div class="vfxwrap"><table><thead><tr><th>{L[2]}</th><th>{L[3]}</th><th>{L[7]}</th><th>{L[4]}</th><th>{L[5]}</th><th>{L[6]}</th></tr></thead><tbody>{rows}</tbody></table></div></details>')
+            f'<div class="vfxwrap"><table><thead><tr><th>{L[2]}</th><th>{L[3]}</th><th>{L[4]}</th><th>{L[5]}</th><th>{L[6]}</th></tr></thead><tbody>{rows}</tbody></table></div></details>')
 # Photos de grosses cotes gagnantes (fichiers a placer dans le dossier site/), ex. "vip-proof-01.jpg"
 # (fichier, match, cote, en direct ?, gain paye ou "")
 VIP_PROOFS = [
@@ -3284,7 +3328,6 @@ VIP_PROOFS = [
  ("vip-proof-49.jpg", "⚽ Fenerbahçe – Liverpool (victoire Fenerbahçe)", "31", False, "4 650 000 F"),
  ("vip-proof-50.jpg", "⚽ Fenerbahçe – Liverpool (victoire Fenerbahçe)", "7.5", False, "3 750 000 F"),
  ("vip-proof-51.jpg", "⚽ Combiné Ligue des champions (4 matchs) RB Leipzig – Manchester City, PSV – Club Bruges…", "10.317", False, "3 611 287 F"),
- ("vip-proof-52.jpg", "⚽ Combiné Ligue des champions (3 matchs) Atlético – Bayern, Villarreal – PSG…", "9.168", False, "2 292 217 F"),
  ("vip-proof-53.jpg", "⚽ Cardiff – West Ham (Double chance 2X, Championship)", "6.3", False, "1 890 000 F"),
  ("vip-proof-44.jpg", "⚽ Combiné Championship (2 matchs) Blackburn – Stoke, Charlton – Bolton (1ère mi-temps)", "11.833", True, "5 916 900 F"),
  ("vip-proof-45.jpg", "⚽ Combiné Ligue des champions (3 matchs) Galatasaray – Stuttgart, Shakhtar – Sporting, Atlético – Bayern", "11.014", False, "3 855 155 F"),
@@ -3349,8 +3392,8 @@ CRYPTOS = [
  ("BNB","BNB Smart Chain (BEP20)","0x264cd543f33fc17c9b70a5b8cd64f692b3a002c1","vip-evm-qr.png",False,False),
 ]
 VIP_L = {
- "fr": {"proofs_period":'Du 4 au 14 novembre 2026 : 19 nouveaux tickets gagnants, dont un combiné NBA à la cote 25 (4 455 385 F) et un simple à 6 190 000 F, soit plus de 60,6 millions F encaissés. Et depuis le 29 septembre : 71 grosses cotes gagnées, dont 29 en live.',"modes_title":'4 façons de jouer avec le VIP',"modes":[('🎯', 'Côte de 2 VIP', 'Tous les jours', 'Un coupon court pour doubler ta mise, avec mon analyse.', 'Risque modéré'), ('🚀', 'Grosses cotes', 'Plusieurs fois par semaine', "Mes combinés à grosse cote : c'est ce que ma communauté adore. On vise gros avec une petite mise.", 'Risque élevé'), ('⚡', 'Live', 'Pendant les matchs', "Je repère les bons moments en direct et je t'envoie le pari au bon moment.", 'Selon le match'), ('🛡️', 'Haute confiance', "Quand l'occasion se présente", 'Mes sélections les plus solides, pour les jours où tu veux jouer plus prudent.', 'Risque plus faible')],"proofs":'Mes grosses cotes passées',"proofs_sub":'Quelques tickets gagnants partagés avec la communauté. Les gains passés ne garantissent pas les gains futurs.',"momo_title":'Payer par Mobile Money (Orange Money, MTN, Wave)',"momo_sub":"Envoie le montant de ta formule ({xaf}) sur l'un de ces numéros :","momo_name":'Bénéficiaire',"momo_amount":'Montant',"momo_copy":'Copier le numéro',"momo_tip":'Avant de valider, vérifie que le nom affiché correspond au bénéficiaire indiqué : FOKAM JEAN MARC pour Orange Money et MTN, ADADE JEANNE pour Wave.',"crypto_title":'Ou payer en crypto (tous pays)',"title":"VIP Cousin Marc : mes meilleurs coupons en avant-première (25 000 FCFA/mois)",
-  "desc":"Le VIP Cousin Marc : coupons exclusifs chaque jour, analyses complètes et canal privé. 10 000 FCFA les 7 jours, 25 000 FCFA par mois, 65 000 FCFA les 3 mois ou 240 000 FCFA l'année. Paiement Mobile Money (Orange, MTN, Wave) ou crypto.",
+ "fr": {"proofs_period":'Du 4 au 14 novembre 2026 : 19 nouveaux tickets gagnants, dont un combiné NBA à la cote 25 (4 455 385 F) et un simple à 6 190 000 F, soit plus de 60,6 millions F encaissés. Et depuis le 29 septembre : 70 grosses cotes gagnées, dont 29 en live.',"modes_title":'4 façons de jouer avec le VIP',"modes":[('🎯', 'Côte de 2 VIP', 'Tous les jours', 'Un coupon court pour doubler ta mise, avec mon analyse.', 'Risque modéré'), ('🚀', 'Grosses cotes', 'Plusieurs fois par semaine', "Mes combinés à grosse cote : c'est ce que ma communauté adore. On vise gros avec une petite mise.", 'Risque élevé'), ('⚡', 'Live', 'Pendant les matchs', "Je repère les bons moments en direct et je t'envoie le pari au bon moment.", 'Selon le match'), ('🛡️', 'Haute confiance', "Quand l'occasion se présente", 'Mes sélections les plus solides, pour les jours où tu veux jouer plus prudent.', 'Risque plus faible')],"proofs":'Mes grosses cotes passées',"proofs_sub":'Quelques tickets gagnants partagés avec la communauté. Les gains passés ne garantissent pas les gains futurs.',"momo_title":'Payer par Mobile Money (Orange Money, MTN, Wave)',"momo_sub":"Envoie le montant de ta formule ({xaf}) sur l'un de ces numéros :","momo_name":'Bénéficiaire',"momo_amount":'Montant',"momo_copy":'Copier le numéro',"momo_tip":'Avant de valider, vérifie que le nom affiché correspond au bénéficiaire indiqué : FOKAM JEAN MARC pour Orange Money et MTN, ADADE JEANNE pour Wave.',"crypto_title":'Ou payer en crypto (tous pays)',"title":"VIP Cousin Marc : mes meilleurs coupons en avant-première (25 000 FCFA/mois)",
+  "desc":"Le VIP Cousin Marc : coupons exclusifs chaque jour, analyses complètes et canal privé. 25 000 FCFA par mois, 65 000 FCFA les 3 mois ou 240 000 FCFA l'année. Paiement Mobile Money (Orange, MTN, Wave) ou crypto.",
   "eyebrow":"Accès VIP · 25 000 FCFA / mois",
   "h1":"Mes meilleurs coupons, <em>avant tout le monde.</em>",
   "sub":"Sur les canaux gratuits, tu vois une partie de mon travail. Dans le VIP, tu reçois tout : les coupons exclusifs, mes analyses complètes et un accès direct à moi.",
@@ -3363,7 +3406,7 @@ VIP_L = {
   "how":[("📲","Les coupons arrivent dans le canal privé","Chaque jour de match, je publie mes sélections VIP dans le canal Telegram réservé aux membres, avant les matchs."),
          ("🧠","Chaque choix est expliqué","Tu sais pourquoi je joue ce match, quelle cote viser et combien de risque il y a. Tu apprends à parier mieux, pas juste à copier."),
          ("💬","Tu peux me poser tes questions","Un doute sur un ticket, une cote qui a bougé ? Tu m'écris directement dans le canal privé.")],
-  "price_title":"Choisis ta formule", "price_label":"Inclus dans toutes les formules", "per_month":"/ mois", "plan_cta":"Choisir", "per_day":"/ jour", "plans":{"w1":("7 jours","Pour tester le VIP"),"m1":("1 mois",""),"m3":("3 mois","Économise 10 000 FCFA"),"y1":("1 an","Économise 60 000 FCFA")}, "best":"Meilleure offre",
+  "price_title":"Choisis ta formule", "price_label":"Inclus dans toutes les formules", "per_month":"/ mois", "plan_cta":"Choisir", "per_day":"/ jour", "plans":{"m1":("1 mois",""),"m3":("3 mois","Économise 10 000 FCFA"),"y1":("1 an","Économise 60 000 FCFA")}, "best":"Meilleure offre",
   "price_list":['Côte de 2 VIP tous les jours', 'Grosses cotes pour viser gros (petite mise)', 'Pronostics en live pendant les matchs', 'Sélections haute confiance', 'Analyses complètes + canal privé', "Paiement unique : pas d'abonnement caché"],
   "price_cta":"Payer maintenant ↓",
   "pay_title":"Payer en 2 minutes", "choose":"Choisis ta crypto et envoie le montant de ta formule (45 $, 108 $ ou 400 $) :",
@@ -3380,8 +3423,8 @@ VIP_L = {
          ("Les gains sont-ils garantis ?","Non, et personne d'honnête ne peut te le promettre. Je partage mes meilleures analyses et je t'explique chaque choix, mais le pari reste un risque. Mise toujours raisonnablement.")],
   "final_title":"Prêt à passer au niveau supérieur ?", "final_sub":"Rejoins le canal privé et reçois mes coupons VIP dès demain.",
   "disc":"18+ · Les paris comportent des risques : aucun gain n'est garanti. Ne mise que ce que tu peux te permettre de perdre."},
- "en": {"proofs_period":'From 4 to 14 November 2026: 19 new winning tickets, including an NBA accumulator at odds of 25 (4,455,385 F) and a single bet worth 6,190,000 F, over 60.6 million F cashed out. And since 29 September: 71 big odds won, 29 of them live.',"modes_title":'4 ways to play with the VIP',"modes":[('🎯', 'VIP odds of 2', 'Every day', 'A short coupon to double your stake, with my analysis.', 'Moderate risk'), ('🚀', 'Big odds', 'Several times a week', 'My big-odds accumulators: what my community loves most. Aim high with a small stake.', 'High risk'), ('⚡', 'Live', 'During matches', 'I spot the right moments live and send you the bet at the right time.', 'Depends on the match'), ('🛡️', 'High confidence', 'When the chance comes', 'My most solid picks, for the days you want to play it safer.', 'Lower risk')],"proofs":'My past big odds',"proofs_sub":"A few winning tickets shared with the community. Past wins don't guarantee future wins.","momo_title":'Pay with Mobile Money (Orange Money, MTN, Wave)',"momo_sub":'Send your plan amount ({xaf}) to one of these numbers:',"momo_name":'Recipient',"momo_amount":'Amount',"momo_copy":'Copy number',"momo_tip":'Before confirming, check that the name shown matches the recipient: FOKAM JEAN MARC for Orange Money and MTN, ADADE JEANNE for Wave.',"crypto_title":'Or pay with crypto (all countries)',"title":"Cousin Marc VIP: my best coupons, before everyone else (25,000 FCFA/month)",
-  "desc":"Cousin Marc VIP: exclusive coupons every day, full analysis and a private channel. 10,000 FCFA for 7 days, 25,000 FCFA a month, 65,000 FCFA for 3 months or 240,000 FCFA a year. Mobile Money (Orange, MTN, Wave) or crypto payment.",
+ "en": {"proofs_period":'From 4 to 14 November 2026: 19 new winning tickets, including an NBA accumulator at odds of 25 (4,455,385 F) and a single bet worth 6,190,000 F, over 60.6 million F cashed out. And since 29 September: 70 big odds won, 29 of them live.',"modes_title":'4 ways to play with the VIP',"modes":[('🎯', 'VIP odds of 2', 'Every day', 'A short coupon to double your stake, with my analysis.', 'Moderate risk'), ('🚀', 'Big odds', 'Several times a week', 'My big-odds accumulators: what my community loves most. Aim high with a small stake.', 'High risk'), ('⚡', 'Live', 'During matches', 'I spot the right moments live and send you the bet at the right time.', 'Depends on the match'), ('🛡️', 'High confidence', 'When the chance comes', 'My most solid picks, for the days you want to play it safer.', 'Lower risk')],"proofs":'My past big odds',"proofs_sub":"A few winning tickets shared with the community. Past wins don't guarantee future wins.","momo_title":'Pay with Mobile Money (Orange Money, MTN, Wave)',"momo_sub":'Send your plan amount ({xaf}) to one of these numbers:',"momo_name":'Recipient',"momo_amount":'Amount',"momo_copy":'Copy number',"momo_tip":'Before confirming, check that the name shown matches the recipient: FOKAM JEAN MARC for Orange Money and MTN, ADADE JEANNE for Wave.',"crypto_title":'Or pay with crypto (all countries)',"title":"Cousin Marc VIP: my best coupons, before everyone else (25,000 FCFA/month)",
+  "desc":"Cousin Marc VIP: exclusive coupons every day, full analysis and a private channel. 25,000 FCFA a month, 65,000 FCFA for 3 months or 240,000 FCFA a year. Mobile Money (Orange, MTN, Wave) or crypto payment.",
   "eyebrow":"VIP access · 25,000 FCFA / month",
   "h1":"My best coupons, <em>before everyone else.</em>",
   "sub":"On the free channels you see part of my work. In the VIP you get everything: exclusive coupons, my full analysis and direct access to me.",
@@ -3394,7 +3437,7 @@ VIP_L = {
   "how":[("📲","Coupons land in the private channel","On every match day I post my VIP picks in the members-only Telegram channel, before kick-off."),
          ("🧠","Every pick is explained","You know why I play a match, which odds to target and how much risk there is. You learn to bet better, not just copy."),
          ("💬","You can ask me questions","Unsure about a ticket or the odds moved? Message me directly in the private channel.")],
-  "price_title":"Choose your plan", "price_label":"Included in every plan", "per_month":"/ month", "plan_cta":"Choose", "per_day":"/ day", "plans":{"w1":("7 days","To try the VIP"),"m1":("1 month",""),"m3":("3 months","Save 10,000 FCFA"),"y1":("1 year","Save 60,000 FCFA")}, "best":"Best value",
+  "price_title":"Choose your plan", "price_label":"Included in every plan", "per_month":"/ month", "plan_cta":"Choose", "per_day":"/ day", "plans":{"m1":("1 month",""),"m3":("3 months","Save 10,000 FCFA"),"y1":("1 year","Save 60,000 FCFA")}, "best":"Best value",
   "price_list":['VIP odds of 2 every day', 'Big odds to aim high (small stake)', 'Live tips during matches', 'High-confidence picks', 'Full analysis + private channel', 'One-time payment: no hidden subscription'],
   "price_cta":"Pay now ↓",
   "pay_title":"Pay in 2 minutes", "choose":"Choose your crypto and send your plan amount (45 $, 108 $ or 400 $):",
@@ -3411,8 +3454,8 @@ VIP_L = {
          ("Are wins guaranteed?","No, and nobody honest can promise that. I share my best analysis and explain every pick, but betting is always a risk. Always stake responsibly.")],
   "final_title":"Ready to level up?", "final_sub":"Join the private channel and get my VIP coupons from tomorrow.",
   "disc":"18+ · Betting involves risk: no win is guaranteed. Only stake what you can afford to lose."},
- "es": {"proofs_period":'Del 4 al 14 de noviembre de 2026: 19 nuevos tickets ganadores, entre ellos una combinada de NBA a cuota 25 (4 455 385 F) y una simple de 6 190 000 F, más de 60,6 millones F cobrados. Y desde el 29 de septiembre: 71 cuotas altas ganadas, 29 de ellas en vivo.',"modes_title":'4 formas de jugar con el VIP',"modes":[('🎯', 'Cuota de 2 VIP', 'Todos los días', 'Un cupón corto para duplicar tu apuesta, con mi análisis.', 'Riesgo moderado'), ('🚀', 'Cuotas altas', 'Varias veces por semana', 'Mis combinadas de cuota alta: lo que más gusta a mi comunidad. Apunta alto con poca apuesta.', 'Riesgo alto'), ('⚡', 'En vivo', 'Durante los partidos', 'Detecto los buenos momentos en directo y te envío la apuesta a tiempo.', 'Según el partido'), ('🛡️', 'Alta confianza', 'Cuando surge la ocasión', 'Mis selecciones más sólidas, para los días en que quieres jugar más prudente.', 'Riesgo menor')],"proofs":'Mis cuotas altas pasadas',"proofs_sub":'Algunos tickets ganadores compartidos con la comunidad. Las ganancias pasadas no garantizan las futuras.',"momo_title":'Pagar con Mobile Money (Orange Money, MTN, Wave)',"momo_sub":'Envía el importe de tu plan ({xaf}) a uno de estos números:',"momo_name":'Beneficiario',"momo_amount":'Importe',"momo_copy":'Copiar número',"momo_tip":'Antes de confirmar, comprueba que el nombre coincide con el beneficiario: FOKAM JEAN MARC para Orange Money y MTN, ADADE JEANNE para Wave.',"crypto_title":'O pagar en cripto (todos los países)',"title":"VIP Cousin Marc: mis mejores cupones, antes que nadie (25 000 FCFA/mes)",
-  "desc":"VIP Cousin Marc: cupones exclusivos cada día, análisis completos y canal privado. 10 000 FCFA por 7 días, 25 000 FCFA al mes, 65 000 FCFA por 3 meses o 240 000 FCFA al año. Pago por Mobile Money (Orange, MTN, Wave) o cripto.",
+ "es": {"proofs_period":'Del 4 al 14 de noviembre de 2026: 19 nuevos tickets ganadores, entre ellos una combinada de NBA a cuota 25 (4 455 385 F) y una simple de 6 190 000 F, más de 60,6 millones F cobrados. Y desde el 29 de septiembre: 70 cuotas altas ganadas, 29 de ellas en vivo.',"modes_title":'4 formas de jugar con el VIP',"modes":[('🎯', 'Cuota de 2 VIP', 'Todos los días', 'Un cupón corto para duplicar tu apuesta, con mi análisis.', 'Riesgo moderado'), ('🚀', 'Cuotas altas', 'Varias veces por semana', 'Mis combinadas de cuota alta: lo que más gusta a mi comunidad. Apunta alto con poca apuesta.', 'Riesgo alto'), ('⚡', 'En vivo', 'Durante los partidos', 'Detecto los buenos momentos en directo y te envío la apuesta a tiempo.', 'Según el partido'), ('🛡️', 'Alta confianza', 'Cuando surge la ocasión', 'Mis selecciones más sólidas, para los días en que quieres jugar más prudente.', 'Riesgo menor')],"proofs":'Mis cuotas altas pasadas',"proofs_sub":'Algunos tickets ganadores compartidos con la comunidad. Las ganancias pasadas no garantizan las futuras.',"momo_title":'Pagar con Mobile Money (Orange Money, MTN, Wave)',"momo_sub":'Envía el importe de tu plan ({xaf}) a uno de estos números:',"momo_name":'Beneficiario',"momo_amount":'Importe',"momo_copy":'Copiar número',"momo_tip":'Antes de confirmar, comprueba que el nombre coincide con el beneficiario: FOKAM JEAN MARC para Orange Money y MTN, ADADE JEANNE para Wave.',"crypto_title":'O pagar en cripto (todos los países)',"title":"VIP Cousin Marc: mis mejores cupones, antes que nadie (25 000 FCFA/mes)",
+  "desc":"VIP Cousin Marc: cupones exclusivos cada día, análisis completos y canal privado. 25 000 FCFA al mes, 65 000 FCFA por 3 meses o 240 000 FCFA al año. Pago por Mobile Money (Orange, MTN, Wave) o cripto.",
   "eyebrow":"Acceso VIP · 25 000 FCFA / mes",
   "h1":"Mis mejores cupones, <em>antes que nadie.</em>",
   "sub":"En los canales gratuitos ves una parte de mi trabajo. En el VIP lo recibes todo: cupones exclusivos, mis análisis completos y acceso directo a mí.",
@@ -3425,7 +3468,7 @@ VIP_L = {
   "how":[("📲","Los cupones llegan al canal privado","Cada día de partido publico mis selecciones VIP en el canal de Telegram exclusivo para miembros, antes de los partidos."),
          ("🧠","Cada elección está explicada","Sabes por qué juego ese partido, qué cuota buscar y cuánto riesgo hay. Aprendes a apostar mejor, no solo a copiar."),
          ("💬","Puedes hacerme preguntas","¿Dudas con un ticket o la cuota cambió? Escríbeme directamente en el canal privado.")],
-  "price_title":"Elige tu plan", "price_label":"Incluido en todos los planes", "per_month":"/ mes", "plan_cta":"Elegir", "per_day":"/ día", "plans":{"w1":("7 días","Para probar el VIP"),"m1":("1 mes",""),"m3":("3 meses","Ahorra 10 000 FCFA"),"y1":("1 año","Ahorra 60 000 FCFA")}, "best":"Mejor oferta",
+  "price_title":"Elige tu plan", "price_label":"Incluido en todos los planes", "per_month":"/ mes", "plan_cta":"Elegir", "per_day":"/ día", "plans":{"m1":("1 mes",""),"m3":("3 meses","Ahorra 10 000 FCFA"),"y1":("1 año","Ahorra 60 000 FCFA")}, "best":"Mejor oferta",
   "price_list":['Cuota de 2 VIP todos los días', 'Cuotas altas para apuntar alto (apuesta pequeña)', 'Pronósticos en vivo durante los partidos', 'Selecciones de alta confianza', 'Análisis completos + canal privado', 'Pago único: sin suscripción oculta'],
   "price_cta":"Pagar ahora ↓",
   "pay_title":"Paga en 2 minutos", "choose":"Elige tu cripto y envía el importe de tu plan (45 $, 108 $ o 400 $):",
@@ -3442,8 +3485,8 @@ VIP_L = {
          ("¿Las ganancias están garantizadas?","No, y nadie honesto puede prometerlo. Comparto mis mejores análisis y explico cada elección, pero apostar siempre es un riesgo. Apuesta con responsabilidad.")],
   "final_title":"¿Listo para subir de nivel?", "final_sub":"Únete al canal privado y recibe mis cupones VIP desde mañana.",
   "disc":"18+ · Las apuestas conllevan riesgo: ninguna ganancia está garantizada. Apuesta solo lo que puedas permitirte perder."},
- "ar": {"proofs_period":'من 4 إلى 14 نوفمبر 2026: 19 تذكرة رابحة جديدة، منها رهان مركب في NBA بنسبة 25 (4 455 385 F) ورهان بسيط بقيمة 6 190 000 F، أي أكثر من 60.6 مليون F من الأرباح. ومنذ 29 سبتمبر: 71 نسبة كبيرة رابحة، منها 29 مباشرة.',"modes_title":'4 طرق للعب مع VIP',"modes":[('🎯', 'رهان بضعف 2 VIP', 'يوميًا', 'قسيمة قصيرة لمضاعفة رهانك مع تحليلي.', 'مخاطرة متوسطة'), ('🚀', 'نسب كبيرة', 'عدة مرات أسبوعيًا', 'رهاناتي المركبة ذات النسب الكبيرة: ما يحبه مجتمعي أكثر. استهدف ربحًا كبيرًا برهان صغير.', 'مخاطرة عالية'), ('⚡', 'مباشر (لايف)', 'أثناء المباريات', 'ألتقط اللحظات المناسبة مباشرة وأرسل لك الرهان في الوقت المناسب.', 'حسب المباراة'), ('🛡️', 'ثقة عالية', 'عند توفر الفرصة', 'أكثر اختياراتي ثباتًا، للأيام التي تريد فيها اللعب بحذر أكبر.', 'مخاطرة أقل')],"proofs":'نسبي الكبيرة السابقة',"proofs_sub":'بعض التذاكر الرابحة التي شاركتها مع المجتمع. الأرباح السابقة لا تضمن الأرباح المستقبلية.',"momo_title":'الدفع عبر Mobile Money (Orange Money وMTN وWave)',"momo_sub":'أرسل مبلغ خطتك ({xaf}) إلى أحد هذه الأرقام:',"momo_name":'المستفيد',"momo_amount":'المبلغ',"momo_copy":'نسخ الرقم',"momo_tip":'قبل التأكيد، تحقق من أن الاسم يطابق المستفيد: FOKAM JEAN MARC لـ Orange Money وMTN، وADADE JEANNE لـ Wave.',"crypto_title":'أو الدفع بالعملات الرقمية (كل الدول)',"title":"VIP Cousin Marc: أفضل قسائمي قبل الجميع (25 000 فرنك شهريًا)",
-  "desc":"VIP Cousin Marc: قسائم حصرية يوميًا وتحليلات كاملة وقناة خاصة. 10 000 فرنك لـ 7 أيام، 25 000 فرنك شهريًا، 65 000 فرنك لـ 3 أشهر أو 240 000 فرنك للسنة. الدفع عبر Mobile Money (Orange وMTN وWave) أو بالعملات الرقمية.",
+ "ar": {"proofs_period":'من 4 إلى 14 نوفمبر 2026: 19 تذكرة رابحة جديدة، منها رهان مركب في NBA بنسبة 25 (4 455 385 F) ورهان بسيط بقيمة 6 190 000 F، أي أكثر من 60.6 مليون F من الأرباح. ومنذ 29 سبتمبر: 70 نسبة كبيرة رابحة، منها 29 مباشرة.',"modes_title":'4 طرق للعب مع VIP',"modes":[('🎯', 'رهان بضعف 2 VIP', 'يوميًا', 'قسيمة قصيرة لمضاعفة رهانك مع تحليلي.', 'مخاطرة متوسطة'), ('🚀', 'نسب كبيرة', 'عدة مرات أسبوعيًا', 'رهاناتي المركبة ذات النسب الكبيرة: ما يحبه مجتمعي أكثر. استهدف ربحًا كبيرًا برهان صغير.', 'مخاطرة عالية'), ('⚡', 'مباشر (لايف)', 'أثناء المباريات', 'ألتقط اللحظات المناسبة مباشرة وأرسل لك الرهان في الوقت المناسب.', 'حسب المباراة'), ('🛡️', 'ثقة عالية', 'عند توفر الفرصة', 'أكثر اختياراتي ثباتًا، للأيام التي تريد فيها اللعب بحذر أكبر.', 'مخاطرة أقل')],"proofs":'نسبي الكبيرة السابقة',"proofs_sub":'بعض التذاكر الرابحة التي شاركتها مع المجتمع. الأرباح السابقة لا تضمن الأرباح المستقبلية.',"momo_title":'الدفع عبر Mobile Money (Orange Money وMTN وWave)',"momo_sub":'أرسل مبلغ خطتك ({xaf}) إلى أحد هذه الأرقام:',"momo_name":'المستفيد',"momo_amount":'المبلغ',"momo_copy":'نسخ الرقم',"momo_tip":'قبل التأكيد، تحقق من أن الاسم يطابق المستفيد: FOKAM JEAN MARC لـ Orange Money وMTN، وADADE JEANNE لـ Wave.',"crypto_title":'أو الدفع بالعملات الرقمية (كل الدول)',"title":"VIP Cousin Marc: أفضل قسائمي قبل الجميع (25 000 فرنك شهريًا)",
+  "desc":"VIP Cousin Marc: قسائم حصرية يوميًا وتحليلات كاملة وقناة خاصة. 25 000 فرنك شهريًا، 65 000 فرنك لـ 3 أشهر أو 240 000 فرنك للسنة. الدفع عبر Mobile Money (Orange وMTN وWave) أو بالعملات الرقمية.",
   "eyebrow":"اشتراك VIP · 25 000 فرنك شهريًا",
   "h1":"أفضل قسائمي، <em>قبل الجميع.</em>",
   "sub":"في القنوات المجانية ترى جزءًا من عملي. في VIP تحصل على كل شيء: القسائم الحصرية وتحليلاتي الكاملة وتواصل مباشر معي.",
@@ -3456,7 +3499,7 @@ VIP_L = {
   "how":[("📲","القسائم تصل إلى القناة الخاصة","في كل يوم مباريات أنشر اختياراتي VIP في قناة تيليغرام المخصصة للأعضاء قبل المباريات."),
          ("🧠","كل اختيار مشروح","تعرف لماذا أختار المباراة وما الاحتمال المستهدف وحجم المخاطرة. تتعلم المراهنة بشكل أفضل، لا مجرد النسخ."),
          ("💬","يمكنك طرح أسئلتك","لديك شك في تذكرة أو تغيرت النسبة؟ راسلني مباشرة في القناة الخاصة.")],
-  "price_title":"اختر خطتك", "price_label":"مشمول في كل الخطط", "per_month":"/ شهر", "plan_cta":"اختيار", "per_day":"/ يوم", "plans":{"w1":("7 أيام","لتجربة VIP"),"m1":("شهر واحد",""),"m3":("3 أشهر","وفّر 10 000 فرنك"),"y1":("سنة","وفّر 60 000 فرنك")}, "best":"أفضل عرض",
+  "price_title":"اختر خطتك", "price_label":"مشمول في كل الخطط", "per_month":"/ شهر", "plan_cta":"اختيار", "per_day":"/ يوم", "plans":{"m1":("شهر واحد",""),"m3":("3 أشهر","وفّر 10 000 فرنك"),"y1":("سنة","وفّر 60 000 فرنك")}, "best":"أفضل عرض",
   "price_list":['رهان بضعف 2 VIP يوميًا', 'نسب كبيرة لأرباح أكبر (رهان صغير)', 'توقعات مباشرة أثناء المباريات', 'اختيارات عالية الثقة', 'تحليلات كاملة + قناة خاصة', 'دفعة واحدة: بدون اشتراك مخفي'],
   "price_cta":"ادفع الآن ↓",
   "pay_title":"ادفع في دقيقتين", "choose":"اختر عملتك وأرسل مبلغ خطتك (45 $ أو 108 $ أو 400 $):",
@@ -3469,7 +3512,7 @@ VIP_L = {
   "faq_title":"أسئلة شائعة",
   "faq":[("كيف أحصل على الوصول؟","بعد الدفع، أرسل لقطة الشاشة عبر تيليغرام بالزر أعلاه. بمجرد التحقق من الدفع، أضيفك إلى قناة VIP الخاصة."),
          ("لم أشترِ عملات رقمية من قبل، ماذا أفعل؟","الأسهل هو USDT على شبكة TRC20. يمكنك شراؤه عبر Mobile Money على منصة تداول (مثلًا عبر P2P) ثم إرساله إلى عنوان USDT المعروض. إذا واجهت مشكلة، راسلني على تيليغرام قبل الدفع."),
-         ("هل يتجدد الاشتراك تلقائيًا؟","لا. تدفع مرة واحدة للمدة التي تختارها (1 أو 3 أو 12 شهرًا). لا يُقتطع أي شيء بعد ذلك: في النهاية تقرر المتابعة أو لا."),
+         ("هل يتجدد الاشتراك تلقائيًا؟","لا. تدفع مرة واحدة للمدة التي تختارها (شهر أو 3 أو 12 شهرًا). لا يُقتطع أي شيء بعد ذلك: في النهاية تقرر المتابعة أو لا."),
          ("هل الأرباح مضمونة؟","لا، ولا يمكن لأي شخص صادق أن يعدك بذلك. أشارك أفضل تحليلاتي وأشرح كل اختيار، لكن المراهنة تبقى مخاطرة. راهن دائمًا بمسؤولية.")],
   "final_title":"جاهز للمستوى التالي؟", "final_sub":"انضم إلى القناة الخاصة واحصل على قسائم VIP بدءًا من الغد.",
   "disc":"+18 · المراهنات تنطوي على مخاطر: لا يوجد ربح مضمون. راهن فقط بما يمكنك تحمّل خسارته."},
@@ -3504,7 +3547,7 @@ def vip_page(lang):
         btn='' if best else ' alt'
         plans+=(f'<div class="vplan{cls}">{badge}'
                 f'<p class="vp-name">{name}</p><div class="vp-price">{xaf}</div><p class="vp-xaf">{usd} (crypto)</p>'
-                + (f'<p class="vp-pm">≈ 1 430 FCFA {L["per_day"]}</p>' if key=="w1" else f'<p class="vp-pm">{pm} {L["per_month"]}</p>') + f'{save_html}'
+                + f'<p class="vp-pm">{pm} {L["per_month"]}</p>' + f'{save_html}'
                 f'<a class="cta{btn}" href="#paiement">{L["plan_cta"]}</a></div>')
     steps="".join(f'<li>{x}</li>' for x in L["steps"])
     faq="".join(f'<details{" open" if i==0 else ""}><summary>{q}</summary><p>{a}</p></details>' for i,(q,a) in enumerate(L["faq"]))
@@ -3607,6 +3650,8 @@ def sitemap():
             + [f"{a['slug']}.html" for a in ARTICLES] + [f"{a['slug']}.html" for a in ARTICLES_EN] + [f"{a['slug']}.html" for a in ARTICLES_ES] + [f"{a['slug']}.html" for a in ARTICLES_AR] \
             + [f"{cty_hub_slug(c)}.html" for c in COUNTRIES] + [f"{cty_en_slug(c)}.html" for c in COUNTRIES_EN] + [f"{TCHAD_AR_SLUG}.html"] \
             + [f"{cty_bk_slug(_bk(s), c)}.html" for c in COUNTRIES for s in c["books"] if (s, c["slug"]) in KEEP_COUNTRY_BK] \
+            + list(ARCHIVE_PAGES) \
+            + [GUIDE_EN_SLUG + ".html"] \
             + [CODES_SLUG["fr"], CODES_SLUG["en"], CODES_SLUG["es"], CODES_SLUG["ar"]] + [COMPARE_SLUG, COMPARE_SLUG_EN, HELP_SLUG, HELP_SLUG_EN, "affiche.html", "bilan.html", "track-record.html", "livre-analyse-match.html", "livres.html", "shop.html", "tienda.html", "boutique-ar.html", "competitions.html", "all-competitions.html"] + NEW_PAGES + [m["slug"] + ".html" for m in MATCHS] + [m["slug_en"] + ".html" for m in MATCHS if m.get("slug_en")] + [m["slug_ar"] + ".html" for m in MATCHS if m.get("slug_ar")]
     # SEO (dec 2026) : on garde les pages en ligne mais on ne soumet a Google que les pages utiles
     # -> pas les matchs passes depuis plus de 7 jours, pas les pages equipe trop minces (< 300 mots de contenu)
@@ -3825,7 +3870,7 @@ def cote_de_2_page():
 def en_slug(b): return b["name"].lower().replace(" ","")+"-promo-code"
 
 def buttons_en(b):
-    out = f'<a class="cta" href="{b["site"]}" rel="sponsored nofollow">🌐 Register on the site</a>'
+    out = f'<a class="cta" href="{b["site"]}" rel="sponsored nofollow">🌐 {joinlab(b,"en","Register on the site")}</a>'
     for label, url in b["apps"]:
         icon = "🤖" if label in ("Android","Application") else "🍏"
         lab = "App" if label=="Application" else label
@@ -3887,7 +3932,7 @@ def footer_html_en():
 <a href="https://whatsapp.com/channel/0029VbBBh2u9xVJnAVMu833h" rel="nofollow">WhatsApp</a>
 </div>
 </div>
-<div class="warn">⚠️ 18+ only. Gambling involves risks: debt, addiction, isolation. Play responsibly and only bet what you can afford to lose.</div>
+<div class="warn">⚠️ For adults only. Gambling involves risks: debt, addiction, isolation. Play responsibly and only bet what you can afford to lose. <a href="responsible-gambling.html" style="color:var(--gold)">Learn more</a></div>
 <p style="margin-top:18px">© 2026 Cousin Marc Pronostic · Promo code FFN · 18+ · Play responsibly</p>
 </div></footer>
 <script>function copyCode(btn,code){{cmCopy(code).then(function(){{var t=btn.textContent;btn.textContent="✅ Copied!";setTimeout(function(){{btn.textContent=t;}},1500);}});}}</script>"""
@@ -4076,11 +4121,149 @@ def _calc_rows_en(rate=3, cap=300000):
         out += f'<tr><td>{dep:,} FCFA</td><td><b>+ {bonus:,} FCFA</b></td><td>{dep + bonus:,} FCFA</td></tr>'
     return out
 
+GUIDE_EN_SLUG = "promo-code-guide"
+AN_TXT = str(_NOW.year)
+_CTRY_EN = {"Sénégal": "Senegal", "Cameroun": "Cameroon", "Côte d'Ivoire": "Ivory Coast", "Congo (RDC)": "DR Congo", "Maroc": "Morocco",
+            "Zone euro": "Euro zone", "Afrique": "Africa", "Afrique francophone": "French-speaking Africa", "Maghreb": "Maghreb", "International": "International"}
+
+# Faits relus sur les SITES OFFICIELS des bookmakers (lecture seule, aucune inscription, aucun telechargement), chacun
+# revérifié par une seconde lecture independante (17/12/2026). Uniquement : application, support, langues, sports et rubriques,
+# mentions de licence telles qu'ECRITES par le site, noms de moyens de paiement. JAMAIS de bonus, de conditions, de cotes, de montants.
+# Redaction propre a chaque bookmaker (pas de gabarit) : c'est ce qui rend les pages differentes les unes des autres.
+# Pas de ligne pour : Linebet (site protege par un controle anti-robot), Fastparie (site officiel non confirme), 1xBit (pas de page EN).
+_d = _NOW
+OFFICIAL_FACTS_DATE_EN = f"{_MOIS_EN[_d.month - 1]} {_d.day}, {_d.year}"
+_S_MOB, _S_SUP, _S_SPO, _S_FEA, _S_LIC, _S_PAY = "Mobile app", "Support and languages", "Sports and markets", "Other sections of the site", "Licence and safer-play pages", "Payment methods named on the site"
+OFFICIAL_FACTS_EN = {
+    "GoldPari": ("goldpari.com", [
+        (_S_MOB, ["The site advertises native iOS and Android apps, and also offers an APK file and a progressive web app (PWA) for mobile access."]),
+        (_S_SUP, ["The main support route is a live chat widget in the bottom-right corner of the page, with email as the other channel.",
+                  "The contacts page lists separate email addresses for customer service, data protection, security, legal complaints and agents; it shows no phone number and no opening hours.",
+                  "Besides English, the footer language selector offers Amharic, Arabic, Bengali, French, Mongolian, Russian, Nepali, Sinhala, Somali and Uzbek."]),
+        (_S_SPO, ["Football, basketball, tennis, ice hockey, cricket, rugby, golf, darts, snooker and American football are listed, with volleyball in the navigation.",
+                  "Combat sports (UFC, Bellator, boxing) and motorsport (Formula 1, NASCAR, MotoGP) have their own entries.",
+                  "The esports list names CS:GO, Dota 2, League of Legends, Valorant, Rainbow Six Siege and Rocket League."]),
+        (_S_FEA, ["Besides pre-match and live betting, the menus list casino, live casino, poker, bingo, Toto, virtual sports, hunting and fishing, and a GoldGames section.",
+                  "The sportsbook has a \"Match Zone\" display that shows statistics for a game."]),
+        (_S_LIC, ["The site states that it operates under Curaçao licensing (registration number 163921); the footer links a KYC policy that names BRAVECO LLC.",
+                  "The footer links Responsible Gaming, Self-Exclusion and Risk Warning pages."]),
+        (_S_PAY, ["Visa, Mastercard, AstroPay, Jeton, Skrill, Neteller, Bitcoin, Ethereum, Tether, Litecoin and Tron."])]),
+    "WinWin": ("winwin.bet", [
+        (_S_MOB, ["WinWin states that it has apps for iOS and Android: the iOS app is listed in the App Store, and the Android app is downloaded from the website itself, not from Google Play."]),
+        (_S_SUP, ["Live chat and email are advertised as available 24 hours a day, 7 days a week.",
+                  "The contacts page gives separate email addresses for general questions, security, complaints, data protection, partnerships and agents, with no phone number.",
+                  "The language selector offers 24 languages, among them Arabic, German, French, Spanish, Russian, Portuguese, Polish, Turkish and Swedish."]),
+        (_S_SPO, ["The sportsbook covers football, tennis, basketball, ice hockey, volleyball, cricket, rugby, golf, boxing, MMA, Formula 1, biathlon, baseball, American football, table tennis and esports."]),
+        (_S_FEA, ["The Live section has a Multi-LIVE view and a \"Match Zone\" graphic that follows a game in real time.",
+                  "Sports betting sits next to a casino, live casino, table games, a Fast Games category, bingo, TV games, virtual sports, Toto and hunting-and-fishing games.",
+                  "There are Statistics and Results sections, and long-term bets are grouped under Sports."]),
+        (_S_LIC, ["The site states that it operates under a Curaçao licence numbered 1668/JAZ; the pages checked do not name the operating company.",
+                  "The footer links a Responsible Gaming rules page; the rules index also has AML and KYC sections."]),
+        (_S_PAY, ["Visa, Mastercard, Jeton, Skrill, AstroPay, Bitcoin, Ethereum, Tether (USDT), Litecoin, Tron, Dogecoin, Ripple and Bitcoin Cash."])]),
+    "1xBet": ("1xbet.ng, the Nigerian official site; other countries may differ", [
+        (_S_MOB, ["The Nigerian site offers an Android app as an APK file from its mobile page. For iPhone, the App Store app is installed after setting the store region to Nigeria.",
+                  "A mobile version of the website also exists, with a download banner at the bottom of the screen.",
+                  "The mobile page lists pre-match and live betting, live scores, bet history, cash-out from the coupon and live streaming."]),
+        (_S_SUP, ["The contacts page lists a general email address, a security department email, a customer support phone line and an official Telegram support bot.",
+                  "Official pages on X, Instagram, Facebook, WhatsApp and Telegram are linked."]),
+        (_S_SPO, ["The sports menu includes football, tennis, basketball, ice hockey, volleyball, boxing, UFC, Formula 1 and cricket, with esports listed separately."]),
+        (_S_FEA, ["Beyond sports, the site has a casino, live casino with blackjack, baccarat and roulette tables, poker, virtual sports, TV games, lotto, toto and a Multi-LIVE section.",
+                  "It also includes results and statistics sections, a bet history page and a blog."]),
+        (_S_LIC, ["The About page describes 1xBet as a licensed bookmaker in Nigeria, without naming a regulator, a licence number or an operating company.",
+                  "The footer links Responsible Gambling, KYC and Anti-Money Laundering policy pages."])]),
+    "Paripesa": ("paripesa.com", [
+        (_S_MOB, ["The site offers an app for Android and iOS and can also be opened in a mobile browser.",
+                  "The Android app is an APK file installed from the site after allowing installation from unknown sources. The iPhone app comes from the App Store, and the page says the App Store region must be changed to Nigeria.",
+                  "A home-screen web app (PWA) guide is also provided, with iOS and Android tabs."]),
+        (_S_SUP, ["The homepage mentions 24/7 live chat, a contact form and email.",
+                  "The contacts page lists separate email departments for general queries, security, technical support, blocked accounts and payment support.",
+                  "The language selector lists roughly 55 to 60 languages, including English, French, Spanish, Portuguese, German, Arabic, Russian, Turkish, Hindi and Swahili."]),
+        (_S_SPO, ["The About page says the sportsbook covers well-known sports such as football, tennis, basketball and cricket, and also offers head-to-head markets on individual athletes in cycling and golf."]),
+        (_S_FEA, ["Live betting is described as running around the clock, with single, accumulator, system, chain, patent and lucky bets.",
+                  "Beyond sports, the site has slots, a live casino, bingo, poker, crash games, virtual sports and an esports section."]),
+        (_S_LIC, ["The homepage text states that PariPesa is operated by Propus Holding B.V. and is licensed in Curaçao.",
+                  "The terms pages include a Responsible Gaming page, and the menu links a separate Self-Exclusion page."]),
+        (_S_PAY, ["Jeton, Neteller, Skrill, Perfect Money and Bitcoin; the FAQ adds Cardano, Litecoin and Tether."])]),
+    "Megapari": ("megapari.com, which currently forwards to the mirror address mp2590626.pro", [
+        (_S_MOB, ["The mobile page offers an Android app as an APK file, installed by hand after allowing installation from unknown sources.",
+                  "For iPhone it describes installing the App Store app after changing the Apple account region, or alternatively through Apple's TestFlight.",
+                  "A progressive web app (PWA) added from the browser's Share menu is described for both iOS and Android."]),
+        (_S_FEA, ["The Live section covers live betting and scores, and its page title mentions live streams.",
+                  "The menus list Esports, Virtual sports, Casino, Live Casino, MegaGames, Bingo, TV Games, Scratch Cards, and Hunting and Fishing.",
+                  "Statistics, Results and Bet history are available to users."])]),
+    "BetAndYou": ("betandyouafrica.com", [
+        (_S_MOB, ["The official app page offers Android and iOS versions. Android is an APK file from the website, installed after allowing unknown sources.",
+                  "The iOS version is distributed through an Apple TestFlight invitation link; the page does not mention an App Store listing."]),
+        (_S_SUP, ["The contacts page lists email addresses for technical support and for a separate security department, plus Facebook, Instagram and TikTok accounts. It shows no phone number, no live chat and no support hours.",
+                  "The language selector offers dozens of languages, including English, French, Spanish, Russian, Arabic, Swahili, Turkish and Chinese."]),
+        (_S_SPO, ["Football, tennis, basketball, volleyball, ice hockey, golf, boxing, handball, cricket, snooker, Formula 1 and cycling are named, among many other sports.",
+                  "The bet types listed are singles, accumulators, system bets and chain bets, plus head-to-head bets between two athletes in individual sports."]),
+        (_S_FEA, ["Live betting comes with a Multi-LIVE view and a Fast bet option next to pre-match betting.",
+                  "The site also lists slots, live casino, bingo, esports, TV games, virtual sports, hunting and fishing, results, statistics and a bet calculator."]),
+        (_S_LIC, ["The About page names the operator as BetAndYou Africa Betting Company; the pages checked show no licence or regulator.",
+                  "The terms pages include a Responsible Gaming page."]),
+        (_S_PAY, ["The About page names MTN, M-Pesa, Orange, Airtel, Wave and Moov as e-payment providers, and mentions deposits at betting shops."])]),
+    "Betwiner": ("betwinner2.com, the address that betwinner.com forwards to", [
+        (_S_MOB, ["The mobile page title refers to a BetWinner APK for Android and to an iOS version."]),
+        (_S_SUP, ["The site is available in at least English and French, under separate /en and /fr addresses."]),
+        (_S_SPO, ["The sports listing shows football, ice hockey, tennis and biathlon events from leagues such as the Bundesliga, Serie A and the KHL.",
+                  "The live list also covers basketball, American football and cricket, with NBA, NCAA, NHL and NFL competitions shown.",
+                  "The sports menu has separate areas for national teams, big tournaments and long-term bets."]),
+        (_S_FEA, ["The live section includes Multi-LIVE, Marble-Live and Fast bet options.",
+                  "The site adds a live casino, a slots casino and a Win Games section; the More menu lists esports, poker, bingo, Toto, Lotto, TV games, virtual sports, other games, and hunting and fishing.",
+                  "Results, statistics and bet history are linked in the navigation."])]),
+    "1win": ("1win.com", [
+        (_S_SPO, ["The sportsbook is split into prematch betting, live betting with match streaming, and esports.",
+                  "Prematch betting is described as covering more than 40 sports, including football, cricket, tennis and basketball.",
+                  "The esports section names CS2, Dota 2, League of Legends and Valorant."]),
+        (_S_FEA, ["The casino area has separate sections for slots, fast and crash games, live casino with roulette and blackjack, game shows, poker, in-house 1win games and bonus-buy slots.",
+                  "The brand has its own poker page on the official site."]),
+        (_S_SUP, ["The site's structured data lists a customer-service telephone line, and official channels on Instagram, X, YouTube and Telegram are linked.",
+                  "Language versions include French, Portuguese, Spanish, German, Italian, Polish, Turkish, Arabic, Swahili, Japanese, Indonesian, Thai and Vietnamese."]),
+        (_S_PAY, ["The site's structured data lists Visa, Mastercard, cryptocurrency, bank transfer and e-wallets as accepted payment types."])]),
+    "Afroparie": ("afropari.com", [
+        (_S_MOB, ["The Android app is an APK file offered on the official mobile page, not on Google Play or the App Store; iOS is not mentioned.",
+                  "The page describes simplified menus, smartphone-adapted slots, live scores, quick access to bet history and automatic login in the app."]),
+        (_S_SUP, ["The contacts page lists separate email addresses for English-language technical support, security, complaints, data protection and agents, plus Telegram and TikTok channels. It shows no phone number and no live chat.",
+                  "The site is in English and offers French, Somali, Arabic, Amharic and Swahili through a language selector."]),
+        (_S_SPO, ["The menu lists football, ice hockey, basketball, baseball, American football, tennis, golf and volleyball.",
+                  "Live betting is described as available around the clock, alongside markets such as European handicap, correct score and over/under.",
+                  "The bet types listed are single, accumulator, lucky, chain, patent, multibet, system and bet builder, plus head-to-head markets between two athletes."]),
+        (_S_FEA, ["Esports betting shows CS 2, Dota 2 and League of Legends, and the site adds slots, a live casino, bingo, virtual sports and other games.",
+                  "Lottery-style TOTO products include TOTO-15 and a Correct Score TOTO."]),
+        (_S_LIC, ["The About page presents the brand as Afropari Betting Company, operating at afropari.com.",
+                  "The Responsible Gaming rules page sits next to pages on fairness and RNG testing, anti-money laundering, KYC and a risk warning."])]),
+    "Melbet": ("the Melbet listing in the Apple App Store", [
+        (_S_MOB, ["The App Store lists a Melbet app that needs iOS 15 or later on iPhone and iPadOS 15 or later on iPad; the developer shown is Pelican Entertainment B.V.",
+                  "The listing says the app is available in 53 languages and names English, French, Arabic, Hindi, Spanish and Vietnamese."]),
+        (_S_SPO, ["The listing describes live betting and live match streaming on the phone, names football, basketball, cricket and esports, and mentions horse racing in its subtitle."])]),
+}
+
+def _official_facts_en(b):
+    f = OFFICIAL_FACTS_EN.get(b["name"])
+    if not f:
+        return ""
+    src, secs = f
+    body = "".join(f'<h3>{html.escape(t)}</h3><ul class="steps">' + "".join(f"<li>{html.escape(x)}</li>" for x in items) + "</ul>" for t, items in secs)
+    what = "App Store listing shows" if "App Store" in src else "site shows"
+    return (f'<section id="official-site"><h2>What the official {b["name"]} {what}</h2>'
+            f'{body}'
+            f'<p style="font-size:13px;color:var(--mist);margin-top:10px">Checked against the bookmaker\'s own pages ({html.escape(src)}); each line was confirmed by a second reading. '
+            f'No bonus, promotion or amount is described here, and availability changes from one country to another: check it when you register.</p></section>')
+
 def _en_guide(b, extra=""):
+    """Page bookmaker EN : uniquement ce qui est propre au bookmaker (bonus, plafonds par pays, liens) + renvoi vers le guide commun.
+    Les blocs generiques (conditions, code promo vs code coupon, paiements par pays) sont dans promo-code-guide.html : un seul exemplaire."""
     name, code = b["name"], b["code"]
     ffn = b["slug"] in FFN300
     bonus = B300["en"] if ffn else bk_bonus(b, "en")
-    pays = "".join(f"<tr><td>{c}</td><td>{m}</td></tr>" for c, m in _PAY_ROWS_EN)
+    def _cap_en(v):
+        return v.replace("jusqu'à", "up to").replace("selon devise locale", "depending on local currency")
+    caps = "; ".join(f"{_CTRY_EN.get(c, c)}: {_cap_en(v)}" for c, v in b["countries"])
+    rows = (f'<tr><td>Promo code</td><td><b>{code}</b> (enter it once, at registration)</td></tr>'
+            f'<tr><td>Welcome bonus</td><td><b>{bonus}</b></td></tr>'
+            + (f'<tr><td>Bonus cap by country</td><td>{html.escape(caps)}</td></tr>' if caps else "")
+            + f'<tr><td>Mobile app</td><td>{"Link available on this page" if b["apps"] else ("Android app: download it with the button on this page" if b["name"] in JOIN_APK else "Not listed on this page: use the website")}</td></tr>')
     calc = (f"""
 <section id="bonus-calculator">
 <h2>How much you get: {name} bonus calculator</h2>
@@ -4090,27 +4273,43 @@ def _en_guide(b, extra=""):
 <tbody>{_calc_rows_en()}</tbody></table></div>
 <p style="font-size:13px;color:var(--mist);margin-top:10px">Indicative amounts. In naira, cedis, shillings or kwacha, the cap is converted into your currency and shown in your account after the deposit.</p>
 </section>""" if ffn else "")
-    best = (f"""
-<section id="best-code">
-<h2>What is the best {name} promo code?</h2>
-<p>You will find dozens of "{name} promo codes" online. To compare them, look at two things: <b>the bonus percentage</b> and <b>the cap in your currency</b>. With <b>{code}</b> you get <b>{bonus}</b> on your first deposit{', three times the standard 100% bonus' if ffn else ''}.</p>
-<p>You can only use <b>one code</b>, once, when you create your account. A new code cannot be added to an existing account.</p>
-</section>""")
     return f"""
 <section id="at-a-glance">
 <h2>{name} promo code {code}: at a glance</h2>
-<div class="tablecard"><table><tbody>
-<tr><td>Promo code</td><td><b>{code}</b> (enter it once, at registration)</td></tr>
-<tr><td>Welcome bonus</td><td><b>{bonus}</b></td></tr>
-<tr><td>Countries</td><td>English-speaking Africa (Cameroon, Nigeria, Ghana, Kenya, Uganda, Tanzania, Zambia…), French-speaking Africa and many other countries where {name} is available</td></tr>
-<tr><td>Payment</td><td>Mobile Money (MTN, Orange, M-Pesa, Airtel…), bank transfer, cards, crypto, depending on the country</td></tr>
-<tr><td>Last checked</td><td>{VERIF_EN}, by Cousin Marc</td></tr>
-</tbody></table></div>
+<div class="tablecard"><table><tbody>{rows}</tbody></table></div>
+<p style="margin-top:12px">Before you deposit, read the <a href="{GUIDE_EN_SLUG}.html#terms">bonus terms</a>, the <a href="{GUIDE_EN_SLUG}.html#booking-code">difference between a promo code and a booking code</a> and the <a href="{GUIDE_EN_SLUG}.html#by-country">payment methods by country</a>: they are the same for every bookmaker, so they are written once, in the guide.</p>
 </section>
-{best}
+{_official_facts_en(b)}
 {calc}
-<section id="conditions">
-<h2>{name} bonus terms: read this before you deposit</h2>
+{extra}"""
+
+_GUIDE_FAQ_EN = [
+    ("I forgot the promo code at registration, what can I do?", "The code cannot be added afterwards. Contact the bookmaker's support from your account before your first deposit and explain which code you wanted to use. Do not create a second account: it may be blocked."),
+    ("Does a promo code work in Nigeria, Ghana, Kenya and Cameroon?", "A partner code works in every country where the bookmaker accepts registrations, including English-speaking Cameroon (Buea, Bamenda). Only the bonus cap changes with your currency."),
+    ("What is the difference between a promo code and a booking code?", "The promo code activates the welcome bonus at registration. A booking code loads a betting slip already prepared by someone else."),
+]
+
+def promo_guide_en():
+    pays = "".join(f"<tr><td>{c}</td><td>{m}</td></tr>" for c, m in _PAY_ROWS_EN)
+    links = "".join(f'<li><a href="{en_slug(b)}.html">{b["name"]} promo code {b["code"]}</a></li>' for b in BOOKMAKERS)
+    return head(
+        "How Betting Promo Codes Work: Terms, Booking Codes, Payments | Cousin Marc",
+        "How a betting promo code and a welcome bonus work: wagering terms, promo code vs booking code, payment methods by country. One guide for every bookmaker.",
+        f"{BASE}/{GUIDE_EN_SLUG}.html", nav=nav_en(), lang="en",
+        extra='<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in _GUIDE_FAQ_EN]}, ensure_ascii=False) + '</script>') + f"""
+<header class="hero"><div class="wrap">
+<p class="eyebrow">Guide · Updated {MAJ_EN}</p>
+<h1>How betting <span class="hl">promo codes</span> work</h1>
+<p class="sub">The rules that are the same on every bookmaker, written once: bonus terms, promo code vs booking code, payment methods by country.</p>
+</div></header>
+<main class="wrap">
+<section id="best-code">
+<h2>Which promo code is the best?</h2>
+<p>You will find dozens of promo codes online. To compare them, look at two things: <b>the bonus percentage</b> and <b>the cap in your currency</b>. You can only use <b>one code</b>, once, when you create your account. A new code cannot be added to an existing account.</p>
+</section>
+<section id="terms">
+<h2>Bonus terms: read this before you deposit</h2>
 <ul class="steps">
 <li><b>The bonus cannot be withdrawn straight away.</b> It must first be wagered a number of times, usually on accumulators of at least 3 selections with minimum odds per selection.</li>
 <li><b>The exact rules depend on your country.</b> You will find them in your account, under "Promotions" or "Bonuses", right after your deposit.</li>
@@ -4118,38 +4317,44 @@ def _en_guide(b, extra=""):
 <li><b>Complete your profile</b> (name, date of birth, verified phone number) to be able to withdraw your winnings.</li>
 </ul>
 </section>
-<section id="by-country">
-<h2>{name} promo code by country (2026 list)</h2>
-<p>Good news: <b>the {name} promo code is the same in every country: {code}.</b> It is valid today (last checked {VERIF_EN}). What changes from one country to another is the bonus currency and the payment methods.</p>
-<h3>{name} promo code in Cameroon (English-speaking regions included)</h3>
-<p style="margin:0 0 6px"><a href="betting-promo-codes-cameroon.html">→ All betting promo codes in Cameroon</a></p>
-<p>From Buea, Bamenda or Limbe as from Douala, register in CFA francs (XAF) with <b>{code}</b> and deposit with MTN Mobile Money or Orange Money.</p>
-<h3>{name} promo code in Nigeria</h3>
-<p style="margin:0 0 6px"><a href="betting-promo-codes-nigeria.html">→ All betting promo codes in Nigeria</a></p>
-<p>Where {name} accepts Nigerian players, choose Nigeria and the naira (NGN) at registration and enter <b>{code}</b>. The bonus cap is shown in naira in your account.</p>
-<h3>{name} promo code in Ghana</h3>
-<p style="margin:0 0 6px"><a href="betting-promo-codes-ghana.html">→ All betting promo codes in Ghana</a></p>
-<p>Choose Ghana and the cedi (GHS), enter <b>{code}</b>, then deposit with MTN MoMo, Telecel Cash or AirtelTigo Money if they are offered in the cashier.</p>
-<h3>{name} promo code in Kenya, Uganda and Tanzania</h3>
-<p style="margin:0 0 6px"><a href="betting-promo-codes-kenya.html">→ Kenya</a> · <a href="betting-promo-codes-uganda.html">Uganda</a></p>
-<p>Same code <b>{code}</b> in East Africa. M-Pesa and Airtel Money are the usual ways to deposit; always check the cashier of {name} for your country.</p>
-<h3>{name} promo code in Zambia and other countries</h3>
-<p style="margin:0 0 6px"><a href="betting-promo-codes-zambia.html">→ All betting promo codes in Zambia</a></p>
-<p>{code} is an international partner code: you enter it the same way wherever {name} accepts registrations. Pick your currency in the form and the bonus cap is shown in that currency.</p>
-<div class="tablecard" style="margin-top:14px"><table>
-<thead><tr><th>Country</th><th>Most used payment methods</th></tr></thead>
-<tbody>{pays}</tbody></table></div>
-<p style="font-size:13px;color:var(--mist);margin-top:10px">Online betting is for adults (18+) only. Check the rules in force in your country before playing.</p>
+<section id="register">
+<h2>How to register with a promo code: the same steps on every bookmaker</h2>
+<ol class="steps">
+<li><b>Open the bookmaker</b> with the "Register on the site" button of the promo code page (or in its app).</li>
+<li><b>Choose your country and currency</b>: the bonus cap adapts to your currency.</li>
+<li><b>Paste the code</b> in the "Promo code" field before you confirm the form. It cannot be added afterwards.</li>
+<li><b>Make your first deposit</b>: the welcome bonus is credited according to the terms shown in your account.</li>
+<li><b>Place your bets</b>, and read the bonus terms above before you do.</li>
+</ol>
 </section>
-<section id="promo-vs-coupon">
-<h2>{name} promo code vs booking code: what's the difference?</h2>
+<section id="booking-code">
+<h2>Promo code vs booking code: what is the difference?</h2>
 <ul class="steps">
-<li><b>The promo code ({code})</b> is used once, at registration, to activate your welcome bonus.</li>
-<li><b>The booking code (coupon code)</b> loads a betting slip someone already prepared: you enter it in the {name} bet slip and the same selections are added to your ticket.</li>
+<li><b>The promo code</b> is used once, at registration, to activate your welcome bonus.</li>
+<li><b>The booking code (coupon code)</b> loads a betting slip someone already prepared: you enter it in the bookmaker's bet slip and the same selections are added to your ticket.</li>
 </ul>
 <p>I share a free daily slip on Telegram and on the <a href="odds-of-2.html">odds of 2 page</a>. My match analyses are on the <a href="predictions.html">predictions page</a>.</p>
 </section>
-{extra}"""
+<section id="by-country">
+<h2>Promo codes by country and payment methods</h2>
+<p>A promo code does not change from one country to another. What changes is the bonus currency and the payment methods offered in the cashier.</p>
+<p><a href="betting-promo-codes-cameroon.html">Cameroon</a> · <a href="betting-promo-codes-nigeria.html">Nigeria</a> · <a href="betting-promo-codes-ghana.html">Ghana</a> · <a href="betting-promo-codes-kenya.html">Kenya</a> · <a href="betting-promo-codes-uganda.html">Uganda</a> · <a href="betting-promo-codes-zambia.html">Zambia</a></p>
+<div class="tablecard" style="margin-top:14px"><table>
+<thead><tr><th>Country</th><th>Most used payment methods</th></tr></thead>
+<tbody>{pays}</tbody></table></div>
+<p style="font-size:13px;color:var(--mist);margin-top:10px">Always check the cashier of the bookmaker for your country. Online betting is for adults only: check the rules in force where you live before playing.</p>
+</section>
+<section id="faq">
+<h2>Frequently asked questions</h2>
+{"".join(f'<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>' for q, a in _GUIDE_FAQ_EN)}
+</section>
+<section>
+<h2>Promo code pages by bookmaker</h2>
+<ul class="steps">{links}</ul>
+</section>
+</main>
+{footer_html_en()}
+</body></html>"""
 
 _EN_EXTRA = {
  "code-promo-1xbet": """
@@ -4162,8 +4367,8 @@ _EN_EXTRA = {
 </ul>
 </section>
 <section id="optional-field">
-<h2>The "Promo code (optional)" field on 1xBet</h2>
-<p>In the 1xBet sign-up form, the promo code field is marked "optional": you can create your account without it. <b>But if you leave it empty, you will not get the 300% bonus</b>, and it is too late to add it afterwards. Check that <b>FFN</b> is written in capital letters, without spaces, before you confirm. Full guide: <a href="how-to-register-1xbet-2026.html">how to register on 1xBet in 2026</a>.</p>
+<h2>The "Promo code (if you have one)" field on 1xBet</h2>
+<p>In the 1xBet sign-up form, the promo code field ("Promo code (if you have one)") is optional: you can create your account without it. <b>But if you leave it empty, you will not get the 300% bonus</b>, and it is too late to add it afterwards. Check that <b>FFN</b> is written in capital letters, without spaces, before you confirm. Full guide: <a href="how-to-register-1xbet-2026.html">how to register on 1xBet in 2026</a>.</p>
 </section>
 <section id="celebrity-codes">
 <h2>1xBet celebrity promo codes: what difference does it make?</h2>
@@ -4202,25 +4407,42 @@ _EN_EXTRA = {
 }
 
 def _en_faq_extra(b):
+    """Une seule question, celle qui porte le bonus propre au bookmaker. Les questions generiques (code oublie, pays, code coupon)
+    sont dans le guide commun promo-code-guide.html (FAQPage) : un seul exemplaire au lieu de treize."""
     name, code = b["name"], b["code"]
     ffn = b["slug"] in FFN300
-    qs = [
-        (f"What is the best {name} promo code in 2026?", f"The promo code {code}: it gives {B300['en'] if ffn else bk_bonus(b, 'en')} on your first deposit. It can only be used once, at registration."),
-        (f"I forgot the {name} promo code at registration, what can I do?", f"The code cannot be added afterwards. Contact {name} support from your account before your first deposit and explain that you wanted to use {code}. Do not create a second account: it may be blocked."),
-        (f"Does the {name} promo code work in Nigeria, Ghana, Kenya and Cameroon?", f"Yes. {code} works in every country where {name} accepts registrations, including English-speaking Cameroon (Buea, Bamenda). Only the bonus cap changes with your currency."),
-        (f"What is the difference between a promo code and a booking code on {name}?", f"The promo code ({code}) activates the welcome bonus at registration. A booking code loads a betting slip already prepared by someone else."),
-    ]
-    if ffn:
-        qs.append((f"How much bonus for a 10,000 FCFA deposit on {name}?", "With 300%, a 10,000 FCFA deposit gives 30,000 FCFA of bonus, so 40,000 FCFA to bet. The 300,000 FCFA maximum is reached with a 100,000 FCFA deposit."))
-    return qs
+    return [(f"What is the best {name} promo code in {AN_TXT}?", f"The promo code {code}: it gives {B300['en'] if ffn else bk_bonus(b, 'en')} on your first deposit. It can only be used once, at registration.")]
 
 BK_GUIDE_EN = {b["slug"]: (lambda bb: _en_guide(bb, _EN_EXTRA.get(bb["slug"], ""))) for b in BOOKMAKERS if b["slug"] != "code-promo-1xbit"}
+
+def _trust_en(b):
+    """Phrase propre a chaque bookmaker, uniquement a partir des donnees de la page (pas d'affirmation non verifiable)."""
+    cs = [c for c, _ in b["countries"]]
+    ctry = ", ".join(cs[:-1]) + " and " + cs[-1] if len(cs) > 1 else (cs[0] if cs else "")
+    apps = [l for l, _ in b["apps"]]
+    if apps:
+        app_t = "an app link is provided for " + " and ".join(("the " + a if a != "Application" else "the mobile app") for a in apps)
+    elif b["name"] in JOIN_APK:
+        app_t = f"registration is done in the {b['name']} Android app (download button on this page)"
+    else:
+        app_t = "registration goes through the website, since no app link is given for it here"
+    return (f"On this {b['name']} page you will find the partner code {b['code']}, the bonus table for {ctry}, and the steps to register; "
+            f"{app_t}. The page is dated {MAJ_EN}.")
 
 def bookmaker_page_en(b):
     name, code, slug = b["name"], b["code"], b["slug"]
     es = en_slug(b); canonical = f"{BASE}/{es}.html"
     faq_x = _en_faq_extra(b) if slug in BK_GUIDE_EN else []
-    extra = f'<script type="application/ld+json">\n{faq_jsonld_en(name, code, faq_x)}\n</script>'
+    _crumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{BASE}/promo-codes.html"},
+        {"@type": "ListItem", "position": 2, "name": f"{name} promo code", "item": canonical}]}
+    _art = {"@context": "https://schema.org", "@type": "Article", "headline": f"{name} promo code {code}", "inLanguage": "en",
+            "dateModified": _NOW.isoformat(), "mainEntityOfPage": canonical,
+            "author": {"@type": "Person", "name": "Cousin Marc", "url": f"{BASE}/about.html"},
+            "publisher": {"@type": "Organization", "name": "Cousin Marc Pronostic", "logo": {"@type": "ImageObject", "url": f"{BASE}/logo-cm-512.png"}}}
+    extra = (f'<script type="application/ld+json">\n{faq_jsonld_en(name, code, faq_x)}\n</script>'
+             f'<script type="application/ld+json">{json.dumps(_crumb, ensure_ascii=False)}</script>'
+             f'<script type="application/ld+json">{json.dumps(_art, ensure_ascii=False)}</script>')
     alternates = (f"{BASE}/{slug}.html", canonical, f"{BASE}/{es_slug(b)}.html", f"{BASE}/{ar_slug(b)}.html")
     appnote = " or the app" if b["apps"] else ""
     _t, _d = _title_desc(b, "en",
@@ -4249,13 +4471,7 @@ def bookmaker_page_en(b):
 </section>
 <section>
 <h2><span class="num">02</span> How to register on {name}</h2>
-<ol class="steps">
-<li><b>Open {name}</b> using the "Register on the site" button{appnote}.</li>
-<li><b>Choose your country and currency</b> — the bonus adapts automatically.</li>
-<li><b>Paste the code <span style="color:var(--gold)">{code}</span></b> in the "Promo code" field before confirming.</li>
-<li><b>Make your first deposit</b>: the {pct(b)} bonus is credited instantly.</li>
-<li><b>Place your bets</b> following the community's tips.</li>
-</ol>
+<p>Open {name} with the "{joinlab(b,"en","Register on the site")}" button{appnote}, choose your country and currency, paste <b>{code}</b> in the "Promo code" field before you confirm, then make your first deposit. The steps are the same on every bookmaker: see the <a href="{GUIDE_EN_SLUG}.html#register">step-by-step registration guide</a>.</p>
 </section>
 <section>
 <h2><span class="num">03</span> {name} bonus by country</h2>
@@ -4268,13 +4484,12 @@ def bookmaker_page_en(b):
 <section>
 <h2><span class="num">04</span> Why trust me?</h2>
 <div class="author"><img class="av" src="logo-cm.png?v=3" alt="Cousin Marc" width="52" height="52" loading="lazy"><div><div class="nm">Cousin Marc</div><div class="ro">Football tipster · 100,000+ community</div></div></div>
-<p style="margin-top:16px">I have been sharing football analysis for Africa for several years. I use {name} myself: I tested registration, deposits and withdrawals with the promo code {code} before sharing it.</p>
+<p style="margin-top:16px">I have been sharing football analysis for Africa for several years. {_trust_en(b)}</p>
 </section>
 <section>
 <h2><span class="num">05</span> Frequently asked questions</h2>
 <details open><summary>Is the {name} promo code {code} free?</summary><p>Yes, completely. The promo code {code} costs nothing. It only activates the maximum welcome bonus at registration.</p></details>
 <details><summary>Where do I enter the promo code on {name}?</summary><p>During account creation, a "Promo code" field appears in the form. Paste {code} there before confirming. If you forget it, you cannot add it afterwards.</p></details>
-<details><summary>Does the code work in my country?</summary><p>Yes. {code} works in every country where {name} is available. Only the maximum bonus amount changes with your currency.</p></details>
 {"".join(f'<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>' for q, a in faq_x)}
 </section>
 <section>
@@ -4301,7 +4516,7 @@ def index_page_en():
 def es_slug(b): return b["name"].lower().replace(" ","")+"-codigo-promocional"
 
 def buttons_es(b):
-    out = f'<a class="cta" href="{b["site"]}" rel="sponsored nofollow">🌐 Registrarse en el sitio</a>'
+    out = f'<a class="cta" href="{b["site"]}" rel="sponsored nofollow">🌐 {joinlab(b,"es","Registrarse en el sitio")}</a>'
     for label, url in b["apps"]:
         icon = "🤖" if label in ("Android","Application") else "🍏"
         lab = "App" if label=="Application" else label
@@ -4359,7 +4574,7 @@ def footer_html_es():
 <a href="https://whatsapp.com/channel/0029VbBBh2u9xVJnAVMu833h" rel="nofollow">WhatsApp</a>
 </div>
 </div>
-<div class="warn">⚠️ Solo mayores de 18 años. El juego implica riesgos: deudas, adicción, aislamiento. Juega de forma responsable y apuesta solo lo que puedas permitirte perder.</div>
+<div class="warn">⚠️ Solo mayores de 18 años. El juego implica riesgos: deudas, adicción, aislamiento. Juega de forma responsable y apuesta solo lo que puedas permitirte perder. <a href="juego-responsable.html" style="color:var(--gold)">Más información</a></div>
 <p style="margin-top:18px">© 2026 Cousin Marc Pronostic · Código promocional FFN · +18 · Juega con responsabilidad</p>
 </div></footer>
 <script>function copyCode(btn,code){{cmCopy(code).then(function(){{var t=btn.textContent;btn.textContent="✅ ¡Copiado!";setTimeout(function(){{btn.textContent=t;}},1500);}});}}</script>"""
@@ -4396,7 +4611,7 @@ def bookmaker_page_es(b):
 <section>
 <h2><span class="num">02</span> Cómo registrarse en {name}</h2>
 <ol class="steps">
-<li><b>Abre {name}</b> con el botón «Registrarse en el sitio»{appnote}.</li>
+<li><b>Abre {name}</b> con el botón «{joinlab(b, "es", "Registrarse en el sitio")}»{appnote}.</li>
 <li><b>Elige tu país y tu moneda</b>: el bono se adapta automáticamente.</li>
 <li><b>Pega el código <span style="color:var(--gold)">{code}</span></b> en el campo «Código promocional» antes de confirmar.</li>
 <li><b>Haz tu primer depósito</b>: el bono del {pct(b)} se acredita al instante.</li>
@@ -4943,7 +5158,7 @@ def country_page_tchad_ar():
 </body></html>"""
 
 def buttons_ar(b):
-    out = f'<a class="cta" href="{b["site"]}" rel="sponsored nofollow">🌐 التسجيل في الموقع</a>'
+    out = f'<a class="cta" href="{b["site"]}" rel="sponsored nofollow">🌐 {joinlab(b,"ar","التسجيل في الموقع")}</a>'
     for label, url in b["apps"]:
         icon = "🤖" if label in ("Android","Application") else "🍏"
         lab = "تطبيق" if label=="Application" else label
@@ -5002,7 +5217,7 @@ def footer_html_ar():
 <a href="https://whatsapp.com/channel/0029VbBBh2u9xVJnAVMu833h" rel="nofollow">WhatsApp</a>
 </div>
 </div>
-<div class="warn">⚠️ للبالغين فقط (18 عامًا فأكثر). المراهنة تنطوي على مخاطر: ديون، إدمان، عزلة. العب بمسؤولية وراهن فقط بما يمكنك تحمّل خسارته.</div>
+<div class="warn">⚠️ للبالغين فقط (18 عامًا فأكثر). المراهنة تنطوي على مخاطر: ديون، إدمان، عزلة. العب بمسؤولية وراهن فقط بما يمكنك تحمّل خسارته. <a href="jeu-responsable-ar.html" style="color:var(--gold)">اعرف المزيد</a></div>
 <p style="margin-top:18px">© 2026 كوزين مارك (Cousin Marc Pronostic) · الرمز الترويجي FFN · +18 · العب بمسؤولية</p>
 </div></footer>
 <script>function copyCode(btn,code){{cmCopy(code).then(function(){{var t=btn.textContent;btn.textContent="✅ تم النسخ!";setTimeout(function(){{btn.textContent=t;}},1500);}});}}</script>"""
@@ -5039,7 +5254,7 @@ def bookmaker_page_ar(b):
 <section>
 <h2><span class="num">02</span> كيفية التسجيل في {name}</h2>
 <ol class="steps">
-<li><b>افتح {name}</b> عبر زر «التسجيل في الموقع»{appnote}.</li>
+<li><b>افتح {name}</b> عبر زر «{joinlab(b, "ar", "التسجيل في الموقع")}»{appnote}.</li>
 <li><b>اختر بلدك وعملتك</b> — تتكيّف المكافأة تلقائيًا.</li>
 <li><b>الصق الرمز <span style="color:var(--gold)">{code}</span></b> في حقل «الرمز الترويجي» قبل التأكيد.</li>
 <li><b>قم بإيداعك الأول</b>: تُضاف مكافأة {pct(b)} فورًا.</li>
@@ -5285,36 +5500,36 @@ TPI_L = {
    "sub":"Le coupon Total Pair/Impair du jour. Gratuit pour tous les comptes créés avec le code promo FFN.",
    "meta_desc":"Coupon Total Pair/Impair gratuit, mis à jour chaque matin par Cousin Marc. Crée ton compte 1xBet ou Melbet avec le code promo FFN pour le débloquer.",
    "cond_title":"Conditions pour télécharger ce coupon","cond_intro":"Ce coupon est 100% gratuit, mais réservé aux membres de la communauté. Pour pouvoir le jouer :",
-   "steps":["Crée un compte avec le code promo <b>FFN</b> sur Melbet ou 1xBet. <a href='https://youtu.be/EnBk9p_Akvc' rel='nofollow' style='color:var(--gold);font-weight:700;white-space:nowrap'>▶️ Voir comment créer un compte</a>","Recharge ton compte d'au moins <b>3000 FCFA (10$)</b> pour l'activation.","Copie le code du coupon ci-dessous et joue-le sur ton appli."],
+   "steps":["Crée un compte avec le code promo <b>FFN</b> sur Melbet ou 1xBet. <a href='https://youtu.be/EnBk9p_Akvc' rel='nofollow' style='color:var(--gold);font-weight:700;white-space:nowrap'>▶️ Voir comment créer un compte</a>","Recharge ton compte d'au moins <b>3 000 FCFA (environ 5 $)</b> pour l'activation.","Copie le code du coupon ci-dessous et joue-le sur ton appli."],
    "coupons_title":"Coupons du jour","copy":"📋 Copier le code","register":"🌐 S'inscrire","apk":"📲 APK","tuto":"▶️ Voir le tuto",
-   "cote_label":"Cote","code_word":"Code","min_note":"Dépôt minimum d'activation : 3000 FCFA / 10$.",
+   "cote_label":"Cote","code_word":"Code","min_note":"Dépôt minimum d'activation : 3 000 FCFA (environ 5 $).",
    "disc":"⚠️ 18+. Aucun coupon n'est garanti à 100%. Joue de façon responsable et mise seulement ce que tu peux te permettre de perdre.",
    "promo_title":"Inscris-toi avec le bon code","promo_p":"Pour télécharger les coupons, ton compte doit être créé avec le code <b>FFN</b> :"},
  "en":{"eyebrow":"⚽ Coupons of the day","h1a":"Total ","h1b":"Odd / Even",
    "sub":"The Total Odd/Even coupon of the day. Free for all accounts created with promo code FFN.",
    "meta_desc":"Free Total Odd/Even coupon, updated every morning by Cousin Marc. Create your 1xBet or Melbet account with promo code FFN to unlock it.",
    "cond_title":"Conditions to download this coupon","cond_intro":"This coupon is 100% free, but reserved for community members. To play it:",
-   "steps":["Create an account with promo code <b>FFN</b> on Melbet or 1xBet. <a href='https://youtu.be/mb_spbpV_0s' rel='nofollow' style='color:var(--gold);font-weight:700;white-space:nowrap'>▶️ See how to create an account</a>","Top up your account with at least <b>3000 FCFA (10$)</b> for activation.","Copy the coupon code below and play it in your app."],
+   "steps":["Create an account with promo code <b>FFN</b> on Melbet or 1xBet. <a href='https://youtu.be/mb_spbpV_0s' rel='nofollow' style='color:var(--gold);font-weight:700;white-space:nowrap'>▶️ See how to create an account</a>","Top up your account with at least <b>3,000 FCFA (about $5)</b> for activation.","Copy the coupon code below and play it in your app."],
    "coupons_title":"Today's coupons","copy":"📋 Copy code","register":"🌐 Register","apk":"📲 APK","tuto":"▶️ Watch tutorial",
-   "cote_label":"Odds","code_word":"Code","min_note":"Minimum activation deposit: 3000 FCFA / 10$.",
+   "cote_label":"Odds","code_word":"Code","min_note":"Minimum activation deposit: 3,000 FCFA (about $5).",
    "disc":"⚠️ 18+. No coupon is 100% guaranteed. Play responsibly and only stake what you can afford to lose.",
    "promo_title":"Register with the right code","promo_p":"To download the coupons, your account must be created with code <b>FFN</b>:"},
  "es":{"eyebrow":"⚽ Cupones del día","h1a":"Total ","h1b":"Par / Impar",
    "sub":"El cupón Total Par/Impar del día. Gratis para todas las cuentas creadas con el código promocional FFN.",
    "meta_desc":"Cupón Total Par/Impar gratis, actualizado cada mañana por Cousin Marc. Crea tu cuenta 1xBet o Melbet con el código promocional FFN para desbloquearlo.",
    "cond_title":"Condiciones para descargar este cupón","cond_intro":"Este cupón es 100% gratis, pero reservado a los miembros de la comunidad. Para jugarlo:",
-   "steps":["Crea una cuenta con el código promocional <b>FFN</b> en Melbet o 1xBet. <a href='https://youtu.be/EnBk9p_Akvc' rel='nofollow' style='color:var(--gold);font-weight:700;white-space:nowrap'>▶️ Ver cómo crear una cuenta</a>","Recarga tu cuenta con al menos <b>3000 FCFA (10$)</b> para la activación.","Copia el código del cupón abajo y juégalo en tu app."],
+   "steps":["Crea una cuenta con el código promocional <b>FFN</b> en Melbet o 1xBet. <a href='https://youtu.be/EnBk9p_Akvc' rel='nofollow' style='color:var(--gold);font-weight:700;white-space:nowrap'>▶️ Ver cómo crear una cuenta</a>","Recarga tu cuenta con al menos <b>3 000 FCFA (unos 5 $)</b> para la activación.","Copia el código del cupón abajo y juégalo en tu app."],
    "coupons_title":"Cupones del día","copy":"📋 Copiar código","register":"🌐 Registrarse","apk":"📲 APK","tuto":"▶️ Ver tutorial",
-   "cote_label":"Cuota","code_word":"Código","min_note":"Depósito mínimo de activación: 3000 FCFA / 10$.",
+   "cote_label":"Cuota","code_word":"Código","min_note":"Depósito mínimo de activación: 3 000 FCFA (unos 5 $).",
    "disc":"⚠️ Solo +18. Ningún cupón está garantizado al 100%. Juega con responsabilidad y apuesta solo lo que puedas permitirte perder.",
    "promo_title":"Regístrate con el código correcto","promo_p":"Para descargar los cupones, tu cuenta debe crearse con el código <b>FFN</b>:"},
  "ar":{"eyebrow":"⚽ قسائم اليوم","h1a":"إجمالي ","h1b":"زوجي / فردي",
    "sub":"قسيمة إجمالي زوجي/فردي لهذا اليوم. مجانية لكل الحسابات المُنشأة بالرمز الترويجي FFN.",
    "meta_desc":"قسيمة إجمالي زوجي/فردي مجانية، تُحدَّث كل صباح من طرف Cousin Marc. أنشئ حسابك على 1xBet أو Melbet بالرمز الترويجي FFN لفتحها.",
    "cond_title":"شروط تحميل هذه القسيمة","cond_intro":"هذه القسيمة مجانية 100%، لكنها مخصّصة لأعضاء المجتمع. لتتمكّن من لعبها:",
-   "steps":["أنشئ حسابًا بالرمز الترويجي <b>FFN</b> على Melbet أو 1xBet. <a href='https://youtu.be/EnBk9p_Akvc' rel='nofollow' style='color:var(--gold);font-weight:700;white-space:nowrap'>▶️ شاهد كيفية إنشاء حساب</a>","اشحن حسابك بما لا يقل عن <b>3000 فرنك (10$)</b> للتفعيل.","انسخ رمز القسيمة أدناه والعبها في تطبيقك."],
+   "steps":["أنشئ حسابًا بالرمز الترويجي <b>FFN</b> على Melbet أو 1xBet. <a href='https://youtu.be/EnBk9p_Akvc' rel='nofollow' style='color:var(--gold);font-weight:700;white-space:nowrap'>▶️ شاهد كيفية إنشاء حساب</a>","اشحن حسابك بما لا يقل عن <b>3000 فرنك (حوالي 5$)</b> للتفعيل.","انسخ رمز القسيمة أدناه والعبها في تطبيقك."],
    "coupons_title":"قسائم اليوم","copy":"📋 نسخ الرمز","register":"🌐 التسجيل","apk":"📲 APK","tuto":"▶️ شاهد الشرح",
-   "cote_label":"الاحتمال","code_word":"الرمز","min_note":"الحد الأدنى للإيداع للتفعيل: 3000 فرنك / 10$.",
+   "cote_label":"الاحتمال","code_word":"الرمز","min_note":"الحد الأدنى للإيداع للتفعيل: 3000 فرنك (حوالي 5$).",
    "disc":"⚠️ للبالغين فقط. لا قسيمة مضمونة 100%. العب بمسؤولية وراهن فقط بما يمكنك تحمّل خسارته.",
    "promo_title":"سجّل بالرمز الصحيح","promo_p":"لتحميل القسائم، يجب إنشاء حسابك بالرمز <b>FFN</b>:"},
 }
@@ -5358,7 +5573,7 @@ def tpi_page(lang):
 </div></header>
 <main class="wrap">
 <section style="border-bottom:none;padding-top:24px">
-<div style="background:rgba(242,133,31,.10);border:1.5px solid var(--orange);border-radius:16px;padding:22px">
+<div style="background:rgba(242,181,68,.12);border:1.5px solid #F2B544;border-radius:16px;padding:22px">
 <h2 style="margin-bottom:4px"><span class="num">✅</span> {L["cond_title"]}</h2>
 <p style="margin-top:8px">{L["cond_intro"]}</p>
 <ol class="steps">{steps}</ol>
@@ -5526,7 +5741,10 @@ def code_du_jour_html(lang):
 
 def cote2_history_html(lang, alt):
     u=f"{GH_BASE}/cote2.jpg"
-    return f'<img src="{u}" data-gh="{u}" alt="{alt}" class="couponimg" loading="lazy" decoding="async">' + code_du_jour_html(lang)
+    # src = pixel transparent : le script de la page met l'adresse avec ?t=<tranche de 10 min> (contourne le cache de GitHub). Avant, l'image
+    # partait deux fois (100 Ko x 2) : une fois sans ?t=, une fois avec. <noscript> garde l'image pour les navigateurs sans JavaScript.
+    return (f'<img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-gh="{u}" alt="{alt}" class="couponimg" width="768" height="1280" loading="lazy" decoding="async">'
+            f'<noscript><img src="{u}" alt="{alt}" class="couponimg" loading="lazy" decoding="async"></noscript>') + code_du_jour_html(lang)
 
 # ===== PAGES PAYS (SEO local) =====
 # Chaque pays genere :
@@ -5723,7 +5941,7 @@ def country_bk_page(b, c):
 <header class="hero"><div class="wrap">
 <p class="eyebrow">Cousin Marc Pronostic · {c['name']} · Mis à jour {MAJ_FR}</p>
 <h1>Code Promo <span class="hl" translate="no">{name}</span> {c['name']} 2026</h1>
-<p class="sub">Le code officiel pour les parieurs {c['adj']}s. Bonus de bienvenue <b>{bonus}</b>, dépôt par {momo}.</p>
+<p class="sub">Le code officiel pour les parieurs {c['adj'] if c['adj'].endswith(('s','x')) else c['adj']+'s'}. Bonus de bienvenue <b>{bonus}</b>, dépôt par {momo}.</p>
 <div class="codebox">{bk_logo(b, "cblogo", 64)}<div class="stamp"><span class="st-txt">Vérifié par CM</span></div>
 <div class="lab">Code promo officiel {c['name']}</div>
 <div class="code">{code}</div>
@@ -6130,7 +6348,7 @@ def country_hub_page(c):
 <section>
 <h2><span class="num">●</span> Les paris sportifs {c['in']} en bref</h2>
 <p>{CTY_EXTRA.get(c['slug'], {}).get('intro', '')}</p>
-<p>{CTY_EXTRA.get(c['slug'], {}).get('op_text') or _cap(CTY_EXTRA.get(c['slug'], {}).get('op', "l'opérateur national")) + " est l'opérateur national historique des jeux et paris " + c['the'] + "."} Les bookmakers en ligne de ce site sont internationaux : vérifie toujours la réglementation locale avant de jouer. 18+.</p>
+<p>{CTY_EXTRA.get(c['slug'], {}).get('op_text') or _cap(CTY_EXTRA.get(c['slug'], {}).get('op', "l'opérateur national")) + " est l'opérateur national historique des jeux et paris " + c['the'] + "."} Les bookmakers en ligne de ce site sont internationaux : vérifie toujours la réglementation locale avant de jouer.</p>
 </section>
 {cty_guide_html(c)}
 {CTY_DEEP[c['slug']]() if c['slug'] in CTY_DEEP else ""}
@@ -6187,7 +6405,7 @@ def country_hub_page(c):
 <details><summary>À quelle heure sont les matchs de Ligue des champions {c['in']} ?</summary><p>Un match à 21h à Paris se joue à <b>{19 + CTY_EXTRA.get(c['slug'], {}).get('utc', 0)}h</b> {c['in']} jusqu'à fin octobre, puis à <b>{20 + CTY_EXTRA.get(c['slug'], {}).get('utc', 0)}h</b> de novembre à mars. Voir <a href="#heure-des-matchs">le tableau des horaires</a>.</p></details>
 <details><summary>Quel bonus avec le code promo FFN {c['in']} ?</summary><p>Avec le code promo FFN, le bonus de bienvenue va jusqu'à 300% sur le premier dépôt chez les bookmakers partenaires{' (jusqu’à 300 000 FCFA)' if c['cur_short'] == 'FCFA' else ''}. Le montant exact dépend du bookmaker : voir le tableau en haut de page.</p></details>
 <details><summary>Puis-je parier depuis mon téléphone {c['in']} ?</summary><p>Oui. Toutes les plateformes du tableau ont une application mobile ou un site optimisé, et acceptent le dépôt par {momo}.</p></details>
-<details><summary>Quel est le montant minimum pour parier ?</summary><p>Le dépôt minimum est bas sur la plupart des plateformes. Pour activer certains coupons de la communauté, un dépôt d'environ 3000 {c['cur_short']} (10$) est demandé.</p></details>
+<details><summary>Quel est le montant minimum pour parier ?</summary><p>Le dépôt minimum est bas sur la plupart des plateformes. Pour activer certains coupons de la communauté, {"un dépôt de 3 000 FCFA (environ 5 $)" if c['cur_short'] == "FCFA" else "un dépôt d'environ 5 $"} est demandé.</p></details>
 <details><summary>Les paris sportifs sont-ils autorisés {c['in']} ?</summary><p>Les paris sportifs en ligne sont pratiqués {c['the']} et réservés aux personnes majeures (18 ans et +). Renseigne-toi sur la réglementation locale en vigueur avant de jouer.</p></details>
 </section>
 <section>
@@ -6431,7 +6649,7 @@ def help_page():
 </section>
 <section>
 <h2><span class="num">03</span> Toujours bloqué ?</h2>
-<p>Envoie-moi une capture d'écran sur Telegram en précisant le bookmaker et ton pays : je t'aide à débloquer la situation.</p>
+<p>Rejoins mon canal Telegram et suis mes conseils pour t'inscrire avec le bon code et éviter les erreurs les plus fréquentes.</p>
 <div class="btnrow" style="justify-content:flex-start"><a class="cta" href="https://t.me/marc_prono" rel="nofollow">Écrire sur Telegram</a><a class="cta alt" href="{COMPARE_SLUG}">Choisir un autre bookmaker</a></div>
 </section>
 </main>
@@ -6483,7 +6701,7 @@ def help_page_en():
 </section>
 <section>
 <h2><span class="num">03</span> Still stuck?</h2>
-<p>Send me a screenshot on Telegram with the bookmaker and your country: I'll help you sort it out.</p>
+<p>Join my Telegram channel and follow my tips to sign up with the right code and avoid the most common mistakes.</p>
 <div class="btnrow" style="justify-content:flex-start"><a class="cta" href="https://t.me/marc_prono" rel="nofollow">Message me on Telegram</a><a class="cta alt" href="promo-codes.html">All my promo codes</a></div>
 </section>
 </main>
@@ -6631,15 +6849,14 @@ HOME_VENUE = {
     "Lille": ("Stade Pierre-Mauroy", "Villeneuve-d'Ascq", "FR"), "Aston Villa": ("Villa Park", "Birmingham", "GB"),
     "Bayern Munich": ("Allianz Arena", "Munich", "DE"),
     "Everton": ("Hill Dickinson Stadium", "Liverpool", "GB"), "Strasbourg": ("Stade de la Meinau", "Strasbourg", "FR"),
-    "Real Betis": ("Stade du Real Betis", "Séville", "ES"), "Leeds United": ("Elland Road", "Leeds", "GB"),
+    "Real Betis": ("Estadio Benito Villamarín", "Séville", "ES"), "Leeds United": ("Elland Road", "Leeds", "GB"),
     "Nottingham Forest": ("City Ground", "Nottingham", "GB"),
     "Le Havre": ("Stade Océane", "Le Havre", "FR"), "Chelsea": ("Stamford Bridge", "Londres", "GB"),
     "Marseille": ("Orange Vélodrome", "Marseille", "FR"), "Manchester United": ("Old Trafford", "Manchester", "GB"),
     "AEK Athènes": ("OPAP Arena", "Athènes", "GR"), "Borussia Dortmund": ("Signal Iduna Park", "Dortmund", "DE"),
     "Milan": ("San Siro", "Milan", "IT"), "Juventus": ("Allianz Stadium", "Turin", "IT"),
     "Udinese": ("Bluenergy Stadium", "Udine", "IT"), "Levante": ("Ciutat de València", "Valence", "ES"),
-    "Racing Santander": ("El Sardinero", "Santander", "ES"), "Cameroun": ("Cameroun", "", "CM"),
-    "Slavia Prague": ("Fortuna Arena", "Prague", "CZ"),
+    "Racing Santander": ("El Sardinero", "Santander", "ES"),     "Slavia Prague": ("Fortuna Arena", "Prague", "CZ"),
     "Toulouse": ("Stadium de Toulouse", "Toulouse", "FR"), "Bayer Leverkusen": ("BayArena", "Leverkusen", "DE"),
     "Brentford": ("Gtech Community Stadium", "Londres", "GB"),
 }
@@ -6652,9 +6869,14 @@ def sports_event_ld(m, desc):
     _typ = "Person" if sport_of(m) == "tennis" else "SportsTeam"
     t1, t2 = {"@type": _typ, "name": e1}, {"@type": _typ, "name": e2}
     start = m["dt"]; end = start + datetime.timedelta(hours=2 if is_foot(m) else 3)
-    stade, ville, pays = HOME_VENUE.get(e1, (f"Stade de {e1}" if is_foot(m) else (m.get("competition") or "Arena"), "", ""))
-    addr = {"@type": "PostalAddress", "addressLocality": ville or e1}
-    if pays: addr["addressCountry"] = pays
+    # Lieu : uniquement si le stade de l'equipe a domicile est dans HOME_VENUE (verifie). Sinon on n'invente rien : pas de "location".
+    _venue = HOME_VENUE.get(e1) if is_foot(m) else None
+    _loc = None
+    if _venue:
+        stade, ville, pays = _venue
+        addr = {"@type": "PostalAddress", "addressLocality": ville}
+        if pays: addr["addressCountry"] = pays
+        _loc = {"@type": "Place", "name": stade, "address": addr}
     org = ORGANIZER.get(m.get("competition", ""), (m.get("competition", "Football"), BASE))
     return {"@context": "https://schema.org", "@type": "SportsEvent", "name": f"{e1} vs {e2}",
             "description": desc, "sport": SPORT_LD.get(sport_of(m), "Football"),
@@ -6664,7 +6886,7 @@ def sports_event_ld(m, desc):
             "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
             "image": [f"{BASE}/og-cousinmarc-v3.jpg"],
             **({"homeTeam": t1, "awayTeam": t2} if _typ == "SportsTeam" else {}), "competitor": [t1, t2], "performer": [t1, t2],
-            "location": {"@type": "Place", "name": stade, "address": addr},
+            **({"location": _loc} if _loc else {}),
             "organizer": {"@type": "Organization", "name": org[0], "url": org[1]}}
 
 # ---------------------------------------------------------------- Probabilites + score probable + FAQ (comme Forebet)
@@ -6752,7 +6974,7 @@ def alt_bets_html(m, lang, e1, e2, pick, p):
             return ""
     chips = "".join(f'<div style="display:flex;gap:10px;align-items:flex-start;margin:8px 0"><b style="flex:0 0 7.5em;font-size:.9em">{lv}</b><span>{es(txt)}</span></div>'
                     for lv, txt in zip(L["lv"], items))
-    return (f'<div style="margin-top:16px;padding:16px 18px;border-radius:14px;border:1px solid rgba(148,163,184,.4)"><h3 style="margin:0 0 6px">{L["h"]}</h3>{chips}'
+    return (f'<div style="margin-top:16px;padding:16px 18px;border-radius:14px;border:1px solid #DDE4EE"><h3 style="margin:0 0 6px">{L["h"]}</h3>{chips}'
             f'<p style="margin:10px 0 0;font-size:.85em;opacity:.75">{L["note"]}</p></div>')
 
 def proba_html(m, lang, e1, e2, pick, when):
@@ -6761,12 +6983,12 @@ def proba_html(m, lang, e1, e2, pick, when):
     if not p: return "", ""
     T = _PB_TXT[lang]; es = html.escape
     two = not has_draw(m)
-    rows = [(T["win"].format(t=e1), p[0], "#16a34a")] + ([] if two else [(T["draw"], p[1], "#94a3b8")]) + [(T["win"].format(t=e2), p[2], "#2563eb")]
+    rows = [(T["win"].format(t=e1), p[0], "#16A36A")] + ([] if two else [(T["draw"], p[1], "#9CA3AF")]) + [(T["win"].format(t=e2), p[2], "#14243A")]
     bars = "".join(f'<div style="display:flex;align-items:center;gap:10px;margin:8px 0"><span style="flex:0 0 42%;font-size:.95em">{es(lab)}</span>'
-                   f'<span style="flex:1;background:rgba(148,163,184,.25);border-radius:99px;height:12px;overflow:hidden"><span style="display:block;height:100%;width:{v}%;background:{c};border-radius:99px"></span></span>'
+                   f'<span style="flex:1;background:#DDE4EE;border-radius:99px;height:12px;overflow:hidden"><span style="display:block;height:100%;width:{v}%;background:{c};border-radius:99px"></span></span>'
                    f'<b style="flex:0 0 3.2em;text-align:end">{v}%</b></div>' for lab, v, c in rows)
     sc = es(m.get("score", "").strip())
-    block = (f'<div style="margin-top:20px;padding:16px 18px;border-radius:14px;border:1px solid rgba(148,163,184,.4)"><h3 style="margin:0 0 6px">{T["h"]}</h3>{bars}'
+    block = (f'<div style="margin-top:20px;padding:16px 18px;border-radius:14px;border:1px solid #DDE4EE"><h3 style="margin:0 0 6px">{T["h"]}</h3>{bars}'
              + (f'<p style="margin:12px 0 4px;font-size:1.1em">{T["score"]}{" :" if lang == "fr" else ":"} <b>{es(e1)} {sc} {es(e2)}</b></p>' if sc else "")
              + f'<p style="margin:6px 0 0;font-size:.85em;opacity:.75">{T["note"]}</p></div>')
     if two:
@@ -6963,8 +7185,8 @@ def topic_page(lang, slug, alt_slugs, h1, title, desc, intro, ms, chips, extra="
     fr = lang == "fr"
     uph = f'<section><h2><span class="num">⚽</span> {"Prochains matchs" if fr else "Next games"}</h2>{_grid(up, lang)}</section>' if up else ""
     doneh = f'<section><h2><span class="num">✓</span> {"Mes derniers pronostics gagnés" if fr else "My latest winning predictions"}</h2>{_grid(done, lang)}</section>' if done else ""
-    note = ('Pour jouer mes pronostics, inscris-toi avec le code promo <b>FFN</b> sur <a href="code-promo-1xbet.html">1xBet</a>, <a href="code-promo-melbet.html">Melbet</a> ou <a href="code-promo-paripesa.html">Paripesa</a>. 18+, un pronostic n\'est jamais sûr.' if fr else
-            'To play my predictions, sign up with the promo code <b>FFN</b> on <a href="1xbet-promo-code.html">1xBet</a>, <a href="melbet-promo-code.html">Melbet</a> or <a href="paripesa-promo-code.html">Paripesa</a>. 18+, no prediction is ever certain.')
+    note = ('Pour jouer mes pronostics, inscris-toi avec le code promo <b>FFN</b> sur <a href="code-promo-1xbet.html">1xBet</a>, <a href="code-promo-melbet.html">Melbet</a> ou <a href="code-promo-paripesa.html">Paripesa</a>. Un pronostic n\'est jamais sûr.' if fr else
+            'To play my predictions, sign up with the promo code <b>FFN</b> on <a href="1xbet-promo-code.html">1xBet</a>, <a href="melbet-promo-code.html">Melbet</a> or <a href="paripesa-promo-code.html">Paripesa</a>. No prediction is ever certain.')
     body = f"""<header class="hero"><div class="wrap">
 <p class="eyebrow"><a href="{"pronostics" if fr else "predictions"}.html" style="color:inherit">📊 {"Tous mes pronostics" if fr else "All my predictions"}</a></p>
 <h1>{h1}</h1>
@@ -7022,8 +7244,8 @@ def share_html(url, text, lang="fr"):
     tg = "https://t.me/share/url?url=" + quote(url) + "&text=" + quote(text)
     btn = "display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;font-weight:800;font-size:15px;color:#fff;text-decoration:none"
     return (f'<div style="margin-top:18px"><p style="margin:0 0 8px;font-weight:700">{lab[0]}</p><div style="display:flex;flex-wrap:wrap;gap:10px">'
-            f'<a href="{html.escape(wa)}" target="_blank" rel="noopener" style="{btn};background:#25d366">🟢 {lab[1]}</a>'
-            f'<a href="{html.escape(tg)}" target="_blank" rel="noopener" style="{btn};background:#229ed9">✈️ {lab[2]}</a></div></div>')
+            f'<a href="{html.escape(wa)}" target="_blank" rel="noopener" style="{btn};background:#0F7A40">🟢 {lab[1]}</a>'
+            f'<a href="{html.escape(tg)}" target="_blank" rel="noopener" style="{btn};background:#1A74A8">✈️ {lab[2]}</a></div></div>')
 
 
 def match_page(m):
@@ -7066,7 +7288,7 @@ def match_page(m):
 <section>
 <h2><span class="num">02</span> Où jouer ce match</h2>
 <p>Pas encore de compte ? Inscris-toi sur <b>{b["name"]}</b> avec le code promo <b>{b["code"]}</b> pour activer le bonus de bienvenue ({bk_bonus(b, "fr")}).</p>
-<div class="btnrow" style="justify-content:flex-start"><a class="cta" href="{b["site"]}" rel="sponsored nofollow">S'inscrire sur {b["name"]}</a><a class="cta alt" href="{COMPARE_SLUG}">Quel bookmaker pour moi ?</a></div>
+<div class="btnrow" style="justify-content:flex-start"><a class="cta" href="{b["site"]}" rel="sponsored nofollow">{joinlab(b,"fr","S'inscrire sur "+b["name"])}</a><a class="cta alt" href="{COMPARE_SLUG}">Quel bookmaker pour moi ?</a></div>
 </section>
 {f'<section><h2><span class="num">03</span> Autres pronostics</h2>{others}</section>' if others else ""}
 {_pb[1]}
@@ -7119,7 +7341,7 @@ def match_page_en(m):
 <section>
 <h2><span class="num">02</span> Where to bet on this match</h2>
 <p>No account yet? Sign up on <b>{b["name"]}</b> with the promo code <b>{b["code"]}</b> to activate your welcome bonus ({bk_bonus(b, "en")}). Full guide: <a href="{en_slug(b)}.html">{b["name"]} promo code</a>.</p>
-<div class="btnrow" style="justify-content:flex-start"><a class="cta" href="{b["site"]}" rel="sponsored nofollow">Register on {b["name"]}</a><a class="cta alt" href="odds-of-2.html">Free slip of the day</a></div>
+<div class="btnrow" style="justify-content:flex-start"><a class="cta" href="{b["site"]}" rel="sponsored nofollow">{joinlab(b,"en","Register on "+b["name"])}</a><a class="cta alt" href="odds-of-2.html">Free slip of the day</a></div>
 </section>
 {f'<section><h2><span class="num">03</span> Other predictions</h2><ul class="steps">{oth}</ul></section>' if oth else ""}
 {_pb[1]}
@@ -7309,7 +7531,8 @@ def analyses_block(lang):
         return out + ("</div></div>" if day is not None else "")
 
     up = by_day(upcoming) or f'<p class="muted">{L["empty"]}</p>'
-    fin = f'<section id="termines"><h2><span class="num">✓</span> {L["done"]}</h2>{by_day(done)}</section>' if done else ""
+    recent, old_by_month = split_done(done)
+    fin = f'<section id="termines"><h2><span class="num">✓</span> {L["done"]}</h2>{by_day(recent)}{archive_links_html(lang, old_by_month)}</section>' if done else ""
     return f"""<style>
 .astats{{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 14px}}
 .astats div{{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 16px;font-size:13px;color:var(--muted);font-weight:600}}
@@ -7333,6 +7556,110 @@ document.querySelectorAll('#a-venir .mcard,#termines .mcard').forEach(function(c
 document.querySelectorAll('.daygroup').forEach(function(g){{var v=[].some.call(g.querySelectorAll('.mcard'),function(c){{return c.style.display!=='none';}});g.style.display=v?'':'none';}});
 }});}});}})();
 </script>"""
+
+# ---------------------------------------------------------------- Archives des pronostics (refonte phase 1, 17/12/2026)
+# La page Pronostics ne garde que les matchs a venir + ceux des RECENT_DAYS derniers jours. Les analyses plus anciennes
+# (avec leur resultat, gagne OU perdu) restent en ligne, classees par mois : pronostics-archives-AAAA-MM.html (+ EN/ES/AR).
+RECENT_DAYS = 7
+ARCHIVE_PAGES = []     # remplie a l'ecriture ; lue par sitemap()
+ARC_SLUG = {"fr": "pronostics-archives-{ym}", "en": "predictions-archives-{ym}", "es": "pronosticos-archivo-{ym}", "ar": "pronostics-archives-{ym}-ar"}
+ARC_L = {
+ "fr": {"h2": "Archives par mois", "p": "Mes analyses de plus de %d jours restent en ligne, avec le résultat de chaque pronostic (gagné, perdu ou remboursé).",
+        "title": "Pronostics de {mois} {an} : archives et résultats | Cousin Marc", "desc": "Toutes mes analyses de {mois} {an} avec le résultat de chaque pronostic : {n} matchs, {w} gagnés, {l} perdus.",
+        "h1": "Pronostics de {mois} {an}", "eyebrow": "Archives", "bilan": "{n} matchs · {w} gagnés · {l} perdus · {v} remboursés ou en attente", "back": "← Retour aux pronostics", "hub": "pronostics.html", "all": "Tous les matchs"},
+ "en": {"h2": "Archives by month", "p": "My analyses older than %d days stay online, with the result of every pick (won, lost or void).",
+        "title": "{mois} {an} Predictions: Archive and Results | Cousin Marc", "desc": "All my {mois} {an} analyses with the result of every pick: {n} matches, {w} won, {l} lost.",
+        "h1": "{mois} {an} predictions", "eyebrow": "Archive", "bilan": "{n} matches · {w} won · {l} lost · {v} void or pending", "back": "← Back to predictions", "hub": "predictions.html", "all": "All matches"},
+ "es": {"h2": "Archivo por mes", "p": "Mis análisis de más de %d días siguen en línea, con el resultado de cada pronóstico (ganado, perdido o anulado).",
+        "title": "Pronósticos de {mois} de {an}: archivo y resultados | Cousin Marc", "desc": "Todos mis análisis de {mois} de {an} con el resultado de cada pronóstico: {n} partidos, {w} ganados, {l} perdidos.",
+        "h1": "Pronósticos de {mois} de {an}", "eyebrow": "Archivo", "bilan": "{n} partidos · {w} ganados · {l} perdidos · {v} anulados o pendientes", "back": "← Volver a los pronósticos", "hub": "pronosticos.html", "all": "Todos los partidos"},
+ "ar": {"h2": "الأرشيف حسب الشهر", "p": "تبقى تحليلاتي التي مضى عليها أكثر من %d يومًا متاحة، مع نتيجة كل توقع (رابح أو خاسر أو ملغى).",
+        "title": "توقعات {mois} {an}: الأرشيف والنتائج | Cousin Marc", "desc": "كل تحليلاتي لشهر {mois} {an} مع نتيجة كل توقع: {n} مباراة، {w} رابحة، {l} خاسرة.",
+        "h1": "توقعات {mois} {an}", "eyebrow": "الأرشيف", "bilan": "{n} مباراة · {w} رابحة · {l} خاسرة · {v} ملغاة أو قيد الانتظار", "back": "← العودة إلى التوقعات", "hub": "pronostics-ar.html", "all": "كل المباريات"},
+}
+
+def split_done(done):
+    """(recents, anciens_par_mois) : recents = RECENT_DAYS derniers jours ; anciens = {'AAAA-MM': [matchs]}."""
+    lim = datetime.datetime.now() - datetime.timedelta(days=RECENT_DAYS)
+    old = {}
+    for m in done:
+        if m["dt"] < lim:
+            old.setdefault(m["dt"].strftime("%Y-%m"), []).append(m)
+    return [m for m in done if m["dt"] >= lim], old
+
+def _mois_l(lang):
+    return _MOIS_FR if lang == "fr" else _MOIS_L[lang]
+
+def archive_label(lang, ym):
+    return f"{_mois_l(lang)[int(ym[5:7]) - 1]} {ym[:4]}"
+
+def archive_href(lang, ym):
+    return ARC_SLUG[lang].format(ym=ym) + ".html"
+
+def archive_links_html(lang, old):
+    if not old: return ""
+    L = ARC_L[lang]
+    items = "".join(f'<a href="{archive_href(lang, ym)}">{archive_label(lang, ym)} <small>({len(old[ym])})</small></a>' for ym in sorted(old, reverse=True))
+    return f'<div id="archives" class="arcbox"><h3>{L["h2"]}</h3><p>{L["p"] % RECENT_DAYS}</p><div class="arc">{items}</div></div>'
+
+def _res_of(m):
+    return {"gagne": "w", "gagné": "w", "perdu": "l"}.get(str(m.get("resultat", "")).lower(), "v")
+
+def _arc_row(m, lang):
+    """Ligne d'archive compacte (4 elements au lieu de 13 pour une carte) : date, equipes, pronostic, resultat."""
+    d = m["dt"]
+    if lang == "fr":
+        res = _RES_FR.get(m.get("resultat", "").lower()); lab, cls = (res[0], res[1]) if res else ("—", "soon")
+        teams = f'{html.escape(m["equipe1"])} – {html.escape(m["equipe2"])}'; pick = m["pronostic"]; href = f'{m["slug"]}.html'
+    else:
+        L = AN_L[lang]; r = {"gagne": "win", "gagné": "win", "perdu": "lose", "rembourse": "void", "remboursé": "void"}.get(m.get("resultat", "").lower())
+        lab, cls = (L[r], r) if r else ("—", "soon")
+        teams = f'{html.escape(_team_l(m["equipe1"], lang))} – {html.escape(_team_l(m["equipe2"], lang))}'
+        pick = m.get("pronostic_" + lang) or m["pronostic"]
+        href = (f'{m["slug_en"]}.html' if lang == "en" and m.get("slug_en") else f'{m["slug_ar"]}.html' if lang == "ar" and m.get("slug_ar") else f'{m["slug"]}.html')
+    return f'<li><a href="{href}"><b>{teams}</b> <span>{html.escape(pick)}{(" @" + html.escape(m["cote"])) if m.get("cote") else ""} · <i class="mstatus {cls}">{lab}</i></span></a></li>'
+
+def _arc_by_day(lst, lang):
+    out, day = "", None
+    for m in lst:
+        d = m["dt"]
+        if d.date() != day:
+            if day is not None: out += "</ul></div>"
+            day = d.date()
+            if lang == "fr": lab = f'{_JOURS_FR[d.weekday()].capitalize()} {d.day} {_MOIS_FR[d.month-1]}'
+            elif lang == "en": lab = f'{_JOURS_L[lang][d.weekday()]}, {_MOIS_EN[d.month-1]} {d.day}'
+            else: lab = f'{_JOURS_L[lang][d.weekday()]} {d.day} {_MOIS_L[lang][d.month-1]}'
+            out += f'<div class="daygroup"><h3>{lab}</h3><ul class="arows">'
+        out += _arc_row(m, lang)
+    return out + ("</ul></div>" if day is not None else "")
+
+def archive_page(lang, ym, lst, all_months):
+    L = ARC_L[lang]
+    w = sum(_res_of(m) == "w" for m in lst); l = sum(_res_of(m) == "l" for m in lst); v = len(lst) - w - l
+    mois, an = _mois_l(lang)[int(ym[5:7]) - 1], ym[:4]
+    fmt = dict(mois=mois, an=an, n=len(lst), w=w, l=l, v=v)
+    urls = [f"{BASE}/{archive_href(k, ym)}" for k in ("fr", "en", "es", "ar")]
+    navs = {"fr": lambda: nav_fr(en=archive_href("en", ym), es=archive_href("es", ym), ar=archive_href("ar", ym)),
+            "en": lambda: nav_en(fr=archive_href("fr", ym), es=archive_href("es", ym), ar=archive_href("ar", ym)),
+            "es": lambda: nav_es(fr=archive_href("fr", ym), en=archive_href("en", ym), ar=archive_href("ar", ym)),
+            "ar": lambda: nav_ar(fr=archive_href("fr", ym), en=archive_href("en", ym), es=archive_href("es", ym))}
+    foot = {"fr": footer_html, "en": footer_html_en, "es": footer_html_es, "ar": footer_html_ar}[lang]()
+    autres = "".join(f'<a href="{archive_href(lang, k)}">{archive_label(lang, k)}</a>' for k in sorted(all_months, reverse=True) if k != ym)
+    return head(L["title"].format(**fmt), L["desc"].format(**fmt), urls[("fr", "en", "es", "ar").index(lang)], nav=navs[lang](), lang=lang, alternates=tuple(urls)) + f"""
+<header class="hero"><div class="wrap">
+<p class="eyebrow">{L["eyebrow"]}</p>
+<h1>{L["h1"].format(**fmt)}</h1>
+<p class="sub">{L["bilan"].format(**fmt)}</p>
+</div></header>
+<main class="wrap">
+<p><a href="{L["hub"]}#termines" style="font-weight:700">{L["back"]}</a></p>
+<section>
+{_arc_by_day(lst, lang)}
+</section>
+{('<section><div class="arc">' + autres + '</div></section>') if autres else ""}
+</main>
+{foot}
+</body></html>"""
 
 # --- Écriture ---
 written=[]
@@ -7445,11 +7772,11 @@ _CAL_T = {
  "fr": {"pick": "Pronostic", "soon": "Pronostic publié quelques jours avant le match", "score": "score probable", "conf": "confiance",
         "won": "Derniers pronostics gagnés", "tab": "Classement", "cal": "Calendrier et pronostics", "more": "Voir tous les matchs et pronostics",
         "n1": "match", "nn": "matchs", "day": "Tous les matchs du jour",
-        "note": "Pronostics calculés à partir des statistiques de la saison (classement, buts ou points marqués et encaissés, avantage du terrain), revus chaque jour jusqu'à 48 h avant le match. Pour les grandes affiches, j'écris en plus une analyse complète. Heures de Douala. 18+, un pronostic n'est jamais sûr."},
+        "note": "Pronostics calculés à partir des statistiques de la saison (classement, buts ou points marqués et encaissés, avantage du terrain), revus chaque jour jusqu'à 48 h avant le match. Pour les grandes affiches, j'écris en plus une analyse complète. Heures de Douala. Un pronostic n'est jamais sûr."},
  "en": {"pick": "Prediction", "soon": "Prediction posted a few days before the game", "score": "predicted score", "conf": "confidence",
         "won": "Latest winning predictions", "tab": "Standings", "cal": "Fixtures and predictions", "more": "See every game and prediction",
         "n1": "game", "nn": "games", "day": "Every game of the day",
-        "note": "Predictions calculated from this season's statistics (standings, goals or points scored and conceded, home advantage), reviewed every day until 48 hours before kick-off. For the big games I also write a full analysis. Times in Lagos and Douala (WAT). 18+, no prediction is ever certain."},
+        "note": "Predictions calculated from this season's statistics (standings, goals or points scored and conceded, home advantage), reviewed every day until 48 hours before kick-off. For the big games I also write a full analysis. Times in Lagos and Douala (WAT). No prediction is ever certain."},
 }
 def _cal_when(e, lang):
     d = _cal_dt(e)
@@ -7651,7 +7978,7 @@ def day_page(lang, offset):
 <p>Je ne publie pas 200 matchs par jour comme les robots de pronostics : je choisis seulement les grandes affiches que je connais (Ligue des champions, Premier League, Liga, Ligue 1, Serie A, sélections africaines), et j'écris une vraie analyse pour chacune. Après le match, j'ajoute le score final dans l'analyse.</p>
 {_stats_html(MATCHS, "fr")}
 <p style="margin-top:12px"><a href="{RESULTS_SLUG['fr']}">Voir tous mes résultats →</a></p>
-<div class="note">Pour jouer ces pronostics, inscris-toi sur <a href="code-promo-1xbet.html">1xBet</a>, <a href="code-promo-melbet.html">Melbet</a> ou <a href="code-promo-paripesa.html">Paripesa</a> avec le code promo <b>FFN</b> : 300 % de bonus sur ton premier dépôt. 18+, un pronostic n'est jamais sûr.</div>
+<div class="note">Pour jouer ces pronostics, inscris-toi sur <a href="code-promo-1xbet.html">1xBet</a>, <a href="code-promo-melbet.html">Melbet</a> ou <a href="code-promo-paripesa.html">Paripesa</a> avec le code promo <b>FFN</b> : 300 % de bonus sur ton premier dépôt. Un pronostic n'est jamais sûr.</div>
 </section>
 </main>
 {footer_html()}"""
@@ -7678,7 +8005,7 @@ def day_page(lang, offset):
 <p>I don't publish 200 games a day like prediction robots: I only pick the big games I know well (Champions League, Premier League, La Liga, Ligue 1, Serie A, African national teams) and I write a real analysis for each. After the game, I add the final score to the analysis.</p>
 {_stats_html(MATCHS, "en")}
 <p style="margin-top:12px"><a href="{RESULTS_SLUG['en']}">See all my results →</a></p>
-<div class="note">To play these predictions, sign up on <a href="1xbet-promo-code.html">1xBet</a>, <a href="melbet-promo-code.html">Melbet</a> or <a href="paripesa-promo-code.html">Paripesa</a> with the promo code <b>FFN</b>: 300% bonus on your first deposit. 18+, no prediction is ever certain.</div>
+<div class="note">To play these predictions, sign up on <a href="1xbet-promo-code.html">1xBet</a>, <a href="melbet-promo-code.html">Melbet</a> or <a href="paripesa-promo-code.html">Paripesa</a> with the promo code <b>FFN</b>: 300% bonus on your first deposit. No prediction is ever certain.</div>
 </section>
 </main>
 {footer_html_en()}"""
@@ -7713,7 +8040,7 @@ def comp_page(comp, lang):
 <main class="wrap">
 {uph}{cal_section(comp, lang)}{doneh}
 {f'<section><h2><span class="num">+</span> Pronostics par équipe</h2>{_team_chips(sorted({x for m in ms for x in (m["equipe1"], m["equipe2"])}), "fr")}</section>' if _team_chips(sorted({x for m in ms for x in (m["equipe1"], m["equipe2"])}), "fr") else ""}
-<div class="note">Pour jouer mes pronostics {comp}, inscris-toi avec le code promo <b>FFN</b> sur <a href="code-promo-1xbet.html">1xBet</a>, <a href="code-promo-melbet.html">Melbet</a> ou <a href="code-promo-paripesa.html">Paripesa</a>. 18+, un pronostic n'est jamais sûr.</div>
+<div class="note">Pour jouer mes pronostics {comp}, inscris-toi avec le code promo <b>FFN</b> sur <a href="code-promo-1xbet.html">1xBet</a>, <a href="code-promo-melbet.html">Melbet</a> ou <a href="code-promo-paripesa.html">Paripesa</a>. Un pronostic n'est jamais sûr.</div>
 </main>
 {footer_html()}"""
         nav = nav_fr(en=f"{en_sl}.html")
@@ -7733,7 +8060,7 @@ def comp_page(comp, lang):
 <main class="wrap">
 {uph}{cal_section(comp, lang)}{doneh}
 {f'<section><h2><span class="num">+</span> Predictions by team</h2>{_team_chips(sorted({x for m in ms for x in (m["equipe1"], m["equipe2"])}), "en")}</section>' if _team_chips(sorted({x for m in ms for x in (m["equipe1"], m["equipe2"])}), "en") else ""}
-<div class="note">To play my {name} predictions, sign up with the promo code <b>FFN</b> on <a href="1xbet-promo-code.html">1xBet</a>, <a href="melbet-promo-code.html">Melbet</a> or <a href="paripesa-promo-code.html">Paripesa</a>. 18+, no prediction is ever certain.</div>
+<div class="note">To play my {name} predictions, sign up with the promo code <b>FFN</b> on <a href="1xbet-promo-code.html">1xBet</a>, <a href="melbet-promo-code.html">Melbet</a> or <a href="paripesa-promo-code.html">Paripesa</a>. No prediction is ever certain.</div>
 </main>
 {footer_html_en()}"""
         nav = nav_en(fr=f"{fr_sl}.html")
@@ -7897,8 +8224,8 @@ def score_page(lang):
     ph = (f'<section><h2><span class="num">✓</span> {"Mon bilan score exact (tous les matchs, même ratés)" if fr else "My correct score record (every game, misses included)"}</h2>{stat}'
           f'<div class="stwrap"><table class="stbl"><thead><tr>{"".join(f"<th>{x}</th>" for x in H)}</tr></thead><tbody>{prows}</tbody></table></div>'
           f'<p class="muted" style="font-size:13px">{"Le score exact est le pari le plus difficile : même un bon pronostiqueur se trompe la plupart du temps. Joue-le avec une toute petite mise." if fr else "The correct score is the hardest bet: even a good tipster is wrong most of the time. Play it with a very small stake."}</p></section>') if past else ""
-    note = ('<div class="note">Pour jouer un score exact, inscris-toi sur <a href="code-promo-1xbet.html">1xBet</a> ou <a href="code-promo-melbet.html">Melbet</a> avec le code promo <b>FFN</b>. 18+, un pronostic n\'est jamais sûr.</div>' if fr else
-            '<div class="note">To play a correct score, sign up on <a href="1xbet-promo-code.html">1xBet</a> or <a href="melbet-promo-code.html">Melbet</a> with promo code <b>FFN</b>. 18+, no prediction is ever certain.</div>')
+    note = ('<div class="note">Pour jouer un score exact, inscris-toi sur <a href="code-promo-1xbet.html">1xBet</a> ou <a href="code-promo-melbet.html">Melbet</a> avec le code promo <b>FFN</b>. Un pronostic n\'est jamais sûr.</div>' if fr else
+            '<div class="note">To play a correct score, sign up on <a href="1xbet-promo-code.html">1xBet</a> or <a href="melbet-promo-code.html">Melbet</a> with promo code <b>FFN</b>. No prediction is ever certain.</div>')
     if fr:
         return _simple_page("fr", SCORE_SLUG["fr"], (SCORE_SLUG["fr"], SCORE_SLUG["en"]),
             "Pronostic score exact : mes scores du jour et mon bilan | Cousin Marc",
@@ -8184,7 +8511,7 @@ _DIR_CSS = """<style>
 .ls-qt{width:100%;border-collapse:collapse;font:700 13px var(--sans);color:var(--tx);margin-bottom:14px}.ls-qt th,.ls-qt td{padding:8px 4px;text-align:center;border-bottom:1px solid var(--bd)}.ls-qt th{color:var(--muted);font-size:11px}.ls-qt td:first-child,.ls-qt th:first-child{text-align:left}
 .ls-ld p{display:flex;justify-content:space-between;margin:0;padding:7px 0;border-bottom:1px solid var(--bd);font:600 13px var(--sans);color:var(--tx)}.ls-ld p span{color:var(--muted)}
 .ls-bt{display:flex;flex-direction:column;gap:8px;padding:0 14px}.ls-bt a{display:flex;align-items:center;justify-content:space-between;padding:13px 14px;border-radius:12px;text-decoration:none;font:800 14px var(--sans)}
-.ls-bt a small{font-weight:600;font-size:12px;opacity:.8}.ls-bt .o{background:var(--brand);color:var(--brand-ink)}.ls-bt .t{background:#229ed9;color:#fff}
+.ls-bt a small{font-weight:600;font-size:12px;opacity:.8}.ls-bt .o{background:var(--brand);color:var(--brand-ink)}.ls-bt .t{background:#1A74A8;color:#fff}
 .ls-bt a small,.ls-day button.on small,.ls-bt a span{color:inherit!important}.ls-bt a small{opacity:.85}
 @media (max-width:420px){.ls-fc{width:208px}.ls-sb img{width:56px;height:56px}.ls-big .n{font-size:32px}}
 </style>"""
@@ -8350,19 +8677,28 @@ function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorag
 var standalone=(window.matchMedia&&matchMedia("(display-mode: standalone)").matches)||navigator.standalone;
 if(!standalone&&Date.now()>(+ls("cm_inst")||0)){
  var deferred=null,ios=/iphone|ipad|ipod/i.test(navigator.userAgent)&&!/crios|fxios/i.test(navigator.userAgent);
- var show=function(){if(document.getElementById("cm-inst"))return;var d=document.createElement("div");d.id="cm-inst";
+ var show=function(){if(document.getElementById("cm-inst")||document.getElementById("shcart")||/^\/(vip|vip-en|vip-es|vip-ar|livres|shop|tienda|boutique-ar)(\.html)?\/?$/.test(location.pathname)||Date.now()<=(+ls("cm_inst")||0))return;var d=document.createElement("div");d.id="cm-inst";d.setAttribute("role","region");d.setAttribute("aria-label",t.inst);
   var go=document.createElement("button");go.type="button";go.className="ci-go";go.textContent=t.inst;
   var x=document.createElement("button");x.type="button";x.className="ci-x";x.setAttribute("aria-label",t.later);x.textContent="×";
   var tip=document.createElement("p");tip.className="ci-tip";tip.textContent=t.ios;tip.hidden=true;
-  go.onclick=function(){if(deferred){deferred.prompt();(deferred.userChoice||Promise.resolve()).then(function(){d.remove()});deferred=null}else{tip.hidden=!tip.hidden}};
+  var busy=false;
+  go.onclick=function(){if(deferred){var p=deferred;deferred=null;busy=true;try{p.prompt()}catch(e){busy=false;deferred=p;return}(p.userChoice||Promise.resolve()).then(function(r){if(r&&r.outcome==="dismissed")ls("cm_inst",Date.now()+3*864e5);d.remove()})}else if(!busy&&ios){tip.hidden=!tip.hidden}};
   x.onclick=function(){ls("cm_inst",Date.now()+14*864e5);d.remove()};
-  d.appendChild(go);d.appendChild(x);d.appendChild(tip);document.body.appendChild(d)};
+  d.appendChild(go);d.appendChild(x);d.appendChild(tip);document.body.appendChild(d);
+  /* pastille visible seulement en haut de page (<= 80 px) et en bas de page ; masquée pendant la lecture */
+  var raf=0,upd=function(){raf=0;if(!d.isConnected)return;var y=window.pageYOffset||0,h=document.documentElement.scrollHeight;var off=!(y<=80||window.innerHeight+y>=h-24);d.classList.toggle("ci-off",off);if(off)tip.hidden=true};
+  var sched=function(){if(!raf)raf=requestAnimationFrame(upd)};
+  addEventListener("scroll",sched,{passive:true});addEventListener("resize",sched);upd()};
  addEventListener("beforeinstallprompt",function(e){e.preventDefault();deferred=e;setTimeout(show,6000)});
  if(ios)setTimeout(show,9000);
  addEventListener("appinstalled",function(){var d=document.getElementById("cm-inst");if(d)d.remove();ls("cm_inst",Date.now()+3650*864e5)});
 }
 /* ---- Alertes (OneSignal) : actif seulement si l'App ID est rempli dans build2.py */
-if(APP){window.OneSignalDeferred=window.OneSignalDeferred||[];var s=document.createElement("script");s.src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";s.defer=true;document.head.appendChild(s);
+if(APP){window.OneSignalDeferred=window.OneSignalDeferred||[];
+ /* le SDK (47 Ko) n'est charge qu'apres la page : premiere interaction ou 6 s apres le chargement ; la file OneSignalDeferred garde l'init */
+ var osDone=0,loadOS=function(){if(osDone)return;osDone=1;var s=document.createElement("script");s.src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js";s.defer=true;document.head.appendChild(s)};
+ ["pointerdown","keydown","scroll","touchstart"].forEach(function(e){addEventListener(e,loadOS,{once:true,passive:true})});
+ if(document.readyState==="complete")setTimeout(loadOS,6000);else addEventListener("load",function(){setTimeout(loadOS,6000)});
  OneSignalDeferred.push(function(OneSignal){return OneSignal.init({appId:APP,serviceWorkerPath:"sw.js",serviceWorkerParam:{scope:"/"},
   promptOptions:{slidedown:{prompts:[{type:"push",autoPrompt:true,text:{actionMessage:t.push,acceptButton:t.yes,cancelButton:t.no},delay:{pageViews:2,timeDelay:15}}]}}})});}
 /* ---- Vote « Qui va gagner ? » */
@@ -8407,9 +8743,9 @@ from guide_paris import GUIDE_SLUG, GUIDE_BASES, GUIDE_TICKETS, GUIDE_FOOT, GUID
 _GUIDE_CORE = {"cote-de-2.html", "total-pair-impair.html", "codes-promo.html"}
 _GUIDE_CSS = """<style>
 .gtoc{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.gtoc a{padding:8px 13px;border-radius:999px;border:1px solid var(--line);font-weight:700;font-size:14px;text-decoration:none}
-.gopt{margin-top:16px;padding:18px 18px 14px;border:1px solid var(--line);border-radius:16px;scroll-margin-top:90px}
+.gopt{margin-top:16px;padding:18px 18px 14px;border:1px solid var(--line);border-radius:16px;scroll-margin-top:0}
 .gopt h3{margin:0 0 4px;font-size:19px}.gopt .gal{margin:0 0 10px;font-size:13.5px;opacity:.75}
-.gopt .gex{margin-top:10px;padding:12px 14px;border-radius:12px;background:rgba(148,163,184,.12);font-size:15px}
+.gopt .gex{margin-top:10px;padding:12px 14px;border-radius:12px;background:#F1F4F8;font-size:15px}
 .gopt .gwl{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:6px;font-size:15px}
 .gopt .gmore{display:inline-block;margin-top:10px;font-weight:700;font-size:14px}
 .gcalc{margin-top:14px;padding:18px;border:1px solid var(--line);border-radius:16px;display:grid;gap:10px}
@@ -8580,7 +8916,7 @@ def bilan_page(lang="fr"):
                "This page counts all of them automatically. Refunded bets are not counted.", "It covers my free predictions on this site, not the VIP tickets.")
               if en else ("Chaque pronostic est publié sur le site avant le match, avec mon analyse.", "Après le match, le score officiel et le résultat (gagné ou perdu) sont ajoutés sur la page.",
                           "Cette page les compte tous automatiquement. Les paris remboursés ne sont pas comptés.", "Elle concerne mes pronostics gratuits du site, pas les tickets VIP.")),
-      "note": ("Past results do not guarantee future wins. 18+ · Play responsibly." if en else "Les résultats passés ne garantissent pas les gains futurs. 18+ · Joue de façon responsable."),
+      "note": ("Past results do not guarantee future wins. Play responsibly." if en else "Les résultats passés ne garantissent pas les gains futurs. Joue de façon responsable."),
       "cta": "Today's predictions" if en else "Les pronostics du jour",
     }
     th = "".join(f'<th{" class=n" if i in (1, 2) else ""}>{x}</th>' for i, x in enumerate(T["th"]))
@@ -8768,19 +9104,19 @@ def gains_page(lang):
 # ---------------------------------------------------------------- Page « Codes promo » (4 langues) : seulement les bookmakers, leurs codes et les tutos vidéo
 CODES_L = {
  "fr": {"title": "Codes promo bookmakers 2026 : FFN et tous mes codes | Cousin Marc", "desc": "Tous les codes promo de Cousin Marc pour 1xBet, Melbet, Paripesa, Linebet, Megapari et les autres : copie le code, inscris-toi et récupère ton bonus de bienvenue.",
-        "eyebrow": "Codes promo 2026 · vérifiés le {d}", "h1": 'Mes codes <span class="hl">promo</span>', "sub": "Copie le code, inscris-toi avec le bouton, ton bonus de bienvenue est activé au premier dépôt.",
+        "eyebrow": "Codes promo 2026", "h1": 'Mes codes <span class="hl">promo</span>', "sub": "Copie le code, inscris-toi avec le bouton, ton bonus de bienvenue est activé au premier dépôt.",
         "vids": "Mes tutos vidéo", "vsub": "Regarde avant de t'inscrire : tout est expliqué pas à pas.", "v": [("EnBk9p_Akvc", "Comment s'inscrire avec le code promo"), ("ogsHWfjycBE", "Comment retirer ses gains"), ("_ZuV0yzf95g", "Télécharger WinWin et créer son compte")],
         "steps": ["Copie le code", "Clique sur « S'inscrire »", "Colle le code à l'inscription"]},
  "en": {"title": "Bookmaker promo codes 2026: FFN and all my codes | Cousin Marc", "desc": "All of Cousin Marc's promo codes for 1xBet, Melbet, Paripesa, Linebet, Megapari and more: copy the code, sign up and claim your welcome bonus.",
-        "eyebrow": "Promo codes 2026 · checked on {d}", "h1": 'My promo <span class="hl">codes</span>', "sub": "Copy the code, sign up with the button, your welcome bonus is activated on your first deposit.",
+        "eyebrow": "Promo codes 2026", "h1": 'My promo <span class="hl">codes</span>', "sub": "Copy the code, sign up with the button, your welcome bonus is activated on your first deposit.",
         "vids": "My video tutorials", "vsub": "Watch before you sign up: everything step by step.", "v": [("mb_spbpV_0s", "How to register with the promo code"), ("ogsHWfjycBE", "How to withdraw your winnings")],
         "steps": ["Copy the code", "Tap “Sign up”", "Paste the code when registering"]},
  "es": {"title": "Códigos promocionales de casas de apuestas 2026: FFN | Cousin Marc", "desc": "Todos los códigos promocionales de Cousin Marc para 1xBet, Melbet, Paripesa, Linebet, Megapari y más: copia el código, regístrate y recibe tu bono de bienvenida.",
-        "eyebrow": "Códigos 2026 · verificados el {d}", "h1": 'Mis códigos <span class="hl">promocionales</span>', "sub": "Copia el código, regístrate con el botón y tu bono de bienvenida se activa con el primer depósito.",
+        "eyebrow": "Códigos 2026", "h1": 'Mis códigos <span class="hl">promocionales</span>', "sub": "Copia el código, regístrate con el botón y tu bono de bienvenida se activa con el primer depósito.",
         "vids": "Mis tutoriales en vídeo", "vsub": "Míralos antes de registrarte: todo paso a paso.", "v": [("EnBk9p_Akvc", "Cómo registrarse con el código promocional"), ("ogsHWfjycBE", "Cómo retirar tus ganancias")],
         "steps": ["Copia el código", "Pulsa «Registrarse»", "Pega el código al registrarte"]},
  "ar": {"title": "الرموز الترويجية لمواقع المراهنات 2026: FFN | Cousin Marc", "desc": "كل الرموز الترويجية من Cousin Marc لمواقع 1xBet وMelbet وParipesa وLinebet وMegapari وغيرها: انسخ الرمز وسجّل واحصل على مكافأة الترحيب.",
-        "eyebrow": "الرموز الترويجية 2026 · تم التحقق في {d}", "h1": 'رموزي <span class="hl">الترويجية</span>', "sub": "انسخ الرمز، سجّل عبر الزر، وتتفعّل مكافأة الترحيب مع أول إيداع.",
+        "eyebrow": "الرموز الترويجية 2026", "h1": 'رموزي <span class="hl">الترويجية</span>', "sub": "انسخ الرمز، سجّل عبر الزر، وتتفعّل مكافأة الترحيب مع أول إيداع.",
         "vids": "شروحاتي بالفيديو", "vsub": "شاهدها قبل التسجيل: كل شيء خطوة بخطوة.", "v": [("EnBk9p_Akvc", "كيفية التسجيل بالرمز الترويجي"), ("ogsHWfjycBE", "كيفية سحب الأرباح")],
         "steps": ["انسخ الرمز", "اضغط «التسجيل»", "الصق الرمز عند التسجيل"]},
 }
@@ -8794,11 +9130,11 @@ def codes_page(lang):
         cards += (f'<article class="codecard"><span class="ccrank">#{i}</span>'
                   f'<div class="cchead">{bk_logo(b, size=48)}<div><b translate="no">{b["name"]}</b><span>{home_bonus(b, lang)}</span></div></div>'
                   f'<div class="cccode"><span translate="no">{b["code"]}</span><button class="copybtn-mini" aria-label="{T["copy_aria"]} {b["code"]}" onclick="copyCode(this,\'{b["code"]}\')">{T["copy"]}</button></div>'
-                  f'<div class="ccact"><a class="cta" href="{b["site"]}" rel="sponsored nofollow">{T["join"]}</a>'
+                  f'<div class="ccact"><a class="cta" href="{b["site"]}" rel="sponsored nofollow">{joinlab(b,lang,T["join"])}</a>'
                   f'<a class="cta alt" href="{_home_slug(b, lang)}.html">{T["guide"]} <span translate="no">{b["name"]}</span></a></div></article>')
     steps = "".join(f'<li><b>{k}</b>{t}</li>' for k, t in enumerate(C["steps"], 1))
     vids = "".join(f'<figure class="cvid"><div class="video yt-facade" data-yt="{v}" data-yt-title="{html.escape(t)}" role="button" tabindex="0" aria-label="{html.escape(t)}">'
-                   f'<img src="https://i.ytimg.com/vi/{v}/hqdefault.jpg" alt="{html.escape(t)} : tuto Cousin Marc" width="480" height="360" loading="lazy"><span class="ytf-play" aria-hidden="true">▶</span></div>'
+                   f'<img src="yt/{v}.webp" alt="{html.escape(t)} : tuto Cousin Marc" width="480" height="360" loading="lazy"><span class="ytf-play" aria-hidden="true">▶</span></div>'
                    f'<figcaption>{html.escape(t)}</figcaption></figure>' for v, t in C["v"])
     navs = {"fr": nav_fr(en=CODES_SLUG["en"], es=CODES_SLUG["es"], ar=CODES_SLUG["ar"]), "en": nav_en(fr=CODES_SLUG["fr"], es=CODES_SLUG["es"], ar=CODES_SLUG["ar"]),
             "es": nav_es(fr=CODES_SLUG["fr"], en=CODES_SLUG["en"], ar=CODES_SLUG["ar"]), "ar": nav_ar(fr=CODES_SLUG["fr"], en=CODES_SLUG["en"], es=CODES_SLUG["es"])}
@@ -8824,7 +9160,7 @@ for _lg in ("fr", "en", "es", "ar"):   # « Mes gains » est maintenant la page 
     if os.path.exists(_gp): os.remove(_gp)
 # ---------------------------------------------------------------- Page de vente du livre « Analyser un match comme Cousin Marc »
 LIVRE_SLUG = "livre-analyse-match.html"
-PROMO_FIN = "31 décembre 2026"
+PROMO_FIN = "31 décembre 2027"
 LIVRE_PRIX_FCFA, LIVRE_PRIX_USD = "80 000", "135"
 _LIVRE_CSS = """<style>
 .lvh{display:grid;grid-template-columns:1fr;gap:22px;align-items:center}
@@ -8858,12 +9194,12 @@ def livre_page():
            ("Dans quel format est le livre ?", "Un fichier PDF, lisible sur téléphone, tablette ou ordinateur, avec une fiche d'analyse et un carnet de paris à imprimer."),
            ("Comment je reçois le livre ?", "Tu paies par Mobile Money ou en crypto, tu m'envoies la capture sur Telegram, et je t'envoie le PDF dès que j'ai vérifié le paiement."),
            ("Le livre est-il en anglais aussi ?", "Pas encore. Cette première édition est en français."),
-           ("Le prix change-t-il ?", "Le prix est de 50 000 FCFA. Il reflète plusieurs années d'expérience et des analyses détaillées."),
+           ("Quel est le prix du livre ?", f"Le prix promo est de {LIVRE_PRIX_FCFA} FCFA jusqu'au {PROMO_FIN} (≈ {LIVRE_PRIX_USD} $ en crypto). Il reflète plusieurs années d'expérience et des analyses détaillées."),
            ("Y a-t-il un remboursement ?", "C'est un produit numérique livré tout de suite : il n'est pas remboursable une fois envoyé. Lis bien l'extrait et le sommaire avant d'acheter.")]
     jsonld = json.dumps({"@context": "https://schema.org", "@type": "Book", "name": "Analyser un match comme Cousin Marc", "author": {"@type": "Person", "name": "Cousin Marc"},
                          "inLanguage": "fr", "bookFormat": "https://schema.org/EBook", "numberOfPages": 26,
                          "description": "Guide pratique : comprendre les cotes, analyser un match en 7 étapes, choisir son pari et gérer sa mise.",
-                         "offers": {"@type": "Offer", "price": "15000", "priceCurrency": "XAF", "availability": "https://schema.org/InStock", "url": f"{BASE}/{LIVRE_SLUG}"}},
+                         "offers": {"@type": "Offer", "price": LIVRE_PRIX_FCFA.replace(" ", ""), "priceCurrency": "XAF", "availability": "https://schema.org/InStock", "url": f"{BASE}/{LIVRE_SLUG}"}},
                         ensure_ascii=False)
     jsonld_faq = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}, ensure_ascii=False)
     faq_html = "".join(f'<details{" open" if i == 0 else ""}><summary>{q}</summary><p>{a}</p></details>' for i, (q, a) in enumerate(faq))
@@ -8885,7 +9221,7 @@ def livre_page():
 </div></div>
 </div></header>
 <main class="wrap legalbody">
-<div class="note" style="margin-top:0"><b>Honnêteté d'abord :</b> ce livre ne promet aucun gain et ne contient pas de « méthode secrète ». Il t'apprend à réfléchir avant de parier et à protéger ton argent. 18+ · Les paris comportent un risque de perte.</div>
+<div class="note" style="margin-top:0"><b>Honnêteté d'abord :</b> ce livre ne promet aucun gain et ne contient pas de « méthode secrète ». Il t'apprend à réfléchir avant de parier et à protéger ton argent. Les paris comportent un risque de perte.</div>
 
 <h2>Ce que tu vas apprendre</h2>
 <div class="lvgrid">
@@ -8931,7 +9267,7 @@ def livre_page():
 {faq_html}
 
 <p><a href="livres.html" style="color:var(--gold);font-weight:700">← Voir tous mes livres</a></p>
-<div class="note">Les résultats passés ne garantissent pas les gains futurs. Ce guide ne constitue pas un conseil financier. 18+ · Joue de façon responsable. Voir aussi : <a href="jeu-responsable.html">jeu responsable</a> · <a href="bilan.html">mon bilan public</a> · <a href="pronostics.html">pronostics du jour</a>.</div>
+<div class="note">Les résultats passés ne garantissent pas les gains futurs. Ce guide ne constitue pas un conseil financier. Joue de façon responsable. Voir aussi : <a href="jeu-responsable.html">jeu responsable</a> · <a href="bilan.html">mon bilan public</a> · <a href="pronostics.html">pronostics du jour</a>.</div>
 </main>
 {footer_html()}"""
 
@@ -9087,10 +9423,10 @@ render();
 SHOP_T = {
  "fr": dict(title="Boutique Cousin Marc : livres et manuels de pronostics", desc="Les manuels de Cousin Marc en 3 niveaux : formation, pronostics par sport (football, tennis, hockey, baseball), expert (cotes et live), jeux virtuels. PDF, paiement Mobile Money ou crypto.",
    eyebrow="Boutique Cousin Marc", h1='Ma <span class="hl">boutique</span>', intro="Mes livres et manuels de pronostics, rangés en 3 niveaux. D'autres produits arrivent bientôt.", k=("livres", "niveaux", "sports"),
-   see="Voir les livres", bilan="Mon bilan public", bilan_href="bilan.html", promo_b="🏷️ Prix promo", promo="Tous les prix sont en promotion jusqu'au {d}. Le prix barré est le prix normal, appliqué à partir de janvier 2027.",
+   see="Voir les livres", bilan="Mon bilan public", bilan_href="bilan.html", promo_b="🏷️ Prix promo", promo="Tous les prix sont en promotion jusqu'au {d}. Le prix barré est le prix normal, appliqué à partir de janvier 2028.",
    cat="📚 Livres, manuels et formation", prods="produits", all="Tout", avail="DISPONIBLE", pre="PRÉCOMMANDE", add="Ajouter au panier", incart="✓ Dans le panier", detail="Voir le détail", preorder="Précommander",
-   premsg="LIVRE — Je veux précommander « {t} ».", promo_s="prix promo", later="livré dès la sortie", book1="livre", bookn="livres",
-   steps=("Ajoute au panier", "Commande sur Telegram", "Paie et reçois ton livre"), note='Les livres marqués « Précommande » sont livrés dès leur sortie. Paiement : <a href="livre-analyse-match.html#payer">voir les numéros</a> · Aucun gain n\'est garanti · 18+ · <a href="jeu-responsable.html">Jeu responsable</a>',
+   premsg="LIVRE — Je veux précommander « {t} ».", cmdmsg="LIVRE — Je veux commander « {t} ».", promo_s="prix promo", later="livré dès la sortie", book1="livre", bookn="livres",
+   steps=("Ajoute au panier", "Commande sur Telegram", "Paie et reçois ton livre"), note='Les livres marqués « Précommande » sont livrés dès leur sortie. Paiement : <a href="livre-analyse-match.html#payer">voir les numéros</a> · Aucun gain n\'est garanti · <a href="jeu-responsable.html">Jeu responsable</a>',
    order="Commander sur Telegram", paper="Papier (bientôt)", total="Total", ordermsg="LIVRE — Ma commande :", fmt="Format", remove="Retirer",
    f_h="Formation professionnelle", f_sub="Un suivi personnel avec Cousin Marc pendant un an.", f_tag="Formation · suivi 1 an", f_t="Formation professionnelle avec suivi",
    f_pts=("Ma méthode d'analyse expliquée pas à pas", "Un suivi personnel sur Telegram pendant 12 mois", "Tes analyses relues et corrigées", "Gestion de la mise et discipline"),
@@ -9098,10 +9434,10 @@ SHOP_T = {
    f_msg="FORMATION — Bonjour Cousin Marc, je viens pour la formation professionnelle avec suivi (150 000 FCFA / an). Comment je m'inscris ?", alt="Livre de Cousin Marc"),
  "en": dict(title="Cousin Marc Shop: betting books and manuals", desc="Cousin Marc's manuals in 3 levels: training, predictions by sport (football, tennis, ice hockey, baseball), expert (odds and live), virtual games. PDF, Mobile Money or crypto payment.",
    eyebrow="Cousin Marc Shop", h1='My <span class="hl">shop</span>', intro="My betting books and manuals, in 3 levels. More products are coming soon.", k=("books", "levels", "sports"),
-   see="See the books", bilan="My public record", bilan_href="track-record.html", promo_b="🏷️ Promo prices", promo="All prices are on promotion until 31 December 2026. The crossed-out price is the normal price, applied from January 2027.",
+   see="See the books", bilan="My public record", bilan_href="track-record.html", promo_b="🏷️ Promo prices", promo="All prices are on promotion until 31 December 2027. The crossed-out price is the normal price, applied from January 2028.",
    cat="📚 Books, manuals and training", prods="products", all="All", avail="AVAILABLE", pre="PRE-ORDER", add="Add to cart", incart="✓ In the cart", detail="See details", preorder="Pre-order",
-   premsg="BOOK — I want to pre-order “{t}”.", promo_s="promo price", later="delivered on release", book1="book", bookn="books",
-   steps=("Add to cart", "Order on Telegram", "Pay and receive your book"), note='Books marked “Pre-order” are delivered as soon as they are released. No win is guaranteed · 18+ · <a href="responsible-gambling.html">Responsible gambling</a>',
+   premsg="BOOK — I want to pre-order “{t}”.", cmdmsg="BOOK — I want to order “{t}”.", promo_s="promo price", later="delivered on release", book1="book", bookn="books",
+   steps=("Add to cart", "Order on Telegram", "Pay and receive your book"), note='Books marked “Pre-order” are delivered as soon as they are released. No win is guaranteed · <a href="responsible-gambling.html">Responsible gambling</a>',
    order="Order on Telegram", paper="Paper (soon)", total="Total", ordermsg="BOOK — My order:", fmt="Format", remove="Remove",
    f_h="Professional training", f_sub="Personal coaching with Cousin Marc for one year.", f_tag="Training · 1-year coaching", f_t="Professional training with coaching",
    f_pts=("My analysis method explained step by step", "Personal follow-up on Telegram for 12 months", "Your analyses reviewed and corrected", "Stake management and discipline"),
@@ -9109,9 +9445,9 @@ SHOP_T = {
    f_msg="TRAINING — Hello Cousin Marc, I am here for the professional training with coaching (150,000 FCFA / year). How do I sign up?", alt="Book by Cousin Marc"),
  "es": dict(title="Tienda Cousin Marc: libros y manuales de pronósticos", desc="Los manuales de Cousin Marc en 3 niveles: formación, pronósticos por deporte (fútbol, tenis, hockey, béisbol), experto (cuotas y directo), juegos virtuales. PDF, pago por Mobile Money o cripto.",
    eyebrow="Tienda Cousin Marc", h1='Mi <span class="hl">tienda</span>', intro="Mis libros y manuales de pronósticos, en 3 niveles. Pronto habrá más productos.", k=("libros", "niveles", "deportes"),
-   see="Ver los libros", bilan="Mi balance público", bilan_href="track-record.html", promo_b="🏷️ Precios promo", promo="Todos los precios están en promoción hasta el 31 de diciembre de 2026. El precio tachado es el precio normal, aplicado desde enero de 2027.",
+   see="Ver los libros", bilan="Mi balance público", bilan_href="track-record.html", promo_b="🏷️ Precios promo", promo="Todos los precios están en promoción hasta el 31 de diciembre de 2027. El precio tachado es el precio normal, aplicado desde enero de 2028.",
    cat="📚 Libros, manuales y formación", prods="productos", all="Todo", avail="DISPONIBLE", pre="RESERVA", add="Añadir al carrito", incart="✓ En el carrito", detail="Ver detalle", preorder="Reservar",
-   premsg="LIBRO — Quiero reservar «{t}».", promo_s="precio promo", later="entrega al salir", book1="libro", bookn="libros",
+   premsg="LIBRO — Quiero reservar «{t}».", cmdmsg="LIBRO — Quiero pedir «{t}».", promo_s="precio promo", later="entrega al salir", book1="libro", bookn="libros",
    steps=("Añade al carrito", "Pide por Telegram", "Paga y recibe tu libro"), note='Los libros marcados «Reserva» se entregan en cuanto salen. Ninguna ganancia está garantizada · +18 · <a href="juego-responsable.html">Juego responsable</a>',
    order="Pedir por Telegram", paper="Papel (pronto)", total="Total", ordermsg="LIBRO — Mi pedido:", fmt="Formato", remove="Quitar",
    f_h="Formación profesional", f_sub="Un seguimiento personal con Cousin Marc durante un año.", f_tag="Formación · seguimiento 1 año", f_t="Formación profesional con seguimiento",
@@ -9120,9 +9456,9 @@ SHOP_T = {
    f_msg="FORMACIÓN — Hola Cousin Marc, vengo por la formación profesional con seguimiento (150 000 FCFA / año). ¿Cómo me inscribo?", alt="Libro de Cousin Marc"),
  "ar": dict(title="متجر Cousin Marc: كتب وأدلة التوقعات", desc="أدلة Cousin Marc في 3 مستويات: التدريب، التوقعات حسب الرياضة (كرة القدم، التنس، الهوكي، البيسبول)، مستوى الخبراء، الألعاب الافتراضية. PDF والدفع عبر Mobile Money أو العملات الرقمية.",
    eyebrow="متجر Cousin Marc", h1='<span class="hl">متجري</span>', intro="كتبي وأدلتي في التوقعات، مرتبة في 3 مستويات. منتجات أخرى قريبًا.", k=("كتابًا", "مستويات", "رياضات"),
-   see="عرض الكتب", bilan="حصيلتي العلنية", bilan_href="track-record.html", promo_b="🏷️ أسعار العرض", promo="كل الأسعار في عرض ترويجي حتى 31 ديسمبر 2026. السعر المشطوب هو السعر العادي ابتداءً من يناير 2027.",
+   see="عرض الكتب", bilan="حصيلتي العلنية", bilan_href="track-record.html", promo_b="🏷️ أسعار العرض", promo="كل الأسعار في عرض ترويجي حتى 31 ديسمبر 2027. السعر المشطوب هو السعر العادي ابتداءً من يناير 2028.",
    cat="📚 الكتب والأدلة والتدريب", prods="منتجًا", all="الكل", avail="متوفر", pre="طلب مسبق", add="أضف إلى السلة", incart="✓ في السلة", detail="التفاصيل", preorder="اطلب مسبقًا",
-   premsg="كتاب — أريد طلب «{t}» مسبقًا.", promo_s="سعر العرض", later="يُسلَّم عند الصدور", book1="كتاب", bookn="كتب",
+   premsg="كتاب — أريد طلب «{t}» مسبقًا.", cmdmsg="كتاب — أريد طلب «{t}».", promo_s="سعر العرض", later="يُسلَّم عند الصدور", book1="كتاب", bookn="كتب",
    steps=("أضف إلى السلة", "اطلب عبر تيليجرام", "ادفع واستلم كتابك"), note='الكتب المعلَّمة «طلب مسبق» تُسلَّم فور صدورها. لا ربح مضمون · +18 · <a href="jeu-responsable-ar.html">المراهنة المسؤولة</a>',
    order="اطلب عبر تيليجرام", paper="ورقي (قريبًا)", total="المجموع", ordermsg="كتاب — طلبي:", fmt="الصيغة", remove="حذف",
    f_h="تدريب احترافي", f_sub="متابعة شخصية مع Cousin Marc لمدة سنة.", f_tag="تدريب · متابعة سنة", f_t="تدريب احترافي مع متابعة",
@@ -9165,6 +9501,39 @@ SHOP_BOOK_T = {
         "virtuels": ("الألعاب الافتراضية والرياضات الإلكترونية", "Crash وAviator والمحاكاة"), "collection": ("الدليل الشامل: كل الرياضات", "كل الرياضات في دليل واحد")},
 }
 
+# Lot 5 (A5, 19/12/2026) : moyens de paiement des boutiques EN, ES, AR — memes donnees (MOMO, CRYPTOS) et memes libelles que les pages VIP.
+# La boutique FR ne change pas (elle renvoie vers livre-analyse-match.html#payer).
+SHOP_PAY_T = {
+ "en": ("💳 How to pay", "Send the total of your order by Mobile Money (in FCFA) or in crypto (in $) to one of the accounts below. Then send me the payment screenshot on Telegram with your order: I check it and send you your book.", "Variable rate: send the $ equivalent of your order total."),
+ "es": ("💳 Cómo pagar", "Envía el total de tu pedido por Mobile Money (en FCFA) o en cripto (en $) a una de las cuentas de abajo. Después envíame la captura del pago por Telegram con tu pedido: la verifico y te envío tu libro.", "Cotización variable: envía el equivalente en $ del total de tu pedido."),
+ "ar": ("💳 طريقة الدفع", "أرسل مجموع طلبك عبر Mobile Money (بالفرنك) أو بالعملات الرقمية (بالدولار) إلى أحد الحسابات أدناه. ثم أرسل لي لقطة شاشة الدفع عبر تيليجرام مع طلبك: أتحقق منها وأرسل لك كتابك.", "السعر متغير: أرسل ما يعادل مجموع طلبك بالدولار."),
+}
+def shop_pay_html(lang):
+    if lang not in SHOP_PAY_T:
+        return ""
+    L = VIP_L[lang]; h, intro, vol = SHOP_PAY_T[lang]
+    momo = ""
+    for op,disp,raw,holder,col,short in MOMO:
+        momo+=(f'<div class="vmomo"><div class="vm-head"><span class="vm-logo" style="background:{col}">{short}</span><b>{op}</b></div>'
+               f'<div class="vm-num" translate="no">{disp}</div>'
+               f'<div class="vm-row"><span>{L["momo_name"]}</span><b translate="no">{holder}</b></div>'
+               f'<button type="button" class="vcopy" onclick="try{{cmCopy(\'{raw}\');this.textContent=\'{L["copied"]}\';}}catch(e){{}}">{L["momo_copy"]}</button></div>')
+    cards = ""
+    for name,net,addr,qr,stable,reco in CRYPTOS:
+        badge=f'<span class="vbadge">⭐ {L["reco"]}</span>' if reco else ''
+        note=f'<p class="vvol">{vol}</p>' if not stable else ''
+        cards+=(f'<div class="vcrypto{" reco" if reco else ""}"><div class="vc-head"><b>{name}</b><span>{net}</span>{badge}</div>{note}'
+                f'<img src="{qr}" alt="QR {name} Cousin Marc" width="164" height="164" loading="lazy">'
+                f'<div class="vaddr" translate="no">{addr}</div>'
+                f'<button type="button" class="vcopy" onclick="try{{cmCopy(\'{addr}\');this.textContent=\'{L["copied"]}\';}}catch(e){{}}">{L["copy"]}</button>'
+                f'<p class="vwarn">⚠️ {L["warn_net"]} <b>{net}</b>. {L["warn_lost"]}</p></div>')
+    # même habillage que le bloc de paiement de la page VIP (bandeau sombre .vpaywrap, cartes blanches) : styles existants, déjà testés
+    return (f'<div class="vpaywrap shpay"><section id="payer"><h2>{h}</h2><p class="muted" style="margin:6px 0 12px">{intro}</p>'
+            f'<h3 class="vpay-h">📱 {L["momo_title"]}</h3><div class="vmomos">{momo}</div>'
+            f'<p class="vwarn" style="margin-top:12px">✅ {L["momo_tip"]}</p>'
+            f'<details class="vcbox"><summary>💰 {L["crypto_title"]}</summary><div class="vcryptos">{cards}</div></details>'
+            f'<div class="vproof"><a class="cta" href="{VIP_TG}" target="_blank" rel="nofollow">{L["tg_btn"]}</a></div></section></div>\n')
+
 def livres_page(lang="fr"):
     T = SHOP_T[lang]
     def bt(b): return SHOP_BOOK_T.get(lang, {}).get(b["id"], (b["titre"], b["sous"]))
@@ -9192,7 +9561,7 @@ def livres_page(lang="fr"):
         else:
             price = {'fr':'Prix bientôt','en':'Price soon','es':'Precio pronto','ar':'السعر قريبًا'}[lang]
         pts = "".join(f"<li>{html.escape(p)}</li>" for p in b["pts"]) if lang == "fr" else ""
-        href = b["lien"] if b.get("lien") and lang == "fr" else f"{VIP_TG}?text=" + urllib.parse.quote(T["premsg"].replace("{t}", titre))
+        href = b["lien"] if b.get("lien") and lang == "fr" else f"{VIP_TG}?text=" + urllib.parse.quote(T["cmdmsg" if dispo else "premsg"].replace("{t}", titre))
         return (f'<article class="lb" data-niv="{b["niv"]}"><a class="lbimg" href="{href}">'
                 f'<img src="{img}" alt="{T["alt"]} : {html.escape(titre)}" width="420" height="560" loading="lazy" decoding="async">{st}{vol}</a>'
                 f'<div class="lbbody"><p class="lbniv">{niv}</p><h3>{html.escape(titre)}</h3><p class="lbsub">{html.escape(sous)}</p>'
@@ -9246,7 +9615,7 @@ var g=document.getElementById('guides');if(g&&g.getBoundingClientRect().top<0)g.
 <div class="lbchips" role="toolbar" aria-label="Filtrer par niveau">{chips}</div>
 {secs}
 <div class="shsteps"><div><b>1</b>{T["steps"][0]}</div><div><b>2</b>{T["steps"][1]}</div><div><b>3</b>{T["steps"][2]}</div></div>
-<p class="shnote">{T["note"]}</p>
+{shop_pay_html(lang)}<p class="shnote">{T["note"]}</p>
 </div></section>
 <div id="shcart"><div class="wrap in">
 <div><ul></ul><div class="tot"></div><div class="shfmt"><label><input type="radio" name="shfmt" value="PDF" checked> PDF</label><label><input type="radio" name="shfmt" value="Papier (retrait en agence)"> {T["paper"]}</label></div></div>
@@ -9268,6 +9637,7 @@ open(os.path.join(OUT,"actualites.html"),"w",encoding="utf-8").write(actualites_
 open(os.path.join(OUT,"cote-de-2.html"),"w",encoding="utf-8").write(cote_de_2_page()); written.append("cote-de-2.html")
 # Pages anglaises (versions complètes)
 open(os.path.join(OUT,"predictions.html"),"w",encoding="utf-8").write(predictions_page_en()); written.append("predictions.html")
+open(os.path.join(OUT, GUIDE_EN_SLUG + ".html"), "w", encoding="utf-8").write(promo_guide_en()); written.append(GUIDE_EN_SLUG + ".html")
 open(os.path.join(OUT,"about.html"),"w",encoding="utf-8").write(about_page_en()); written.append("about.html")
 open(os.path.join(OUT,"responsible-gambling.html"),"w",encoding="utf-8").write(responsible_gambling_page_en()); written.append("responsible-gambling.html")
 open(os.path.join(OUT,"news.html"),"w",encoding="utf-8").write(news_page_en()); written.append("news.html")
@@ -9290,6 +9660,16 @@ open(os.path.join(OUT,"promo-codes-ar.html"),"w",encoding="utf-8").write(index_p
 for b in BOOKMAKERS:
     open(os.path.join(OUT,f"{ar_slug(b)}.html"),"w",encoding="utf-8").write(bookmaker_page_ar(b)); written.append(f"{ar_slug(b)}.html")
 open(os.path.join(OUT,"pronostics-ar.html"),"w",encoding="utf-8").write(predictions_page_ar().replace("</h1>", "</h1>" + _PG_CSS + nav_links_ar("pronostics-ar"), 1)); written.append("pronostics-ar.html")
+_now_arc = datetime.datetime.now()
+_up_arc = [m for m in MATCHS if not m.get("resultat") and m["dt"] >= _now_arc - datetime.timedelta(hours=3)]
+_done_arc = sorted([m for m in MATCHS if m not in _up_arc], key=lambda m: m["dt"], reverse=True)
+_old_arc = split_done(_done_arc)[1]
+for _lg in ("fr", "en", "es", "ar"):
+    for _ym, _lst in _old_arc.items():
+        _fn = archive_href(_lg, _ym)
+        open(os.path.join(OUT, _fn), "w", encoding="utf-8").write(archive_page(_lg, _ym, _lst, _old_arc)); written.append(_fn); ARCHIVE_PAGES.append(_fn)
+print(f"  archives des pronostics : {len(ARCHIVE_PAGES)} page(s) pour {len(_old_arc)} mois")
+
 open(os.path.join(OUT,"a-propos-ar.html"),"w",encoding="utf-8").write(about_page_ar()); written.append("a-propos-ar.html")
 open(os.path.join(OUT,"jeu-responsable-ar.html"),"w",encoding="utf-8").write(responsible_gambling_page_ar()); written.append("jeu-responsable-ar.html")
 open(os.path.join(OUT,"actualites-ar.html"),"w",encoding="utf-8").write(news_page_ar()); written.append("actualites-ar.html")
@@ -9410,13 +9790,16 @@ MANIFEST = {
     {"src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}
   ]
 }
-SW_JS = ("importScripts('https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js');\n" if ONESIGNAL_APP_ID else "") + """const V='cm-v1';
+SW_JS = ("importScripts('https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js');\n" if ONESIGNAL_APP_ID else "") + """const V='cm-v2';
 self.addEventListener('install',e=>{self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
-self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||new URL(r.url).origin!==location.origin)return;
+self.addEventListener('fetch',e=>{const r=e.request;const u=new URL(r.url);if(r.method!=='GET'||u.origin!==location.origin)return;
+/* Donnees vivantes (scores, votes, JSON) : jamais mises en cache, le navigateur va directement sur le reseau. */
+if(u.pathname.indexOf('/api/')===0||u.pathname.indexOf('/.netlify/')===0||/\\.json$/.test(u.pathname))return;
 const html=r.mode==='navigate'||(r.headers.get('accept')||'').includes('text/html');
 if(html){e.respondWith(fetch(r).then(x=>{const c=x.clone();caches.open(V).then(h=>h.put(r,c));return x}).catch(()=>caches.match(r).then(x=>x||caches.match('/404.html'))))}
-else{e.respondWith(caches.match(r).then(x=>x||fetch(r).then(y=>{if(y.ok){const c=y.clone();caches.open(V).then(h=>h.put(r,c))}return y})))}});
+else{/* Fichiers statiques : on repond avec la copie locale (rapide) mais on la rafraichit toujours en arriere-plan. */
+e.respondWith(caches.open(V).then(c=>c.match(r).then(hit=>{const net=fetch(r).then(y=>{if(y.ok)c.put(r,y.clone());return y}).catch(()=>hit);return hit||net})))}});
 """
 open(os.path.join(OUT,"sw.js"),"w",encoding="utf-8").write(SW_JS); written.append("sw.js")
 open(os.path.join(OUT,"manifest.json"),"w",encoding="utf-8").write(json.dumps(MANIFEST, ensure_ascii=False, indent=2)); written.append("manifest.json")
@@ -9746,10 +10129,10 @@ CSS += r'''
 .hero-photo h1,.hero-photo .lead,.hero-photo p{color:#fff}
 .hero-photo .eyebrow{color:#fde68a}
 .hero-photo .eyebrow::before{background:#facc15}
-.home-hero.hero-accueil{background:linear-gradient(180deg,rgba(6,16,36,.55),rgba(6,16,36,.88)),url("fond-accueil.jpg?v=2")!important;background-size:cover!important;background-position:center!important}
-.hero.hero-analyse{background:linear-gradient(180deg,rgba(6,16,36,.6),rgba(6,16,36,.9)),url("fond-analyse.jpg?v=2")!important;background-size:cover!important;background-position:center!important}
-.vhero.hero-vip{background:linear-gradient(180deg,rgba(6,16,36,.6),rgba(6,16,36,.92)),url("fond-vip.jpg?v=2")!important;background-size:cover!important;background-position:center!important}
-.hero.hero-gains{background:linear-gradient(180deg,rgba(6,16,36,.6),rgba(6,16,36,.92)),url("fond-gains.jpg?v=2")!important;background-size:cover!important;background-position:center!important}
+.home-hero.hero-accueil{background:linear-gradient(180deg,rgba(6,16,36,.55),rgba(6,16,36,.88)),url("fond-accueil.webp?v=3")!important;background-size:cover!important;background-position:center!important}
+.hero.hero-analyse{background:linear-gradient(180deg,rgba(6,16,36,.6),rgba(6,16,36,.9)),url("fond-analyse.webp?v=3")!important;background-size:cover!important;background-position:center!important}
+.vhero.hero-vip{background:linear-gradient(180deg,rgba(6,16,36,.6),rgba(6,16,36,.92)),url("fond-vip.webp?v=3")!important;background-size:cover!important;background-position:center!important}
+.hero.hero-gains{background:linear-gradient(180deg,rgba(6,16,36,.6),rgba(6,16,36,.92)),url("fond-gains.webp?v=3")!important;background-size:cover!important;background-position:center!important}
 '''
 
 CSS += r'''
@@ -9889,10 +10272,10 @@ main video{max-height:560px;width:auto!important;max-width:100%;margin:0 auto}
 CSS += r'''
 /* téléphone : photos de fond plus légères (820 px au lieu de 1440 px) */
 @media(max-width:760px){
- .home-hero.hero-accueil{background-image:linear-gradient(180deg,rgba(6,16,36,.55),rgba(6,16,36,.88)),url("fond-accueil-m.jpg?v=2")!important}
- .hero.hero-analyse{background-image:linear-gradient(180deg,rgba(6,16,36,.6),rgba(6,16,36,.9)),url("fond-analyse-m.jpg?v=2")!important}
- .vhero.hero-vip{background-image:linear-gradient(180deg,rgba(6,16,36,.6),rgba(6,16,36,.92)),url("fond-vip-m.jpg?v=2")!important}
- .hero.hero-gains{background-image:linear-gradient(180deg,rgba(6,16,36,.6),rgba(6,16,36,.92)),url("fond-gains-m.jpg?v=2")!important}
+ .home-hero.hero-accueil{background-image:linear-gradient(180deg,rgba(6,16,36,.55),rgba(6,16,36,.88)),url("fond-accueil-m.webp?v=3")!important}
+ .hero.hero-analyse{background-image:linear-gradient(180deg,rgba(6,16,36,.6),rgba(6,16,36,.9)),url("fond-analyse-m.webp?v=3")!important}
+ .vhero.hero-vip{background-image:linear-gradient(180deg,rgba(6,16,36,.6),rgba(6,16,36,.92)),url("fond-vip-m.webp?v=3")!important}
+ .hero.hero-gains{background-image:linear-gradient(180deg,rgba(6,16,36,.6),rgba(6,16,36,.92)),url("fond-gains-m.webp?v=3")!important}
 }
 '''
 
@@ -10185,7 +10568,7 @@ CSS += r'''
 .toc li{margin:5px 0;break-inside:avoid;color:var(--mut);font-size:14.5px}.toc a{color:#fdba74;text-decoration:none}.toc a:hover{text-decoration:underline}
 .ccact .cta{font-size:14px!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tmore{font-size:13.5px!important}
-main h2[id],main section[id]{scroll-margin-top:84px}
+main h2[id],main section[id]{scroll-margin-top:0}
 '''
 CSS += r'''
 .promo{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;background:rgba(239,68,68,.1);border:1px solid rgba(248,113,113,.45);border-radius:14px;padding:12px 16px;margin:0 0 18px}
@@ -10318,6 +10701,58 @@ a{text-underline-offset:3px}
 @keyframes cmlive{50%{opacity:.25}}
 @media (prefers-reduced-motion:reduce){.mvs.in small:before{animation:none}}
 '''
+# Refonte phase 1 (17/12/2026) : en-tete mobile sans debordement a 320-400 px, cibles tactiles >= 44 px
+CSS += r"""
+/* ---- Refonte phase 1 : en-tete mobile (aucun debordement horizontal a 320-400 px) */
+@media(max-width:400px){
+nav.top .wrap{padding-left:12px!important;padding-right:12px!important;gap:6px!important}
+.navright{gap:4px!important}
+.langdd>summary{padding:0 9px!important;height:44px!important}
+.toplinks a.vip{padding:8px 11px!important;min-height:44px}
+.burger{width:44px!important;height:44px!important}
+}
+@media(max-width:350px){
+nav.top .logo{font-size:14px!important;gap:5px!important}
+nav.top .logo img{width:30px!important;height:30px!important}
+.toplinks a.vip{padding:8px 9px!important}
+.langdd>summary{padding:0 7px!important}
+}
+/* ---- Refonte phase 1 : archives mensuelles des pronostics (la page Pronostics ne garde que les 7 derniers jours) */
+.arcbox{margin-top:26px;padding:16px;border:1px solid rgba(128,128,128,.35);border-radius:14px;background:rgba(128,128,128,.08);color:inherit}
+.arcbox h3{font-size:16px;margin:0 0 6px;color:inherit}
+.arcbox p{font-size:14px;opacity:.8;margin:0 0 10px;color:inherit}
+.arc{display:flex;flex-wrap:wrap;gap:10px}
+.arc a{display:inline-block;padding:10px 14px;min-height:44px;border:1px solid rgba(128,128,128,.45);border-radius:999px;font-weight:700;font-size:14px;text-decoration:none;color:inherit;background:rgba(128,128,128,.1)}
+.arc a small{opacity:.7;font-weight:600}
+.arows{list-style:none;margin:0;padding:0;border:1px solid rgba(128,128,128,.35);border-radius:12px;background:rgba(128,128,128,.08);overflow:hidden}
+.arows li+li{border-top:1px solid rgba(128,128,128,.25)}
+.arows a{display:flex;flex-direction:column;gap:2px;padding:10px 14px;min-height:44px;text-decoration:none;color:inherit}
+.arows a b{font-size:15px}
+.arows a span{font-size:13px;opacity:.85}
+.arows .mstatus{position:static!important;display:inline-block;margin:0 0 0 2px;font-style:normal;transform:none!important}
+@media(min-width:700px){.arows a{flex-direction:row;justify-content:space-between;align-items:center;gap:16px}}
+"""
+# Refonte phase 2 (18/12/2026) : thème clair (marine / blanc / vert / doré), dernier calque. Source : site-src/theme/clair.css
+CSS += "\n/*==THEME-CLAIR==*/\n" + open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "theme", "clair.css"), encoding="utf-8").read()
+# Identité visuelle (étape A, 18/12/2026) : icônes 3D du menu, plaques de logos, couleurs hors palette. Source : site-src/theme/identite.css
+CSS += "\n/*==IDENTITE==*/\n" + open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "theme", "identite.css"), encoding="utf-8").read()
+
+def _mini_css(css):
+    """Retire commentaires et espaces inutiles (hors chaines de caracteres) : -10 a -15 % de poids, aucun changement de rendu."""
+    parts = re.split(r'("(?:[^"\\]|\\.)*"|\'(?:[^\'\\]|\\.)*\')', css)
+    out = []
+    for i, seg in enumerate(parts):
+        if i % 2:                      # chaine : on ne touche pas
+            out.append(seg); continue
+        seg = re.sub(r'/\*.*?\*/', '', seg, flags=re.S)
+        seg = re.sub(r'\s+', ' ', seg)
+        seg = re.sub(r' ?([{};,]) ?', r'\1', seg)
+        seg = re.sub(r':\s+', ':', seg)
+        out.append(seg)
+    return re.sub(r';}', '}', ''.join(out)).strip()
+_css_avant = len(CSS)
+CSS = _mini_css(CSS)
+print(f"  style.css : {_css_avant//1024} Ko -> {len(CSS)//1024} Ko apres minification")
 open(os.path.join(OUT,"style.css"),"w",encoding="utf-8").write(CSS); written.append("style.css")
 open(os.path.join(OUT,"robots.txt"),"w",encoding="utf-8").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n"); written.append("robots.txt")
 open(os.path.join(OUT,"google5d6ef3eb30a3bfc3.html"),"w",encoding="utf-8").write("google-site-verification: google5d6ef3eb30a3bfc3.html\n"); written.append("google5d6ef3eb30a3bfc3.html")
@@ -10360,6 +10795,30 @@ for _f in os.listdir(OUT):
 print(f"  rappels 18+ allégés dans {_n18} page(s)")
 
 
+# ---------------------------------------------------------------- Phase 4 : bookmakers dont le code n'est pas FFN (FJM, CMF, ESS22) :
+# 1) la ligne © du pied de page affiche le code de la page ; 2) une note sous la video generique (qui montre le code FFN) precise le bon code.
+_VNOTE = {"fr": "Cette vidéo montre une inscription sur un autre bookmaker avec le code FFN. Sur {name}, utilise le code <b>{code}</b>.",
+          "en": "This video shows a sign-up on another bookmaker with the code FFN. On {name}, use the code <b>{code}</b>.",
+          "es": "Este vídeo muestra un registro en otra casa de apuestas con el código FFN. En {name}, usa el código <b>{code}</b>.",
+          "ar": "يعرض هذا الفيديو التسجيل في موقع مراهنات آخر بالرمز FFN. في {name} استخدم الرمز <b>{code}</b>."}
+_COPY = {"fr": "Code promo FFN ·", "en": "Promo code FFN ·", "es": "Código promocional FFN ·", "ar": "الرمز الترويجي FFN ·"}
+_nvn = 0
+for _b in BOOKMAKERS:
+    if _b["code"] == "FFN":
+        continue
+    for _lg, _slug in (("fr", _b["slug"]), ("en", en_slug(_b)), ("es", es_slug(_b)), ("ar", ar_slug(_b))):
+        _p = os.path.join(OUT, _slug + ".html")
+        if not os.path.exists(_p):
+            continue
+        _t = _t0 = open(_p, encoding="utf-8").read()
+        _t = _t.replace(_COPY[_lg], _COPY[_lg].replace("FFN", _b["code"]))
+        _note = '<p class="vidnote" style="font-size:14px;opacity:.9">' + _VNOTE[_lg].format(name=_b["name"], code=_b["code"]) + '</p>'
+        _t = re.sub(r'(<div class="vidtext">.*?</h2><p>.*?</p>)', lambda m: m.group(1) + _note, _t, count=1, flags=re.S)
+        if _t != _t0:
+            open(_p, "w", encoding="utf-8").write(_t); _nvn += 1
+print(f"  code propre au bookmaker (pied de page + note video) : {_nvn} page(s)")
+
+
 
 
 
@@ -10379,6 +10838,8 @@ def appli_page():
         bks.append({"n": b["name"], "c": b["code"], "s": b["site"], "a": [[l, u] for l, u in b["apps"]],
                     "bf": home_bonus(b, "fr"), "be": home_bonus(b, "en"), "l": logo, "col": BRAND.get(b["slug"], "#333"),
                     "gf": b["slug"] + ".html", "ge": en_slug(b) + ".html", "tg": APK_TG.get(b["name"], "")})
+        if b["name"] in JOIN_APK:   # lot 5 : Afroparie = un seul bouton, celui de l'appli (libellé JOIN_APK ; le lien mène au fichier de l'appli)
+            bks[-1]["j"] = [JOIN_APK[b["name"]]["fr"], JOIN_APK[b["name"]]["en"]]
     lo, hi = _DLA_NOW - datetime.timedelta(hours=3), _DLA_NOW + datetime.timedelta(hours=40)
     ms = sorted([m for m in MATCHS if lo <= m["dt"] <= hi], key=lambda x: x["dt"])[:14]
     if len(ms) < 3:   # rien a venir : on montre les derniers pronos (avec resultat)
@@ -10400,13 +10861,13 @@ def appli_page():
 <meta name="description" content="Toutes les applis de paris avec le code promo FFN, les pronostics du jour et le VIP Cousin Marc, dans une seule page.">
 <meta name="robots" content="noindex,follow"><link rel="canonical" href="https://cousinmarc-pronostic.com/codes-promo.html">
 <meta property="og:title" content="Cousin Marc · toutes les applis de paris + pronos du jour">
-<meta property="og:description" content="Télécharge les applis avec le code FFN, vois les pronos du jour, rejoins le VIP.">
+<meta property="og:description" content="Télécharge les applis avec le code promo FFN, vois les pronos du jour, rejoins le VIP.">
 <meta property="og:image" content="https://cousinmarc-pronostic.com/logo-cm-96.png">
-<meta name="theme-color" content="#0b0f14"><link rel="icon" href="logo-cm-96.png">
+<meta name="theme-color" content="#F1F4F8"><link rel="icon" href="logo-cm-96.png">
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#0b0f14;--card:#141a22;--line:#232c38;--tx:#eef2f6;--mu:#9aa6b5;--gold:#fbbf24;--act:#f97316;--ok:#22c55e;--ko:#ef4444}
+:root{--bg:#F1F4F8;--card:#FFFFFF;--line:#DDE4EE;--tx:#14243A;--mu:#56667C;--gold:#8A5F0B;--brand:#F2B544;--act:#16A36A;--ok:#0D7A4E;--ko:#B53434;color-scheme:light}
 html,body{background:var(--bg);color:var(--tx);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 body{padding:0 0 calc(76px + env(safe-area-inset-bottom))}
 a{color:inherit;text-decoration:none}
@@ -10416,37 +10877,37 @@ a{color:inherit;text-decoration:none}
 .share{margin-left:auto;border:1px solid var(--line);background:var(--card);color:var(--tx);border-radius:999px;padding:8px 12px;font-size:13px;cursor:pointer}
 .pane{display:none;padding:6px 14px 10px}.pane.on{display:block}
 h2{font-size:18px;margin:8px 2px 4px}.lead{color:var(--mu);font-size:13.5px;margin:0 2px 12px}
-.ffn{display:flex;align-items:center;justify-content:space-between;gap:10px;background:linear-gradient(135deg,#1d1606,#141a22);border:1px solid #5b4310;border-radius:14px;padding:12px 14px;margin-bottom:12px}
-.ffn span{font-size:13px;color:var(--mu)}.ffn strong{display:block;color:var(--gold);font-size:26px;letter-spacing:2px}
+.ffn{display:flex;align-items:center;justify-content:space-between;gap:10px;background:linear-gradient(135deg,#FDF4DE,#FFFFFF);border:1px solid #F2B544;border-radius:14px;padding:12px 14px;margin-bottom:12px}
+.ffn span{font-size:13px;color:var(--mu)}.ffn strong{display:block;color:var(--tx);font-size:26px;letter-spacing:2px}
 .search{width:100%;background:var(--card);border:1px solid var(--line);color:var(--tx);border-radius:12px;padding:11px 13px;font-size:15px;margin-bottom:10px}
 .bk{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:10px}
 .bkh{display:flex;align-items:center;gap:10px}
-.lg{width:44px;height:44px;border-radius:10px;flex:none;display:grid;place-items:center;font-weight:800;font-size:15px;overflow:hidden}
-.lg img{width:44px;height:44px;object-fit:cover}
+.lg{width:44px;height:44px;border-radius:11px;flex:none;display:grid;place-items:center;font-weight:800;font-size:15px;overflow:hidden;background:#fff!important;color:#14243A;border:1px solid #DDE4EE;box-shadow:0 1px 2px rgba(20,36,58,.10),0 6px 12px -8px rgba(20,36,58,.35)}
+.lg img{width:100%;height:100%;object-fit:contain;padding:3px;display:block}
 .bkh b{font-size:16px}.bkh p{color:var(--mu);font-size:13px}
 .code{display:flex;align-items:center;gap:8px;margin:10px 0}
 .code em{font-style:normal;color:var(--mu);font-size:13px}
-.code strong{color:var(--gold);font-size:18px;letter-spacing:1px}
+.code strong{color:var(--tx);font-size:18px;letter-spacing:1px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;border-radius:11px;padding:0 14px;font-weight:700;font-size:14.5px;border:0;cursor:pointer}
-.cp{margin-left:auto;background:transparent;border:1.5px solid var(--gold);color:var(--gold);min-height:38px;padding:0 12px}
+.cp{margin-left:auto;background:#FFFFFF;border:1.5px solid var(--brand);color:var(--tx);min-height:38px;padding:0 12px}
 .row{display:flex;gap:8px;flex-wrap:wrap}.row .btn{flex:1 1 120px}
-.go{background:var(--act);color:#fff}.tga{flex:1 1 100%;background:#229ED9;color:#fff}.dl{background:#1f2937;color:var(--tx);border:1px solid var(--line)}
+.go{background:var(--act);color:var(--tx)}.tga{flex:1 1 100%;background:#229ED9;color:var(--tx)}.dl{background:#FFFFFF;color:var(--tx);border:1px solid #C9D3E1}
 .mini{display:block;text-align:center;color:var(--mu);font-size:12.5px;margin-top:8px;text-decoration:underline}
 .m{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:10px}
 .mt{color:var(--mu);font-size:12.5px;display:flex;justify-content:space-between;gap:8px}
 .mn{font-weight:700;font-size:15.5px;margin:5px 0}
-.mp{display:flex;align-items:center;gap:8px;background:#0f141b;border-radius:10px;padding:8px 10px}
+.mp{display:flex;align-items:center;gap:8px;background:#F1F4F8;border-radius:10px;padding:8px 10px}
 .mp span{flex:1}.mp b{color:var(--gold)}
-.st{font-size:12px;font-weight:700;border-radius:999px;padding:2px 8px;background:#1f2937;color:var(--mu)}
-.st.win{background:#0f2e1b;color:var(--ok)}.st.lose{background:#2e1212;color:var(--ko)}.st.live{background:#2e1f07;color:var(--gold)}
+.st{font-size:12px;font-weight:700;border-radius:999px;padding:2px 8px;background:#F1F4F8;color:var(--mu)}
+.st.win{background:#E7F6EF;color:var(--ok)}.st.lose{background:#FBEBEB;color:var(--ko)}.st.live{background:#FDF4DE;color:var(--gold)}
 .plan{display:flex;align-items:center;justify-content:space-between;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px 14px;margin-bottom:9px}
 .plan b{font-size:15.5px}.plan span{color:var(--mu);font-size:13px;display:block}.plan strong{color:var(--gold);font-size:16px;text-align:right}
-.plan.best{border-color:#5b4310}
-.tabs{position:fixed;left:0;right:0;bottom:0;display:flex;background:#0e131a;border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom));z-index:5}
+.plan.best{border:2px solid #16A36A}
+.tabs{position:fixed;left:0;right:0;bottom:0;display:flex;background:#FFFFFF;border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom));z-index:5}
 .tabs button{flex:1;background:none;border:0;color:var(--mu);font-size:12px;font-weight:600;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 0;border-radius:10px;cursor:pointer}
-.tabs button i{font-style:normal;font-size:21px}.tabs button.on{color:var(--gold);background:#161d27}
+.tabs button i{font-style:normal;line-height:0}.tabs button svg{display:block;width:30px;height:30px}.tabs button.on{color:var(--tx);background:#F1F4F8}
 .foot{color:var(--mu);font-size:12px;text-align:center;padding:14px 10px 4px}
-.toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);background:var(--gold);color:#111;font-weight:700;border-radius:999px;padding:9px 16px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
+.toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);background:var(--brand);color:#14243A;font-weight:700;border-radius:999px;padding:9px 16px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:9}
 .toast.on{opacity:1}
 .empty{color:var(--mu);text-align:center;padding:20px}
 </style></head><body>
@@ -10458,7 +10919,7 @@ h2{font-size:18px;margin:8px 2px 4px}.lead{color:var(--mu);font-size:13.5px;marg
 <section class="pane" id="p-vip"><h2 id="t-vh"></h2><p class="lead" id="t-vl"></p><div id="plans"></div>
 <div class="row" style="margin-top:6px"><a class="btn go" id="vipgo" href="#"></a></div><a class="mini" id="vipmore" href="#"></a></section>
 <p class="foot" id="t-foot"></p>
-<nav class="tabs"><button type="button" class="on" data-p="apps"><i>📱</i><span id="t-ta"></span></button><button type="button" data-p="pronos"><i>⚽</i><span id="t-tp"></span></button><button type="button" data-p="vip"><i>👑</i><span id="t-tv"></span></button></nav>
+<nav class="tabs"><button type="button" class="on" data-p="apps"><i>""" + _svgi("codes", 30, "") + """</i><span id="t-ta"></span></button><button type="button" data-p="pronos"><i>""" + _svgi("prono", 30, "") + """</i><span id="t-tp"></span></button><button type="button" data-p="vip"><i>""" + _svgi("vip", 30, "") + """</i><span id="t-tv"></span></button></nav>
 <div class="toast" id="toast"></div>
 <script>var D=""" + data + """;
 (function(){
@@ -10468,14 +10929,14 @@ var EN=lc!=="fr"&&!/^(ar|wo|ln|sw)$/.test(lc)?1:0;if(/[?&]lang=en/.test(location
 var T=EN?{sub:"Betting apps + today's picks",share:"📤 Share",code:"My promo code on every app",copy:"Copy",copied:"Code copied ✔",q:"Search a bookmaker…",
  join:"Sign up",app:"Download",tga:"📥 Get the app (Android) in Telegram",site:"Open site",guide:"How to sign up with the code",ph:"Today's picks",pl:"My predictions for today and tomorrow. Tap a match for the full analysis.",
  soon:"Upcoming",live:"In play",win:"✅ Won",lose:"❌ Lost",vh:"Cousin Marc VIP",vl:"Higher odds every day, sent privately on Telegram. Pay with Mobile Money or crypto.",
- plans:{w1:"7 days",m1:"1 month",m3:"3 months",y1:"1 year"},best:"Best price",vipgo:"Join the VIP on Telegram",vipmore:"See the VIP page (payment, proof)",
- foot:"18+ · Bet responsibly, only what you can afford to lose.",ta:"Apps",tp:"Picks",tv:"VIP",none:"No match found.",nom:"New picks are coming soon.",
+ plans:{m1:"1 month",m3:"3 months",y1:"1 year"},best:"Best price",vipgo:"Join the VIP on Telegram",vipmore:"See the VIP page (payment, proof)",
+ foot:"Bet responsibly, only what you can afford to lose.",ta:"Apps",tp:"Picks",tv:"VIP",none:"No match found.",nom:"New picks are coming soon.",
  msg:"All betting apps with the FFN promo code + Cousin Marc's picks of the day. Open the bot and tap 📱 Applis & Pronos 👉 "}
 :{sub:"Applis de paris + pronos du jour",share:"📤 Partager",code:"Mon code promo sur toutes les applis",copy:"Copier",copied:"Code copié ✔",q:"Chercher un bookmaker…",
  join:"S'inscrire",app:"Télécharger",tga:"📥 Avoir l'appli (Android) dans Telegram",site:"Ouvrir le site",guide:"Comment s'inscrire avec le code",ph:"Pronos du jour",pl:"Mes pronostics d'aujourd'hui et de demain. Touche un match pour l'analyse complète.",
  soon:"À venir",live:"En cours",win:"✅ Gagné",lose:"❌ Perdu",vh:"VIP Cousin Marc",vl:"Des cotes plus fortes chaque jour, envoyées en privé sur Telegram. Paiement Mobile Money ou crypto.",
- plans:{w1:"7 jours",m1:"1 mois",m3:"3 mois",y1:"1 an"},best:"Meilleur prix",vipgo:"Rejoindre le VIP sur Telegram",vipmore:"Voir la page VIP (paiement, preuves)",
- foot:"18+ · Parie de façon responsable, seulement ce que tu peux te permettre de perdre.",ta:"Applis",tp:"Pronos",tv:"VIP",none:"Aucun bookmaker trouvé.",nom:"Les prochains pronos arrivent bientôt.",
+ plans:{m1:"1 mois",m3:"3 mois",y1:"1 an"},best:"Meilleur prix",vipgo:"Rejoindre le VIP sur Telegram",vipmore:"Voir la page VIP (paiement, preuves)",
+ foot:"Parie de façon responsable, seulement ce que tu peux te permettre de perdre.",ta:"Applis",tp:"Pronos",tv:"VIP",none:"Aucun bookmaker trouvé.",nom:"Les prochains pronos arrivent bientôt.",
  msg:"Toutes les applis de paris avec le code promo FFN + les pronos du jour de Cousin Marc. Ouvre le bot et touche 📱 Applis & Pronos 👉 "};
 document.documentElement.lang=EN?"en":"fr";
 function $(i){return document.getElementById(i)}
@@ -10496,7 +10957,7 @@ function bkHtml(b){var lg=b.l?'<img src="'+b.l+'" alt="" loading="lazy" width="4
  return '<article class="bk" data-n="'+esc(b.n.toLowerCase())+'"><div class="bkh"><span class="lg" style="background:'+b.col+'">'+lg+'</span><div><b translate="no">'+esc(b.n)+'</b><p>'+esc(EN?b.be:b.bf)+'</p></div></div>'
  +'<div class="code"><em>Code</em><strong translate="no">'+esc(b.c)+'</strong><button class="btn cp" type="button" data-copy="'+esc(b.c)+'">'+T.copy+'</button></div>'
  +(b.tg?'<div class="row" style="margin-bottom:8px"><a class="btn tga" data-u="'+esc(b.tg)+'" href="'+esc(b.tg)+'">'+T.tga+'</a></div>':'')
- +'<div class="row"><a class="btn go" data-u="'+esc(b.s)+'" href="'+esc(b.s)+'">'+T.join+'</a>'+apps+'</div>'
+ +'<div class="row"><a class="btn go" data-u="'+esc(b.s)+'" href="'+esc(b.s)+'">'+(b.j?esc(EN?b.j[1]:b.j[0]):T.join)+'</a>'+(b.j?'':apps)+'</div>'
  +'<a class="mini" data-u="'+esc(EN?b.ge:b.gf)+'" href="'+esc(EN?b.ge:b.gf)+'">'+T.guide+'</a></article>'}
 $("bks").innerHTML=D.bk.map(bkHtml).join("");
 $("q").addEventListener("input",function(){var v=this.value.trim().toLowerCase(),n=0;document.querySelectorAll(".bk").forEach(function(e){var s=!v||e.dataset.n.indexOf(v)>-1;e.hidden=!s;if(s)n++});
@@ -10527,3 +10988,37 @@ if(inTg){tg.ready();tg.expand();try{tg.setHeaderColor("#0b0f14");tg.setBackgroun
 
 open(os.path.join(OUT, APPLI_SLUG), "w", encoding="utf-8").write(appli_page())
 print("  mini-app Telegram :", APPLI_SLUG)
+
+
+# ---------------------------------------------------------------- Annee : plus jamais en dur (refonte phase 1, 17/12/2026)
+# Les libelles « 2026 » qui ne sont PAS des dates (titres, h1, meta, FAQ : « code promo 1xBet 2026 », « en 2026 », © 2026)
+# suivent l'annee en cours. Les dates calendaires (« 26 novembre 2026 », « November 26, 2026 », « 2026-06-17 »), les liens et
+# les identifiants (…-2026.html) ne sont jamais touches.
+_MOIS = ("janvier|février|fevrier|mars|avril|mai|juin|juillet|août|aout|septembre|octobre|novembre|décembre|decembre|janv|févr|avr|juil|sept|oct|nov|déc|dec|"
+         "january|february|march|april|may|june|july|august|september|october|november|december|jan|feb|mar|apr|jun|jul|aug|sep|"
+         "enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre|"
+         "يناير|فبراير|مارس|أبريل|مايو|يونيو|يوليو|أغسطس|سبتمبر|أكتوبر|نوفمبر|ديسمبر")
+_APRES_MOIS = re.compile(r"(?:%s)\.?\s+(?:de\s+)?$|\d,?\s+(?:de\s+)?$" % _MOIS, re.I)
+_AN_RX = re.compile(r"(?<![\w/\-.])2026(?![\d/\-]|\.\d)")
+
+def rouler_annee(texte, annee):
+    """Remplace 2026 par `annee` dans les libelles d'annee ; renvoie (texte, nombre_de_remplacements)."""
+    n = [0]
+    def _r(m):
+        if _APRES_MOIS.search(texte[max(0, m.start() - 30):m.start()]):
+            return m.group(0)
+        n[0] += 1
+        return annee
+    return _AN_RX.sub(_r, texte), n[0]
+
+_AN = str(_NOW.year)
+_nan = 0
+if _AN != "2026":
+    for _f in os.listdir(OUT):
+        if _f.endswith(".html"):
+            _p = os.path.join(OUT, _f)
+            _t0 = open(_p, encoding="utf-8").read()
+            _t, _k = rouler_annee(_t0, _AN)
+            if _k:
+                open(_p, "w", encoding="utf-8").write(_t); _nan += _k
+print(f"  annee en cours ({_AN}) : {_nan} libelle(s) d'annee mis a jour")

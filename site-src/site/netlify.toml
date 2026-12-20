@@ -3808,6 +3808,24 @@
   force = true
 
 [[redirects]]
+  from = "/predictions-archives-2026-10"
+  to = "/predictions-archives-2026-10.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/predictions-archives-2026-11"
+  to = "/predictions-archives-2026-11.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/predictions-archives-2026-12"
+  to = "/predictions-archives-2026-12.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/predictions"
   to = "/predictions.html"
   status = 301
@@ -3816,6 +3834,12 @@
 [[redirects]]
   from = "/premier-league-predictions"
   to = "/premier-league-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/promo-code-guide"
+  to = "/promo-code-guide.html"
   status = 301
   force = true
 
@@ -7474,6 +7498,24 @@
   force = true
 
 [[redirects]]
+  from = "/pronosticos-archivo-2026-10"
+  to = "/pronosticos-archivo-2026-10.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronosticos-archivo-2026-11"
+  to = "/pronosticos-archivo-2026-11.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronosticos-archivo-2026-12"
+  to = "/pronosticos-archivo-2026-12.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronosticos"
   to = "/pronosticos.html"
   status = 301
@@ -7482,6 +7524,42 @@
 [[redirects]]
   from = "/pronostics-ar"
   to = "/pronostics-ar.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostics-archives-2026-10-ar"
+  to = "/pronostics-archives-2026-10-ar.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostics-archives-2026-10"
+  to = "/pronostics-archives-2026-10.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostics-archives-2026-11-ar"
+  to = "/pronostics-archives-2026-11-ar.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostics-archives-2026-11"
+  to = "/pronostics-archives-2026-11.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostics-archives-2026-12-ar"
+  to = "/pronostics-archives-2026-12-ar.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostics-archives-2026-12"
+  to = "/pronostics-archives-2026-12.html"
   status = 301
   force = true
 
