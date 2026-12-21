@@ -3758,9 +3758,9 @@ def actualites_page():
 </body></html>"""
 
 COUPON_FAQ_FR = [
-    ("Où trouver un coupon 1xBet gratuit aujourd'hui ?", "Sur cette page : je publie chaque matin mon coupon Côte de 2 du jour, gratuit, avec une cote totale autour de 2. Il est aussi envoyé sur ma chaîne Telegram."),
+    ("Où trouver un coupon 1xBet gratuit aujourd'hui ?", "Sur cette page : mon coupon Côte de 2, gratuit, avec une cote totale autour de 2. Le coupon s'affiche ici lorsqu'il est disponible pour la journée, et il est aussi envoyé sur ma chaîne Telegram."),
     ("Comment charger un code coupon sur 1xBet ?", "Ouvre 1xBet, va dans le coupon de paris, choisis « Charger un coupon » (ou « Code du coupon »), colle le code puis valide : les matchs s'ajoutent à ton ticket. Vérifie la mise avant de confirmer."),
-    ("Quand est publié le coupon de demain ?", "Le coupon du lendemain est publié le matin même, une fois les compositions et les cotes stables. Les analyses des gros matchs de demain sont déjà en ligne plus bas sur cette page."),
+    ("Quand est publié le coupon de demain ?", "Il n'y a pas d'heure fixe : un coupon n'est publié que le jour même, une fois les compositions et les cotes stables, et il s'affiche ici lorsqu'il est disponible pour la journée. Les analyses des gros matchs de demain sont déjà en ligne plus bas sur cette page."),
     ("Un coupon score exact gratuit, ça vaut le coup ?", "Le score exact paie gros mais se trompe très souvent. Je ne le mets jamais dans la Côte de 2 : si tu en joues un, garde une toute petite mise."),
 ]
 
@@ -3793,9 +3793,9 @@ def combine_html(wrap=True):
     return f'<section id="combine-week-end">{inner}</section>' if wrap else inner
 
 COUPON_FAQ_EN = [
-    ("Where can I find a free 1xBet booking code today?", "On this page: every morning I post my free odds of 2 slip, with total odds around 2. It is also sent on my Telegram channel."),
+    ("Where can I find a free 1xBet booking code today?", "On this page: my free odds of 2 slip, with total odds around 2. The slip appears here when it is available for the day, and it is also sent on my Telegram channel."),
     ("How do I load a booking code on 1xBet?", "Open 1xBet, go to the bet slip, choose 'Load booking code', paste the code and confirm: the selections are added to your ticket. Check your stake before placing the bet."),
-    ("When is tomorrow's slip posted?", "Tomorrow's slip is posted the same morning, once line-ups and odds are stable. The analyses of tomorrow's big matches are already on this page."),
+    ("When is tomorrow's slip posted?", "There is no fixed time: a slip is only posted on the day itself, once line-ups and odds are stable, and it appears here when it is available for the day. The analyses of tomorrow's big matches are already on this page."),
     ("Are free correct score tips worth it?", "Correct scores pay big but are wrong very often. I never put them in the odds of 2: if you play one, keep a very small stake."),
 ]
 
@@ -3833,7 +3833,7 @@ def cote_de_2_page():
     faq_html = "".join(f"<details><summary>{html.escape(q)}</summary><p>{html.escape(a)}</p></details>" for q, a in COUPON_FAQ_FR)
     return head(
         "Coupon 1xBet gratuit du jour : la côte de 2 | Cousin Marc",
-        "Coupon 1xBet gratuit aujourd'hui : ma côte de 2 du jour, publiée chaque matin, et les matchs d'aujourd'hui et de demain analysés. Code promo FFN.",
+        "Coupon 1xBet gratuit aujourd'hui : ma côte de 2, affichée ici lorsqu'elle est disponible pour la journée, et les matchs d'aujourd'hui et de demain analysés. Code promo FFN.",
         f"{BASE}/cote-de-2.html", f'<script type="application/ld+json">{faq}</script>', nav=nav_fr(en="odds-of-2.html", es="cuota-de-2.html", ar="cote-2-ar.html"), alternates=(f"{BASE}/cote-de-2.html", f"{BASE}/odds-of-2.html", f"{BASE}/cuota-de-2.html", f"{BASE}/cote-2-ar.html")) + f"""
 <header class="hero" style="padding:30px 0 20px"><div class="wrap">
 <p class="eyebrow">⚽ Coupon 1xBet gratuit du jour</p>
@@ -3842,7 +3842,7 @@ def cote_de_2_page():
 <main class="wrap">
 <section style="border-bottom:none;padding-top:20px">
 {cote2_history_html("fr","Coupon Cote de 2 de Cousin Marc")}
-<p style="text-align:center;color:var(--mist);font-size:14px;margin-top:12px">📅 Coupon mis à jour chaque matin</p>
+<p style="text-align:center;color:var(--mist);font-size:14px;margin-top:12px">📅 Le coupon s'affiche ici lorsqu'il est disponible pour la journée.</p>
 <div class="btnrow" style="margin-top:20px">
 <a class="cta" href="{onex}" rel="sponsored nofollow" data-c2-jouer hidden>🌐 Jouer ce coupon</a>
 <a class="cta alt" href="https://t.me/marc_prono" rel="nofollow">✈️ Telegram</a>
@@ -3850,7 +3850,7 @@ def cote_de_2_page():
 </section>
 <section>
 <h2><span class="num">●</span> Coupon 1xBet gratuit aujourd'hui</h2>
-<p>Le coupon ci-dessus, c'est <b>mon coupon gratuit du jour</b> : un combiné de quelques matchs que j'ai analysés, avec une cote totale autour de 2. Il est publié <b>chaque matin</b>, ici et sur ma chaîne Telegram. Pas besoin de payer ni de s'abonner pour l'avoir.</p>
+<p>La Côte de 2, c'est <b>mon coupon gratuit</b> : un combiné de quelques matchs que j'ai analysés, avec une cote totale autour de 2. Le coupon s'affiche ici lorsqu'il est disponible pour la journée, et il est aussi envoyé sur ma chaîne Telegram. Pas besoin de payer ni de s'abonner pour l'avoir.</p>
 <p>Tu peux le jouer sur 1xBet, mais aussi sur Melbet, Paripesa ou WinWin : les matchs sont les mêmes, seules les cotes changent un peu d'un bookmaker à l'autre.</p>
 </section>
 {combine_html()}
@@ -3872,7 +3872,7 @@ def cote_de_2_page():
 </section>
 <section>
 <h2><span class="num">●</span> Et le coupon de demain ?</h2>
-<p>Le coupon de demain est publié <b>demain matin</b>, quand les compositions et les cotes sont plus sûres. En attendant, les analyses des gros matchs de demain sont déjà dans la liste plus haut. Pour être prévenu dès la publication, rejoins mon <a href="https://t.me/marc_prono" rel="nofollow">Telegram</a>.</p>
+<p>Le coupon de demain n'est jamais publié à l'avance : il s'affiche ici le jour même, lorsqu'il est disponible, quand les compositions et les cotes sont plus sûres. En attendant, les analyses des gros matchs de demain sont déjà dans la liste plus haut. Pour être prévenu dès la publication, rejoins mon <a href="https://t.me/marc_prono" rel="nofollow">Telegram</a>.</p>
 </section>
 <section>
 <h2><span class="num">●</span> Score exact gratuit : mon avis</h2>
@@ -3880,7 +3880,7 @@ def cote_de_2_page():
 </section>
 <section>
 <h2><span class="num">●</span> C'est quoi la « Côte de 2 » ?</h2>
-<p>La « Côte de 2 », c'est un coupon combiné dont la cote totale tourne autour de 2. L'idée est simple : viser un gain régulier en doublant ta mise, avec un risque maîtrisé. Chaque matin, je publie ici mon coupon du jour. Mes résultats, gagnés comme perdus, sont sur la page <a href="resultats.html">Résultats</a>.</p>
+<p>La « Côte de 2 », c'est un coupon combiné dont la cote totale tourne autour de 2. L'idée est simple : viser un gain régulier en doublant ta mise, avec un risque maîtrisé. Le coupon s'affiche ici lorsqu'il est disponible pour la journée. Mes résultats, gagnés comme perdus, sont sur la page <a href="resultats.html">Résultats</a>.</p>
 </section>
 <section>
 <h2><span class="num">●</span> Questions fréquentes</h2>
@@ -4786,7 +4786,7 @@ def odds_of_2_page_en():
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in COUPON_FAQ_EN]}, ensure_ascii=False)
     return head(
         "Free 1xBet Booking Code Today: Odds of 2 | Cousin Marc",
-        "Free 1xBet booking code today: my odds of 2 slip, posted every morning, plus today's and tomorrow's big matches with my predictions. Promo code FFN.",
+        "Free 1xBet booking code today: my odds of 2 slip, shown here when it is available for the day, plus today's and tomorrow's big matches with my predictions. Promo code FFN.",
         f"{BASE}/odds-of-2.html", f'<script type="application/ld+json">{faq}</script>', nav=nav_en(fr="cote-de-2.html", es="cuota-de-2.html", ar="cote-2-ar.html"), lang="en",
         alternates=(f"{BASE}/cote-de-2.html", f"{BASE}/odds-of-2.html", f"{BASE}/cuota-de-2.html", f"{BASE}/cote-2-ar.html")) + f"""
 <header class="hero" style="padding:30px 0 20px"><div class="wrap">
@@ -4796,7 +4796,7 @@ def odds_of_2_page_en():
 <main class="wrap">
 <section style="border-bottom:none;padding-top:20px">
 {cote2_history_html("en","Cousin Marc Odds of 2 coupon")}
-<p style="text-align:center;color:var(--mist);font-size:14px;margin-top:12px">📅 Coupon updated every morning</p>
+<p style="text-align:center;color:var(--mist);font-size:14px;margin-top:12px">📅 The slip appears here when it is available for the day.</p>
 <div class="btnrow" style="margin-top:20px">
 <a class="cta" href="{onex}" rel="sponsored nofollow" data-c2-jouer hidden>🌐 Play this coupon</a>
 <a class="cta alt" href="https://t.me/marc_prono" rel="nofollow">✈️ Telegram</a>
@@ -4804,7 +4804,7 @@ def odds_of_2_page_en():
 </section>
 <section>
 <h2><span class="num">●</span> Free 1xBet booking code today</h2>
-<p>The slip above is <b>my free coupon of the day</b>: a short accumulator of matches I have analysed, with total odds around 2. It is posted <b>every morning</b>, here and on my Telegram channel. No payment, no subscription needed.</p>
+<p>The Odds of 2 is <b>my free coupon</b>: a short accumulator of matches I have analysed, with total odds around 2. The slip appears here when it is available for the day, and it is also sent on my Telegram channel. No payment, no subscription needed.</p>
 <p>You can play it on 1xBet, but also on Melbet, Paripesa or WinWin: the matches are the same, only the odds change slightly from one bookmaker to another.</p>
 </section>
 <section>
@@ -4825,7 +4825,7 @@ def odds_of_2_page_en():
 </section>
 <section>
 <h2><span class="num">●</span> What about tomorrow's slip?</h2>
-<p>Tomorrow's slip is posted <b>tomorrow morning</b>, when line-ups and odds are more reliable. Meanwhile, the analyses of tomorrow's big matches are already in the list above. To be notified as soon as it is out, join my <a href="https://t.me/marc_prono" rel="nofollow">Telegram</a>.</p>
+<p>Tomorrow's slip is never posted in advance: it appears here on the day itself, when it is available, once line-ups and odds are more reliable. Meanwhile, the analyses of tomorrow's big matches are already in the list above. To be notified as soon as it is out, join my <a href="https://t.me/marc_prono" rel="nofollow">Telegram</a>.</p>
 </section>
 <section>
 <h2><span class="num">●</span> Free correct score tips: my opinion</h2>
@@ -4833,7 +4833,7 @@ def odds_of_2_page_en():
 </section>
 <section>
 <h2><span class="num">●</span> What is the "Odds of 2"?</h2>
-<p>The "Odds of 2" is an accumulator coupon whose total odds are around 2. The idea is simple: aim for a steady win by doubling your stake, with controlled risk. Every morning, I post my coupon of the day here. My results, won and lost, are on the <a href="results.html">results page</a>.</p>
+<p>The "Odds of 2" is an accumulator coupon whose total odds are around 2. The idea is simple: aim for a steady win by doubling your stake, with controlled risk. The slip appears here when it is available for the day. My results, won and lost, are on the <a href="results.html">results page</a>.</p>
 </section>
 <section>
 <h2><span class="num">●</span> Frequently asked questions</h2>
@@ -5005,7 +5005,7 @@ def cuota_de_2_page_es():
     onex = next(b["site"] for b in BOOKMAKERS if b["slug"]=="code-promo-1xbet")
     return head(
         "Cuota de 2 del día: el boleto de Cousin Marc",
-        "El boleto Cuota de 2 del día de Cousin Marc: una apuesta combinada con una cuota cercana a 2, publicada cada mañana. Código promocional FFN.",
+        "El boleto Cuota de 2 del día de Cousin Marc: una apuesta combinada con una cuota cercana a 2, que se muestra aquí cuando está disponible para el día. Código promocional FFN.",
         f"{BASE}/cuota-de-2.html", nav=nav_es(fr="cote-de-2.html", en="odds-of-2.html", ar="cote-2-ar.html"), lang="es",
         alternates=(f"{BASE}/cote-de-2.html", f"{BASE}/odds-of-2.html", f"{BASE}/cuota-de-2.html", f"{BASE}/cote-2-ar.html")) + f"""
 <header class="hero" style="padding:30px 0 20px"><div class="wrap">
@@ -5015,7 +5015,7 @@ def cuota_de_2_page_es():
 <main class="wrap">
 <section style="border-bottom:none;padding-top:20px">
 {cote2_history_html("es","Boleto Cuota de 2 de Cousin Marc")}
-<p style="text-align:center;color:var(--mist);font-size:14px;margin-top:12px">📅 Boleto actualizado cada mañana</p>
+<p style="text-align:center;color:var(--mist);font-size:14px;margin-top:12px">📅 El boleto se muestra aquí cuando está disponible para el día.</p>
 <div class="btnrow" style="margin-top:20px">
 <a class="cta" href="{onex}" rel="sponsored nofollow" data-c2-jouer hidden>🌐 Jugar este boleto</a>
 <a class="cta alt" href="https://t.me/marc_prono" rel="nofollow">✈️ Telegram</a>
@@ -5023,7 +5023,7 @@ def cuota_de_2_page_es():
 </section>
 <section>
 <h2><span class="num">●</span> ¿Qué es la «Cuota de 2»?</h2>
-<p>La «Cuota de 2» es un boleto combinado cuya cuota total ronda el 2. La idea es sencilla: buscar una ganancia regular duplicando tu apuesta, con un riesgo controlado. Cada mañana publico aquí mi boleto del día.</p>
+<p>La «Cuota de 2» es un boleto combinado cuya cuota total ronda el 2. La idea es sencilla: buscar una ganancia regular duplicando tu apuesta, con un riesgo controlado. El boleto se muestra aquí cuando está disponible para el día.</p>
 </section>
 <section>
 <h2><span class="num">●</span> Juega con el código promocional</h2>
@@ -5426,7 +5426,7 @@ def cote_de_2_page_ar():
     onex = next(b["site"] for b in BOOKMAKERS if b["slug"]=="code-promo-1xbet")
     return head(
         "رهان بضعف 2 لليوم: قسيمة Cousin Marc",
-        "قسيمة «رهان بضعف 2» اليومية من Cousin Marc: رهان مركّب باحتمال قريب من 2، يُنشَر كل صباح. الرمز الترويجي FFN.",
+        "قسيمة «رهان بضعف 2» اليومية من Cousin Marc: رهان مركّب باحتمال قريب من 2، يظهر هنا عندما يكون متاحًا لهذا اليوم. الرمز الترويجي FFN.",
         f"{BASE}/cote-2-ar.html", nav=nav_ar(fr="cote-de-2.html", en="odds-of-2.html", es="cuota-de-2.html"), lang="ar",
         alternates=(f"{BASE}/cote-de-2.html", f"{BASE}/odds-of-2.html", f"{BASE}/cuota-de-2.html", f"{BASE}/cote-2-ar.html")) + f"""
 <header class="hero" style="padding:30px 0 20px"><div class="wrap">
@@ -5436,7 +5436,7 @@ def cote_de_2_page_ar():
 <main class="wrap">
 <section style="border-bottom:none;padding-top:20px">
 {cote2_history_html("ar","قسيمة رهان بضعف 2 من Cousin Marc")}
-<p style="text-align:center;color:var(--mist);font-size:14px;margin-top:12px">📅 القسيمة تُحدَّث كل صباح</p>
+<p style="text-align:center;color:var(--mist);font-size:14px;margin-top:12px">📅 تظهر القسيمة هنا عندما تكون متاحة لهذا اليوم.</p>
 <div class="btnrow" style="margin-top:20px">
 <a class="cta" href="{onex}" rel="sponsored nofollow" data-c2-jouer hidden>🌐 العب هذه القسيمة</a>
 <a class="cta alt" href="https://t.me/marc_prono" rel="nofollow">✈️ Telegram</a>
@@ -5444,7 +5444,7 @@ def cote_de_2_page_ar():
 </section>
 <section>
 <h2><span class="num">●</span> ما هو «رهان بضعف 2»؟</h2>
-<p>«رهان بضعف 2» هو قسيمة مركّبة احتمالها الإجمالي قريب من 2. الفكرة بسيطة: استهداف ربح منتظم بمضاعفة رهانك، مع مخاطرة محسوبة. كل صباح، أنشر هنا قسيمة اليوم.</p>
+<p>«رهان بضعف 2» هو قسيمة مركّبة احتمالها الإجمالي قريب من 2. الفكرة بسيطة: استهداف ربح منتظم بمضاعفة رهانك، مع مخاطرة محسوبة. تظهر القسيمة هنا عندما تكون متاحة لهذا اليوم.</p>
 </section>
 <section>
 <h2><span class="num">●</span> العب بالرمز الترويجي</h2>
