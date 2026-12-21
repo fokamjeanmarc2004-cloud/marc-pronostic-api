@@ -5775,47 +5775,38 @@ def code_du_jour_html(lang):
 # « Jouer ce coupon » ne s'affichent que si ce coupon date d'aujourd'hui (heure du Cameroun). Sinon, ou si la date ne peut
 # pas etre verifiee (hors ligne, limite de l'API, sans JavaScript), un etat d'attente honnete s'affiche, sans image ni lien de jeu.
 C2_API = GH_BASE.replace("https://raw.githubusercontent.com/", "https://api.github.com/repos/").rsplit("/", 1)[0] + "/commits?path=cote2.jpg&per_page=1"
+C2_RAW = GH_BASE.rsplit("/", 1)[0]   # depot sans branche : l'image est chargee a la revision exacte (SHA du dernier depot)
 C2_L = {
-    "fr": {"wait": "Pas de coupon Côte de 2 vérifié pour aujourd'hui.", "last": "Le dernier coupon date du {d} : il n'est plus valable, ne le joue pas.",
-           "unk": "La date du dernier coupon n'a pas pu être vérifiée : il n'est donc pas affiché.", "next": "Le prochain coupon daté s'affichera ici dès sa publication, et sur Telegram.",
-           "ok": "Coupon du {d}", "chk": "Vérification du coupon du jour…"},
-    "en": {"wait": "No verified Odds of 2 coupon for today.", "last": "The last coupon is from {d}: it is no longer valid, do not play it.",
-           "unk": "The date of the last coupon could not be verified, so it is not shown.", "next": "The next dated coupon will appear here as soon as it is published, and on Telegram.",
-           "ok": "Coupon of {d}", "chk": "Checking today's coupon…"},
-    "es": {"wait": "No hay boleto Cuota de 2 verificado para hoy.", "last": "El último boleto es del {d}: ya no es válido, no lo juegues.",
-           "unk": "No se pudo verificar la fecha del último boleto, por eso no se muestra.", "next": "El próximo boleto con fecha aparecerá aquí en cuanto se publique, y en Telegram.",
-           "ok": "Boleto del {d}", "chk": "Verificando el boleto del día…"},
-    "ar": {"wait": "لا توجد قسيمة «ضعف 2» مؤكَّدة لليوم.", "last": "آخر قسيمة بتاريخ {d}: لم تعد صالحة، لا تلعبها.",
-           "unk": "تعذّر التحقق من تاريخ آخر قسيمة، لذلك لا تُعرض.", "next": "ستظهر القسيمة التالية المؤرَّخة هنا فور نشرها، وعلى تيليجرام.",
-           "ok": "قسيمة {d}", "chk": "جارٍ التحقق من قسيمة اليوم…"},
+    "fr": {"wait": "Pas de coupon Côte de 2 vérifié pour aujourd'hui.", "last": "Le dernier coupon a été mis en ligne le {d} : il n'est plus à jour, ne le joue pas.",
+           "unk": "La date de mise en ligne du dernier coupon n'a pas pu être vérifiée : il n'est donc pas affiché.", "next": "Le prochain coupon s'affichera ici dès sa mise en ligne, et sur Telegram.",
+           "ok": "Mis en ligne le {d} à {h} (heure du Cameroun). Vérifie la date des matchs sur le coupon avant de jouer.", "chk": "Vérification du coupon du jour…", "img": "Le coupon du jour n'a pas pu être chargé : il n'est donc pas affiché.",
+           "nojs": "Active JavaScript pour vérifier la date du coupon. Sans cette vérification, aucun coupon ni lien n'est proposé."},
+    "en": {"wait": "No verified Odds of 2 coupon for today.", "last": "The last coupon was posted on {d}: it is out of date, do not play it.",
+           "unk": "The posting date of the last coupon could not be verified, so it is not shown.", "next": "The next coupon will appear here as soon as it is posted, and on Telegram.",
+           "ok": "Posted on {d} at {h} (Cameroon time). Check the match dates on the coupon before playing.", "chk": "Checking today's coupon…", "img": "Today's coupon could not be loaded, so it is not shown.",
+           "nojs": "Turn on JavaScript to check the coupon date. Without this check, no coupon or link is offered."},
+    "es": {"wait": "No hay boleto Cuota de 2 verificado para hoy.", "last": "El último boleto se publicó el {d}: ya no está al día, no lo juegues.",
+           "unk": "No se pudo verificar la fecha de publicación del último boleto, por eso no se muestra.", "next": "El próximo boleto aparecerá aquí en cuanto se publique, y en Telegram.",
+           "ok": "Publicado el {d} a las {h} (hora de Camerún). Comprueba la fecha de los partidos en el boleto antes de jugar.", "chk": "Verificando el boleto del día…", "img": "No se pudo cargar el boleto del día, por eso no se muestra.",
+           "nojs": "Activa JavaScript para verificar la fecha del boleto. Sin esta verificación no se ofrece ningún boleto ni enlace."},
+    "ar": {"wait": "لا توجد قسيمة «ضعف 2» مؤكَّدة لليوم.", "last": "نُشرت آخر قسيمة في {d}: لم تعد محدَّثة، لا تلعبها.",
+           "unk": "تعذّر التحقق من تاريخ نشر آخر قسيمة، لذلك لا تُعرض.", "next": "ستظهر القسيمة التالية هنا فور نشرها، وعلى تيليجرام.",
+           "ok": "نُشرت في {d} الساعة {h} (بتوقيت الكاميرون). تحقّق من تاريخ المباريات على القسيمة قبل اللعب.", "chk": "جارٍ التحقق من قسيمة اليوم…", "img": "تعذّر تحميل قسيمة اليوم، لذلك لا تُعرض.",
+           "nojs": "فعّل JavaScript للتحقق من تاريخ القسيمة. بدون هذا التحقق لا تُعرض أي قسيمة ولا أي رابط."},
 }
-C2_JS = ("(function(){function go(){var bx=document.querySelectorAll('.c2box');if(!bx.length)return;"
-         "function j(t){return new Date(t+3600000).toISOString().slice(0,10)}"  # jour au Cameroun (UTC+1)
-         "function f(d){var x=j(Date.parse(d));return x.slice(8,10)+'/'+x.slice(5,7)+'/'+x.slice(0,4)}"
-         "function rendre(d,s){var frais=!!d&&!!s&&j(Date.parse(d))===j(Date.now());"
-         "bx.forEach(function(b){var L=JSON.parse(b.getAttribute('data-l')),im=b.querySelector('img'),at=b.querySelector('.c2-attente'),dt=b.querySelector('.c2-date');"
-         "if(frais){im.src=b.getAttribute('data-c2')+'?t='+s.slice(0,10);im.hidden=false;at.hidden=true;dt.textContent=L.ok.replace('{d}',f(d));dt.hidden=false;}"
-         "else{at.innerHTML='<b>'+L.wait+'</b><br>'+(d?L.last.replace('{d}',f(d)):L.unk)+'<br>'+L.next;at.hidden=false;im.hidden=true;dt.hidden=true;}});"
-         "document.querySelectorAll('[data-c2-jouer]').forEach(function(a){a.hidden=!frais});}"
-         "var K='cm_c2_v1',c=null;try{c=JSON.parse(localStorage.getItem(K))}catch(e){}"
-         "if(c&&Date.now()-c.t<600000){rendre(c.d,c.s);return}"
-         "if(!window.fetch){rendre(null,null);return}"
-         "fetch('" + C2_API + "',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(a){"
-         "var d=a&&a[0]&&a[0].commit&&a[0].commit.committer&&a[0].commit.committer.date,s=a&&a[0]&&a[0].sha;"
-         "if(d&&s){try{localStorage.setItem(K,JSON.stringify({t:Date.now(),d:d,s:s}))}catch(e){}}rendre(d||null,s||null);"
-         "}).catch(function(){rendre(null,null)})}"
-         "if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go()})();")
+# Correctif 21/12/2026 (v2) : l'image et le lien « Jouer » ne s'affichent qu'apres verification de la date ET du SHA du dernier
+# depot de cote2.jpg, image chargee a cette revision exacte ; retour en attente sur erreur, delai, minuit (Douala) ou onglet perime.
+C2_JS = r'''(function(){if(window.__cmC2)return;window.__cmC2=1;function go(){var bx=[].slice.call(document.querySelectorAll('.c2box'));if(!bx.length)return;var API=bx[0].getAttribute('data-api'),RAW=bx[0].getAttribute('data-raw'),K='cm_c2_v2',gen=0,cur=null,vu=0,tMin=null,tImg=null;function now(){return Date.now()}function j(t){return new Date(t+3600000).toISOString().slice(0,10)}function hm(t){return new Date(t+3600000).toISOString().slice(11,16)}function fd(t){var x=j(t);return x.slice(8,10)+'/'+x.slice(5,7)+'/'+x.slice(0,4)}function val(d,s){if(typeof d!=='string'||typeof s!=='string'||!/^[0-9a-f]{40}$/.test(s)||!/^\d{4}-\d\d-\d\dT\d\d:\d\d(:\d\d(\.\d+)?)?(Z|[+-]\d\d:\d\d)$/.test(d))return 0;var t=Date.parse(d);return (isFinite(t)&&t>0&&t<=now()+600000)?t:0}function liens(v){[].forEach.call(document.querySelectorAll('[data-c2-jouer]'),function(a){a.hidden=!v;if(v)a.removeAttribute('aria-disabled');else a.setAttribute('aria-disabled','true')})}function stop(){clearTimeout(tImg);clearTimeout(tMin);tImg=tMin=null}function attente(t,chk){cur=null;stop();liens(false);bx.forEach(function(b){var L=JSON.parse(b.getAttribute('data-l')),im=b.querySelector('img'),at=b.querySelector('.c2-attente'),dt=b.querySelector('.c2-date');im.onload=im.onerror=null;im.hidden=true;im.removeAttribute('data-sha');dt.hidden=true;dt.textContent='';at.textContent='';if(chk){at.textContent=L.chk}else{var e=document.createElement('b');e.textContent=L.wait;at.appendChild(e);at.appendChild(document.createTextNode(t===-1?L.img:t?L.last.replace('{d}',fd(t)):L.unk));at.appendChild(document.createElement('br'));at.appendChild(document.createTextNode(L.next))}at.hidden=false})}function echec(g,t){if(g!==gen)return;gen++;attente(t||0,false)}function minuit(){var n=now(),m=Date.parse(j(n+86400000)+'T00:00:00+01:00');clearTimeout(tMin);tMin=setTimeout(function(){garde(true)},Math.max(1000,m-n+500))}function montrer(t,s,g){var n=bx.length,faits=0;tImg=setTimeout(function(){echec(g,-1)},15000);bx.forEach(function(b){var im=b.querySelector('img');im.onload=function(){if(g!==gen)return;if(!im.naturalWidth||im.getAttribute('data-sha')!==s)return echec(g,-1);if(++faits<n)return;clearTimeout(tImg);if(j(t)!==j(now()))return echec(g,t);cur={t:t,s:s};bx.forEach(function(x){var L=JSON.parse(x.getAttribute('data-l')),dt=x.querySelector('.c2-date');dt.textContent=L.ok.replace('{d}',fd(t)).replace('{h}',hm(t));dt.hidden=false;x.querySelector('.c2-attente').hidden=true;x.querySelector('img').hidden=false});liens(true);minuit()};im.onerror=function(){echec(g,-1)};im.setAttribute('data-sha',s);im.src=RAW+'/'+s+'/cote2.jpg'})}function decider(t,s,g){if(g!==gen)return;if(j(t)!==j(now()))return echec(g,t);montrer(t,s,g)}function verifier(){var g=++gen;attente(0,true);vu=now();var c=null;try{c=JSON.parse(localStorage.getItem(K))}catch(e){}if(c&&typeof c.t==='number'&&now()-c.t<600000&&now()>=c.t){var tc=val(c.d,c.s);if(tc)return decider(tc,c.s,g)}if(!window.fetch||!API)return echec(g,0);var ac=window.AbortController?new AbortController():null,to=setTimeout(function(){if(ac)ac.abort();echec(g,0)},8000);fetch(API,ac?{cache:'no-store',signal:ac.signal}:{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(a){clearTimeout(to);if(g!==gen)return;var x=a&&a[0],d=x&&x.commit&&x.commit.committer&&x.commit.committer.date,s=x&&x.sha,t=val(d,s);if(!t)return echec(g,0);try{localStorage.setItem(K,JSON.stringify({t:now(),d:d,s:s}))}catch(e){}decider(t,s,g)}).catch(function(){clearTimeout(to);echec(g,0)})}function garde(force){if(document.visibilityState==='hidden'&&!force)return;if(cur&&j(cur.t)!==j(now())){gen++;attente(cur.t,false);return verifier()}if(force||now()-vu>600000)verifier()}document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')garde(false)});window.addEventListener('pageshow',function(e){if(e.persisted)garde(true)});window.addEventListener('focus',function(){garde(false)});document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('[data-c2-jouer]');if(a&&(!cur||j(cur.t)!==j(now()))){e.preventDefault();var t=cur?cur.t:0;gen++;attente(t,false);verifier()}},true);setInterval(function(){if(cur&&j(cur.t)!==j(now())){gen++;attente(cur.t,false);verifier()}},30000);verifier()}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go()})();'''
 
 def cote2_history_html(lang, alt):
-    u = f"{GH_BASE}/cote2.jpg"
     L = C2_L[lang]
     data = html.escape(json.dumps(L, ensure_ascii=False), quote=True)
     # Pas d'attribut data-gh : le chargeur generique ne doit pas afficher l'image avant la verification de sa date.
-    return (f'<div class="c2box" data-c2="{u}" data-l="{data}">'
+    return (f'<div class="c2box" data-api="{C2_API}" data-raw="{C2_RAW}" data-l="{data}">'
             f'<p class="c2-date" hidden></p>'
             f'<img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="{alt}" class="couponimg" width="768" height="1280" decoding="async" hidden>'
-            f'<p class="c2-attente" role="status" hidden>{L["chk"]}</p>'
-            f'<noscript><p class="c2-attente"><b>{L["wait"]}</b><br>{L["unk"]}<br>{L["next"]}</p></noscript>'
+            f'<p class="c2-attente" role="status" aria-live="polite" hidden>{L["chk"]}</p>'
+            f'<noscript><p class="c2-attente"><b>{L["wait"]}</b>{L["nojs"]}<br>{L["next"]}</p></noscript>'
             f'</div><script>{C2_JS}</script>') + code_du_jour_html(lang)
 
 # ===== PAGES PAYS (SEO local) =====
