@@ -9641,8 +9641,9 @@ var g=document.getElementById('guides');if(g&&g.getBoundingClientRect().top<0)g.
 {foot()}
 {js}{filt}"""
 
-for _lg in ("fr", "en", "es", "ar"):
-    open(os.path.join(OUT, SHOP_SLUG[_lg]), "w", encoding="utf-8").write(livres_page(_lg)); written.append(SHOP_SLUG[_lg])
+# Boutique « Cousin Marc Premium » (21/12/2026) : pages generees par boutique_premium.py (memes donnees LIVRES, memes adresses ;
+# livres_page() ci-dessus reste en place, non appelee).
+exec(compile(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "boutique_premium.py"), encoding="utf-8").read(), "boutique_premium.py", "exec"))
 print(f"  {len(MATCHS)} page(s) match du jour")
 open(os.path.join(OUT,"a-propos.html"),"w",encoding="utf-8").write(apropos_page()); written.append("a-propos.html")
 open(os.path.join(OUT,"jeu-responsable.html"),"w",encoding="utf-8").write(jeu_responsable_page()); written.append("jeu-responsable.html")
@@ -10733,6 +10734,28 @@ nav.top .logo{font-size:14px!important;gap:5px!important}
 nav.top .logo img{width:30px!important;height:30px!important}
 .toplinks a.vip{padding:8px 9px!important}
 .langdd>summary{padding:0 7px!important}
+}
+/* ---- Boutique Premium (21/12/2026) : en-tete mobile quand le panier du haut est visible (panier non vide).
+   Memes espacements que sur les pages boutique : l'icone panier fait deborder l'en-tete de 24/17/2 px a 320/360/375.
+   Seuls espacements et largeurs changent, aucun bouton masque ; sans panier (ou sans :has), rien ne change. */
+@media(max-width:400px){
+html body nav.top:has(#topcart:not([hidden])) .wrap{padding-left:10px!important;padding-right:10px!important;gap:4px!important}
+html body nav.top:has(#topcart:not([hidden])) .navright{gap:3px!important}
+html body nav.top:has(#topcart:not([hidden])) .toplinks a.vip{padding:8px 8px!important;gap:4px!important}
+html body nav.top:has(#topcart:not([hidden])) .langdd>summary{padding:0 6px!important;gap:4px!important}
+html body nav.top:has(#topcart:not([hidden])) .logo{gap:4px!important}
+html body nav.top:has(#topcart:not([hidden])) .topcart{margin-right:2px!important}
+}
+@media(max-width:370px){
+html body nav.top:has(#topcart:not([hidden])) .wrap{padding-left:8px!important;padding-right:8px!important}
+html body nav.top:has(#topcart:not([hidden])) .navright{gap:2px!important}
+html body nav.top:has(#topcart:not([hidden])) .toplinks a.vip{padding:8px 6px!important}
+html body nav.top:has(#topcart:not([hidden])) .langdd>summary{padding:0 5px!important}
+}
+@media(max-width:340px){
+html body nav.top:has(#topcart:not([hidden])) .wrap{padding-left:6px!important;padding-right:6px!important}
+html body nav.top:has(#topcart:not([hidden])) .logo{gap:3px!important}
+html body nav.top:has(#topcart:not([hidden])) .burger{width:40px!important}
 }
 /* ---- Refonte phase 1 : archives mensuelles des pronostics (la page Pronostics ne garde que les 7 derniers jours) */
 .arcbox{margin-top:26px;padding:16px;border:1px solid rgba(128,128,128,.35);border-radius:14px;background:rgba(128,128,128,.08);color:inherit}
