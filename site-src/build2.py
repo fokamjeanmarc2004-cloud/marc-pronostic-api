@@ -1963,8 +1963,39 @@ if(!D){go();return}
 addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')go()});addEventListener('pagehide',go);
 if(document.readyState==='complete')setTimeout(go,D);else addEventListener('load',function(){setTimeout(go,D)})})();</script>""".replace("__D__", str(GA_DELAY_MS))
 
+# ---- Correctif 21/12/2026 : le menu des langues suit les vraies traductions (hreflang) de la page. Sans traduction,
+# le lien vers l'accueil de l'autre langue est annonce comme tel (« accueil »), jamais presente comme une traduction.
+_LANG_HOME = {"fr": "index.html", "en": "promo-codes.html", "es": "codigos-promocionales.html", "ar": "promo-codes-ar.html"}
+_LANG_REPLI = {"fr": ("accueil", "Pas de traduction de cette page : page d'accueil en {n}"),
+               "en": ("home page", "No translation of this page: {n} home page"),
+               "es": ("inicio", "Esta página no está traducida: página de inicio en {n}"),
+               "ar": ("الرئيسية", "لا توجد ترجمة لهذه الصفحة: الصفحة الرئيسية بلغة {n}")}
+def _nav_langs(nav, lang, alternates, canonical):
+    if "langdd" not in nav: return nav
+    alt = {}
+    for k, u in zip(("fr", "en", "es", "ar"), alternates or ()):
+        if u: alt[k] = u.replace(BASE + "/", "") or _LANG_HOME[k]
+    here = canonical.replace(BASE + "/", "").replace(BASE, "")
+    is_home = here in ("", "index.html") or here in _LANG_HOME.values()
+    mot, expl = _LANG_REPLI.get(lang, _LANG_REPLI["fr"])
+    for k in ("fr", "en", "es", "ar"):
+        if k == lang: continue
+        K = k.upper()
+        dd = re.compile(r'<a href="([^"]*)" hreflang="' + k + r'" lang="' + k + r'"><b>' + K + r'</b>' + re.escape(LANG_NAMES[k]) + r'</a>')
+        row = re.compile(r'<li><a href="([^"]*)" class="langlink">' + K + r'</a></li>')
+        if k in alt:
+            nav = dd.sub(lambda m_: f'<a href="{alt[k]}" hreflang="{k}" lang="{k}"><b>{K}</b>{LANG_NAMES[k]}</a>', nav)
+            nav = row.sub(lambda m_: f'<li><a href="{alt[k]}" class="langlink">{K}</a></li>', nav)
+        elif not is_home:
+            t = html.escape(expl.format(n=LANG_NAMES[k]), quote=True)
+            nav = dd.sub(lambda m_: (f'<a href="{m_.group(1)}" hreflang="{k}" lang="{k}" title="{t}"><b>{K}</b>{LANG_NAMES[k]}<small class="repli">{mot}</small></a>'
+                                     if m_.group(1) in _LANG_HOME.values() else m_.group(0)), nav)
+            nav = row.sub(lambda m_: (f'<li><a href="{m_.group(1)}" class="langlink" title="{t}">{K}</a></li>' if m_.group(1) in _LANG_HOME.values() else m_.group(0)), nav)
+    return nav
+
 def head(title, desc, canonical, extra="", nav=None, lang="fr", alternates=None, image=None, show_youtube=True, preload_img=None):
     if nav is None: nav = NAV
+    nav = _nav_langs(nav, lang, alternates, canonical)
     hreflang = ""
     if alternates:
         fr_url, en_url = alternates[0], alternates[1]
@@ -3813,7 +3844,7 @@ def cote_de_2_page():
 {cote2_history_html("fr","Coupon Cote de 2 de Cousin Marc")}
 <p style="text-align:center;color:var(--mist);font-size:14px;margin-top:12px">📅 Coupon mis à jour chaque matin</p>
 <div class="btnrow" style="margin-top:20px">
-<a class="cta" href="{onex}" rel="sponsored nofollow">🌐 Jouer ce coupon</a>
+<a class="cta" href="{onex}" rel="sponsored nofollow" data-c2-jouer hidden>🌐 Jouer ce coupon</a>
 <a class="cta alt" href="https://t.me/marc_prono" rel="nofollow">✈️ Telegram</a>
 </div>
 </section>
@@ -4767,7 +4798,7 @@ def odds_of_2_page_en():
 {cote2_history_html("en","Cousin Marc Odds of 2 coupon")}
 <p style="text-align:center;color:var(--mist);font-size:14px;margin-top:12px">📅 Coupon updated every morning</p>
 <div class="btnrow" style="margin-top:20px">
-<a class="cta" href="{onex}" rel="sponsored nofollow">🌐 Play this coupon</a>
+<a class="cta" href="{onex}" rel="sponsored nofollow" data-c2-jouer hidden>🌐 Play this coupon</a>
 <a class="cta alt" href="https://t.me/marc_prono" rel="nofollow">✈️ Telegram</a>
 </div>
 </section>
@@ -4986,7 +5017,7 @@ def cuota_de_2_page_es():
 {cote2_history_html("es","Boleto Cuota de 2 de Cousin Marc")}
 <p style="text-align:center;color:var(--mist);font-size:14px;margin-top:12px">📅 Boleto actualizado cada mañana</p>
 <div class="btnrow" style="margin-top:20px">
-<a class="cta" href="{onex}" rel="sponsored nofollow">🌐 Jugar este boleto</a>
+<a class="cta" href="{onex}" rel="sponsored nofollow" data-c2-jouer hidden>🌐 Jugar este boleto</a>
 <a class="cta alt" href="https://t.me/marc_prono" rel="nofollow">✈️ Telegram</a>
 </div>
 </section>
@@ -5407,7 +5438,7 @@ def cote_de_2_page_ar():
 {cote2_history_html("ar","قسيمة رهان بضعف 2 من Cousin Marc")}
 <p style="text-align:center;color:var(--mist);font-size:14px;margin-top:12px">📅 القسيمة تُحدَّث كل صباح</p>
 <div class="btnrow" style="margin-top:20px">
-<a class="cta" href="{onex}" rel="sponsored nofollow">🌐 العب هذه القسيمة</a>
+<a class="cta" href="{onex}" rel="sponsored nofollow" data-c2-jouer hidden>🌐 العب هذه القسيمة</a>
 <a class="cta alt" href="https://t.me/marc_prono" rel="nofollow">✈️ Telegram</a>
 </div>
 </section>
@@ -5739,12 +5770,53 @@ def code_du_jour_html(lang):
           "}).catch(function(){})})();")
     return f'<div class="cdj" hidden></div><script>{js}</script>'
 
+# Correctif 21/12/2026 : le coupon Cote de 2 (cote2.jpg, ecrit par le bot a chaque photo « cote2 ») n'a pas de date lisible
+# par le site. On lit la date du dernier envoi (dernier commit de cote2.jpg, API publique GitHub) : l'image et le bouton
+# « Jouer ce coupon » ne s'affichent que si ce coupon date d'aujourd'hui (heure du Cameroun). Sinon, ou si la date ne peut
+# pas etre verifiee (hors ligne, limite de l'API, sans JavaScript), un etat d'attente honnete s'affiche, sans image ni lien de jeu.
+C2_API = GH_BASE.replace("https://raw.githubusercontent.com/", "https://api.github.com/repos/").rsplit("/", 1)[0] + "/commits?path=cote2.jpg&per_page=1"
+C2_L = {
+    "fr": {"wait": "Pas de coupon Côte de 2 vérifié pour aujourd'hui.", "last": "Le dernier coupon date du {d} : il n'est plus valable, ne le joue pas.",
+           "unk": "La date du dernier coupon n'a pas pu être vérifiée : il n'est donc pas affiché.", "next": "Le prochain coupon daté s'affichera ici dès sa publication, et sur Telegram.",
+           "ok": "Coupon du {d}", "chk": "Vérification du coupon du jour…"},
+    "en": {"wait": "No verified Odds of 2 coupon for today.", "last": "The last coupon is from {d}: it is no longer valid, do not play it.",
+           "unk": "The date of the last coupon could not be verified, so it is not shown.", "next": "The next dated coupon will appear here as soon as it is published, and on Telegram.",
+           "ok": "Coupon of {d}", "chk": "Checking today's coupon…"},
+    "es": {"wait": "No hay boleto Cuota de 2 verificado para hoy.", "last": "El último boleto es del {d}: ya no es válido, no lo juegues.",
+           "unk": "No se pudo verificar la fecha del último boleto, por eso no se muestra.", "next": "El próximo boleto con fecha aparecerá aquí en cuanto se publique, y en Telegram.",
+           "ok": "Boleto del {d}", "chk": "Verificando el boleto del día…"},
+    "ar": {"wait": "لا توجد قسيمة «ضعف 2» مؤكَّدة لليوم.", "last": "آخر قسيمة بتاريخ {d}: لم تعد صالحة، لا تلعبها.",
+           "unk": "تعذّر التحقق من تاريخ آخر قسيمة، لذلك لا تُعرض.", "next": "ستظهر القسيمة التالية المؤرَّخة هنا فور نشرها، وعلى تيليجرام.",
+           "ok": "قسيمة {d}", "chk": "جارٍ التحقق من قسيمة اليوم…"},
+}
+C2_JS = ("(function(){function go(){var bx=document.querySelectorAll('.c2box');if(!bx.length)return;"
+         "function j(t){return new Date(t+3600000).toISOString().slice(0,10)}"  # jour au Cameroun (UTC+1)
+         "function f(d){var x=j(Date.parse(d));return x.slice(8,10)+'/'+x.slice(5,7)+'/'+x.slice(0,4)}"
+         "function rendre(d,s){var frais=!!d&&!!s&&j(Date.parse(d))===j(Date.now());"
+         "bx.forEach(function(b){var L=JSON.parse(b.getAttribute('data-l')),im=b.querySelector('img'),at=b.querySelector('.c2-attente'),dt=b.querySelector('.c2-date');"
+         "if(frais){im.src=b.getAttribute('data-c2')+'?t='+s.slice(0,10);im.hidden=false;at.hidden=true;dt.textContent=L.ok.replace('{d}',f(d));dt.hidden=false;}"
+         "else{at.innerHTML='<b>'+L.wait+'</b><br>'+(d?L.last.replace('{d}',f(d)):L.unk)+'<br>'+L.next;at.hidden=false;im.hidden=true;dt.hidden=true;}});"
+         "document.querySelectorAll('[data-c2-jouer]').forEach(function(a){a.hidden=!frais});}"
+         "var K='cm_c2_v1',c=null;try{c=JSON.parse(localStorage.getItem(K))}catch(e){}"
+         "if(c&&Date.now()-c.t<600000){rendre(c.d,c.s);return}"
+         "if(!window.fetch){rendre(null,null);return}"
+         "fetch('" + C2_API + "',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(a){"
+         "var d=a&&a[0]&&a[0].commit&&a[0].commit.committer&&a[0].commit.committer.date,s=a&&a[0]&&a[0].sha;"
+         "if(d&&s){try{localStorage.setItem(K,JSON.stringify({t:Date.now(),d:d,s:s}))}catch(e){}}rendre(d||null,s||null);"
+         "}).catch(function(){rendre(null,null)})}"
+         "if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go()})();")
+
 def cote2_history_html(lang, alt):
-    u=f"{GH_BASE}/cote2.jpg"
-    # src = pixel transparent : le script de la page met l'adresse avec ?t=<tranche de 10 min> (contourne le cache de GitHub). Avant, l'image
-    # partait deux fois (100 Ko x 2) : une fois sans ?t=, une fois avec. <noscript> garde l'image pour les navigateurs sans JavaScript.
-    return (f'<img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-gh="{u}" alt="{alt}" class="couponimg" width="768" height="1280" loading="lazy" decoding="async">'
-            f'<noscript><img src="{u}" alt="{alt}" class="couponimg" loading="lazy" decoding="async"></noscript>') + code_du_jour_html(lang)
+    u = f"{GH_BASE}/cote2.jpg"
+    L = C2_L[lang]
+    data = html.escape(json.dumps(L, ensure_ascii=False), quote=True)
+    # Pas d'attribut data-gh : le chargeur generique ne doit pas afficher l'image avant la verification de sa date.
+    return (f'<div class="c2box" data-c2="{u}" data-l="{data}">'
+            f'<p class="c2-date" hidden></p>'
+            f'<img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="{alt}" class="couponimg" width="768" height="1280" decoding="async" hidden>'
+            f'<p class="c2-attente" role="status" hidden>{L["chk"]}</p>'
+            f'<noscript><p class="c2-attente"><b>{L["wait"]}</b><br>{L["unk"]}<br>{L["next"]}</p></noscript>'
+            f'</div><script>{C2_JS}</script>') + code_du_jour_html(lang)
 
 # ===== PAGES PAYS (SEO local) =====
 # Chaque pays genere :
@@ -7755,7 +7827,7 @@ CAL_MAJ = _CALD.get("maj", "")
 def _cal_dt(e): return datetime.datetime.strptime(e["t"], "%Y-%m-%d %H:%M")
 def cal_up(comp):
     lim = _DLA_NOW - datetime.timedelta(hours=2)
-    return [e for e in CAL.get(comp, {}).get("ev", []) if "fs" not in e and _cal_dt(e) >= lim]
+    return [e for e in CAL.get(comp, {}).get("ev", []) if "fs" not in e and _cal_dt(e) >= lim and not _pub_shown(comp, e)]
 def cal_won(comp): return [e for e in reversed(CAL.get(comp, {}).get("ev", [])) if e.get("ok") == 1][:12]
 def _cal_tn(e, side, lang): return e.get(side + "f", e[side]) if lang == "fr" else e[side]
 _CAL_SP = {"foot": "⚽", "basket": "🏀", "hockey": "🏒", "baseball": "⚾", "nfl": "🏈"}
@@ -7806,7 +7878,13 @@ def cal_row(e, lang, comp=None):
     sub = ""
     if comp: sub += f'{es(comp if lang == "fr" else COMP_L.get(comp, {}).get("en", CAL.get(comp, {}).get("en", comp)))} · '
     if e.get("r"): sub += es(e["r"]) + " · "
-    if e.get("k"):
+    pm = None if e.get("fs") else (_PUB_EV.get(str(e.get("id", ""))) or _PUB_BY_ID.get(str(e.get("id", ""))))
+    if pm and not e.get("fs"):
+        pk = pm["pronostic"] if lang == "fr" else (pm.get("pronostic_en") or pm["pronostic"])
+        sl = pm["slug"] if lang == "fr" else (pm.get("slug_en") or pm["slug"])
+        sub += f'{T["pick"]} : <em>{es(pk)}</em> · <a href="{sl}.html">{"analyse complète" if lang == "fr" else "full analysis"} →</a>'
+        right = ""
+    elif e.get("k"):
         pick = e["pf"] if lang == "fr" else e["pe"]
         sub += f'{T["pick"]} : <em>{es(pick)}</em>' + (f' · {T["score"]} {es(e["sc"])}' if e.get("sc") else "")
         right = (f'✅ {es(e["fs"])}<small>{"gagné" if lang == "fr" else "won"}</small>' if e.get("ok") == 1
@@ -7869,7 +7947,7 @@ def cal_day_html(d, lang, foot_only=True):
     T = _CAL_T[lang]; ds = d.strftime("%Y-%m-%d"); out = ""; n = 0
     for comp, c in CAL.items():
         if foot_only and c.get("sport") != "foot": continue
-        evs = [e for e in c.get("ev", []) if e["t"].startswith(ds) and "fs" not in e]
+        evs = [e for e in c.get("ev", []) if e["t"].startswith(ds) and "fs" not in e and not cal_pub(comp, e)]
         if not evs: continue
         n += len(evs)
         nm = comp if lang == "fr" else COMP_L.get(comp, {}).get("en", c.get("en", comp))
@@ -7879,6 +7957,44 @@ def cal_day_html(d, lang, foot_only=True):
     if not out: return ""
     return f'<section class="calsec calday"><h2><span class="num">📋</span> {T["day"]} ({n})</h2>{out}<p class="calnote">{T["note"]}</p></section>'
 def _cal_slug(x): return re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFD", x).encode("ascii", "ignore").decode().lower()).strip("-")
+# ---- Correctif 21/12/2026 : une rencontre = une seule ligne. Une analyse publiee (matchs.txt) et l'evenement du calendrier
+# ESPN sont relies par l'identifiant ESPN (espn_ids.json), sinon par equipes + competition + date, seulement sans ambiguite
+# (deux matchs des memes equipes le meme jour ne sont jamais confondus). Le choix de l'analyse publiee passe devant le choix calcule.
+try:
+    _EIDS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "espn_ids.json"), encoding="utf-8"))
+except Exception:
+    _EIDS = {}
+_PUB_BY_ID = {}
+for _m in MATCHS:
+    _e = (_EIDS.get(_m.get("slug", "")) or {}).get("e")
+    if _e: _PUB_BY_ID.setdefault(str(_e), _m)
+_PUB_BY_DAY = {}
+for _m in MATCHS:
+    _PUB_BY_DAY.setdefault((_m.get("competition"), _m["dt"].strftime("%Y-%m-%d")), []).append(_m)
+_PUB_CACHE = {}
+_PUB_EV = {}
+def _pub_same(m, e):
+    t1, t2 = _cal_slug(m["equipe1"]), _cal_slug(m["equipe2"])
+    h = {_cal_slug(x) for x in (e.get("h"), e.get("hf")) if x}; a = {_cal_slug(x) for x in (e.get("a"), e.get("af")) if x}
+    return (t1 in h and t2 in a) or (t1 in a and t2 in h)
+def cal_pub(comp, e):
+    k = (comp, e.get("id") or (e["t"], e["h"], e["a"]))
+    if k in _PUB_CACHE: return _PUB_CACHE[k]
+    m = _PUB_BY_ID.get(str(e.get("id", "")))
+    if not m:
+        d = e["t"][:10]
+        hits = [x for x in _PUB_BY_DAY.get((comp, d), []) if _pub_same(x, e)]
+        twins = [x for x in CAL.get(comp, {}).get("ev", []) if x["t"][:10] == d and hits and _pub_same(hits[0], x)]
+        m = hits[0] if len(hits) == 1 and len(twins) == 1 else None
+    _PUB_CACHE[k] = m
+    if m and e.get("id"): _PUB_EV[str(e["id"])] = m
+    return m
+def _pub_up(m): return not m.get("resultat") and m["dt"] >= datetime.datetime.now() - datetime.timedelta(hours=3)
+def _pub_shown(comp, e):
+    """Vrai si la rencontre est deja presentee par sa carte d'analyse (a venir) : on ne la repete pas dans le calendrier."""
+    m = cal_pub(comp, e)
+    return bool(m) and _pub_up(m)
+def n_up(comp): return len(cal_up(comp)) + len([m for m in _comp_ms(comp) if _pub_up(m)])
 _CAL_MK = {"foot": ("vainqueur, double chance, nombre de buts ou les deux équipes marquent", "winner, double chance, number of goals or both teams to score"),
            "basket": ("vainqueur du match et score probable", "winner and predicted score"),
            "hockey": ("vainqueur (prolongation incluse) ou nombre de buts", "winner (incl. overtime) or number of goals"),
@@ -7889,17 +8005,17 @@ def _cal_intro(comp, lang):
     nm = comp if fr else COMP_L.get(comp, {}).get("en", c.get("en", comp))
     lead = [r[1] for t in (c.get("tab") or [])[:1] for r in t["rows"][:3]]
     up = cal_up(comp)
-    if not up:
+    if not n_up(comp):
         s = (f"Résultats et classement de {nm}. La ligue publie son programme journée par journée : les prochains matchs et mon pronostic pour chacun ({_CAL_MK[sp][0]}) apparaissent ici dès leur annonce." if fr
              else f"{nm} results and table. The league publishes its fixtures one matchday at a time: the next games and my prediction for each one ({_CAL_MK[sp][1]}) appear here as soon as they are announced.")
         if lead: s += (f" En tête du classement : {', '.join(lead)}." if fr else f" Top of the table: {', '.join(lead)}.")
         return s
     if fr:
-        s = f"Tous les matchs de {nm} déjà programmés ({len(up)} à venir), avec mon pronostic pour chacun : {_CAL_MK[sp][0]}. Le calendrier se met à jour chaque jour et les résultats sont ajoutés après chaque match."
+        s = f"Tous les matchs de {nm} déjà programmés ({n_up(comp)} à venir), avec mon pronostic pour chacun : {_CAL_MK[sp][0]}. Le calendrier se met à jour chaque jour et les résultats sont ajoutés après chaque match."
         if lead: s += f" En tête du classement : {', '.join(lead[:-1])} et {lead[-1]}." if len(lead) > 1 else f" En tête du classement : {lead[0]}."
         if sp in ("basket", "hockey", "baseball", "nfl"): s += " Les matchs se jouent surtout la nuit en Afrique : toutes les heures sont à l'heure de Douala."
     else:
-        s = f"Every scheduled {nm} game ({len(up)} coming up), with my prediction for each one: {_CAL_MK[sp][1]}. The fixture list is updated every day and results are added after every game."
+        s = f"Every scheduled {nm} game ({n_up(comp)} coming up), with my prediction for each one: {_CAL_MK[sp][1]}. The fixture list is updated every day and results are added after every game."
         if lead: s += f" Top of the table: {', '.join(lead[:-1])} and {lead[-1]}." if len(lead) > 1 else f" Top of the table: {lead[0]}."
         if sp in ("basket", "hockey", "baseball", "nfl"): s += " Most games are played overnight in Africa: all times are Lagos and Douala time (WAT)."
     return s
@@ -8043,7 +8159,7 @@ def comp_page(comp, lang):
     name = comp if lang == "fr" else COMP_L.get(comp, {}).get("en", comp)
     if lang == "fr":
         title = (f"Pronostic {comp} : calendrier et pronostics de tous les matchs | Cousin Marc" if _hascal else f"Pronostic {comp} : mes analyses et résultats | Cousin Marc")
-        desc = (f"Pronostic {comp} : les {len(cal_up(comp))} prochains matchs programmés avec mon pronostic pour chacun, score probable, classement et résultats. Code promo FFN pour ton bonus." if _hascal
+        desc = (f"Pronostic {comp} : les {n_up(comp)} prochains matchs programmés avec mon pronostic pour chacun, score probable, classement et résultats. Code promo FFN pour ton bonus." if _hascal
                 else f"Mes pronostics {comp} gratuits : analyse de chaque grand match, mon choix et le résultat. Code promo FFN pour ton bonus.")
         uph = f'<section><h2><span class="num">⚽</span> Prochains matchs de {comp}</h2>{_grid(up, lang)}</section>' if up else ""
         doneh = f'<section><h2><span class="num">✓</span> Mes derniers pronostics {comp} gagnés</h2>{_grid(done, lang)}</section>' if done else ""
@@ -8063,7 +8179,7 @@ def comp_page(comp, lang):
         nav = nav_fr(en=f"{en_sl}.html")
     else:
         title = (f"{name} Predictions: Fixtures & Tips for Every Game | Cousin Marc" if _hascal else f"{name} Predictions: Analysis & Results | Cousin Marc")
-        desc = (f"{name} predictions: the next {len(cal_up(comp))} scheduled games with my pick for each, predicted score, standings and results. Promo code FFN for your bonus." if _hascal
+        desc = (f"{name} predictions: the next {n_up(comp)} scheduled games with my pick for each, predicted score, standings and results. Promo code FFN for your bonus." if _hascal
                 else f"Free {name} predictions: analysis of every big game, my pick and the result. Promo code FFN for your bonus.")
         uph = f'<section><h2><span class="num">⚽</span> Next {name} games</h2>{_grid(up, lang)}</section>' if up else ""
         doneh = f'<section><h2><span class="num">✓</span> My latest winning {name} predictions</h2>{_grid(done, lang)}</section>' if done else ""
@@ -9038,10 +9154,10 @@ _COMP_CSS = """<style>
 _COMP_T = {
  "fr": {"title": "Toutes les compétitions : pronostics foot, NBA, tennis | Cousin Marc", "desc": "Toutes les compétitions suivies par Cousin Marc : sélections, coupes d'Europe, championnats, deuxièmes divisions. Clique sur une compétition pour voir ses matchs et ses résultats.",
         "eyebrow": "Pronostics", "h1": 'Toutes les <span class="hl">compétitions</span>', "sub": "Clique sur une compétition pour voir ses matchs.", "next": "Les prochains matchs", "none": "Pas de match programmé pour l'instant : la saison est en pause ou son calendrier n'est pas encore publié par la ligue. Les matchs et mes pronostics apparaîtront ici automatiquement dès leur publication.",
-        "n1": "1 match à venir", "nn": "{n} matchs à venir", "soon": "Bientôt", "up": "À venir", "last": "Derniers résultats", "all": "Tous mes pronostics", "allhref": "pronostics.html", "lang": "fr"},
+        "n1": "1 match à venir", "nn": "{n} matchs à venir", "q_lab": "Rechercher une compétition", "q_ph": "Ex. : Premier League, NBA, Cameroun", "q_reset": "Réinitialiser", "q_none": "Aucune compétition ne correspond à ta recherche.", "q_n1": "1 compétition", "q_nn": "{n} compétitions", "soon": "Bientôt", "up": "À venir", "last": "Derniers résultats", "all": "Tous mes pronostics", "allhref": "pronostics.html", "lang": "fr"},
  "en": {"title": "All competitions: football, NBA and tennis predictions | Cousin Marc", "desc": "Every competition followed by Cousin Marc: national teams, European cups, leagues and second divisions. Tap a competition to see its games and results.",
         "eyebrow": "Predictions", "h1": 'All <span class="hl">competitions</span>', "sub": "Tap a competition to see its games.", "next": "Next games", "none": "No game scheduled for now: the season is on a break or the league has not published its fixtures yet. Games and my predictions will appear here automatically as soon as they are published.",
-        "n1": "1 game coming up", "nn": "{n} games coming up", "soon": "Coming soon", "up": "Coming up", "last": "Latest results", "all": "All my predictions", "allhref": "predictions.html", "lang": "en"},
+        "n1": "1 game coming up", "nn": "{n} games coming up", "q_lab": "Search for a competition", "q_ph": "e.g. Premier League, NBA, Cameroon", "q_reset": "Reset", "q_none": "No competition matches your search.", "q_n1": "1 competition", "q_nn": "{n} competitions", "soon": "Coming soon", "up": "Coming up", "last": "Latest results", "all": "All my predictions", "allhref": "predictions.html", "lang": "en"},
 }
 def comps_page(lang):
     T = _COMP_T[lang]; es = html.escape
@@ -9059,16 +9175,17 @@ def comps_page(lang):
         for fr, en, fl in items:
             u = ups(fr); cu = cal_up(fr); n = len(u) + len(cu); nm = fr if lang == "fr" else en
             st = (T["n1"] if n == 1 else T["nn"].format(n=n)) if n else T["soon"]
-            cards += f'<a class="ccard{" has" if n else ""}" href="#{slug_of(fr)}" data-t="{slug_of(fr)}">{comp_logo(fr) or f'<span class="fl">{fl}</span>'}<span><b>{es(nm)}</b><small>{st}</small></span></a>'
+            q = es(" ".join({_cal_slug(x).replace("-", " ") for x in (fr, en, COMP_L.get(fr, {}).get("en", en))}))
+            cards += f'<a class="ccard{" has" if n else ""}" href="#{slug_of(fr)}" data-t="{slug_of(fr)}" data-q="{q}">{comp_logo(fr) or f'<span class="clogo clogo-fb" aria-hidden="true"><span class="fl">{fl}</span></span>'}<span><b>{es(nm)}</b><small>{st}</small></span></a>'
             body = ""
             if u: body += f'<h3>{T["up"]}</h3>{_grid(u, lang)}'
-            if cu: body += (f'<h3>{_CAL_T[lang]["cal"]}</h3>' if u else "") + cal_section(fr, lang, limit=10, link=(COMP_PAGES[fr][0 if lang == "fr" else 1] + ".html") if comp_page_ok(fr) else None)
+            if cu: body += (f'<h3>{_CAL_T[lang]["cal"]}</h3>' if u else "") + cal_section(fr, lang, limit=10)
             lr = lastres(fr)
             if lr: body += f'<h3>{T["last"]}</h3>{_grid(lr, lang)}'
             if not body: body = f'<div class="cmpempty">{T["none"]}</div>'
             link = ""
             if comp_page_ok(fr): link = f'<p><a href="{COMP_PAGES[fr][0 if lang == "fr" else 1]}.html" style="color:var(--gold);font-weight:700">{T["all"]} {es(nm)} →</a></p>'
-            secs += f'<section class="cmpsec" id="{slug_of(fr)}"><h2>{comp_logo(fr, 48) or fl} {es(nm)}</h2>{body}{link}</section>'
+            secs += f'<section class="cmpsec" id="{slug_of(fr)}"><h2>{comp_logo(fr, 48) or f'<span class="clogo clogo-fb" aria-hidden="true"><span class="fl">{fl}</span></span>'} {es(nm)}</h2>{body}{link}</section>'
         grids += f'<h2 class="cgroup">{es(gname)}</h2><div class="cgrid">{cards}</div>'
     nxt = sorted([m for m in MATCHS if not m.get("resultat") and m["dt"] >= now - datetime.timedelta(hours=3)], key=lambda m: m["dt"])[:12]
     nxth = f'<section class="nextall"><h2>{T["next"]}</h2>{_grid(nxt, lang)}</section>' if nxt else ""
@@ -9080,7 +9197,19 @@ def comps_page(lang):
           'var e=document.getElementById(id);if(e)e.scrollIntoView({behavior:"smooth",block:"start"})}'
           'cc.forEach(function(c){c.addEventListener("click",function(ev){ev.preventDefault();var id=c.getAttribute("data-t");history.replaceState(null,"","#"+id);show(id)})});'
           'if(location.hash&&document.getElementById(location.hash.slice(1)))show(location.hash.slice(1))})();</script>')
-    return head(T["title"], T["desc"], f"{BASE}/{slug}", extra=_COMP_CSS + _CAL_CSS, nav=nav, lang=lang,
+    search = (f'<div class="csearch" role="search"><label for="cq">{T["q_lab"]}</label><div class="csrow">'
+              f'<input id="cq" type="search" autocomplete="off" enterkeyhint="search" placeholder="{es(T["q_ph"])}" aria-describedby="cqn">'
+              f'<button type="button" class="cqr" hidden>{T["q_reset"]}</button></div><p id="cqn" class="cqn" aria-live="polite"></p>'
+              f'<div class="cmpempty" id="cqe" hidden>{T["q_none"]} <button type="button" class="cqr">{T["q_reset"]}</button></div></div>')
+    js += ('<script>(function(){var q=document.getElementById("cq");if(!q)return;var cards=[].slice.call(document.querySelectorAll(".ccard")),grids=[].slice.call(document.querySelectorAll(".cgrid")),'
+           'n=document.getElementById("cqn"),e=document.getElementById("cqe"),rs=[].slice.call(document.querySelectorAll(".cqr")),L=' + json.dumps({"n1": T["q_n1"], "nn": T["q_nn"]}, ensure_ascii=False) + ';'
+           'function nz(x){return (x||"").normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim()}'
+           'function go(){var v=nz(q.value),w=v?v.split(" "):[],k=0;cards.forEach(function(c){var t=(c.getAttribute("data-q")+" "+nz(c.querySelector("b").textContent)).split(" "),ok=w.every(function(x){return t.some(function(y){return y.indexOf(x)===0})});c.hidden=!ok;if(ok)k++});'
+           'grids.forEach(function(g){var vis=g.querySelector(".ccard:not([hidden])");g.hidden=!vis;if(g.previousElementSibling)g.previousElementSibling.hidden=!vis});'
+           'rs.forEach(function(b){if(!b.closest("#cqe"))b.hidden=!v});e.hidden=k>0;n.textContent=v?(k===1?L.n1:L.nn.replace("{n}",k)):""}'
+           'function raz(){q.value="";go();q.focus()}'
+           'q.addEventListener("input",go);q.addEventListener("keydown",function(ev){if(ev.key==="Escape"){raz()}});rs.forEach(function(b){b.addEventListener("click",raz)})})();</script>')
+    return head(T["title"], T["desc"], f"{BASE}/{slug}", extra=_COMP_CSS + _CAL_CSS, nav=nav, lang=lang, show_youtube=False,
                 alternates=(f"{BASE}/{COMP_ALL_SLUG['fr']}", f"{BASE}/{COMP_ALL_SLUG['en']}")) + f"""
 <header class="hero"><div class="wrap">
 <p class="eyebrow">{T["eyebrow"]}</p>
@@ -9088,10 +9217,12 @@ def comps_page(lang):
 <p>{T["sub"]}</p>
 </div></header>
 <main class="wrap">
+{search}
 {grids}
 {secs}
 {nxth}
 </main>
+{video_block(lang)}
 {foot}
 {js}"""
 
@@ -10735,6 +10866,29 @@ nav.top .logo img{width:30px!important;height:30px!important}
 .toplinks a.vip{padding:8px 9px!important}
 .langdd>summary{padding:0 7px!important}
 }
+/* ---- Correctif 21/12/2026 : en-tete des pages de match sur telephone, noms coupes entre deux mots et logos bien ronds */
+.mteams.lg{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}
+.mteams.lg b i{overflow-wrap:break-word;word-break:normal;-webkit-hyphens:auto;hyphens:auto}
+.tlogo{max-width:none;aspect-ratio:1/1;flex-shrink:0}
+@media(max-width:400px){.mteams.lg{gap:6px}.mteams.lg b{font-size:14px}.mcard.big .tlogo{width:60px;height:60px;padding:8px}.mcard.big .mteams.lg b{font-size:17px}.mcard.big .mvs.sc{font-size:28px}}
+/* ---- Correctif 21/12/2026 : page Competitions, recherche et repli homogene des logos */
+.csearch{margin:18px 0 6px}
+.csearch label{display:block;font-weight:800;font-size:15px;margin-bottom:6px}
+.csrow{display:flex;gap:8px;flex-wrap:wrap}
+.csrow input{flex:1 1 220px;min-height:46px;font:inherit;font-size:16px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;color:#14243a}
+.csearch button{min-height:46px;padding:0 16px;font:inherit;font-weight:800;border-radius:12px;border:1px solid var(--line);background:var(--soft);color:var(--ink);cursor:pointer}
+.cqn{margin:6px 0 0;font-size:13px;color:var(--muted);min-height:1em}
+.ccard[hidden],.cgroup[hidden],.cgrid[hidden],.csearch [hidden]{display:none!important}
+.clogo-fb .fl{font-size:24px;line-height:1}
+.cmpsec h2 .clogo-fb .fl{font-size:28px}
+/* ---- Correctif 21/12/2026 : menu des langues, repli vers un accueil annonce */
+.langmenu a small.repli{margin-left:auto;padding-left:8px;font-size:11px;font-weight:600;opacity:.75;white-space:nowrap}
+/* ---- Correctif 21/12/2026 : coupon Cote de 2 en attente quand il ne date pas du jour */
+.c2box{text-align:center}
+.c2box [hidden],a[data-c2-jouer][hidden]{display:none!important}
+.c2-date{margin:0 0 8px;font-weight:800;font-size:14px;color:var(--gold)}
+.c2-attente{margin:0;padding:18px 16px;border:1px dashed rgba(128,128,128,.5);border-radius:14px;background:rgba(128,128,128,.08);font-size:15px;line-height:1.55;color:inherit}
+.c2-attente b{display:block;margin-bottom:4px;font-size:16px}
 /* ---- Boutique Premium (21/12/2026) : en-tete mobile quand le panier du haut est visible (panier non vide).
    Memes espacements que sur les pages boutique : l'icone panier fait deborder l'en-tete de 24/17/2 px a 320/360/375.
    Seuls espacements et largeurs changent, aucun bouton masque ; sans panier (ou sans :has), rien ne change. */
