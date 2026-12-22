@@ -8218,7 +8218,8 @@ def _cal_dt(e): return datetime.datetime.strptime(e["t"], "%Y-%m-%d %H:%M")
 def cal_up(comp):
     lim = _DLA_NOW - datetime.timedelta(hours=2)
     return [e for e in CAL.get(comp, {}).get("ev", []) if "fs" not in e and _cal_dt(e) >= lim and not _pub_shown(comp, e)]
-def cal_won(comp): return [e for e in reversed(CAL.get(comp, {}).get("ev", [])) if e.get("ok") == 1][:12]
+def cal_won(comp):   # une rencontre deja couverte par une analyse publiee garde son propre verdict : pas de 2e ligne avec le choix calcule
+    return [e for e in reversed(CAL.get(comp, {}).get("ev", [])) if e.get("ok") == 1 and not cal_pub(comp, e)][:12]
 def _cal_tn(e, side, lang): return e.get(side + "f", e[side]) if lang == "fr" else e[side]
 _CAL_SP = {"foot": "⚽", "basket": "🏀", "hockey": "🏒", "baseball": "⚾", "nfl": "🏈"}
 _CAL_CSS = """<style>
