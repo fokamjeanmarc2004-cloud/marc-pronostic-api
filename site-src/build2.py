@@ -10414,7 +10414,7 @@ _COUV_CSS = """<style>
 .cv-empty button{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid #14243A;background:#14243A;color:#fff;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
 .cv-grp[hidden],.cv-c[hidden],.cv-empty[hidden]{display:none}
 .cv-mk{display:flex;flex:none}
-@media(max-width:480px){.cv-t th,.cv-t td{padding:8px 8px;font-size:13px}.cv-t thead th{font-size:12px}.cv-k b{font-size:23px}.cv-sel{max-width:none}}
+@media(max-width:480px){.cv-t th,.cv-t td{padding:8px 5px;font-size:13px}.cv-t thead th{font-size:11.5px}.cv-t th:first-child,.cv-t td:first-child{padding-inline-start:10px}.cv-t th:last-child,.cv-t td:last-child{padding-inline-end:10px}.cv-t caption{padding-inline:10px}.cv-k b{font-size:23px}.cv-sel{max-width:none}}
 </style>"""
 def couv_page(lang):
     T = _COUV_T[lang]; es = html.escape
