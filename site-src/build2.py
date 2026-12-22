@@ -9905,7 +9905,10 @@ CALX_DATA = calx_data()
 # selon son fuseau, le visiteur peut le voir la veille ou le lendemain, et la page ne charge que les mois affiches.
 def calx_months():
     files, teams = {}, {}
-    def put(mk, row): files.setdefault(mk, []).append(row)
+    # fichiers par mois = calendrier factuel : aucun pronostic, probabilite ni verdict.
+    # Les pronostics deja publies restent dans la fenetre habituelle (cal-data.json), qui passe avant a l'affichage.
+    _PRONO = ("pf", "pe", "c", "ok")
+    def put(mk, row): files.setdefault(mk, []).append(row[:5] + [{k: v for k, v in row[5].items() if k not in _PRONO}])
     for row in CALX_ALL:
         d = datetime.date.fromisoformat(row[1][:10]); mk = row[1][:7]; ks = [mk]
         put(mk, row)
@@ -9940,7 +9943,7 @@ _CALX_NT = calx_months()
 print(f"  calendrier complet : {len(CALX_ALL)} match(s) du {CALX_DATA['min']} au {CALX_DATA['max']}, {len(CALX_DATA['mk'])} fichier(s) par mois, {_CALX_NT} equipe(s) dans l'index")
 open(os.path.join(OUT, "cal-data.json"), "w", encoding="utf-8").write(json.dumps(CALX_DATA, ensure_ascii=False, separators=(",", ":"))); written.append("cal-data.json")
 print(f"  calendrier interactif : {len(CALX_DATA['ev'])} match(s), {len(CALX_DATA['comps'])} competition(s), {len(CALX_DATA['teams'])} equipe(s) dans cal-data.json")
-CALX_V = "2026-12-22e"
+CALX_V = "2026-12-22f"
 # Comparaison d'equipes : classements + tous les resultats gardes par le calendrier nocturne (resultats recents), charges seulement a la demande.
 def calx_cmp():
     tabs, res, since = {}, [], ""
@@ -10018,7 +10021,16 @@ _CALX_CSS = """<style>
 .cx-gc.on{background:#14243A;border-color:#14243A;color:#fff}
 .cx-gc.on i{color:#F2B544}
 .cx-gc b{color:#14243A}.cx-gc.z b{color:#56667C}.cx-gc.on b{color:#fff}
-.cx-b.tbc{background:#EEF1F6;color:#2B3E58;border:1px dashed #8492A6}
+.cx-b.tbc{background:#EEF1F6;color:#2B3E58;border:1px dashed #8492A6;white-space:normal;max-width:88px;text-align:center;line-height:1.2;border-radius:10px;padding:4px 7px}
+.cx-m small .cx-an{color:#56667C}
+.cx-sc{position:relative;min-width:0}
+.cx-scb{display:none;position:absolute;top:50%;width:34px;height:34px;margin-top:-17px;padding:0 0 3px;border-radius:50%;border:1px solid var(--bd2,#C9D3E1);background:#fff;color:#14243A;font:inherit;font-size:22px;font-weight:700;line-height:1;box-shadow:0 1px 5px rgba(20,36,58,.22);cursor:pointer;z-index:1}
+.cx-scb.l{left:0}.cx-scb.r{right:0}
+.cx-sc.ov-l>.cx-scb.l,.cx-sc.ov-r>.cx-scb.r{display:block}
+.cx-sc>.cx-days+.cx-scb,.cx-sc>.cx-days~.cx-scb{margin-top:-20px}
+.cx-sc.ov-r>div{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 56px),transparent)}
+.cx-sc.ov-l>div{-webkit-mask-image:linear-gradient(to left,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(to left,#000 calc(100% - 56px),transparent)}
+.cx-sc.ov-l.ov-r>div{-webkit-mask-image:linear-gradient(to right,transparent,#000 56px,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(to right,transparent,#000 56px,#000 calc(100% - 56px),transparent)}
 .cx-ci{margin:0 0 12px;font-size:13px;line-height:1.5;color:#4B5A70}
 .cx-ci b{color:#14243A}
 .cx-load{margin:8px 0 0;font-size:13px;font-weight:700;color:#4B5A70}
@@ -10111,7 +10123,7 @@ _CALX_CSS = """<style>
 .cx-cc small{display:block;font-size:12.5px;color:#4B5A70;margin-top:1px}
 .cx-cc.has small{color:#0A6A43;font-weight:700}
 @media(max-width:640px){.cx-row{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}.cx-row::-webkit-scrollbar{display:none}.cx-sel{flex:1 1 150px}}
-@media(max-width:480px){.cx-r{gap:8px;padding:10px}.cx-t{flex-basis:46px}.cx-src{font-size:11px}}
+@media(max-width:480px){.cx-r{gap:8px;padding:10px}.cx-t{flex-basis:46px}.cx-src{font-size:11px}.cx-row.cx-sels{flex-wrap:wrap;overflow:visible;padding-bottom:0}.cx-sels .cx-sel{flex:1 1 100%}}
 </style>"""
 def calx_page(lang):
     T = _CALX_T[lang]; es = html.escape
