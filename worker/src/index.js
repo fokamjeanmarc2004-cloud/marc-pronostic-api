@@ -1290,10 +1290,12 @@ export default {
       return "";
     });
     const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+    // Le compte Cloudflare gratuit n'accepte que 5 horaires en tout : le 2e horaire du bot (« 30,40 4,11,12,14,19 ») sert a deux choses,
+    // et sonne aussi a des moments ou il n'y a rien a faire (13h30, 5h40, 12h40, 15h40, 20h40 au Cameroun) : le bot ne fait alors rien.
     if (when.getUTCMinutes() === 30) {
       // 5h30, 12h30, 15h30, 20h30 : reveille l'atelier GitHub « Analyse quotidienne » (foot, basket, hockey). Le bot n'envoie rien ici.
       // En cas d'echec, rien n'est envoye non plus : l'horaire de secours de l'atelier prend le relais.
-      ctx.waitUntil(lancerAnalyse(env, when).then((r) => console.log(r), (e) => console.log("analyse quotidienne", e.message)));
+      if ([4, 11, 14, 19].includes(h)) ctx.waitUntil(lancerAnalyse(env, when).then((r) => console.log(r), (e) => console.log("analyse quotidienne", e.message)));
       return;
     }
     if (when.getUTCMinutes() > 30) {

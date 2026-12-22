@@ -6,7 +6,7 @@
   "compatibility_date": "2025-09-01",
   // Un seul horaire (limite de 5 sur le compte gratuit) : 5h, 12h et 20h UTC = 6h, 13h (rappel VIP) et 21h au Cameroun
   // 2e horaire : 12h40 UTC = 13h40 au Cameroun, annonce des pronostics du jour meme publies par la tache cloud (vers 13h25)
-  // 3e horaire : 4h30, 11h30, 14h30, 19h30 UTC = 5h30, 12h30, 15h30, 20h30 au Cameroun, reveil de l'atelier GitHub « Analyse quotidienne »
-  "triggers": { "crons": ["0 5,12,15,20 * * *", "40 12 * * *", "30 4,11,14,19 * * *"] },
+  // 2e horaire (2 horaires au plus pour ce bot : le compte gratuit en accepte 5 en tout). Minute 40 a 12h UTC = annonce de 13h40 au Cameroun ; minute 30 a 4h, 11h, 14h, 19h UTC = reveil de l'atelier GitHub « Analyse quotidienne » (5h30, 12h30, 15h30, 20h30 au Cameroun)
+  "triggers": { "crons": ["0 5,12,15,20 * * *", "30,40 4,11,12,14,19 * * *"] },
   "observability": { "enabled": true }
 }
