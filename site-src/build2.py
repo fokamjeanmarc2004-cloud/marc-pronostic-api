@@ -8246,6 +8246,8 @@ _CAL_CSS = """<style>
 .caltab h4{margin:12px 6px 4px;font-size:14px}
 .calnote{font-size:13px;color:var(--muted);margin:8px 0 0}
 .calday h3{margin:18px 0 6px;font-size:16px}
+.calx .calm b{text-decoration:line-through;text-decoration-color:rgba(138,79,0,.45)}
+.calxb{display:inline-block;padding:3px 9px;border-radius:999px;background:#fff4e5;color:#8a4f00;font-size:12px;font-weight:800;white-space:nowrap}
 </style>"""
 _CAL_T = {
  "fr": {"pick": "Pronostic", "soon": "Pronostic publié quelques jours avant le match", "score": "score probable", "conf": "confiance",
@@ -8264,8 +8266,16 @@ def _cal_when(e, lang):
         return s if e.get("tb") else lt(d, "%a. %D/%m<b>%hh%M</b>", s)
     s = f'{_JOURS_L["en"][d.weekday()][:3]} {d.day:02d}/{d.month:02d}<b>{"time TBC" if e.get("tb") else f"{d.hour:02d}:{d.minute:02d}"}</b>'
     return s if e.get("tb") else lt(d, "%a %D/%m<b>%H:%M</b>", s)
+_CAL_X = {"fr": {"ppd": "Reporté", "can": "Annulé", "ab": "Arrêté", "sus": "Suspendu"},
+          "en": {"ppd": "Postponed", "can": "Cancelled", "ab": "Abandoned", "sus": "Suspended"}}
 def cal_row(e, lang, comp=None):
     T = _CAL_T[lang]; es = html.escape
+    if e.get("x"):     # reporte / annule (source officielle) : ni pronostic ni score
+        lab = _CAL_X.get(lang, _CAL_X["en"]).get(e["x"], e["x"])
+        sub = (es(comp if lang == "fr" else COMP_L.get(comp, {}).get("en", CAL.get(comp, {}).get("en", comp))) + " · " if comp else "") + (es(e["r"]) + " · " if e.get("r") else "")
+        sub += "nouvelle date à confirmer par la ligue" if lang == "fr" else "new date to be confirmed by the league"
+        return (f'<div class="calr calx"><span class="calt">{_cal_when(e, lang)}</span><span class="calm"><b>{es(_cal_tn(e, "h", lang))} – {es(_cal_tn(e, "a", lang))}</b>'
+                f'<small>{sub}</small></span><span class="calc"><span class="calxb">{lab}</span></span></div>')
     teams = f'{es(_cal_tn(e, "h", lang))} – {es(_cal_tn(e, "a", lang))}'
     sub = ""
     if comp: sub += f'{es(comp if lang == "fr" else COMP_L.get(comp, {}).get("en", CAL.get(comp, {}).get("en", comp)))} · '
@@ -8386,7 +8396,7 @@ def _pub_shown(comp, e):
     """Vrai si la rencontre est deja presentee par sa carte d'analyse (a venir) : on ne la repete pas dans le calendrier."""
     m = cal_pub(comp, e)
     return bool(m) and _pub_up(m)
-def n_up(comp): return len(cal_up(comp)) + len([m for m in _comp_ms(comp) if _pub_up(m)])
+def n_up(comp): return len([e for e in cal_up(comp) if not e.get("x")]) + len([m for m in _comp_ms(comp) if _pub_up(m)])
 _CAL_MK = {"foot": ("vainqueur, double chance, nombre de buts ou les deux équipes marquent", "winner, double chance, number of goals or both teams to score"),
            "basket": ("vainqueur du match et score probable", "winner and predicted score"),
            "hockey": ("vainqueur (prolongation incluse) ou nombre de buts", "winner (incl. overtime) or number of goals"),

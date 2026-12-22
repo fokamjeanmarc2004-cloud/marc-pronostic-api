@@ -192,8 +192,11 @@ def dla(iso):  # "2026-12-12T15:00Z" -> datetime Douala (naif)
 # "ls:...|soccer/xxx" : si LiveScore n'a aucun match a venir, on prend ESPN a la place.
 LS_URL = "https://prod-public-api.livescore.com/v1/api/app/stage/soccer/{}/1?MD=1"
 _LS = {}
+_LS_KO = set()   # chemins LiveScore injoignables : la panne doit aussi compter pour les matchs (sinon calendrier vide)
 def ls_stages(path):
-    if path in _LS: return _LS[path]
+    if path in _LS:
+        if path in _LS_KO: log(f"   ! LiveScore {path[3:]} injoignable (deja en panne pour le classement)")
+        return _LS[path]
     ccd, scds = path[3:].split("|")[0].split("/")
     out = []
     for scd in scds.split("+"):
@@ -208,7 +211,7 @@ def ls_stages(path):
                 time.sleep(3 + attempt * 3)
             except Exception:
                 time.sleep(3 + attempt * 3)
-        if d is None: log(f"   ! LiveScore {ccd}/{scd} injoignable")
+        if d is None: log(f"   ! LiveScore {ccd}/{scd} injoignable"); _LS_KO.add(path)
         out += (d or {}).get("Stages", []) or []
         time.sleep(0.8)
     _LS[path] = out
@@ -250,7 +253,7 @@ def ls_events(path, days):
                 utc = loc - datetime.timedelta(hours=1)
                 if not (lo <= utc <= hi): continue
                 eps = e.get("Eps", "NS")
-                if eps in _LS_OFF: name, state = "STATUS_POSTPONED", "post"
+                if eps in _LS_OFF: name, state = {"Canc.": "STATUS_CANCELED", "Aband.": "STATUS_ABANDONED", "Susp.": "STATUS_SUSPENDED", "Int.": "STATUS_SUSPENDED"}.get(eps, "STATUS_POSTPONED" if eps == "Postp." else "STATUS_AWARDED"), "post"
                 elif eps == "NS": name, state = "STATUS_SCHEDULED", "pre"
                 elif eps in _LS_POST: name, state = "STATUS_FINAL", "post"
                 else: name, state = "STATUS_IN_PROGRESS", "in"
@@ -333,7 +336,9 @@ def s365_events(path, days):
                 t = datetime.datetime.fromisoformat(g["startTime"]).astimezone(UTC)
                 if not (lo <= t <= hi): continue
                 sg, txt = g.get("statusGroup"), (g.get("statusText") or "").lower()
-                if any(w in txt for w in ("postp", "cancel", "abandon", "suspend", "delay")): name, state = "STATUS_POSTPONED", "post"
+                if any(w in txt for w in ("postp", "cancel", "abandon", "suspend")):
+                    name = "STATUS_CANCELED" if "cancel" in txt else "STATUS_ABANDONED" if "abandon" in txt else "STATUS_SUSPENDED" if "suspend" in txt else "STATUS_POSTPONED"
+                    state = "post"
                 elif sg == 4: name, state = "STATUS_FINAL", "post"
                 elif sg == 3: name, state = "STATUS_IN_PROGRESS", "in"
                 else: name, state = "STATUS_SCHEDULED", "pre"
@@ -532,6 +537,9 @@ def events(path, days):
     return out
 
 
+_XST = {"STATUS_POSTPONED": "ppd", "STATUS_CANCELED": "can", "STATUS_ABANDONED": "ab", "STATUS_SUSPENDED": "sus"}
+
+
 def main():
     old, old_comps = {}, {}
     if os.path.exists(OUT):
@@ -591,7 +599,8 @@ def main():
                 dt = dla(ev["date"])
                 st = ev.get("status", {}).get("type", {})
                 state = st.get("state", "pre")
-                if st.get("name") in ("STATUS_POSTPONED", "STATUS_CANCELED", "STATUS_ABANDONED"): continue
+                xst = _XST.get(st.get("name"))
+                if st.get("name") == "STATUS_AWARDED": continue
                 hid, aid = str(ht.get("id")), str(at.get("id"))
                 prev = old.get(str(ev["id"]))
                 e = {"id": str(ev["id"]), "t": dt.strftime("%Y-%m-%d %H:%M"), "h": h, "a": a}
@@ -601,6 +610,8 @@ def main():
                 if ev.get("_tb"): e["tb"] = 1
                 rnd = (c.get("notes") or [{}])[0].get("headline") if c.get("notes") else None
                 if rnd: e["r"] = rnd[:60]
+                if xst:          # reporte, annule, arrete, suspendu : signale tel quel, sans pronostic ni resultat
+                    e["x"] = xst; rows.append(e); continue
                 # pronostic
                 hours = (dt - (NOW + datetime.timedelta(hours=1)).replace(tzinfo=None)).total_seconds() / 3600
                 keep = prev and prev.get("k") and (hours < FREEZE_H or state != "pre")
@@ -650,6 +661,10 @@ def main():
                 continue
         rows.sort(key=lambda x: x["t"])
         up = [r for r in rows if "fs" not in r][:MAX_UP]
+        old_up = [x for x in (old_comps.get(fr) or {}).get("ev", []) if "fs" not in x and not x.get("x") and x["t"] > (NOW + datetime.timedelta(hours=1)).strftime("%Y-%m-%d %H:%M")]
+        if not rows and old_up:
+            log(f"   {fr} : la source ne renvoie plus aucun match alors que {len(old_up)} etaient programmes : calendrier precedent garde")
+            comps[fr] = old_comps[fr]; continue
         past = [r for r in rows if "fs" in r]
         if not rows and not g:
             log(f"{fr:35s} 0 match")
@@ -662,6 +677,8 @@ def main():
             comps[fr] = old_comps[fr]; continue
         comps[fr] = {"en": en, "fl": fl, "sport": sport, "lg": path.split("|")[0].split("/")[-1].split("+")[0], "ev": past + up, "tab": disp}
         npk = sum(1 for r in up if r.get("k"))
+        nx = sum(1 for r in up if r.get("x"))
+        if nx: log(f"   {fr} : {nx} match(s) reporte(s) ou annule(s) signale(s)")
         total += len(up) if not only else 1000
         if rows: log(f"{fr:35s} {len(up):4d} a venir ({npk} pronostics) · {len(past)} termines · prochain {up[0]['t'] if up else '-'} · dernier {up[-1]['t'] if up else '-'}")
     data = {"maj": (NOW + datetime.timedelta(hours=1)).strftime("%Y-%m-%d %H:%M"), "comps": comps}
