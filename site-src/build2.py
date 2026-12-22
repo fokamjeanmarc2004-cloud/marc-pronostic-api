@@ -1667,6 +1667,218 @@ def nav_ar(fr="index.html", en="promo-codes.html", es="codigos-promocionales.htm
 
 NAV = nav_fr(es="codigos-promocionales.html")
 
+# ================================================================ Ameliorations du 22/12/2026
+# 1) heures de match dans le fuseau du navigateur (<time class="lt">, reecrites par ux.js ; l'heure du Cameroun reste le texte de secours),
+# 2) barre de navigation basse sur mobile, 3) favoris equipes / competitions sans inscription (stockage local du navigateur),
+# 4) accueil allege. Le script commun ux.js (fichier statique, charge en defer, mis en cache) fait tout le travail cote navigateur.
+UX_V = "2026-12-22a"
+
+def lt(dt, tpl, txt):
+    """Heure de match. dt = heure du Cameroun (UTC+1). tpl = modele de reecriture pour ux.js :
+    %A jour, %a jour abrege, %W Jour, %d jour du mois, %D jour sur 2 chiffres, %m mois sur 2 chiffres, %B mois, %Y annee,
+    %H heure sur 2 chiffres, %h heure, %M minutes, %X Aujourd'hui / Demain / Jour date, %Z mention « heure locale »."""
+    # datetime sans decalage = heure du Cameroun (UTC+1, ux.js l'ajoute) ; modeles frequents abreges (_LT_ALIAS, repris dans ux.js)
+    return f'<time class="lt" datetime="{dt:%Y-%m-%dT%H:%M}" data-f="{_LT_ALIAS.get(tpl) or html.escape(tpl)}">{txt}</time>'
+_LT_ALIAS = {"%a. %D/%m<b>%hh%M</b>": "c", "%a %D/%m<b>%H:%M</b>": "ce", "%d %B · %H:%M": "m", "%B %d · %H:%M": "me", "%H:%M %Z": "hz"}
+
+def lt_card(d, lang):
+    if lang == "en":
+        return lt(d, "%B %d · %H:%M", f'{_MOIS_EN[d.month-1]} {d.day} · {d:%H:%M}')
+    mois = _MOIS_FR if lang == "fr" else _MOIS_L[lang]
+    return lt(d, "%d %B · %H:%M", f'{d.day} {mois[d.month-1]} · {d:%H:%M}')
+
+_LT_ZONE = {"en": "Lagos / Douala time", "ar": "بتوقيت الجزائر وتونس والمغرب"}
+def lt_hm(d, lang):
+    return lt(d, "%H:%M %Z", f'{d:%H:%M} {_LT_ZONE[lang]}')
+
+# ---- barre basse mobile : 4 raccourcis + favoris (le lien des favoris ouvre le panneau avec ux.js, sinon la page Competitions)
+_BN_I = {
+ "home": '<path d="M3.5 10.5 12 4l8.5 6.5V19a1.5 1.5 0 0 1-1.5 1.5h-4.5V15h-5v5.5H5A1.5 1.5 0 0 1 3.5 19z"/>',
+ "prono": '<path d="M5 20v-8M12 20V5M19 20v-5M3 20.5h18"/>',
+ "comps": '<path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H5.2a3 3 0 0 0 3.1 4M16 6h2.8a3 3 0 0 1-3.1 4M12 13v4M8.5 20.5h7M9.8 17h4.4"/>',
+ "coupon": '<path d="M4 6h16v3.4a2.6 2.6 0 0 0 0 5.2V18H4v-3.4a2.6 2.6 0 0 0 0-5.2zM14.5 6.5v11"/>',
+ "fav": '<path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/>',
+}
+def _bn_svg(k): return f'<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">{_BN_I[k]}</svg>'
+BNAV_L = {
+ "fr": ("Navigation rapide", (("home", "Accueil", "index.html"), ("prono", "Pronostics", "pronostics.html"), ("comps", "Compétitions", "competitions.html"), ("coupon", "Coupon", "cote-de-2.html")), "Favoris"),
+ "en": ("Quick navigation", (("home", "Home", "promo-codes.html"), ("prono", "Predictions", "predictions.html"), ("comps", "Competitions", "all-competitions.html"), ("coupon", "Coupon", "odds-of-2.html")), "Favourites"),
+ "es": ("Navegación rápida", (("home", "Inicio", "codigos-promocionales.html"), ("prono", "Pronósticos", "pronosticos.html"), ("comps", "Competiciones", "all-competitions.html"), ("coupon", "Cupón", "cuota-de-2.html")), "Favoritos"),
+ "ar": ("تنقل سريع", (("home", "الرئيسية", "promo-codes-ar.html"), ("prono", "التوقعات", "pronostics-ar.html"), ("comps", "المسابقات", "all-competitions.html"), ("coupon", "القسيمة", "cote-2-ar.html")), "المفضلة"),
+}
+def bnav_html(lang, canonical):
+    aria, items, favl = BNAV_L.get(lang, BNAV_L["fr"])
+    c = canonical.split("#")[0].split("?")[0].rstrip("/")
+    here = "index.html" if c in ("", BASE, BASE.replace("https://", "https://www.")) else c.rsplit("/", 1)[-1]
+    out = "".join(f'<a href="{h}"{" aria-current=" + chr(34) + "page" + chr(34) if h == here else ""}>{_bn_svg(k)}<span>{t}</span></a>' for k, t, h in items)
+    comps = items[2][2]
+    out += f'<a class="bn-fav" href="{comps}#favoris" aria-haspopup="dialog">{_bn_svg("fav")}<span>{favl}</span><i class="bn-n" hidden></i></a>'
+    return f'<nav class="bnav" aria-label="{aria}">{out}</nav>'
+
+# ---- favoris : bouton etoile (masque sans JavaScript), donnees de l'equipe ou de la competition dans les 4 langues
+FAVBTN_L = {"fr": "Ajouter aux favoris", "en": "Add to favourites", "es": "Añadir a favoritos", "ar": "أضف إلى المفضلة"}
+def _webp(src):
+    if src and src.endswith(".png") and os.path.exists(os.path.join(OUT, src[:-4] + ".webp")): return src[:-4] + ".webp"
+    return src or ""
+def _fav_attr(d):
+    """JSON compact entre apostrophes (moins lourd que &quot;) ; noms / liens identiques a la langue de repli omis (ux.js : langue -> en -> fr)."""
+    d = dict(d)
+    for key in ("n", "u"):
+        v = dict(d.get(key) or {})
+        if v.get("es") and v.get("es") == v.get("en"): v.pop("es")
+        if v.get("en") and v.get("en") == v.get("fr") and key == "n": v.pop("en")
+        d[key] = v
+    if not d.get("i"): d.pop("i", None)
+    return html.escape(json.dumps(d, ensure_ascii=False, separators=(",", ":")), quote=False).replace("'", "&#39;")
+def fav_btn(d, lang="fr"):
+    return f"<button type=\"button\" class=\"favbtn\" hidden aria-pressed=\"false\" data-fav='{_fav_attr(d)}'><span>{FAVBTN_L.get(lang, FAVBTN_L['fr'])}</span></button>"
+def team_fav(team, lang="fr"):
+    if not team_page_ok(team): return ""
+    fr_s, en_s = _team_slugs(team); g = ""
+    for m in _team_ms(team):
+        E = m.get("espn") or {}
+        g = E.get("g1") if m["equipe1"] == team else E.get("g2")
+        if g: break
+    n = {"fr": team, "en": _team_l(team, "en")}
+    if _team_l(team, "ar") != team: n["ar"] = _team_l(team, "ar")
+    return fav_btn({"k": "t:" + _slugify(team), "t": "t", "n": n, "u": {"fr": fr_s + ".html", "en": en_s + ".html"}, "i": _webp(g)}, lang)
+def _comp_anchor(c):
+    return "c-" + re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFD", COMP_L.get(c, {}).get("en", c)).encode("ascii", "ignore").decode().lower()).strip("-")
+def comp_fav(comp, lang="fr"):
+    n = {"fr": comp}
+    for k in ("en", "es", "ar"):
+        v = COMP_L.get(comp, {}).get(k)
+        if v: n[k] = v
+    if comp_page_ok(comp):
+        u = {"fr": COMP_PAGES[comp][0] + ".html", "en": COMP_PAGES[comp][1] + ".html"}
+        if comp_ar_ok(comp): u["ar"] = COMP_AR_SLUG[comp] + ".html"
+    else:
+        a = _comp_anchor(comp); u = {"fr": "competitions.html#" + a, "en": "all-competitions.html#" + a}
+    return fav_btn({"k": "c:" + _cal_slug(comp), "t": "c", "n": n, "u": u, "i": globals().get("COMP_LOGO", {}).get(comp, "")}, lang)
+
+# ---- accueil v2
+HOME2_L = {
+ "fr": {"q": (("prono", "Analyses du jour", "pronostics.html"), ("comps", "Compétitions", "competitions.html"), ("cote2", "Coupon du jour", "cote-de-2.html"), ("codes", "Codes promo", "#codes-du-moment")),
+        "q_aria": "Accès directs", "an_k": "À jouer", "an_h": "Mes prochaines analyses", "an_all": "Toutes les analyses",
+        "c_k": "Par compétition", "c_h": "Les compétitions", "c_all": "Toutes les compétitions", "codes_k": "Inscription", "codes_h": "Les codes promo du moment"},
+ "en": {"q": (("prono", "Predictions", "predictions.html"), ("comps", "Competitions", "all-competitions.html"), ("cote2", "Daily coupon", "odds-of-2.html"), ("codes", "Promo codes", "#codes-du-moment")),
+        "q_aria": "Quick access", "an_k": "To play", "an_h": "My next predictions", "an_all": "All predictions",
+        "c_k": "By competition", "c_h": "Competitions", "c_all": "All competitions", "codes_k": "Sign up", "codes_h": "Top promo codes"},
+ "es": {"q": (("prono", "Pronósticos", "pronosticos.html"), ("comps", "Competiciones", "all-competitions.html"), ("cote2", "Cupón del día", "cuota-de-2.html"), ("codes", "Códigos promo", "#codes-du-moment")),
+        "q_aria": "Accesos directos", "an_k": "Para jugar", "an_h": "Mis próximos pronósticos", "an_all": "Todos los pronósticos",
+        "c_k": "Por competición", "c_h": "Competiciones", "c_all": "Todas las competiciones", "codes_k": "Registro", "codes_h": "Los mejores códigos promo"},
+ "ar": {"q": (("prono", "التوقعات", "pronostics-ar.html"), ("comps", "المسابقات", "all-competitions.html"), ("cote2", "قسيمة اليوم", "cote-2-ar.html"), ("codes", "الرموز الترويجية", "#codes-du-moment")),
+        "q_aria": "وصول سريع", "an_k": "للعب", "an_h": "توقعاتي القادمة", "an_all": "كل التوقعات",
+        "c_k": "حسب المسابقة", "c_h": "المسابقات", "c_all": "كل المسابقات", "codes_k": "التسجيل", "codes_h": "أفضل الرموز الترويجية"},
+}
+HOME_COMPS = ("Ligue des Champions", "Premier League", "Liga", "Serie A", "Bundesliga", "Ligue 1", "NBA", "Ligue Europa")
+def home_matchs_l(lang, n=4):
+    if lang == "fr": return home_matchs_html(n)
+    lim = datetime.datetime.utcnow() + datetime.timedelta(hours=1) - datetime.timedelta(hours=2)
+    nxt = sorted([m for m in MATCHS if not m.get("resultat") and m["dt"] >= lim], key=lambda m: m["dt"])[:n]
+    ids = {id(m) for m in nxt}
+    items = nxt + [m for m in MATCHS if id(m) not in ids][:n - len(nxt)]
+    return f'<div class="mgrid">{"".join(match_card_l(m, lang) for m in items)}</div>' if items else ""
+def home_comps_html(lang):
+    H2 = HOME2_L[lang]; out = ""
+    for c in HOME_COMPS:
+        if not comp_page_ok(c): continue
+        if lang == "fr": u, hl = COMP_PAGES[c][0], ""
+        elif lang == "ar" and comp_ar_ok(c): u, hl = COMP_AR_SLUG[c], ""
+        else: u, hl = COMP_PAGES[c][1], ("" if lang == "en" else ' hreflang="en"')
+        nm = c if lang == "fr" else (COMP_L.get(c, {}).get(lang) or COMP_L.get(c, {}).get("en", c))
+        lg = COMP_LOGO.get(c)
+        sm = lg[:-5] + "-64.webp" if lg and lg.endswith(".webp") else ""
+        ss = f' srcset="{sm} 64w, {lg} 112w" sizes="28px"' if sm and os.path.exists(os.path.join(OUT, sm)) else ""
+        img = f'<img src="{lg}"{ss} alt="" width="28" height="28" loading="lazy" decoding="async">' if lg else ""
+        out += f'<a class="cchip" href="{u}.html"{hl}>{img}<span>{html.escape(nm)}</span></a>'
+    if not out: return ""
+    allu = "competitions.html" if lang == "fr" else "all-competitions.html"
+    return (f'<section class="hsec hsec-comps" id="competitions"><div class="wrap"><div class="hsec-head"><div><p class="kicker">{H2["c_k"]}</p><h2>{H2["c_h"]}</h2></div>'
+            f'<a class="cta alt" href="{allu}">{H2["c_all"]}</a></div><div class="cchips">{out}</div></div></section>')
+
+UX_CSS = r"""
+/* ---------- 22/12/2026 : heures locales, barre basse, favoris, accueil allege ---------- */
+.tzbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0 0 12px;padding:8px 12px;border-radius:12px;background:#fff7e0;border:1px solid #f5d27a;color:#5a3d00;font-size:13.5px;line-height:1.4}
+.tzbar button{font:inherit;font-weight:700;font-size:13px;color:#0b1d5c;background:#fff;border:1px solid #e9c46a;border-radius:999px;padding:4px 12px;min-height:34px;cursor:pointer}
+.tz-loc .tzref{display:none}
+.favbtn{display:inline-flex;align-items:center;gap:6px;margin:12px 0 0;padding:6px 14px 6px 10px;min-height:40px;border-radius:999px;border:1.5px solid #e0b100;background:#fff;color:#14243A;font:inherit;font-weight:700;font-size:14px;line-height:1.2;cursor:pointer;vertical-align:middle}
+.favbtn::before{content:"";flex:none;width:20px;height:20px;background:#b7791f;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z' fill='none' stroke='%23000' stroke-width='1.9' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z' fill='none' stroke='%23000' stroke-width='1.9' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.favbtn.on{background:#facc15;border-color:#facc15;color:#1a1205}
+.favbtn.on::before{background:#1a1205;-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z' fill='%23000' stroke='%23000' stroke-width='1.9' stroke-linejoin='round'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z' fill='%23000' stroke='%23000' stroke-width='1.9' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.favbtn:focus-visible{outline:3px solid #0b1d5c;outline-offset:2px}
+.cmpsec h2 .favbtn{margin:0 0 0 10px;font-size:13px;min-height:36px;padding:4px 12px 4px 8px}
+[dir="rtl"] .cmpsec h2 .favbtn{margin:0 10px 0 0}
+[dir="rtl"] .favbtn{padding:6px 10px 6px 14px}
+.favstrip{margin:16px 0 0;padding:12px 14px;border:1px solid var(--line);border-radius:16px;background:var(--soft)}
+.favstrip h2{font-size:16px;margin:0 0 8px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.favstrip h2 button{font:inherit;font-size:13px;font-weight:700;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px;min-height:36px;cursor:pointer}
+.favchips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+.favchips a{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 14px 6px 8px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--ink)!important;font-weight:700;font-size:14px;text-decoration:none!important;white-space:nowrap}
+.fs-list a{color:var(--ink)!important;text-decoration:none!important}
+.favchips img,.fs-list img{width:28px;height:28px;object-fit:contain;flex:none}
+.fs-ph{width:28px;height:28px;flex:none;border-radius:50%;background:#fff3c4;display:inline-flex;align-items:center;justify-content:center;color:#b7791f;font-weight:800;font-size:13px}
+.favsheet{position:fixed;inset:0;z-index:110;display:none}
+.favsheet.open{display:block}
+.fs-mask{position:absolute;inset:0;background:rgba(7,13,26,.55)}
+.fs-panel{position:absolute;left:0;right:0;bottom:0;max-height:82vh;overflow:auto;overscroll-behavior:contain;background:#fff;color:var(--ink);border-radius:20px 20px 0 0;padding:16px 16px calc(18px + env(safe-area-inset-bottom,0px));box-shadow:0 -10px 30px rgba(0,0,0,.25)}
+@media(min-width:960px){.fs-panel{left:50%;right:auto;bottom:auto;top:12vh;width:min(520px,92vw);transform:translateX(-50%);border-radius:20px}}
+.fs-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
+.fs-head h2{margin:0;font-size:20px}
+.fs-x{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:22px;line-height:1;cursor:pointer;color:var(--ink)}
+.fs-list{list-style:none;margin:0;padding:0}
+.fs-list li{display:flex;align-items:center;gap:10px;border-top:1px solid var(--line);padding:6px 0;margin:0}
+.fs-list a{flex:1;min-width:0;display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;min-height:48px}
+.fs-list a b{display:block;font-size:15px}
+.fs-list a small{display:block;color:var(--muted);font-size:12.5px;font-weight:600}
+.fs-list button{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;color:#9b1c1c;font-size:15px}
+.fs-empty{color:var(--ink2);font-size:15px;line-height:1.55;margin:6px 0 4px}
+.fs-empty a{font-weight:800;color:#0b1d5c}
+.cmtoast{position:fixed;left:50%;bottom:calc(86px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:120;background:#0b1d5c;color:#fff;font-weight:700;font-size:14px;border-radius:999px;padding:9px 16px;opacity:0;transition:opacity .2s;pointer-events:none;max-width:92vw;text-align:center}
+.cmtoast.on{opacity:1}
+.fs-open .cmtoast{bottom:auto;top:calc(14px + env(safe-area-inset-top,0px))}
+.bnav{display:none}
+@media(max-width:959px){
+ body.bn{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
+ .bnav{position:fixed;left:0;right:0;bottom:0;z-index:72;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:rgba(7,13,26,.97);border-top:1px solid rgba(250,204,21,.3);padding:2px 2px env(safe-area-inset-bottom,0px);box-shadow:0 -6px 18px rgba(7,13,26,.18);transition:transform .2s ease}
+ .bnav a{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:58px;padding:6px 2px 5px;color:#c9d3e6;text-decoration:none;font-size:11px;font-weight:600;line-height:1.1;text-align:center;-webkit-tap-highlight-color:transparent}
+ .bnav a span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ .bnav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+ .bnav a[aria-current="page"],.bnav a.on{color:#facc15}
+ .bnav a[aria-current="page"]::before,.bnav a.on::before{content:"";position:absolute;top:0;left:30%;right:30%;height:3px;border-radius:0 0 3px 3px;background:#facc15}
+ .bnav a.on svg{fill:rgba(250,204,21,.25)}
+ .bnav a:focus-visible{outline:2px solid #facc15;outline-offset:-4px;border-radius:12px}
+ .bnav .bn-n{position:absolute;top:5px;left:calc(50% + 7px);min-width:17px;height:17px;padding:0 4px;border-radius:99px;background:#facc15;color:#0a1022;font-size:10.5px;font-style:normal;font-weight:800;line-height:17px;text-align:center}
+ [dir="rtl"] .bnav .bn-n{left:auto;right:calc(50% + 7px)}
+ html.kb .bnav,html.cart-on .bnav{transform:translateY(130%)}
+ .bnav~#cm-inst{bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+}
+@media print{.bnav,.favbtn,.tzbar{display:none!important}}
+/* accueil allege */
+.home-hero.hv2{background:radial-gradient(120% 90% at 100% 0,rgba(37,72,170,.6) 0,transparent 62%),linear-gradient(165deg,#061024 0%,#0b1d5c 100%)!important;padding:26px 0 22px!important;color:#fff;border-bottom:0!important}
+.home-hero.hv2::after{display:none!important}
+@media(min-width:960px){.home-hero.hv2{padding:34px 0 30px!important}.home-hero.hv2::after{display:block!important;left:auto!important;right:4%!important;top:50%!important;margin-top:-95px!important;width:190px!important;height:190px!important}.home-hero.hv2 .wrap{padding-right:230px}}
+.home-hero.hv2 h1{font-size:clamp(26px,6.6vw,46px)!important;line-height:1.1!important;margin:0 0 8px!important;color:#fff!important;max-width:20ch}
+.home-hero.hv2 .lead{font-size:15.5px!important;margin:0 0 16px!important;color:#d6deef!important;max-width:60ch}
+.qlinks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 14px}
+@media(min-width:720px){.qlinks{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.qlink{display:flex;align-items:center;gap:8px;min-width:0;min-height:62px;padding:10px;border-radius:16px;background:rgba(255,255,255,.08);border:1px solid rgba(250,204,21,.38);color:#fff!important;text-decoration:none!important;font-weight:800;font-size:14.5px;line-height:1.2;letter-spacing:-.01em;transition:background .15s,border-color .15s}
+.qlink span{min-width:0;overflow-wrap:anywhere;hyphens:auto}
+.qlink:hover,.qlink:focus-visible{background:rgba(250,204,21,.16);border-color:#facc15}
+.qlink:focus-visible{outline:2px solid #facc15;outline-offset:2px}
+.qlink .qi{flex:none;width:34px;height:34px}
+@media(min-width:420px){.qlink{gap:10px;padding:10px 12px;font-size:15px}.qlink .qi{width:40px;height:40px}}
+.home-hero.hv2 .heromaj{margin:12px 0 0!important;font-size:12.5px!important;color:#b9c5dd!important}
+.hsec.hsec-an,.hsec.hsec-comps,.hsec.hsec-codes{padding:30px 0!important}
+.hsec-an+.hsec-comps,.hsec-comps+.hsec-codes{padding-top:6px!important}
+.cchips{display:flex;flex-wrap:wrap;gap:8px}
+.cchip{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 14px 6px 8px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--ink);font-weight:700;font-size:14.5px;text-decoration:none}
+.cchip:hover,.cchip:focus-visible{border-color:#e0b100}
+.cchip img{width:28px;height:28px;object-fit:contain}
+[dir="rtl"] .cchip{padding:6px 8px 6px 14px}
+"""
+
+
 def social_html():
     return "\n".join(f'<a href="{u}" rel="nofollow">{ICONS.get(n,"")}<span>{n}</span></a>' for n,u in SOCIAL)
 
@@ -1820,12 +2032,18 @@ VIDEO_L = {
 ICON_CHART = ('<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" '
               'stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M7 16v-5"/><path d="M12 16V7"/><path d="M17 16v-8"/></svg>')
 
+def _yt_srcset(vid):
+    """Miniature video : variantes 480 / 720 px quand elles existent (la grande image de 960 px ne sert qu'aux grands ecrans)."""
+    if os.path.exists(os.path.join(OUT, "yt", vid + "-720.webp")):
+        return f' srcset="yt/{vid}-480.webp 480w, yt/{vid}-720.webp 720w, yt/{vid}.webp 960w" sizes="(max-width:640px) calc(100vw - 32px), 560px"'
+    return ""
+
 def video_block(lang):
     kick, title, sub, subscribe, play = VIDEO_L.get(lang, VIDEO_L["fr"])
     vid = YT_VID_L.get(lang, YT_VID)
     return (f'<section class="vidhero" id="video"><div class="wrap vidgrid">'
       f'<div class="yt-facade" data-yt="{vid}" data-yt-title="{title}" role="button" tabindex="0" aria-label="{play} : {title}">'
-      f'<img src="yt/{vid}.webp" alt="{title} — Cousin Marc" width="480" height="360" loading="lazy" decoding="async">'
+      f'<img src="yt/{vid}.webp"{_yt_srcset(vid)} alt="{title} — Cousin Marc" width="480" height="360" loading="lazy" decoding="async">'
       f'<span class="ytf-play" aria-hidden="true">▶</span></div>'
       f'<div class="vidtext"><p class="kicker">🎥 {kick}</p><h2>{title}</h2><p>{sub}</p>'
       f'<a class="ytsub" href="{YT_CHAN}" target="_blank" rel="nofollow">▶ {subscribe}</a></div>'
@@ -2101,7 +2319,7 @@ document.addEventListener("DOMContentLoaded",function(){{
     }}
   }}catch(e){{}}
 }});
-</script>{VT_HEAD}</head><body>{nav}{video_block(lang) if show_youtube else ""}"""
+</script><script src="ux.js?v={UX_V}" defer></script>{VT_HEAD}</head><body class="bn">{nav}{bnav_html(lang, canonical)}{video_block(lang) if show_youtube else ""}"""
 
 
 # ===== CONTENU ENRICHI (SEO) pour WinWin & Megapari =====
@@ -2962,11 +3180,7 @@ def home_page(lang, title, desc, canonical, nav, alternates, footer):
                         f'{coupons_ldc_html()}<p class="muted" style="font-size:13px;margin-top:12px">18+ · Un pronostic n\'est jamais sûr. Ne mise que ce que tu peux perdre.</p></div></section>')
     if lang == "fr" and combine_html():
         matchs_home += f'<section class="hsec" id="combine"><div class="wrap">{combine_html(wrap=False)}</div></section>'
-    if lang == "fr" and MATCHS:
-        matchs_home += (f'<section class="hsec" id="pronostics"><div class="wrap">'
-                       f'<div class="hsec-head"><div><p class="kicker">À jouer</p><h2>Mes prochains pronostics</h2>'
-                       f'<p>Le pronostic et la cote de chaque match. Clique pour lire l\'analyse.</p></div><a class="cta alt" href="pronostics.html">Tous les pronostics</a></div>'
-                       f'{home_matchs_html(6)}</div></section>')
+    # (22/12/2026) les prochains pronostics sont maintenant en haut de l'accueil, dans les 4 langues (section « analyses »)
     if lang == "fr":
         compare_home = (f'<section class="hsec" id="comparateur"><div class="wrap">'
                         f'<div class="hsec-head"><div><p class="kicker">En 10 secondes</p><h2>Quel bookmaker pour toi ?</h2>'
@@ -2984,17 +3198,31 @@ def home_page(lang, title, desc, canonical, nav, alternates, footer):
             "es": "18+ · Juega con responsabilidad, apuesta solo lo que puedas perder.",
             "ar": "+18 · العب بمسؤولية ولا تراهن إلا بما يمكنك خسارته."}[lang]
     more = {"fr": "Voir les {n} bookmakers", "en": "See all {n} bookmakers", "es": "Ver las {n} casas", "ar": "عرض كل المواقع ({n})"}[lang].replace("{n}", str(len(BOOKMAKERS)))
-    # accueil : un seul bloc d'ouverture (titre, codes, s'inscrire), la vidéo d'inscription juste après
-    return head(title, desc, canonical, nav=nav, lang=lang, alternates=alternates, show_youtube=False,
-                preload_img=((HERO_M, "(max-width:760px)"), (HERO_D, "(min-width:761px)"))) + f"""
-<header class="home-hero hero-photo hero-accueil"><div class="wrap">
+    # accueil v2 (22/12/2026) : haut allege (titre, 4 acces directs, bilan reel), puis prochaines analyses, competitions et codes du moment.
+    # Plus de photo de fond (une image et un prechargement en moins) ; tout le contenu d'avant est conserve plus bas.
+    H2 = HOME2_L[lang]
+    qk = "".join(f'<a class="qlink" href="{h}">{_svgi(ic, 40, "qi")}<span>{t}</span></a>' for ic, t, h in H2["q"])
+    nxt_home = home_matchs_l(lang, 6)
+    an_sec = (f'<section class="hsec hsec-an" id="pronostics"><div class="wrap"><div class="hsec-head"><div><p class="kicker">{H2["an_k"]}</p><h2>{H2["an_h"]}</h2></div>'
+              f'<a class="cta alt" href="{U["prono"]}">{H2["an_all"]}</a></div>{nxt_home}</div></section>') if nxt_home else ""
+    return head(title, desc, canonical, nav=nav, lang=lang, alternates=alternates, show_youtube=False) + f"""
+<header class="home-hero hv2"><div class="wrap">
 <h1>{T["h1"]}</h1>
 <p class="lead">{T["lead"]}</p>
-<div class="btnrow"><a class="cta" href="#bookmakers">{T["cta1"]}</a><a class="cta alt" href="#coupon-du-jour">{T["cta2"]}</a></div>
+<nav class="qlinks" aria-label="{H2["q_aria"]}">{qk}</nav>
 {bilan}
-<div class="topcodes">{top}</div>
 <p class="heromaj">{T["eyebrow"].replace("{maj}", maj)} · {resp}</p>
 </div></header>
+<div class="wrap"><div class="favstrip" data-favstrip hidden></div></div>
+
+{an_sec}
+
+<!--CM_HOME_COMPS-->
+
+<section class="hsec hsec-codes" id="codes-du-moment"><div class="wrap">
+<div class="hsec-head"><div><p class="kicker">{H2["codes_k"]}</p><h2>{H2["codes_h"]}</h2></div></div>
+<div class="topcodes">{top}</div>
+</div></section>
 
 {video_block(lang)}
 
@@ -3779,7 +4007,7 @@ def combine_html(wrap=True):
     except (KeyError, ValueError, AttributeError):
         total = None
     rows = "".join(
-        f'<li><a href="{m["slug"]}.html"><b>{_JOURS_FR[m["dt"].weekday()].capitalize()} {m["dt"]:%H}h{m["dt"]:%M}</b> · '
+        f'<li><a href="{m["slug"]}.html"><b>{lt(m["dt"], "%W %Hh%M", _JOURS_FR[m["dt"].weekday()].capitalize() + " " + m["dt"].strftime("%Hh%M"))}</b> · '
         f'{html.escape(m["equipe1"])} – {html.escape(m["equipe2"])}</a> : <b>{html.escape(m["pronostic"])}</b>'
         + (f' (cote {html.escape(m["cote"])})' if m.get("cote") else "") + "</li>" for m in picks)
     onex = next(b["site"] for b in BOOKMAKERS if b["slug"] == "code-promo-1xbet")
@@ -3803,26 +4031,26 @@ def _coupon_matchs_html_en():
     now = datetime.datetime.now()
     up = sorted([m for m in MATCHS if not m.get("resultat") and m["dt"] >= now - datetime.timedelta(hours=3)], key=lambda m: m["dt"])
     rows = "".join(
-        f'<li data-d="{m["dt"]:%Y-%m-%d}"><a href="{m["slug"]}.html" hreflang="fr"><b>{m["dt"]:%A} {m["dt"].day} {_MOIS_EN[m["dt"].month-1]}, {m["dt"]:%H:%M}</b> · '
+        f'<li data-d="{m["dt"]:%Y-%m-%d}"><a href="{m["slug"]}.html" hreflang="fr"><b>{lt(m["dt"], "%X, %H:%M", m["dt"].strftime("%A") + " " + str(m["dt"].day) + " " + _MOIS_EN[m["dt"].month-1] + ", " + m["dt"].strftime("%H:%M"))}</b> · '
         f'{html.escape(TEAM_L.get(m["equipe1"], {}).get("en", m["equipe1"]))} – {html.escape(TEAM_L.get(m["equipe2"], {}).get("en", m["equipe2"]))}'
         f' · my prediction: {html.escape(m.get("pronostic_en") or m["pronostic"])}</a></li>'
         for m in up[:12])
     js = ("<script>(function(){try{var f=function(o){return new Date(Date.now()+o*864e5).toLocaleDateString('en-CA',{timeZone:'Africa/Douala'})},"
           "t=f(0),d=f(1),ls=document.querySelectorAll('#matchs-today li'),n=0;"
-          "ls.forEach(function(l){var k=l.getAttribute('data-d');if(k<t)l.style.display='none';if(k===t||k===d){n++;var b=l.querySelector('b');b.textContent=(k===t?'Today':'Tomorrow')+b.textContent.replace(/^[^,]*/,'')}});"
+          "ls.forEach(function(l){var k=l.getAttribute('data-d');if(k<t)l.style.display='none';if(k===t||k===d){n++}});"
           "if(n)ls.forEach(function(l){var k=l.getAttribute('data-d');if(k!==t&&k!==d)l.style.display='none'})}catch(e){}})();</script>")
-    return f'<ul class="steps" id="matchs-today">{rows}</ul>{js}<p style="font-size:13px;color:var(--mist)">Times are Douala/Lagos time (UTC+1).</p>' if rows else '<p>New analyses are coming soon.</p>'
+    return f'<ul class="steps" id="matchs-today">{rows}</ul>{js}<p class="tzref" style="font-size:13px;color:var(--mist)">Times are Douala/Lagos time (UTC+1).</p>' if rows else '<p>New analyses are coming soon.</p>'
 
 def _coupon_matchs_html():
     now = datetime.datetime.now()
     up = sorted([m for m in MATCHS if not m.get("resultat") and m["dt"] >= now - datetime.timedelta(hours=3)], key=lambda m: m["dt"])
     rows = "".join(
-        f'<li data-d="{m["dt"]:%Y-%m-%d}"><a href="{m["slug"]}.html"><b>{_JOURS_FR[m["dt"].weekday()].capitalize()} {m["dt"].day} {_MOIS_FR[m["dt"].month-1]}, {m["dt"]:%H}h{m["dt"]:%M}</b> · '
+        f'<li data-d="{m["dt"]:%Y-%m-%d}"><a href="{m["slug"]}.html"><b>{lt(m["dt"], "%X, %Hh%M", _JOURS_FR[m["dt"].weekday()].capitalize() + " " + str(m["dt"].day) + " " + _MOIS_FR[m["dt"].month-1] + ", " + m["dt"].strftime("%Hh%M"))}</b> · '
         f'{html.escape(m["equipe1"])} – {html.escape(m["equipe2"])} · mon pronostic : {html.escape(m["pronostic"])}</a></li>'
         for m in up[:12])
     js = ("<script>(function(){try{var f=function(o){return new Date(Date.now()+o*864e5).toLocaleDateString('en-CA',{timeZone:'Africa/Douala'})},"
           "t=f(0),d=f(1),ls=document.querySelectorAll('#matchs-jour li'),n=0;"
-          "ls.forEach(function(l){var k=l.getAttribute('data-d');if(k<t)l.style.display='none';if(k===t||k===d){n++;var b=l.querySelector('b');b.textContent=(k===t?\"Aujourd'hui\":'Demain')+b.textContent.replace(/^[^,]*/,'')}});"
+          "ls.forEach(function(l){var k=l.getAttribute('data-d');if(k<t)l.style.display='none';if(k===t||k===d){n++}});"
           "if(n)ls.forEach(function(l){var k=l.getAttribute('data-d');if(k!==t&&k!==d)l.style.display='none'})}catch(e){}})();</script>")
     return f'<ul class="steps" id="matchs-jour">{rows}</ul>{js}' if rows else '<p>Les prochaines analyses arrivent bientôt.</p>'
 
@@ -6884,7 +7112,7 @@ def match_card(m, link=True):
     res = _RES_FR.get(m.get("resultat", "").lower())
     status = f'<span class="mstatus {res[1]}">{res[0]}</span>' if res else '<span class="mstatus soon">À venir</span>'
     cote = f'<b>@{html.escape(m["cote"])}</b>' if m.get("cote") else ""
-    inner = (f'<div class="mmeta">{"" if is_foot(m) else emo(m) + " "}{html.escape(m.get("competition", "Football"))} · {m["dt"].day} {_MOIS_FR[m["dt"].month-1]} · {m["dt"]:%H:%M}</div>'
+    inner = (f'<div class="mmeta">{"" if is_foot(m) else emo(m) + " "}{html.escape(m.get("competition", "Football"))} · {lt_card(m["dt"], "fr")}</div>'
              + mteams_html(m, m["equipe1"], m["equipe2"], big=not link) +
              f'<div class="mpick"><span>{html.escape(m["pronostic"])}</span>{cote}</div>{status}')
     return f'<a class="mcard" href="{m["slug"]}.html">{inner}</a>' if link else f'<div class="mcard big">{inner}</div>'
@@ -7241,7 +7469,7 @@ def team_extra_html(team, lang):
                 '<style>.tmtab th,.tmtab td{padding:9px 8px;border-bottom:1px solid var(--line);font-size:15px;white-space:nowrap}.tmtab td.sc{font-weight:800}</style></section>')
     return out
 
-def topic_page(lang, slug, alt_slugs, h1, title, desc, intro, ms, chips, extra=""):
+def topic_page(lang, slug, alt_slugs, h1, title, desc, intro, ms, chips, extra="", fav=""):
     now = datetime.datetime.now()
     up = sorted([m for m in ms if not m.get("resultat") and m["dt"] >= now - datetime.timedelta(hours=3)], key=lambda m: m["dt"])
     done = sorted([m for m in ms if m not in up and _RES_FR.get(m.get("resultat", "").lower(), (0, ""))[1] == "win"], key=lambda m: m["dt"], reverse=True)[:12]
@@ -7252,7 +7480,7 @@ def topic_page(lang, slug, alt_slugs, h1, title, desc, intro, ms, chips, extra="
             'To play my predictions, sign up with the promo code <b>FFN</b> on <a href="1xbet-promo-code.html">1xBet</a>, <a href="melbet-promo-code.html">Melbet</a> or <a href="paripesa-promo-code.html">Paripesa</a>. No prediction is ever certain.')
     body = f"""<header class="hero"><div class="wrap">
 <p class="eyebrow"><a href="{"pronostics" if fr else "predictions"}.html" style="color:inherit">📊 {"Tous mes pronostics" if fr else "All my predictions"}</a></p>
-<h1>{h1}</h1>
+<h1>{h1}</h1>{fav}
 <p class="sub">{intro}</p>
 {_stats_html(ms, lang)}
 {nav_links_html(lang, slug)}
@@ -7276,13 +7504,13 @@ def team_page(team, lang):
                           f"Pronostic {nm} : mes analyses et résultats | Cousin Marc",
                           f"Tous mes pronostics {nm} : analyse de chaque grand match, mon choix, le score probable et le résultat. Code promo FFN.",
                           intro[0] or f"Toutes mes analyses des matchs de {html.escape(nm)}, avec le résultat de chaque pronostic.", ms,
-                          _team_chips(ALL_TEAMS, "fr", sls[0]), team_extra_html(team, "fr"))
+                          _team_chips(ALL_TEAMS, "fr", sls[0]), team_extra_html(team, "fr"), fav=team_fav(team, "fr"))
     nm = _team_l(team, "en")
     return topic_page("en", sls[1], sls, f'<span class="hl">{html.escape(nm)}</span> predictions',
                       f"{nm} Predictions: Analysis & Results | Cousin Marc",
                       f"All my {nm} predictions: analysis of every big game, my pick, the predicted score and the result. Promo code FFN.",
                       intro[1] or f"All my analyses of {html.escape(nm)} games, with the result of every prediction.", ms,
-                      _team_chips(ALL_TEAMS, "en", sls[1]), team_extra_html(team, "en"))
+                      _team_chips(ALL_TEAMS, "en", sls[1]), team_extra_html(team, "en"), fav=team_fav(team, "en"))
 
 def market_page(mk, lang):
     rx, sfr, sen, tfr, ten, ifr, ien = mk
@@ -7349,7 +7577,7 @@ def match_page(m):
     if m.get("slug_ar"): en_link += f' · <a href="{m["slug_ar"]}.html" hreflang="ar" style="color:inherit">العربية</a>'
     return head(html.escape(title), html.escape(desc), f'{BASE}/{m["slug"]}.html', extra=f'<script type="application/ld+json">{jsonld}</script>', alternates=alt, image=match_og_image(m)) + f"""
 <header class="hero"><div class="wrap">
-<p class="eyebrow"><a href="pronostics.html" style="color:inherit">📊 Toutes les analyses</a> · {comp_link(m.get("competition", "Football"))} · {_date_fr(m["dt"])}{en_link}</p>
+<p class="eyebrow"><a href="pronostics.html" style="color:inherit">📊 Toutes les analyses</a> · {comp_link(m.get("competition", "Football"))} · {lt(m["dt"], "%A %d %B %Y à %H:%M", _date_fr(m["dt"]))}{en_link}</p>
 <h1>Pronostic {html.escape(e1)} <span class="hl">vs</span> {html.escape(e2)}</h1>
 {match_card(m, link=False)}
 <div class="btnrow">{bouton_match(m, b, "fr")}<button class="cta alt" onclick="copyCode(this,'{b["code"]}')">📋 Code promo {b["code"]}</button></div>
@@ -7401,9 +7629,9 @@ def match_page_en(m):
     return head(html.escape(title), html.escape(desc), canon, extra=f'<script type="application/ld+json">{json.dumps(ev, ensure_ascii=False)}</script>',
                 nav=nav_en(fr=f'{m["slug"]}.html', ar=f'{m.get("slug_ar") or "pronostics-ar"}.html'), lang="en", alternates=(f'{BASE}/{m["slug"]}.html', canon) + ((None, f'{BASE}/{m["slug_ar"]}.html') if m.get("slug_ar") else ()), image=match_og_image(m, "en")) + f"""
 <header class="hero"><div class="wrap">
-<p class="eyebrow"><a href="predictions.html" style="color:inherit">📊 All predictions</a> · {comp_link(m.get("competition", ""), "en")} · {when} · <a href="{m["slug"]}.html" hreflang="fr" style="color:inherit">🇫🇷 Français</a>{f' · <a href="{m["slug_ar"]}.html" hreflang="ar" style="color:inherit">العربية</a>' if m.get("slug_ar") else ""}</p>
+<p class="eyebrow"><a href="predictions.html" style="color:inherit">📊 All predictions</a> · {comp_link(m.get("competition", ""), "en")} · {lt(d, "%A %B %d, %Y", when)} · <a href="{m["slug"]}.html" hreflang="fr" style="color:inherit">🇫🇷 Français</a>{f' · <a href="{m["slug_ar"]}.html" hreflang="ar" style="color:inherit">العربية</a>' if m.get("slug_ar") else ""}</p>
 <h1>{html.escape(e1)} <span class="hl">vs</span> {html.escape(e2)} prediction</h1>
-<div class="mcard big"><div class="mmeta">{html.escape(comp)} · {d:%H:%M} Lagos / Douala time</div>
+<div class="mcard big"><div class="mmeta">{html.escape(comp)} · {lt_hm(d, "en")}</div>
 {mteams_html(m, e1, e2, big=True, lang="en")}
 <div class="mpick"><span>My prediction: {html.escape(pick)}</span>{f'<b>@{html.escape(m["cote"])}</b>' if m.get("cote") else ""}</div>{f'<span class="mstatus">{res}</span>' if res else ""}</div>
 <div class="btnrow">{bouton_match(m, b, "en")}<button class="cta alt" onclick="copyCode(this,'{b["code"]}')">📋 Code promo {b["code"]}</button></div>
@@ -7455,9 +7683,9 @@ def match_page_ar(m):
                 nav=nav_ar(fr=f'{m["slug"]}.html', en=f'{m.get("slug_en") or "predictions"}.html', es="pronosticos.html"), lang="ar",
                 alternates=(f'{BASE}/{m["slug"]}.html', f'{BASE}/{m["slug_en"]}.html', None, canon), image=match_og_image(m)) + f"""
 <header class="hero"><div class="wrap">
-<p class="eyebrow"><a href="pronostics-ar.html" style="color:inherit">📊 كل التوقعات</a> · {f'<a href="{COMP_AR_SLUG[m.get("competition")]}.html" style="color:inherit">{html.escape(comp)}</a>' if comp_ar_ok(m.get("competition", "")) else html.escape(comp)} · {when} · <a href="{m["slug"]}.html" hreflang="fr" style="color:inherit">Français</a> · <a href="{m["slug_en"]}.html" hreflang="en" style="color:inherit">English</a></p>
+<p class="eyebrow"><a href="pronostics-ar.html" style="color:inherit">📊 كل التوقعات</a> · {f'<a href="{COMP_AR_SLUG[m.get("competition")]}.html" style="color:inherit">{html.escape(comp)}</a>' if comp_ar_ok(m.get("competition", "")) else html.escape(comp)} · {lt(d, "%A %d %B %Y", when)} · <a href="{m["slug"]}.html" hreflang="fr" style="color:inherit">Français</a> · <a href="{m["slug_en"]}.html" hreflang="en" style="color:inherit">English</a></p>
 <h1>توقع مباراة {html.escape(e1)} <span class="hl">ضد</span> {html.escape(e2)}</h1>
-<div class="mcard big"><div class="mmeta">{html.escape(comp)} · {d:%H:%M} بتوقيت الجزائر وتونس والمغرب</div>
+<div class="mcard big"><div class="mmeta">{html.escape(comp)} · {lt_hm(d, "ar")}</div>
 {mteams_html(m, e1, e2, "ضد", big=True, lang="ar")}
 <div class="mpick"><span>توقعي: {html.escape(pick)}</span>{f'<b>@{html.escape(m["cote"])}</b>' if m.get("cote") else ""}</div>{f'<span class="mstatus">{res}</span>' if res else ""}</div>
 <div class="btnrow">{bouton_match(m, b, "ar")}<button class="cta alt" onclick="copyCode(this,'{b["code"]}')">📋 الرمز الترويجي {b["code"]}</button></div>
@@ -7576,7 +7804,7 @@ def match_card_l(m, lang):
     pick = m.get("pronostic_" + lang) or m["pronostic"]
     cote = f'<b>@{html.escape(m["cote"])}</b>' if m.get("cote") else ""
     d = m["dt"]
-    when = f'{d.day} {_MOIS_L[lang][d.month-1]} · {d:%H:%M}' if lang != "en" else f'{_MOIS_EN[d.month-1]} {d.day} · {d:%H:%M}'
+    when = lt_card(d, lang)
     href = (f'{m["slug_en"]}.html"' if lang == "en" and m.get("slug_en") else
             f'{m["slug_ar"]}.html"' if lang == "ar" and m.get("slug_ar") else f'{m["slug"]}.html" hreflang="fr"')
     return (f'<a class="mcard" href="{href} data-c="{html.escape(comp)}">'
@@ -7852,17 +8080,19 @@ _CAL_T = {
  "fr": {"pick": "Pronostic", "soon": "Pronostic publié quelques jours avant le match", "score": "score probable", "conf": "confiance",
         "won": "Derniers pronostics gagnés", "tab": "Classement", "cal": "Calendrier et pronostics", "more": "Voir tous les matchs et pronostics",
         "n1": "match", "nn": "matchs", "day": "Tous les matchs du jour",
-        "note": "Pronostics calculés à partir des statistiques de la saison (classement, buts ou points marqués et encaissés, avantage du terrain), revus chaque jour jusqu'à 48 h avant le match. Pour les grandes affiches, j'écris en plus une analyse complète. Heures de Douala. Un pronostic n'est jamais sûr."},
+        "note": "Pronostics calculés à partir des statistiques de la saison (classement, buts ou points marqués et encaissés, avantage du terrain), revus chaque jour jusqu'à 48 h avant le match. Pour les grandes affiches, j'écris en plus une analyse complète. <span class='tzref'>Heures de Douala.</span> Un pronostic n'est jamais sûr."},
  "en": {"pick": "Prediction", "soon": "Prediction posted a few days before the game", "score": "predicted score", "conf": "confidence",
         "won": "Latest winning predictions", "tab": "Standings", "cal": "Fixtures and predictions", "more": "See every game and prediction",
         "n1": "game", "nn": "games", "day": "Every game of the day",
-        "note": "Predictions calculated from this season's statistics (standings, goals or points scored and conceded, home advantage), reviewed every day until 48 hours before kick-off. For the big games I also write a full analysis. Times in Lagos and Douala (WAT). No prediction is ever certain."},
+        "note": "Predictions calculated from this season's statistics (standings, goals or points scored and conceded, home advantage), reviewed every day until 48 hours before kick-off. For the big games I also write a full analysis. <span class='tzref'>Times in Lagos and Douala (WAT).</span> No prediction is ever certain."},
 }
 def _cal_when(e, lang):
     d = _cal_dt(e)
     if lang == "fr":
-        return f'{_JOURS_FR[d.weekday()][:3]}. {d.day:02d}/{d.month:02d}<b>{"heure à fixer" if e.get("tb") else f"{d.hour}h{d.minute:02d}"}</b>'
-    return f'{_JOURS_L["en"][d.weekday()][:3]} {d.day:02d}/{d.month:02d}<b>{"time TBC" if e.get("tb") else f"{d.hour:02d}:{d.minute:02d}"}</b>'
+        s = f'{_JOURS_FR[d.weekday()][:3]}. {d.day:02d}/{d.month:02d}<b>{"heure à fixer" if e.get("tb") else f"{d.hour}h{d.minute:02d}"}</b>'
+        return s if e.get("tb") else lt(d, "%a. %D/%m<b>%hh%M</b>", s)
+    s = f'{_JOURS_L["en"][d.weekday()][:3]} {d.day:02d}/{d.month:02d}<b>{"time TBC" if e.get("tb") else f"{d.hour:02d}:{d.minute:02d}"}</b>'
+    return s if e.get("tb") else lt(d, "%a %D/%m<b>%H:%M</b>", s)
 def cal_row(e, lang, comp=None):
     T = _CAL_T[lang]; es = html.escape
     teams = f'{es(_cal_tn(e, "h", lang))} – {es(_cal_tn(e, "a", lang))}'
@@ -8156,7 +8386,7 @@ def comp_page(comp, lang):
         doneh = f'<section><h2><span class="num">✓</span> Mes derniers pronostics {comp} gagnés</h2>{_grid(done, lang)}</section>' if done else ""
         body = f"""<header class="hero"><div class="wrap">
 <p class="eyebrow">🏆 {comp} · <a href="pronostics.html" style="color:inherit">Tous mes pronostics</a></p>
-<h1>Pronostic <span class="hl">{comp}</span></h1>
+<h1>Pronostic <span class="hl">{comp}</span></h1>{comp_fav(comp, "fr")}
 <p class="sub">{intro_fr}</p>
 {_stats_html(ms, "fr")}
 {nav_links_html("fr", slug)}
@@ -8176,7 +8406,7 @@ def comp_page(comp, lang):
         doneh = f'<section><h2><span class="num">✓</span> My latest winning {name} predictions</h2>{_grid(done, lang)}</section>' if done else ""
         body = f"""<header class="hero"><div class="wrap">
 <p class="eyebrow">🏆 {name} · <a href="predictions.html" style="color:inherit">All my predictions</a></p>
-<h1><span class="hl">{name}</span> predictions</h1>
+<h1><span class="hl">{name}</span> predictions</h1>{comp_fav(comp, "en")}
 <p class="sub">{intro_en}</p>
 {_stats_html(ms, "en")}
 {nav_links_html("en", slug)}
@@ -8268,7 +8498,7 @@ def comp_page_ar(comp):
     doneh = f'<section><h2><span class="num">✓</span> آخر توقعاتي الرابحة</h2>{_grid_ar(done)}</section>' if done else ""
     body = f"""<header class="hero"><div class="wrap">
 <p class="eyebrow">🏆 {html.escape(name)} · <a href="pronostics-ar.html" style="color:inherit">كل توقعاتي</a></p>
-<h1>توقعات <span class="hl">{html.escape(name)}</span></h1>
+<h1>توقعات <span class="hl">{html.escape(name)}</span></h1>{comp_fav(comp, "ar")}
 <p class="sub">{COMP_AR_INTRO[comp]}</p>
 {_stats_html([m for m in MATCHS if m.get("competition") == comp], "ar")}
 {nav_links_ar(slug)}
@@ -8338,7 +8568,7 @@ def score_page(lang):
     past = sorted([m for m in ms if _final_sc(m)], key=lambda m: m["dt"], reverse=True)
     hits = [m for m in past if _fs_tuple(m["score"]) == _final_sc(m)]
     H = ("Date", "Match", "Prono", "Final", "") if fr else ("Date", "Game", "Pick", "Final", "")
-    uprows = "".join(f'<tr><td>{_dshort(m["dt"], lang)} {m["dt"]:%H:%M}</td><td>{_mlink(m, lang)}</td><td class="sc">{html.escape(m["score"])}</td></tr>' for m in up)
+    uprows = "".join(f'<tr><td>{lt(m["dt"], "%D/%m %H:%M" if lang == "fr" else "%m/%D %H:%M", _dshort(m["dt"], lang) + " " + m["dt"].strftime("%H:%M"))}</td><td>{_mlink(m, lang)}</td><td class="sc">{html.escape(m["score"])}</td></tr>' for m in up)
     prows = "".join(f'<tr><td>{_dshort(m["dt"], lang)}</td><td>{_mlink(m, lang)}</td><td class="sc">{html.escape(m["score"])}</td>'
                     f'<td class="sc">{_final_sc(m)[0]}-{_final_sc(m)[1]}</td><td>{"✅" if m in hits else "❌"}</td></tr>' for m in past[:40])
     uph = (f'<section><h2><span class="num">⚽</span> {"Mes scores exacts pour les prochains matchs" if fr else "My correct score picks for the next games"}</h2>'
@@ -9121,6 +9351,8 @@ for _g in COMP_CAT:
         COMP_L.setdefault(_fr, {}).setdefault("en", _en)
         COMP_L[_fr].setdefault("es", _en)
 COMP_LOGO = {"Éliminatoires CAN 2027": "logos/comp-caf-nations.webp", "Ligue des nations UEFA": "logos/comp-uefa-nations.webp", "Matchs amicaux": "logos/comp-fifa-friendly.webp", "Ligue des nations CONCACAF": "logos/comp-concacaf-nations-league.webp", "Ligue des Champions": "logos/comp-uefa-champions.webp", "Ligue Europa": "logos/comp-uefa-europa.webp", "Ligue Conférence": "logos/comp-uefa-europa-conf.webp", "Premier League": "logos/comp-eng-1.webp", "Liga": "logos/comp-esp-1.webp", "Serie A": "logos/comp-ita-1.webp", "Bundesliga": "logos/comp-ger-1.webp", "Ligue 1": "logos/comp-fra-1.webp", "Championship": "logos/comp-eng-2.webp", "Liga 2": "logos/comp-esp-2.webp", "Serie B": "logos/comp-ita-2.webp", "2. Bundesliga": "logos/comp-ger-2.webp", "Ligue 2": "logos/comp-fra-2.webp", "Liga Portugal 2": "logos/comp-por-2.webp", "Eerste Divisie": "logos/comp-ned-2.webp", "Eredivisie": "logos/comp-ned-1.webp", "Liga Portugal": "logos/comp-por-1.webp", "Süper Lig": "logos/comp-tur-1.webp", "Pro League": "logos/comp-bel-1.webp", "Scottish Premiership": "logos/comp-sco-1.webp", "Super League Grèce": "logos/comp-gre-1.webp", "Championnat d'Ukraine": "logos/comp-ukr-1.webp", "Championnat de Russie": "logos/comp-rus-1.webp", "Ekstraklasa": "logos/comp-pol-1.webp", "Bundesliga autrichienne": "logos/comp-aut-1.webp", "Super League Suisse": "logos/comp-sui-1.webp", "Superliga Danemark": "logos/comp-den-1.webp", "Allsvenskan": "logos/comp-swe-1.webp", "Eliteserien": "logos/comp-nor-1.webp", "Ligue des champions CAF": "logos/comp-caf-champions.webp", "Coupe de la Confédération CAF": "logos/comp-caf-confed.webp", "Championnat d'Égypte": "logos/comp-egy-1.webp", "Championnat d'Afrique du Sud": "logos/comp-rsa-1.webp", "MLS": "logos/comp-usa-1.webp", "Brasileirão": "logos/comp-bra-1.webp", "Liga argentine": "logos/comp-arg-1.webp", "Liga MX": "logos/comp-mex-1.webp", "J1 League": "logos/comp-jpn-1.webp", "K League 1": "logos/comp-kor-1.webp", "Saudi Pro League": "logos/comp-ksa-1.webp", "A-League": "logos/comp-aus-1.webp", "NBA": "logos/comp-nba.webp", "Tennis": "logos/comp-atp.webp"}
+# Logos ajoutes le 22/12/2026 (sources : ameliorations-2026-12-22/SOURCES-LOGOS.md) ; « Coupe d'Afrique des Nations 2027 » = embleme CAN generique deja present.
+COMP_LOGO.update({"Coupe d'Afrique des Nations 2027": "logos/comp-caf-nations.webp", "FA Cup": "logos/comp-eng-fa.webp", "Carabao Cup": "logos/comp-eng-league-cup.webp", "Copa del Rey": "logos/comp-esp-copa-del-rey.webp", "Supercoupe d'Espagne": "logos/comp-esp-super-cup.webp", "Coupe de France": "logos/comp-fra-coupe.webp", "Coppa Italia": "logos/comp-ita-coppa.webp", "DFB-Pokal": "logos/comp-ger-pokal.webp", "Copa Libertadores": "logos/comp-conmebol-libertadores.webp", "Copa Sudamericana": "logos/comp-conmebol-sudamericana.webp", "Chinese Super League": "logos/comp-chn-1.webp", "Indian Super League": "logos/comp-ind-1.webp", "NHL": "logos/comp-nhl.webp", "MLB": "logos/comp-mlb.webp", "NFL": "logos/comp-nfl.webp", "Ligue 1 Algérie": "logos/comp-alg-1.webp", "Nedbank Cup": "logos/comp-rsa-nedbank.webp"})
 for _lang in (("fr", "en") if DIRECT_ACTIF else ()):
     open(os.path.join(OUT, DIRECT_SLUG[_lang] + ".html"), "w", encoding="utf-8").write(direct_page(_lang)); written.append(DIRECT_SLUG[_lang] + ".html"); NEW_PAGES.append(DIRECT_SLUG[_lang] + ".html")
 def comp_logo(c, size=40):
@@ -9176,7 +9408,7 @@ def comps_page(lang):
             if not body: body = f'<div class="cmpempty">{T["none"]}</div>'
             link = ""
             if comp_page_ok(fr): link = f'<p><a href="{COMP_PAGES[fr][0 if lang == "fr" else 1]}.html" style="color:var(--gold);font-weight:700">{T["all"]} {es(nm)} →</a></p>'
-            secs += f'<section class="cmpsec" id="{slug_of(fr)}"><h2>{comp_logo(fr, 48) or f'<span class="clogo clogo-fb" aria-hidden="true"><span class="fl">{fl}</span></span>'} {es(nm)}</h2>{body}{link}</section>'
+            secs += f'<section class="cmpsec" id="{slug_of(fr)}"><h2>{comp_logo(fr, 48) or f'<span class="clogo clogo-fb" aria-hidden="true"><span class="fl">{fl}</span></span>'} {es(nm)}{comp_fav(fr, lang)}</h2>{body}{link}</section>'
         grids += f'<h2 class="cgroup">{es(gname)}</h2><div class="cgrid">{cards}</div>'
     nxt = sorted([m for m in MATCHS if not m.get("resultat") and m["dt"] >= now - datetime.timedelta(hours=3)], key=lambda m: m["dt"])[:12]
     nxth = f'<section class="nextall"><h2>{T["next"]}</h2>{_grid(nxt, lang)}</section>' if nxt else ""
@@ -9188,7 +9420,7 @@ def comps_page(lang):
           'var e=document.getElementById(id);if(e)e.scrollIntoView({behavior:"smooth",block:"start"})}'
           'cc.forEach(function(c){c.addEventListener("click",function(ev){ev.preventDefault();var id=c.getAttribute("data-t");history.replaceState(null,"","#"+id);show(id)})});'
           'if(location.hash&&document.getElementById(location.hash.slice(1)))show(location.hash.slice(1))})();</script>')
-    search = (f'<div class="csearch" role="search"><label for="cq">{T["q_lab"]}</label><div class="csrow">'
+    search = ('<div class="favstrip" data-favstrip hidden></div>' f'<div class="csearch" role="search"><label for="cq">{T["q_lab"]}</label><div class="csrow">'
               f'<input id="cq" type="search" autocomplete="off" enterkeyhint="search" placeholder="{es(T["q_ph"])}" aria-describedby="cqn">'
               f'<button type="button" class="cqr" hidden>{T["q_reset"]}</button></div><p id="cqn" class="cqn" aria-live="polite"></p>'
               f'<div class="cmpempty" id="cqe" hidden>{T["q_none"]} <button type="button" class="cqr">{T["q_reset"]}</button></div></div>')
@@ -9212,6 +9444,7 @@ def comps_page(lang):
 {grids}
 {secs}
 {nxth}
+<p class="calnote" style="margin-top:28px">{"Logo de la Nedbank Cup" if lang == "fr" else "Nedbank Cup logo"} : Sheldon mbedzi, CC BY 4.0, via Wikimedia Commons.</p>
 </main>
 {video_block(lang)}
 {foot}
@@ -10964,6 +11197,7 @@ def _mini_css(css):
         seg = re.sub(r':\s+', ':', seg)
         out.append(seg)
     return re.sub(r';}', '}', ''.join(out)).strip()
+CSS += UX_CSS
 _css_avant = len(CSS)
 CSS = _mini_css(CSS)
 print(f"  style.css : {_css_avant//1024} Ko -> {len(CSS)//1024} Ko apres minification")
@@ -11276,3 +11510,42 @@ if _AN != "2026":
             if _k:
                 open(_p, "w", encoding="utf-8").write(_t); _nan += _k
 print(f"  annee en cours ({_AN}) : {_nan} libelle(s) d'annee mis a jour")
+
+
+# ---------------------------------------------------------------- Images plus legeres (22/12/2026)
+# Les logos d'equipes et de bookmakers existent aussi en WebP (2 a 3 fois plus legers) : les pages pointent vers le WebP
+# quand il existe. Les PNG restent en place (images de partage, logos telecharges pendant la construction).
+_rx_png = re.compile(r'(src="(logos/(?:eq/)?[a-z0-9_-]+))\.png"')
+_webp_ok = {}
+def _sw_webp(m):
+    k = m.group(2)
+    if k not in _webp_ok: _webp_ok[k] = os.path.exists(os.path.join(OUT, k + ".webp"))
+    return m.group(1) + '.webp"' if _webp_ok[k] else m.group(0)
+# favoris : certaines pages de competition sont ecrites avant COMP_LOGO -> logo complete ici
+_slug_logo = {"c:" + _cal_slug(c): v for c, v in COMP_LOGO.items()}
+_rx_bnav = re.compile(r'<nav class="bnav".*?</nav>', re.S)
+_rx_fav = re.compile(r"data-fav='([^']*)'")
+def _fav_logo(m):
+    try: d = json.loads(html.unescape(m.group(1)))
+    except Exception: return m.group(0)
+    if d.get("i") or d.get("k") not in _slug_logo: return m.group(0)
+    d["i"] = _slug_logo[d["k"]]
+    return "data-fav='" + _fav_attr(d) + "'"
+_nwebp = 0
+for _f in os.listdir(OUT):
+    if not _f.endswith(".html"): continue
+    _p = os.path.join(OUT, _f); _t0 = open(_p, encoding="utf-8").read()
+    _t = _rx_png.sub(_sw_webp, _t0)
+    if "data-fav='" in _t: _t = _rx_fav.sub(_fav_logo, _t)
+    if 'class="barre-tel' in _t and '<nav class="bnav"' in _t:  # boutique : elle a deja sa propre barre basse
+        _t = _rx_bnav.sub("", _t, 1).replace('<body class="bn">', "<body>", 1)
+    if _t != _t0:
+        open(_p, "w", encoding="utf-8").write(_t); _nwebp += 1
+print(f"  logos WebP : {_nwebp} pages allegees")
+# accueil : les puces de competitions dependent de comp_page_ok(), defini apres l'ecriture des accueils -> inserees ici
+for _lg, _hf in HOME_L.items():
+    _p = os.path.join(OUT, _hf)
+    if os.path.exists(_p):
+        _t = open(_p, encoding="utf-8").read()
+        if "<!--CM_HOME_COMPS-->" in _t: open(_p, "w", encoding="utf-8").write(_t.replace("<!--CM_HOME_COMPS-->", home_comps_html(_lg)))
+
