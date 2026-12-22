@@ -768,15 +768,24 @@ async function ghText(env, path) {
   return { sha: meta.sha, text: new TextDecoder().decode(Uint8Array.from(bin, (ch) => ch.charCodeAt(0))) };
 }
 
+// Pronostics deja publies dont le match n'a pas encore commence, d'ici demain 13h (Cameroun).
+// C'est eux qui decident du rattrapage : une mise a jour qui n'ajoute qu'un resultat ne compte pas.
+export function pronosAVenir(text, now = new Date()) {
+  const from = now.getTime(), to = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() + 1, 12, 0);
+  return text.replace(/\r/g, "").split("\n---\n").filter((bl) => {
+    const d = bl.match(/^date:\s*(\d{4}-\d\d-\d\d) (\d\d:\d\d)/m);
+    if (!d || /^resultat:/m.test(bl)) return false;
+    const t = Date.parse(`${d[1]}T${d[2]}:00+01:00`);
+    return t > from && t <= to;
+  }).length;
+}
+
 export async function secours(env, now = new Date(), dry = false) {
-  const since = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate())).toISOString();
-  const cr = await gh(env, `commits?path=site-src/matchs.txt&sha=main&since=${since}&per_page=20`);
-  if (!cr.ok) throw new Error(`GitHub ${cr.status} (commits)`);
-  const humains = (await cr.json()).filter((c) => ((c.commit || {}).committer || {}).name !== "cousinmarc-bot");
-  if (humains.length && !dry) return `secours inutile : pronostics déjà publiés aujourd'hui (${humains.length} mise(s) à jour)`;
+  const cur = await ghText(env, "site-src/matchs.txt");
+  const avenir = pronosAVenir(cur.text, now);
+  if (avenir && !dry) return `secours inutile : ${avenir} pronostic(s) à venir déjà sur le site`;
   const snap = JSON.parse((await ghText(env, "donnees/espn-du-jour.json")).text);
   if (now.getTime() - Date.parse(snap.cree) > 8 * 3600000) throw new Error("données ESPN du jour trop vieilles : pas de pronostic de secours");
-  const cur = await ghText(env, "site-src/matchs.txt");
   const picks = secoursPicks(snap, cur.text, now);
   if (!picks.length) return "secours : aucun match assez sûr dans les cotes du jour";
   if (dry) return "TEST (rien écrit) :\n" + picks.map((p) => p.bloc).join("\n---\n");
@@ -1068,13 +1077,55 @@ const PAUSE_PROMO_JUSQUA = "2026-11-20";
 function enPause(date) { return new Date(date.getTime() + 3600000).toISOString().slice(0, 10) < PAUSE_PROMO_JUSQUA; }
 
 // moment = "nuit" (envoi de minuit : matchs avant 6h, NBA) ou "jour" (envoi de 6h : matchs a partir de 6h)
-async function sendAnalyses(env, date = new Date(), moment = "jour") {
+// Pages de pronostics deja annoncees dans le canal : on lit l'apercu public du canal (lecture seule, rien n'est ecrit).
+// Renvoie null si l'apercu est illisible (dans le doute, on n'ajoute alors aucune annonce « nouveaux »).
+export async function dejaAnnonces(env, depuis) {
+  const canal = channelOf(env).replace(/^@/, "");
+  if (!/^[A-Za-z][A-Za-z0-9_]{3,}$/.test(canal)) return null;
+  const vus = new Set();
+  let before = "";
+  for (let page = 0; page < 3; page++) {
+    let html;
+    try {
+      const r = await fetch(`https://t.me/s/${canal}${before}`, { headers: { "User-Agent": ESPN_UA["User-Agent"] } });
+      if (!r.ok) return null;
+      html = await r.text();
+    } catch (e) { return null; }
+    const blocs = html.split('<div class="tgme_widget_message_wrap').slice(1);
+    if (!blocs.length) return page ? vus : null;
+    let plusVieux = Infinity, minId = Infinity;
+    for (const b of blocs) {
+      const t = Date.parse((b.match(/<time[^>]*datetime="([^"]+)"/) || [])[1] || "");
+      const id = +((b.match(/data-post="[^"\/]+\/(\d+)"/) || [])[1] || 0);
+      if (id) minId = Math.min(minId, id);
+      if (isNaN(t)) continue;
+      plusVieux = Math.min(plusVieux, t);
+      if (t < depuis) continue;
+      for (const m of b.matchAll(/cousinmarc-pronostic\.com\/([a-z0-9-]+)\.html/g)) vus.add(m[1]);
+    }
+    if (plusVieux < depuis || !isFinite(minId)) break;
+    before = `?before=${minId}`;
+  }
+  return vus;
+}
+
+const AUTO_TXT = "ℹ️ Analyses automatiques, distinctes du coupon Côte de 2 de Cousin Marc.\n🇬🇧 Automatic analyses, separate from Cousin Marc's Côte de 2 coupon.\n";
+
+// moment : « jour » (6h : matchs de la journee), « nuit » (21h : matchs avant 6h), « nouveaux » (13h, 13h40, 16h, 21h :
+// pronostics du jour meme pas encore annonces, dont le match commence dans plus de 10 minutes).
+// reel = l'heure vraie (pour « nuit », date est decalee vers le lendemain) : un match deja commence n'est jamais annonce.
+export async function sendAnalyses(env, date = new Date(), moment = "jour", reel = date) {
   const day = new Date(date.getTime() + 3600000).toISOString().slice(0, 10); // date du jour a Douala (UTC+1)
   let list = [];
   try { list = await (await fetch(`${SITE}/matchs.json?t=${Date.now()}`)).json(); } catch (e) { return "analyses : matchs.json illisible (" + e.message + ")"; }
-  const nuit = moment === "nuit";
-  const today = list.filter((m) => m.d === day && (nuit ? m.h < "06:00" : m.h >= "06:00")).sort((a, b) => (a.h < b.h ? -1 : a.h > b.h ? 1 : 0));
+  const nuit = moment === "nuit", neuf = moment === "nouveaux";
+  const limite = reel.getTime() + (neuf ? 10 * 60000 : 0); // « nouveaux » : le match commence dans plus de 10 minutes
+  let today = list.filter((m) => m.d === day && (nuit ? m.h < "06:00" : m.h >= "06:00") && Date.parse(`${m.d}T${m.h}:00+01:00`) > limite).sort((a, b) => (a.h < b.h ? -1 : a.h > b.h ? 1 : 0));
   if (!today.length) return `analyses (${moment}) : aucun match`;
+  const vus = await dejaAnnonces(env, date.getTime() - 30 * 3600000);
+  if (vus) today = today.filter((m) => !vus.has(m.slug));
+  else if (neuf) return "analyses (nouveaux) : aperçu du canal illisible, rien envoyé pour ne pas risquer un doublon";
+  if (!today.length) return `analyses (${moment}) : tout est déjà annoncé`;
   const pause = enPause(date);
   const CHUNK = 8; // 8 matchs par message (limite Telegram : 4096 caracteres)
   const parts = [];
@@ -1082,7 +1133,8 @@ async function sendAnalyses(env, date = new Date(), moment = "jour") {
   // bilingue : chaque match en francais puis en anglais
   const build = (items, k, withLinksEn) => {
     let s = k > 0 ? "⚽ SUITE DE MES PRONOSTICS\n🇬🇧 MORE PREDICTIONS\n"
-      : nuit ? "🌙 MES PRONOSTICS DE LA NUIT\n🇬🇧 TONIGHT'S PREDICTIONS\n" : "⚽ MES PRONOSTICS DU JOUR\n🇬🇧 TODAY'S PREDICTIONS\n";
+      : nuit ? "🌙 MES PRONOSTICS DE LA NUIT\n🇬🇧 TONIGHT'S PREDICTIONS\n" : neuf ? "🆕 NOUVEAUX PRONOSTICS DU JOUR\n🇬🇧 NEW PREDICTIONS TODAY\n" : "⚽ MES PRONOSTICS DU JOUR\n🇬🇧 TODAY'S PREDICTIONS\n";
+    if (k === 0) s += AUTO_TXT;
     for (const m of items) {
       s += `\n🕘 ${m.h} · ${m.e1} – ${m.e2}\n✅ ${m.p}\n`;
       if (m.p_en && m.p_en !== m.p) s += `🇬🇧 ${m.p_en}\n`;
@@ -1110,7 +1162,7 @@ async function sendAnalyses(env, date = new Date(), moment = "jour") {
     sent++;
     if (k < parts.length - 1) await new Promise((r) => setTimeout(r, 1500));
   }
-  return `analyses du jour publiées (${today.length} match(s), ${sent} message(s))`;
+  return `analyses (${moment}) publiées (${today.length} match(s), ${sent} message(s))`;
 }
 
 // comparaison en temps constant (ne laisse pas deviner un secret caractere par caractere)
@@ -1187,7 +1239,8 @@ export default {
         else if (slot === "bilan") out = await sendBilan(env, new Date(), 26);
         else if (slot === "midi") out = enPause(new Date()) ? "trêve : pas de promo" : await sendMidi(env, new Date());
         else if (slot === "jour") out = await sendAnalyses(env, new Date(), "jour");
-        else if (slot === "nuit") out = await sendAnalyses(env, new Date(Date.now() + 2 * 3600000), "nuit");
+        else if (slot === "nuit") out = await sendAnalyses(env, new Date(Date.now() + 2 * 3600000), "nuit", new Date());
+        else if (slot === "nouveaux") out = await sendAnalyses(env, new Date(), "nouveaux");
         else out = "slot inconnu";
       } catch (e) { out = "erreur : " + e.message; }
       return new Response(String(out), { headers: { "content-type": "text/plain; charset=utf-8" } });
@@ -1230,6 +1283,11 @@ export default {
       return "";
     });
     const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+    if (when.getUTCMinutes() >= 30) {
+      // 13h40 : la tache cloud publie vers 13h25 ; ses pronostics du jour meme sont annonces ici, avant les matchs
+      if (h === 12) ctx.waitUntil(safe("nouvelles analyses 13h40", () => sendAnalyses(env, when, "nouveaux")));
+      return;
+    }
     if (h === 5) {
       // 6h : resultats (NBA + foot), puis reconstruction du jour, et les pronostics du jour
       ctx.waitUntil(safe("résultats 6h", () => nbaResults(env, when)).then(() => safe("reconstruction du jour", () => saveToGithub(env, "site-src/jour.txt", new TextEncoder().encode(when.toISOString().slice(0, 10) + "\n"), "reconstruction du jour"))));
@@ -1239,10 +1297,14 @@ export default {
       if (!enPause(when)) ctx.waitUntil(safe("promo 13h", () => sendMidi(env, when)));
       // 13h : donnees ESPN pour la tache cloud « Pronostics du jour » (lancee a 13h20 Cameroun)
       ctx.waitUntil(safe("données ESPN du jour", () => espnSnapshot(env, when)));
+      // 13h : pronostics du jour meme publies depuis 6h et pas encore annonces
+      ctx.waitUntil(safe("nouvelles analyses 13h", () => sendAnalyses(env, when, "nouveaux")));
     } else if (h === 15) {
       // 16h : secours. Si la tache cloud Claude n'a rien publie aujourd'hui, le bot publie quelques pronostics simples
       ctx.waitUntil(safe("résultats 16h", () => nbaResults(env, when)).then(() => safe("pronostics de secours", () => secours(env, when))).then(async (r) => {
-        if (admin && String(r).startsWith("pronostics de secours")) { try { await reply(env, admin, "ℹ️ La tâche Claude n'a rien publié aujourd'hui : " + r); } catch (x) { /* rien */ } }
+        if (admin && String(r).startsWith("pronostics de secours")) { try { await reply(env, admin, "ℹ️ Aucun pronostic à venir sur le site : " + r); } catch (x) { /* rien */ } }
+        if (String(r).startsWith("pronostics de secours")) { await wait(170000); await safe("nouvelles analyses 16h", () => sendAnalyses(env, new Date(when.getTime() + 180000), "nouveaux")); } // le temps que le site se reconstruise
+        else await safe("nouvelles analyses 16h", () => sendAnalyses(env, when, "nouveaux"));
       }));
     } else if (h === 20) {
       // 21h : resultats, puis « Résultats validés », puis les pronostics de la nuit (NBA)
@@ -1251,7 +1313,9 @@ export default {
         if (String(r).includes("mis sur le site")) await wait(170000); // le temps que le site se reconstruise
         await safe("résultats validés", () => sendBilan(env, when, 26));
         await wait(3000);
-        await safe("pronostics de la nuit", () => sendAnalyses(env, new Date(when.getTime() + 4 * 3600000), "nuit"));
+        await safe("nouvelles analyses 21h", () => sendAnalyses(env, when, "nouveaux"));
+        await wait(3000);
+        await safe("pronostics de la nuit", () => sendAnalyses(env, new Date(when.getTime() + 4 * 3600000), "nuit", when));
       })());
     }
   },
