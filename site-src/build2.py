@@ -4131,7 +4131,7 @@ COUPON_FAQ_EN = [
 
 def _coupon_matchs_html_en():
     now = datetime.datetime.now()
-    up = sorted([m for m in MATCHS if not m.get("resultat") and m["dt"] >= now - datetime.timedelta(hours=3)], key=lambda m: m["dt"])
+    up = sorted([m for m in MATCHS if not m.get("resultat") and not is_auto(m) and m["dt"] >= now - datetime.timedelta(hours=3)], key=lambda m: m["dt"])
     rows = "".join(
         f'<li data-d="{m["dt"]:%Y-%m-%d}"><a href="{m["slug"]}.html" hreflang="fr"><b>{lt(m["dt"], "%X, %H:%M", m["dt"].strftime("%A") + " " + str(m["dt"].day) + " " + _MOIS_EN[m["dt"].month-1] + ", " + m["dt"].strftime("%H:%M"))}</b> · '
         f'{html.escape(TEAM_L.get(m["equipe1"], {}).get("en", m["equipe1"]))} – {html.escape(TEAM_L.get(m["equipe2"], {}).get("en", m["equipe2"]))}'
@@ -4145,7 +4145,7 @@ def _coupon_matchs_html_en():
 
 def _coupon_matchs_html():
     now = datetime.datetime.now()
-    up = sorted([m for m in MATCHS if not m.get("resultat") and m["dt"] >= now - datetime.timedelta(hours=3)], key=lambda m: m["dt"])
+    up = sorted([m for m in MATCHS if not m.get("resultat") and not is_auto(m) and m["dt"] >= now - datetime.timedelta(hours=3)], key=lambda m: m["dt"])
     rows = "".join(
         f'<li data-d="{m["dt"]:%Y-%m-%d}"><a href="{m["slug"]}.html"><b>{lt(m["dt"], "%X, %Hh%M", _JOURS_FR[m["dt"].weekday()].capitalize() + " " + str(m["dt"].day) + " " + _MOIS_FR[m["dt"].month-1] + ", " + m["dt"].strftime("%Hh%M"))}</b> · '
         f'{html.escape(m["equipe1"])} – {html.escape(m["equipe2"])} · mon pronostic : {html.escape(m["pronostic"])}</a></li>'
@@ -7418,7 +7418,9 @@ def alt_bets_html(m, lang, e1, e2, pick, p):
 def proba_html(m, lang, e1, e2, pick, when):
     """Bloc probabilites + FAQ (html, json-ld FAQPage). Vide si pas de champ proba."""
     p = _proba(m)
-    if not p: return "", ""
+    # Analyse automatique : ni « Mes probabilites », ni « Autres options de pari », ni reponse « Mon pronostic ».
+    # Ces blocs parlent a la premiere personne et proposent des paris que le moteur n'a pas valides ; le texte de l'analyse donne deja ses chiffres.
+    if not p or is_auto(m): return "", ""
     T = _PB_TXT[lang]; es = html.escape
     two = not has_draw(m)
     rows = [(T["win"].format(t=e1), p[0], "#16A36A")] + ([] if two else [(T["draw"], p[1], "#9CA3AF")]) + [(T["win"].format(t=e2), p[2], "#14243A")]
@@ -7780,7 +7782,7 @@ def match_page_en(m):
 <h1>{html.escape(e1)} <span class="hl">vs</span> {html.escape(e2)} prediction</h1>
 <div class="mcard big"><div class="mmeta">{html.escape(comp)} · {lt_hm(d, "en")}</div>
 {mteams_html(m, e1, e2, big=True, lang="en")}
-<div class="mpick"><span>My prediction: {html.escape(pick)}</span>{f'<b>@{html.escape(m["cote"])}</b>' if m.get("cote") else ""}</div>{f'<span class="mstatus">{res}</span>' if res else ""}</div>
+<div class="mpick"><span>{"Analysis pick" if is_auto(m) else "My prediction"}: {html.escape(pick)}</span>{f'<b>@{html.escape(m["cote"])}</b>' if m.get("cote") else ""}</div>{f'<span class="mstatus">{res}</span>' if res else ""}</div>
 <div class="btnrow">{bouton_match(m, b, "en")}<button class="cta alt" onclick="copyCode(this,'{b["code"]}')">📋 Code promo {b["code"]}</button></div>
 </div></header>
 <main class="wrap">
@@ -7834,7 +7836,7 @@ def match_page_ar(m):
 <h1>توقع مباراة {html.escape(e1)} <span class="hl">ضد</span> {html.escape(e2)}</h1>
 <div class="mcard big"><div class="mmeta">{html.escape(comp)} · {lt_hm(d, "ar")}</div>
 {mteams_html(m, e1, e2, "ضد", big=True, lang="ar")}
-<div class="mpick"><span>توقعي: {html.escape(pick)}</span>{f'<b>@{html.escape(m["cote"])}</b>' if m.get("cote") else ""}</div>{f'<span class="mstatus">{res}</span>' if res else ""}</div>
+<div class="mpick"><span>{"اختيار التحليل" if is_auto(m) else "توقعي"}: {html.escape(pick)}</span>{f'<b>@{html.escape(m["cote"])}</b>' if m.get("cote") else ""}</div>{f'<span class="mstatus">{res}</span>' if res else ""}</div>
 <div class="btnrow">{bouton_match(m, b, "ar")}<button class="cta alt" onclick="copyCode(this,'{b["code"]}')">📋 الرمز الترويجي {b["code"]}</button></div>
 </div></header>
 <main class="wrap">
