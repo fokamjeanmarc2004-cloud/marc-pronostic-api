@@ -1,0 +1,38 @@
+{
+ "analyses": [],
+ "journee": [
+  "2026-12-22 06:00",
+  "2026-12-23 06:00"
+ ],
+ "maj": "2026-12-22 22:13",
+ "paris": [],
+ "sports": {
+  "basket": {
+   "diag": "rien_a_etudier",
+   "reportes": 0,
+   "sources": {
+    "espn": "ok",
+    "s365": "ok"
+   },
+   "trouves": 210
+  },
+  "foot": {
+   "diag": "rien_a_etudier",
+   "reportes": 3,
+   "sources": {
+    "espn": "ok",
+    "s365": "ok"
+   },
+   "trouves": 76
+  },
+  "hockey": {
+   "diag": "rien_a_etudier",
+   "reportes": 1,
+   "sources": {
+    "espn": "ok",
+    "s365": "ok"
+   },
+   "trouves": 27
+  }
+ }
+}

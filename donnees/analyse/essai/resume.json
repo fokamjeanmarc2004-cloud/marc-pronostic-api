@@ -1,0 +1,61 @@
+{
+ "a_la_main": 0,
+ "duree_s": 2,
+ "essai": true,
+ "instant": "2026-12-22 22:13",
+ "journee": "2026-12-22",
+ "lectures": {
+  "echecs": {},
+  "lues": {
+   "espn": 6,
+   "s365": 6
+  }
+ },
+ "nouveaux": 0,
+ "resultats": 0,
+ "site_modifie": false,
+ "sports": {
+  "basket": {
+   "analyses_sans_pari": 0,
+   "deja_sur_le_site": 0,
+   "diagnostic": "AUCUNE RENCONTRE À ÉTUDIER : matchs déjà commencés, reportés ou hors périmètre.",
+   "etudies": 0,
+   "indisponible": 0,
+   "insuffisant": 0,
+   "lectures": {
+    "espn": "ok",
+    "s365": "ok"
+   },
+   "paris": 0,
+   "trouves": 210
+  },
+  "foot": {
+   "analyses_sans_pari": 0,
+   "deja_sur_le_site": 0,
+   "diagnostic": "AUCUNE RENCONTRE À ÉTUDIER : matchs déjà commencés, reportés ou hors périmètre.",
+   "etudies": 0,
+   "indisponible": 0,
+   "insuffisant": 0,
+   "lectures": {
+    "espn": "ok",
+    "s365": "ok"
+   },
+   "paris": 0,
+   "trouves": 76
+  },
+  "hockey": {
+   "analyses_sans_pari": 0,
+   "deja_sur_le_site": 0,
+   "diagnostic": "AUCUNE RENCONTRE À ÉTUDIER : matchs déjà commencés, reportés ou hors périmètre.",
+   "etudies": 0,
+   "indisponible": 0,
+   "insuffisant": 0,
+   "lectures": {
+    "espn": "ok",
+    "s365": "ok"
+   },
+   "paris": 0,
+   "trouves": 27
+  }
+ }
+}
