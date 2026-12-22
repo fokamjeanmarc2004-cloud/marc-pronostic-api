@@ -9816,6 +9816,38 @@ def _calx_comp_urls(c):
         return u
     a = _comp_anchor(c)
     return {"fr": COMP_ALL_SLUG["fr"] + "#" + a, "en": COMP_ALL_SLUG["en"] + "#" + a}
+_CALX_ZONE_CC = {"af": "cm ci sn eg ma dz tn za ng gh bj bf ga ke", "am": "us br ar mx ca", "as": "jp kr sa cn in au"}
+def _calx_place(c, fl, sp):
+    """(code pays, zone) d'une competition. Pays vide = competition internationale ; zones : af, eu, am, as, ww."""
+    if sp != "foot": return "us", "am"
+    cc = comp_cc(c, fl)
+    if cc == "eu": cc = ""
+    for z, lst in _CALX_ZONE_CC.items():
+        if cc and cc in lst.split(): return cc, z
+    if cc: return cc, "eu"
+    if fl == "🌍" or "CAF" in c or c == "CHAN": return "", "af"
+    if fl == "🌎": return "", "am"
+    if fl == "🌏" or "AFC" in c: return "", "as"
+    if fl == "🤝": return "", "ww"
+    return "", "eu"
+def _calx_src(e): i = str(e.get("id", "")); return "ESPN" if i.isdigit() else "LiveScore" if i.startswith("ls") else "365scores"
+def _calx_row(c, ci, e):
+    o = {}
+    for k in ("fs", "x", "r", "hf", "af", "pf", "pe"):
+        if e.get(k): o[k] = e[k]
+    if e.get("tb"): o["tb"] = 1
+    if e.get("ok") == 1: o["ok"] = 1
+    if e.get("c") and not e.get("fs"): o["c"] = e["c"]
+    if e.get("x") or e.get("fs") and not e.get("k"): o.pop("pf", None); o.pop("pe", None)
+    m = cal_pub(c, e)
+    if m:
+        u = {"fr": m["slug"] + ".html"}
+        if m.get("slug_en"): u["en"] = m["slug_en"] + ".html"
+        if m.get("slug_ar"): u["ar"] = m["slug_ar"] + ".html"
+        o["u"] = u; o.pop("pf", None); o.pop("pe", None); o.pop("c", None); o.pop("ok", None)
+    return [ci, e["t"].replace(" ", "T"), e["h"], e["a"], str(e.get("id", "")), o]
+CALX_ALL = []        # tous les matchs du calendrier nocturne (pas seulement la fenetre) : ils partent dans les fichiers par mois
+CALX_AR = {}         # noms arabes de toutes les equipes de ces matchs
 def calx_data():
     lo = (_DLA_NOW - datetime.timedelta(days=CALX_PAST)).strftime("%Y-%m-%d")
     hi = (_DLA_NOW + datetime.timedelta(days=CALX_NEXT + 1)).strftime("%Y-%m-%d")
@@ -9823,9 +9855,12 @@ def calx_data():
     order += [c for c in CAL if c not in order]
     fl = {x[0]: x[2] for g in COMP_CAT for x in g[2]}
     comps, evs, ar = [], [], {}
-    def arn(n):
+    now_s = _DLA_NOW.strftime("%Y-%m-%d %H:%M"); late_s = (_DLA_NOW - datetime.timedelta(hours=30)).strftime("%Y-%m-%d %H:%M")
+    def arn(n, win):
         a = _team_l(n, "ar")
-        if a and a != n: ar[n] = a
+        if a and a != n:
+            CALX_AR[n] = a
+            if win: ar[n] = a
     for c in order:
         d = CAL.get(c)
         if not d: continue
@@ -9836,25 +9871,22 @@ def calx_data():
             logo = f"{FLAG_DIR}/{cc}.webp" if cc and os.path.exists(os.path.join(OUT, FLAG_DIR, cc + ".webp")) else f"{FLAG_DIR}/intl.svg"
         live = f"{_CALX_ESPN[sp]}/{lg}" if (sp in _CALX_ESPN and lg and ":" not in lg) else ""
         ci = len(comps); n0 = len(evs)
-        for e in d.get("ev", []):
-            if not (lo <= e["t"][:10] < hi): continue
-            o = {}
-            for k in ("fs", "x", "r", "hf", "af", "pf", "pe"):
-                if e.get(k): o[k] = e[k]
-            if e.get("tb"): o["tb"] = 1
-            if e.get("ok") == 1: o["ok"] = 1
-            if e.get("c") and not e.get("fs"): o["c"] = e["c"]
-            if e.get("x") or e.get("fs") and not e.get("k"): o.pop("pf", None); o.pop("pe", None)
-            m = cal_pub(c, e)
-            if m:
-                u = {"fr": m["slug"] + ".html"}
-                if m.get("slug_en"): u["en"] = m["slug_en"] + ".html"
-                if m.get("slug_ar"): u["ar"] = m["slug_ar"] + ".html"
-                o["u"] = u; o.pop("pf", None); o.pop("pe", None); o.pop("c", None); o.pop("ok", None)
-            arn(e.get("hf") or e["h"]); arn(e.get("af") or e["a"])
-            evs.append([ci, e["t"].replace(" ", "T"), e["h"], e["a"], str(e.get("id", "")), o])
-        if len(evs) == n0 and not d.get("ev"): continue
-        comps.append({"k": _cal_slug(c), "n": calx_names(c), "s": sp, "i": logo, "u": _calx_comp_urls(c), "l": live})
+        E = d.get("ev", [])
+        for e in E:
+            win = lo <= e["t"][:10] < hi
+            row = _calx_row(c, ci, e)
+            arn(e.get("hf") or e["h"], win); arn(e.get("af") or e["a"], win)
+            CALX_ALL.append(row)
+            if win: evs.append(row)
+        if not E: continue
+        up = [e for e in E if not e.get("fs") and not e.get("x") and e["t"] >= now_s]
+        srcs = sorted({_calx_src(e) for e in E}); nlv = sum(1 for e in E if str(e.get("id", "")).isdigit())
+        cc, zone = _calx_place(c, fl.get(c, d.get("fl", "")), sp)
+        comps.append({"k": _cal_slug(c), "n": calx_names(c), "s": sp, "i": logo, "u": _calx_comp_urls(c), "l": live,
+                      # ajouts de l'etape 1 : pays, zone, source reelle, nombre total, a venir, premier jour, dernier match annonce, resultats non recus, direct (0 non, 1 oui, 2 selon le match)
+                      "cc": cc, "z": zone, "src": " + ".join(srcs), "nt": len(E), "nu": len(up), "d0": min(e["t"][:10] for e in E),
+                      "d1": max((e["t"][:10] for e in up), default=""), "w": sum(1 for e in E if not e.get("fs") and not e.get("x") and e["t"] < late_s),
+                      "lv": 0 if not (live and nlv) else 1 if nlv == len(E) else 2})
     # un evenement pointe sur l'indice de sa competition : les competitions sans aucun match dans le fichier ont ete sautees AVANT d'etre numerotees
     teams = []
     for t in sorted({x for m in MATCHS for x in (m["equipe1"], m["equipe2"])}):
@@ -9869,9 +9901,46 @@ def calx_data():
         teams.append({"n": n, "u": {"fr": fr_s + ".html", "en": en_s + ".html"}, "i": _webp(g)})
     return {"maj": CAL_MAJ, "lo": lo, "hi": hi, "comps": comps, "teams": teams, "ar": ar, "ev": evs}
 CALX_DATA = calx_data()
+# Tout l'horizon, decoupe par mois (heure de Douala). Un match du premier ou du dernier jour d'un mois est aussi range dans le mois voisin :
+# selon son fuseau, le visiteur peut le voir la veille ou le lendemain, et la page ne charge que les mois affiches.
+def calx_months():
+    files, teams = {}, {}
+    def put(mk, row): files.setdefault(mk, []).append(row)
+    for row in CALX_ALL:
+        d = datetime.date.fromisoformat(row[1][:10]); mk = row[1][:7]; ks = [mk]
+        put(mk, row)
+        if d.day == 1: ks.append((d - datetime.timedelta(days=1)).strftime("%Y-%m"))
+        if (d + datetime.timedelta(days=1)).day == 1: ks.append((d + datetime.timedelta(days=1)).strftime("%Y-%m"))
+        for k in ks[1:]: put(k, row)
+        for side, f in ((2, "hf"), (3, "af")):
+            t = teams.setdefault(row[side], {"fr": "", "m": set()})
+            if row[5].get(f): t["fr"] = row[5][f]
+            t["m"].update(ks)
+    mks = sorted(files)
+    assert len(mks) <= 30, "plus de 30 mois : le masque de mois de l'index des equipes ne suffit plus"
+    os.makedirs(os.path.join(OUT, "cal"), exist_ok=True)
+    for mk in mks:
+        open(os.path.join(OUT, "cal", mk + ".json"), "w", encoding="utf-8").write(json.dumps({"m": mk, "ev": files[mk]}, ensure_ascii=False, separators=(",", ":"))); written.append("cal/" + mk + ".json")
+    pos = {k: i for i, k in enumerate(mks)}
+    idx = [[n, t["fr"], sum(1 << pos[k] for k in t["m"])] for n, t in sorted(teams.items())]
+    open(os.path.join(OUT, "cal", "idx.json"), "w", encoding="utf-8").write(json.dumps({"t": idx}, ensure_ascii=False, separators=(",", ":"))); written.append("cal/idx.json")
+    open(os.path.join(OUT, "cal", "ar.json"), "w", encoding="utf-8").write(json.dumps(CALX_AR, ensure_ascii=False, separators=(",", ":"))); written.append("cal/ar.json")
+    prim = {}
+    for row in CALX_ALL: prim[row[1][:7]] = prim.get(row[1][:7], 0) + 1
+    for c in CALX_DATA["comps"]: c["mo"] = []
+    seen = set()
+    for row in CALX_ALL:
+        if (row[0], row[1][:7]) not in seen: seen.add((row[0], row[1][:7])); CALX_DATA["comps"][row[0]]["mo"].append(pos[row[1][:7]])
+    for c in CALX_DATA["comps"]: c["mo"].sort()
+    CALX_DATA["mk"] = mks; CALX_DATA["mn"] = [prim.get(k, 0) for k in mks]
+    CALX_DATA["min"] = min(r[1][:10] for r in CALX_ALL); CALX_DATA["max"] = max(r[1][:10] for r in CALX_ALL)
+    CALX_DATA["now"] = _DLA_NOW.strftime("%Y-%m-%dT%H:%M")
+    return len(idx)
+_CALX_NT = calx_months()
+print(f"  calendrier complet : {len(CALX_ALL)} match(s) du {CALX_DATA['min']} au {CALX_DATA['max']}, {len(CALX_DATA['mk'])} fichier(s) par mois, {_CALX_NT} equipe(s) dans l'index")
 open(os.path.join(OUT, "cal-data.json"), "w", encoding="utf-8").write(json.dumps(CALX_DATA, ensure_ascii=False, separators=(",", ":"))); written.append("cal-data.json")
 print(f"  calendrier interactif : {len(CALX_DATA['ev'])} match(s), {len(CALX_DATA['comps'])} competition(s), {len(CALX_DATA['teams'])} equipe(s) dans cal-data.json")
-CALX_V = "2026-12-22d"
+CALX_V = "2026-12-22e"
 # Comparaison d'equipes : classements + tous les resultats gardes par le calendrier nocturne (resultats recents), charges seulement a la demande.
 def calx_cmp():
     tabs, res, since = {}, [], ""
@@ -9889,21 +9958,21 @@ open(os.path.join(OUT, "cal-cmp.json"), "w", encoding="utf-8").write(json.dumps(
 print(f"  comparaison : {len(_CMP['tabs'])} classement(s), {len(_CMP['res'])} resultat(s) depuis le {_CMP['since']}")
 _CALX_T = {
  "fr": {"title": "Calendrier des matchs : dates, heures, résultats et pronostics | Cousin Marc", "desc": "Tous les matchs suivis par Cousin Marc, jour par jour : football, NBA, NHL. Cherche une équipe ou une compétition, filtre par date, sport et statut. Heures à ton fuseau.",
-        "eyebrow": "Calendrier", "h1": 'Le <span class="hl">calendrier</span> des matchs', "sub": "Cherche une équipe ou un match, puis filtre par jour, sport, compétition et statut. Les heures s'affichent à ton heure locale.",
+        "eyebrow": "Calendrier", "h1": 'Le <span class="hl">calendrier</span> des matchs', "sub": "Cherche une équipe ou un match sur tout le calendrier annoncé, navigue par jour, semaine ou mois, puis filtre par sport, pays, compétition et statut. Les heures s'affichent à ton heure locale.",
         "load": "Chargement du calendrier…", "nojs": "Le calendrier interactif a besoin de JavaScript. Tu peux aussi ouvrir une compétition ci-dessous.", "all_h": "Toutes les compétitions", "all_p": "Touche une compétition pour voir ses matchs dans le calendrier.",
-        "n0": "pas de match dans la fenêtre", "n1": "1 match", "nn": "{n} matchs", "win": "Fenêtre affichée : les {p} derniers jours et les {n} prochains. Le calendrier complet de chaque compétition reste sur sa page.", "comps": "Voir la page Compétitions"},
+        "n0": "aucun match annoncé pour l'instant", "n1": "1 match à venir", "nn": "{n} matchs à venir", "until": "jusqu'au {d}", "win": "Le calendrier couvre les matchs du {a} au {b} : tout ce que les organisateurs ont annoncé à ce jour.", "comps": "Voir la page Compétitions"},
  "en": {"title": "Fixtures calendar: dates, kick-off times, results and predictions | Cousin Marc", "desc": "Every game followed by Cousin Marc, day by day: football, NBA, NHL. Search for a team or a competition, filter by date, sport and status. Times in your time zone.",
-        "eyebrow": "Fixtures", "h1": 'The <span class="hl">fixtures</span> calendar', "sub": "Search for a team or a game, then filter by day, sport, competition and status. Times are shown in your local time.",
+        "eyebrow": "Fixtures", "h1": 'The <span class="hl">fixtures</span> calendar', "sub": "Search for a team or a game across every announced fixture, browse by day, week or month, then filter by sport, country, competition and status. Times are shown in your local time.",
         "load": "Loading fixtures…", "nojs": "The interactive calendar needs JavaScript. You can also open a competition below.", "all_h": "All competitions", "all_p": "Tap a competition to see its games in the calendar.",
-        "n0": "no game in the window", "n1": "1 game", "nn": "{n} games", "win": "Window shown: the last {p} days and the next {n}. The full fixture list of each competition stays on its own page.", "comps": "See the Competitions page"},
+        "n0": "no game announced yet", "n1": "1 upcoming game", "nn": "{n} upcoming games", "until": "until {d}", "win": "The calendar covers games from {a} to {b}: everything the organisers have announced so far.", "comps": "See the Competitions page"},
  "es": {"title": "Calendario de partidos: fechas, horarios, resultados y pronósticos | Cousin Marc", "desc": "Todos los partidos que sigue Cousin Marc, día a día: fútbol, NBA, NHL. Busca un equipo o una competición y filtra por fecha, deporte y estado. Horas en tu zona horaria.",
-        "eyebrow": "Calendario", "h1": 'El <span class="hl">calendario</span> de partidos', "sub": "Busca un equipo o un partido y filtra por día, deporte, competición y estado. Las horas se muestran en tu hora local.",
+        "eyebrow": "Calendario", "h1": 'El <span class="hl">calendario</span> de partidos', "sub": "Busca un equipo o un partido en todo el calendario anunciado, navega por día, semana o mes y filtra por deporte, país, competición y estado. Las horas se muestran en tu hora local.",
         "load": "Cargando el calendario…", "nojs": "El calendario interactivo necesita JavaScript. También puedes abrir una competición más abajo.", "all_h": "Todas las competiciones", "all_p": "Toca una competición para ver sus partidos en el calendario.",
-        "n0": "sin partidos en la ventana", "n1": "1 partido", "nn": "{n} partidos", "win": "Ventana mostrada: los últimos {p} días y los próximos {n}. Las fichas detalladas de cada competición están en inglés y en francés.", "comps": "Ver la página de competiciones (en inglés)"},
+        "n0": "ningún partido anunciado por ahora", "n1": "1 partido por jugar", "nn": "{n} partidos por jugar", "until": "hasta el {d}", "win": "El calendario cubre los partidos del {a} al {b}: todo lo que los organizadores han anunciado hasta hoy. Las fichas detalladas de cada competición están en inglés y en francés.", "comps": "Ver la página de competiciones (en inglés)"},
  "ar": {"title": "جدول المباريات: التواريخ والمواعيد والنتائج والتوقعات | Cousin Marc", "desc": "كل المباريات التي يتابعها كوزين مارك يومًا بيوم: كرة القدم، NBA، NHL. ابحث عن فريق أو مسابقة ورتّب حسب اليوم والرياضة والحالة. المواعيد بتوقيتك المحلي.",
-        "eyebrow": "الجدول", "h1": '<span class="hl">جدول</span> المباريات', "sub": "ابحث عن فريق أو مباراة، ثم اختر اليوم والرياضة والمسابقة والحالة. تظهر المواعيد بتوقيتك المحلي.",
+        "eyebrow": "الجدول", "h1": '<span class="hl">جدول</span> المباريات', "sub": "ابحث عن فريق أو مباراة في كل الجدول المعلن، وتنقّل حسب اليوم أو الأسبوع أو الشهر، ثم اختر الرياضة والبلد والمسابقة والحالة. تظهر المواعيد بتوقيتك المحلي.",
         "load": "جارٍ تحميل الجدول…", "nojs": "الجدول التفاعلي يحتاج إلى JavaScript. يمكنك أيضًا فتح مسابقة من القائمة أدناه.", "all_h": "كل المسابقات", "all_p": "المس مسابقة لعرض مبارياتها في الجدول.",
-        "n0": "لا مباريات في الفترة المعروضة", "n1": "مباراة واحدة", "nn": "{n} مباراة", "win": "الفترة المعروضة: آخر {p} أيام والأيام {n} القادمة. الصفحات المفصلة لكل مسابقة متوفرة بالإنجليزية والفرنسية.", "comps": "صفحة المسابقات (بالإنجليزية)"},
+        "n0": "لا مباريات معلنة حتى الآن", "n1": "مباراة قادمة واحدة", "nn": "{n} مباراة قادمة", "until": "حتى {d}", "win": "يغطي الجدول المباريات من {a} إلى {b}: كل ما أعلنه المنظمون حتى اليوم. الصفحات المفصلة لكل مسابقة متوفرة بالإنجليزية والفرنسية.", "comps": "صفحة المسابقات (بالإنجليزية)"},
 }
 _CALX_CSS = """<style>
 .cx{margin:18px 0 8px}
@@ -9924,6 +9993,41 @@ _CALX_CSS = """<style>
 .cx-chip.on i{color:#F2B544}
 .cx-chip.fav.on{background:#F2B544;border-color:#F2B544;color:#14243A}
 .cx-sel{flex:1 1 220px;min-width:0;min-height:40px;font:inherit;font-size:15px;font-weight:600;padding:0 10px;border-radius:12px;border:1px solid var(--bd2,#C9D3E1);background:#fff;color:#14243A}
+.cx-nav{margin-top:14px;display:grid;gap:8px}
+.cx-nav1,.cx-nav2{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.cx-seg{display:inline-flex;border:1px solid #14243A;border-radius:12px;overflow:hidden;background:#fff}
+.cx-seg button{min-height:44px;padding:0 16px;border:0;background:#fff;color:#14243A;font:inherit;font-size:14.5px;font-weight:800;cursor:pointer}
+.cx-seg button+button{border-inline-start:1px solid #14243A}
+.cx-seg button[aria-pressed="true"]{background:#14243A;color:#fff}
+.cx-ar,.cx-tod{min-height:44px;border-radius:12px;border:1px solid var(--bd2,#C9D3E1);background:#fff;color:#14243A;font:inherit;font-weight:800;cursor:pointer}
+.cx-ar{width:44px;font-size:20px;line-height:1}
+.cx-ar:disabled{opacity:.35;cursor:default}
+.cx-tod{padding:0 14px;font-size:14px}
+.cx-per{flex:1 1 150px;min-width:0;margin:0;font-size:16px;font-weight:800;color:#14243A;text-align:center}
+.cx-go{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:#14243A}
+.cx-go input{min-height:44px;font:inherit;font-size:16px;padding:0 10px;border-radius:12px;border:1px solid var(--bd2,#C9D3E1);background:#fff;color:#14243A}
+.cx-seg button:focus-visible,.cx-ar:focus-visible,.cx-tod:focus-visible,.cx-go input:focus-visible,.cx-gc:focus-visible{outline:3px solid #F2B544;outline-offset:2px}
+.cx-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;background:#fff;border:1px solid var(--bd,#DDE4EE);border-radius:14px;padding:8px}
+.cx-gh{text-align:center;font-size:12px;font-weight:800;color:#4B5A70;padding:4px 0}
+.cx-gc{min-height:52px;border-radius:10px;border:1px solid transparent;background:#F1F4F8;color:#14243A;font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:2px}
+.cx-gc b{font-size:15px;font-weight:800;line-height:1.1}
+.cx-gc i{font-style:normal;font-size:11.5px;font-weight:700;color:#0A6A43;line-height:1.1}
+.cx-gc.z{background:#fff;color:#56667C}
+.cx-gc.z i{color:#56667C}
+.cx-gc.today{border-color:#B98512}
+.cx-gc.on{background:#14243A;border-color:#14243A;color:#fff}
+.cx-gc.on i{color:#F2B544}
+.cx-gc b{color:#14243A}.cx-gc.z b{color:#56667C}.cx-gc.on b{color:#fff}
+.cx-b.tbc{background:#EEF1F6;color:#2B3E58;border:1px dashed #8492A6}
+.cx-ci{margin:0 0 12px;font-size:13px;line-height:1.5;color:#4B5A70}
+.cx-ci b{color:#14243A}
+.cx-load{margin:8px 0 0;font-size:13px;font-weight:700;color:#4B5A70}
+.cx-warn{margin:0 0 8px;padding:10px 12px;border-radius:12px;background:#FFF4E5;color:#6B3D00;font-size:13.5px;font-weight:700}
+@media(max-width:480px){.cx-seg{flex:1 1 100%}.cx-seg button{flex:1 1 0;padding:0 8px}.cx-gc{min-height:46px}.cx-go{flex:1 1 0;min-width:0}.cx-go input{flex:1 1 auto;min-width:0}}
+.cx:not(.ready) .cx-nav{display:none}
+.cx-per:first-letter{text-transform:uppercase}
+.cx-warn button{margin-inline-start:8px;min-height:36px;padding:0 14px;border-radius:999px;border:0;background:#14243A;color:#fff;font:inherit;font-weight:800;cursor:pointer}
+.cx-empty button+button{background:#fff;color:#14243A;border:1px solid #14243A}
 .cx-meta{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin:14px 0 4px}
 .cx-n{font-weight:800;font-size:15px;color:#14243A;margin:0}
 .cx-fresh{font-size:13px;line-height:1.5;color:#4B5A70;margin:0 0 6px}
@@ -10011,17 +10115,16 @@ _CALX_CSS = """<style>
 </style>"""
 def calx_page(lang):
     T = _CALX_T[lang]; es = html.escape
-    cnt = {}
-    for a in CALX_DATA["ev"]: cnt[a[0]] = cnt.get(a[0], 0) + 1
     idx = {c["k"]: i for i, c in enumerate(CALX_DATA["comps"])}
+    def dmy(d): return f"{d[8:10]}/{d[5:7]}/{d[:4]}"
     groups = ""
     gi = {"fr": None, "en": None, "es": 0, "ar": 1}[lang]
     for g in COMP_CAT:
         gname = g[0] if lang == "fr" else g[1] if lang == "en" else _CALX_GROUPS.get(g[0], (g[1], g[1]))[gi]
         cards = ""
         for fr, en, fl in g[2]:
-            k = _cal_slug(fr); n = cnt.get(idx.get(k, -1), 0); nm = calx_names(fr)[lang]
-            st = T["n0"] if not n else (T["n1"] if n == 1 else T["nn"].format(n=n))
+            k = _cal_slug(fr); cd = CALX_DATA["comps"][idx[k]] if k in idx else {}; n = cd.get("nu", 0); nm = calx_names(fr)[lang]
+            st = T["n0"] if not n else (T["n1"] if n == 1 else T["nn"].format(n=n)) + " · " + T["until"].format(d=dmy(cd["d1"]))
             cards += (f'<a class="cx-cc{" has" if n else ""}" href="{CALX_SLUG[lang]}?c={k}" data-cx-c="{k}" rel="nofollow">{comp_mark(fr, fl)}'
                       f'<span><b>{es(nm)}</b><small>{st}</small></span></a>') if k in idx else (
                       f'<span class="cx-cc">{comp_mark(fr, fl)}<span><b>{es(nm)}</b><small>{T["n0"]}</small></span></span>')
@@ -10044,15 +10147,16 @@ def calx_page(lang):
 </div></header>
 <main class="wrap">
 <div class="favstrip" data-favstrip hidden></div>
-<div class="cx" id="cx" data-src="cal-data.json?v={re.sub(r"[^0-9]", "", CAL_MAJ)}" data-cmp="cal-cmp.json?v={re.sub(r"[^0-9]", "", CAL_MAJ)}">
+<div class="cx" id="cx" data-src="cal-data.json?v={re.sub(r"[^0-9]", "", CAL_MAJ)}" data-cmp="cal-cmp.json?v={re.sub(r"[^0-9]", "", CAL_MAJ)}" data-dir="cal/" data-v="?v={re.sub(r"[^0-9]", "", CAL_MAJ)}">
 <div class="cx-search" role="search"><label for="cxq">{Lq[0]}</label><div class="cx-srow"><input class="cx-q" id="cxq" type="search" autocomplete="off" enterkeyhint="search" placeholder="{es(Lq[1])}"><button type="button" class="cx-qr" hidden>{Lq[2]}</button></div></div>
 <div class="cx-hits" hidden></div>
+<div class="cx-nav"></div>
 <div class="cx-f"></div>
 <div class="cx-meta"><p class="cx-n" aria-live="polite"></p></div>
 <p class="cx-fresh"></p>
 <div class="cx-list"><div class="cx-empty">{T["load"]}</div><noscript><div class="cx-empty">{T["nojs"]}</div></noscript></div>
 </div>
-<section class="cx-all" id="competitions"><h2>{T["all_h"]}</h2><p class="calnote" style="margin:0">{T["all_p"]} {T["win"].format(p=CALX_PAST, n=CALX_NEXT)} <a href="{allc}"{hl} style="color:var(--gold);font-weight:700">{T["comps"]} →</a></p>
+<section class="cx-all" id="competitions"><h2>{T["all_h"]}</h2><p class="calnote" style="margin:0">{T["all_p"]} {T["win"].format(a=dmy(CALX_DATA["min"]), b=dmy(CALX_DATA["max"]))} <a href="{allc}"{hl} style="color:var(--gold);font-weight:700">{T["comps"]} →</a></p>
 {groups}</section>
 </main>
 {foot}
