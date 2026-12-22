@@ -768,6 +768,13 @@ async function ghText(env, path) {
   return { sha: meta.sha, text: new TextDecoder().decode(Uint8Array.from(bin, (ch) => ch.charCodeAt(0))) };
 }
 
+// Reveille l'atelier GitHub « Analyse quotidienne » (analyse/production.py). Aucune ecriture dans le depot, aucun message.
+export async function lancerAnalyse(env, when = new Date()) {
+  const r = await gh(env, "dispatches", { method: "POST", body: JSON.stringify({ event_type: "analyse-quotidienne", client_payload: { heure: when.toISOString() } }) });
+  if (r.status !== 204) throw new Error(`GitHub ${r.status} (réveil de l'analyse)`);
+  return "analyse quotidienne : atelier GitHub réveillé";
+}
+
 // Pronostics deja publies dont le match n'a pas encore commence, d'ici demain 13h (Cameroun).
 // C'est eux qui decident du rattrapage : une mise a jour qui n'ajoute qu'un resultat ne compte pas.
 export function pronosAVenir(text, now = new Date()) {
@@ -1283,7 +1290,13 @@ export default {
       return "";
     });
     const wait = (ms) => new Promise((r) => setTimeout(r, ms));
-    if (when.getUTCMinutes() >= 30) {
+    if (when.getUTCMinutes() === 30) {
+      // 5h30, 12h30, 15h30, 20h30 : reveille l'atelier GitHub « Analyse quotidienne » (foot, basket, hockey). Le bot n'envoie rien ici.
+      // En cas d'echec, rien n'est envoye non plus : l'horaire de secours de l'atelier prend le relais.
+      ctx.waitUntil(lancerAnalyse(env, when).then((r) => console.log(r), (e) => console.log("analyse quotidienne", e.message)));
+      return;
+    }
+    if (when.getUTCMinutes() > 30) {
       // 13h40 : la tache cloud publie vers 13h25 ; ses pronostics du jour meme sont annonces ici, avant les matchs
       if (h === 12) ctx.waitUntil(safe("nouvelles analyses 13h40", () => sendAnalyses(env, when, "nouveaux")));
       return;

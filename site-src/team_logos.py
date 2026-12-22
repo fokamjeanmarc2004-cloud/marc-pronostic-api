@@ -21,6 +21,12 @@ LEAGUE = {"Ligue des nations UEFA": "soccer/uefa.nations", "Liga 2": "soccer/esp
           "Pro League": "soccer/bel.1", "Scottish Premiership": "soccer/sco.1", "Matchs amicaux": "soccer/fifa.friendly",
           "Ligue des champions CAF": "soccer/caf.champions", "Coupe de la Confédération CAF": "soccer/caf.confed", "MLS": "soccer/usa.1",
           "Saudi Pro League": "soccer/ksa.1", "NBA": "basketball/nba", "NHL": "hockey/nhl"}
+# Competitions ajoutees par l'analyse automatique (analyse/production.py) : nom affiche -> ligue ESPN. Jamais de logo hors ESPN.
+try:
+    for _k, _v in json.load(open(os.path.join(HERE, "ligues-analyse.json"), encoding="utf-8")).items():
+        if isinstance(_v, str) and re.match(r"^(soccer|basketball|hockey)/[a-z0-9._-]+$", _v): LEAGUE.setdefault(_k, _v)
+except (OSError, ValueError, AttributeError):
+    pass
 
 
 def _plain(s):

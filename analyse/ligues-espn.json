@@ -1,0 +1,178 @@
+{
+"18000": {
+"nom": "CAF Confederation Cup",
+"slug": "caf.confed"
+},
+"18481": {
+"nom": "English EFL Trophy",
+"slug": "eng.trophy"
+},
+"18505": {
+"nom": "Indian Football League",
+"slug": "ind.2"
+},
+"18992": {
+"nom": "Australian A-League Women",
+"slug": "aus.w.1"
+},
+"19705": {
+"nom": "Argentine Trofeo de Campeones",
+"slug": "arg.trofeo_de_la_campeones"
+},
+"19834": {
+"nom": "Club Friendly",
+"slug": "club.friendly"
+},
+"19945": {
+"nom": "Dutch Vrouwen Eredivisie",
+"slug": "ned.w.1"
+},
+"20381": {
+"nom": "Spanish Copa de la Reina",
+"slug": "esp.copa_de_la_reina"
+},
+"20525": {
+"nom": "Bolivian Liga Profesional Promotion/Relegation Playoffs",
+"slug": "bol.ply.rel"
+},
+"20955": {
+"nom": "French Première Ligue",
+"slug": "fra.w.1"
+},
+"23541": {
+"nom": "Mexican Liga BBVA MX Femenil",
+"slug": "mex.w.1"
+},
+"2391": {
+"nom": "CAF Champions League",
+"slug": "caf.champions"
+},
+"3901": {
+"nom": "Belgian Pro League",
+"slug": "bel.1"
+},
+"3903": {
+"nom": "Argentine Nacional B",
+"slug": "arg.2"
+},
+"3904": {
+"nom": "Argentine Primera B",
+"slug": "arg.3"
+},
+"3906": {
+"nom": "Australian A-League Men",
+"slug": "aus.1"
+},
+"3914": {
+"nom": "English League Championship",
+"slug": "eng.2"
+},
+"3915": {
+"nom": "English League One",
+"slug": "eng.3"
+},
+"3916": {
+"nom": "English League Two",
+"slug": "eng.4"
+},
+"3917": {
+"nom": "English National League",
+"slug": "eng.5"
+},
+"3921": {
+"nom": "Spanish LALIGA 2",
+"slug": "esp.2"
+},
+"3927": {
+"nom": "German 2. Bundesliga",
+"slug": "ger.2"
+},
+"3928": {
+"nom": "Guatemalan Liga Nacional",
+"slug": "gua.1"
+},
+"3929": {
+"nom": "Honduran Liga Nacional",
+"slug": "hon.1"
+},
+"3931": {
+"nom": "Italian Serie B",
+"slug": "ita.2"
+},
+"3933": {
+"nom": "Dutch Keuken Kampioen Divisie",
+"slug": "ned.2"
+},
+"3937": {
+"nom": "South African Premiership",
+"slug": "rsa.1"
+},
+"3940": {
+"nom": "Scottish Championship",
+"slug": "sco.2"
+},
+"3943": {
+"nom": "Salvadoran Primera Division",
+"slug": "slv.1"
+},
+"3946": {
+"nom": "Turkish Super Lig",
+"slug": "tur.1"
+},
+"3952": {
+"nom": "Coupe de France",
+"slug": "fra.coupe_de_france"
+},
+"3955": {
+"nom": "Greek Super League",
+"slug": "gre.1"
+},
+"700": {
+"nom": "English Premier League",
+"slug": "eng.1"
+},
+"715": {
+"nom": "Portuguese Primeira Liga",
+"slug": "por.1"
+},
+"720": {
+"nom": "German Bundesliga",
+"slug": "ger.1"
+},
+"725": {
+"nom": "Dutch Eredivisie",
+"slug": "ned.1"
+},
+"730": {
+"nom": "Italian Serie A",
+"slug": "ita.1"
+},
+"735": {
+"nom": "Scottish Premiership",
+"slug": "sco.1"
+},
+"740": {
+"nom": "Spanish LALIGA",
+"slug": "esp.1"
+},
+"750": {
+"nom": "Japanese J.League",
+"slug": "jpn.1"
+},
+"8097": {
+"nom": "English Women's Super League",
+"slug": "eng.w.1"
+},
+"8103": {
+"nom": "Italian Supercoppa",
+"slug": "ita.super_cup"
+},
+"8313": {
+"nom": "Copa Colombia",
+"slug": "col.copa"
+},
+"8316": {
+"nom": "Indian Super League",
+"slug": "ind.1"
+}
+}

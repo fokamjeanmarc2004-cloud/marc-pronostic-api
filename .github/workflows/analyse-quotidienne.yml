@@ -1,0 +1,60 @@
+# Analyse quotidienne automatique : football, basket, hockey sur glace (voir analyse/LISEZ-MOI.md).
+# Reveils : le bot Cloudflare (repository_dispatch) a 5h30, 12h30, 15h30 et 20h30, heure de Douala ;
+# l'horaire GitHub ci-dessous sert de secours (GitHub peut le retarder : deux reveils rapproches ne font qu'un passage).
+# Rien n'est envoye sur Telegram ici : le bot annonce de lui-meme les nouveaux pronostics du site, sans doublon.
+name: Analyse quotidienne (foot, basket, hockey)
+
+on:
+  repository_dispatch:
+    types: [analyse-quotidienne]
+  schedule:
+    - cron: "34 4,11,14,19 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "essai (rapport seulement, rien sur le site) ou reel (passage complet)"
+        required: true
+        default: "essai"
+  push:
+    branches: [main]
+    paths: ["analyse/LANCER.txt"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: analyse-quotidienne
+  cancel-in-progress: false
+
+jobs:
+  analyse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Passage
+        env:
+          EVENEMENT: ${{ github.event_name }}
+          MODE_BOUTON: ${{ github.event.inputs.mode }}
+        run: |
+          MODE=reel; OPTIONS=""
+          if [ "$EVENEMENT" = "workflow_dispatch" ]; then MODE="$MODE_BOUTON"; OPTIONS="--force"; fi
+          if [ "$EVENEMENT" = "push" ]; then MODE=$(head -1 analyse/LANCER.txt | tr -d '\r '); OPTIONS="--force"; fi
+          if [ "$MODE" != "reel" ]; then MODE=essai; OPTIONS="--essai"; fi
+          echo "Mode : $MODE (reveil : $EVENEMENT)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for ESSAI in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            rm -f donnees/analyse/message-commit.txt
+            python3 -X utf8 -B analyse/production.py --depot . --cache "$RUNNER_TEMP/lectures" $OPTIONS > "$RUNNER_TEMP/rapport.md"
+            cat "$RUNNER_TEMP/rapport.md" >> "$GITHUB_STEP_SUMMARY"
+            if [ "$MODE" = "essai" ]; then MESSAGE="Analyse automatique : essai (rien sur le site)"; git add -A donnees/analyse/essai
+            else MESSAGE=$(cat donnees/analyse/message-commit.txt 2>/dev/null || echo "Analyse automatique"); git add -A site-src donnees/analyse analyse/ligues-espn.json; fi
+            if git diff --cached --quiet; then echo "Rien a publier."; exit 0; fi
+            git commit -q -m "$MESSAGE"
+            if git push -q origin HEAD:main; then echo "Publie : $MESSAGE"; exit 0; fi
+            echo "Le depot a change pendant le passage : nouvel essai ($ESSAI)."; sleep 6
+          done
+          echo "Impossible de publier apres 3 essais."; exit 1

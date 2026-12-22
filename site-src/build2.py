@@ -1701,7 +1701,12 @@ def flag_img(cc):
     return f'<span class="flg" data-cc="{lab}" aria-hidden="true"><img src="{FLAG_DIR}/{cc}.webp" alt="" width="80" height="{h}" loading="lazy" decoding="async" onerror="{_FLAG_ERR}"></span>'
 # Competitions dont l'emoji n'est pas le bon drapeau (Angleterre, Ecosse) ou n'est pas un drapeau (Europe)
 _COMP_CC_FIX = {"Premier League": "gb-eng", "Championship": "gb-eng", "FA Cup": "gb-eng", "Carabao Cup": "gb-eng", "Scottish Premiership": "gb-sct", "Ligue des nations UEFA": "eu"}
-def comp_cc(c, fl=""): return _COMP_CC_FIX.get(c) or flag_cc(fl)
+_COMP_PAYS_CC = {"Chine": "cn", "Russie": "ru", "Australie": "au", "France": "fr", "Espagne": "es", "Italie": "it", "Allemagne": "de", "Grèce": "gr", "Turquie": "tr", "Belgique": "be",
+                 "Écosse": "gb-sct", "Afrique du Sud": "za", "Égypte": "eg", "Algérie": "dz", "Tunisie": "tn", "Maroc": "ma", "Sénégal": "sn", "Côte d'Ivoire": "ci", "Cameroun": "cm",
+                 "Nigeria": "ng", "Ghana": "gh", "Suisse": "ch", "Tchéquie": "cz", "Suède": "se", "Finlande": "fi", "Lituanie": "lt", "Israël": "il", "Pologne": "pl", "Slovaquie": "sk"}
+def comp_cc(c, fl=""):
+    _m = re.search(r"\(([^()]+)\)\s*$", c or "")   # competitions de l'analyse automatique : « Nom (Pays) »
+    return _COMP_CC_FIX.get(c) or flag_cc(fl) or (_COMP_PAYS_CC.get(_m.group(1), "") if _m else "")
 _RX_TAGSPLIT = re.compile(r"(<[^>]*>)")
 _RX_NOFLAG = re.compile(r"<(script|style|title|option|textarea|select)\b", re.I)
 def deflag_html(t):
@@ -3355,6 +3360,18 @@ def index_page():
         f"{BASE}/", NAV, (f"{BASE}/", f"{BASE}/promo-codes.html", f"{BASE}/codigos-promocionales.html", f"{BASE}/promo-codes-ar.html"),
         footer_html)
 
+# ---- Analyses automatiques (23/12/2026) : l'atelier « Analyse quotidienne » (analyse/production.py) ecrit analyses.json.
+# La page « Matchs etudies sans pari conseille » (analyses_page.py) n'existe que si ce fichier est lisible ; sinon ni page ni lien.
+try:
+    import analyses_page as _ana
+    ANA = _ana.charger(os.path.dirname(os.path.abspath(__file__)))
+except Exception as _e:
+    print("  ! analyses automatiques ignorees :", _e); _ana = None; ANA = None
+def ana_link(lang): return _ana.lien(ANA, lang) if (_ana and ANA) else ""
+# Un bloc ecrit par l'analyse automatique commence toujours par cette phrase : sa fiche le dit dans son titre (ce n'est pas l'avis personnel de Marc).
+def is_auto(m): return (m.get("analyse") or "").lstrip().startswith("Analyse automatique")
+_AUTO_H = {"fr": "Analyse automatique", "en": "Automatic analysis", "es": "Análisis automático", "ar": "تحليل آلي"}
+
 def pronostics_page():
     now = datetime.datetime.now()
     upcoming = sorted([m for m in MATCHS if not m.get("resultat") and m["dt"] >= now - datetime.timedelta(hours=3)], key=lambda m: m["dt"])
@@ -3413,6 +3430,7 @@ def pronostics_page():
 {combine_html()}
 <section id="a-venir">
 <h2><span class="num">⚽</span> Prochains matchs analysés</h2>
+{ana_link("fr")}
 <div class="afilter chips" role="group" aria-label="Filtrer par compétition">{chips}</div>
 {up_html}
 </section>
@@ -7713,7 +7731,7 @@ def match_page(m):
 </div></header>
 <main class="wrap">
 <section>
-<h2><span class="num">01</span> Mon analyse</h2>
+<h2><span class="num">01</span> {_AUTO_H["fr"] if is_auto(m) else "Mon analyse"}</h2>
 {paras or "<p>Analyse détaillée publiée sur Telegram.</p>"}
 {_pb[0]}
 {vote_html(m, "fr", e1, e2)}
@@ -7767,7 +7785,7 @@ def match_page_en(m):
 </div></header>
 <main class="wrap">
 <section>
-<h2><span class="num">01</span> My analysis</h2>
+<h2><span class="num">01</span> {_AUTO_H["en"] if is_auto(m) else "My analysis"}</h2>
 {paras}
 {_pb[0]}
 {vote_html(m, "en", e1, e2)}
@@ -7821,7 +7839,7 @@ def match_page_ar(m):
 </div></header>
 <main class="wrap">
 <section>
-<h2><span class="num">01</span> تحليلي للمباراة</h2>
+<h2><span class="num">01</span> {_AUTO_H["ar"] if is_auto(m) else "تحليلي للمباراة"}</h2>
 {paras}
 {_pb[0]}
 {vote_html(m, "ar", e1, e2)}
@@ -8111,6 +8129,7 @@ def analyses_block(lang):
 <section id="a-venir">
 <h2><span class="num">⚽</span> {L["h2"]}</h2>
 <p>{L["note"]}</p>
+{ana_link(lang)}
 <div class="astats">{stats}</div>
 <div class="afilter chips" role="group">{chips}</div>
 {up}
@@ -10525,6 +10544,17 @@ A.addEventListener("click",function(){{all(A.getAttribute("aria-expanded")!=="tr
 document.getElementById("cvr").addEventListener("click",function(){{S={{sp:"all",z:"",e:false}};go();}});F.hidden=false;A.hidden=false;}})();</script>"""
 for _lg in ("fr", "en", "es", "ar"):
     open(os.path.join(OUT, COUV_SLUG[_lg]), "w", encoding="utf-8").write(couv_page(_lg)); written.append(COUV_SLUG[_lg]); NEW_PAGES.append(COUV_SLUG[_lg])
+if _ana and ANA:   # page « Matchs etudies sans pari conseille » (4 langues)
+    for _lg in ("fr", "en", "es", "ar"):
+        _S = _ana.SLUG
+        _nav = {"fr": lambda: nav_fr(en=_S["en"], es=_S["es"], ar=_S["ar"]), "en": lambda: nav_en(fr=_S["fr"], es=_S["es"], ar=_S["ar"]),
+                "es": lambda: nav_es(fr=_S["fr"], en=_S["en"], ar=_S["ar"]), "ar": lambda: nav_ar(fr=_S["fr"], en=_S["en"], es=_S["es"])}[_lg]()
+        _foot = {"fr": footer_html, "en": footer_html_en, "es": footer_html_es, "ar": footer_html_ar}[_lg]()
+        try:
+            _h = _ana.page(ANA, _lg, {"head": head, "nav": _nav, "foot": _foot, "lt_card": lt_card, "matchs": MATCHS, "pick": pick_l, "base": BASE, "css": _COMP_CSS + _COUV_CSS, "now": _DLA_NOW, "out": OUT})
+            open(os.path.join(OUT, _S[_lg]), "w", encoding="utf-8").write(_h); written.append(_S[_lg]); NEW_PAGES.append(_S[_lg])
+        except Exception as _e:
+            print("  ! page des analyses automatiques ignoree :", _lg, _e)
 def gains_page(lang):
     L = GAINS_L[lang]
     imgs = "".join(f'<figure class="gcard"><img src="{f}" alt="{html.escape(m)} : ticket gagnant {paid}" loading="lazy" decoding="async">'
