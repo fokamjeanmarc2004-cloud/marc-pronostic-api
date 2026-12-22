@@ -1,5 +1,5 @@
 (function(){
-var T={"fr": {"inst": "📲 Installer l'appli", "ios": "Sur iPhone : touche Partager ⬆️ puis « Sur l'écran d'accueil ».", "later": "Plus tard", "votes": "votes", "vote1": "vote", "closed": "Votes fermés : le match a commencé.", "err": "Réessaie dans un instant.", "push": "Reçois une alerte quand mes pronos du jour et le code du jour sont en ligne.", "yes": "Oui", "no": "Plus tard", "ft": "Terminé", "ht": "Mi-temps"}, "en": {"inst": "📲 Install the app", "ios": "On iPhone: tap Share ⬆️ then \"Add to Home Screen\".", "later": "Later", "votes": "votes", "vote1": "vote", "closed": "Voting closed: the game has started.", "err": "Try again in a moment.", "push": "Get an alert when my daily picks and the booking code are online.", "yes": "Yes", "no": "Later", "ft": "Full time", "ht": "Half time"}, "es": {"inst": "📲 Instalar la app", "ios": "En iPhone: toca Compartir ⬆️ y luego «Añadir a pantalla de inicio».", "later": "Más tarde", "votes": "votos", "vote1": "voto", "closed": "Votación cerrada: el partido empezó.", "err": "Inténtalo de nuevo.", "push": "Recibe un aviso cuando mis pronósticos del día estén en línea.", "yes": "Sí", "no": "Más tarde", "ft": "Final", "ht": "Descanso"}, "ar": {"inst": "📲 ثبّت التطبيق", "ios": "على iPhone: اضغط مشاركة ⬆️ ثم «إضافة إلى الشاشة الرئيسية».", "later": "لاحقًا", "votes": "صوت", "vote1": "صوت", "closed": "التصويت مغلق: بدأت المباراة.", "err": "حاول مرة أخرى بعد قليل.", "push": "استلم تنبيهًا عند نشر توقعات اليوم.", "yes": "نعم", "no": "لاحقًا", "ft": "انتهت", "ht": "استراحة"}},APP="305653bb-3d42-470a-a673-57451d48f99d";var L=(document.documentElement.lang||"fr").slice(0,2),t=T[L]||T.fr;
+var T={"fr": {"inst": "📲 Installer l'appli", "ios": "Sur iPhone : touche Partager ⬆️ puis « Sur l'écran d'accueil ».", "later": "Plus tard", "votes": "votes", "vote1": "vote", "closed": "Votes fermés : le match a commencé.", "err": "Réessaie dans un instant.", "push": "Reçois une alerte quand mes pronos du jour et le code du jour sont en ligne.", "yes": "Oui", "no": "Plus tard", "ft": "Terminé", "ht": "Mi-temps", "qe": "Fin {o} QT", "qr": "{o} QT · {c}", "pe": "Fin {o} période", "pr": "{o} période · {c}", "ot": "Prol.", "so": "Tirs au but", "st": {"soon": "À venir", "go": "Commencé", "live": "En cours", "done": "Terminé", "ppd": "Reporté", "can": "Annulé", "sus": "Suspendu", "del": "Retardé", "tbc": "Score à confirmer"}, "pend": "⏳ Prono en attente de validation"}, "en": {"inst": "📲 Install the app", "ios": "On iPhone: tap Share ⬆️ then \"Add to Home Screen\".", "later": "Later", "votes": "votes", "vote1": "vote", "closed": "Voting closed: the game has started.", "err": "Try again in a moment.", "push": "Get an alert when my daily picks and the booking code are online.", "yes": "Yes", "no": "Later", "ft": "Full time", "ht": "Half time", "qe": "End Q{o}", "qr": "Q{o} · {c}", "pe": "End P{o}", "pr": "P{o} · {c}", "ot": "OT", "so": "Shootout", "st": {"soon": "Upcoming", "go": "Started", "live": "Live", "done": "Finished", "ppd": "Postponed", "can": "Cancelled", "sus": "Suspended", "del": "Delayed", "tbc": "Score to be confirmed"}, "pend": "⏳ Pick awaiting validation"}, "es": {"inst": "📲 Instalar la app", "ios": "En iPhone: toca Compartir ⬆️ y luego «Añadir a pantalla de inicio».", "later": "Más tarde", "votes": "votos", "vote1": "voto", "closed": "Votación cerrada: el partido empezó.", "err": "Inténtalo de nuevo.", "push": "Recibe un aviso cuando mis pronósticos del día estén en línea.", "yes": "Sí", "no": "Más tarde", "ft": "Final", "ht": "Descanso", "qe": "Fin {o} cuarto", "qr": "{o} cuarto · {c}", "pe": "Fin {o} periodo", "pr": "{o} periodo · {c}", "ot": "Prórroga", "so": "Penales", "st": {"soon": "Próximo", "go": "Comenzado", "live": "En juego", "done": "Finalizado", "ppd": "Aplazado", "can": "Cancelado", "sus": "Suspendido", "del": "Retrasado", "tbc": "Marcador por confirmar"}, "pend": "⏳ Pronóstico pendiente de validación"}, "ar": {"inst": "📲 ثبّت التطبيق", "ios": "على iPhone: اضغط مشاركة ⬆️ ثم «إضافة إلى الشاشة الرئيسية».", "later": "لاحقًا", "votes": "صوت", "vote1": "صوت", "closed": "التصويت مغلق: بدأت المباراة.", "err": "حاول مرة أخرى بعد قليل.", "push": "استلم تنبيهًا عند نشر توقعات اليوم.", "yes": "نعم", "no": "لاحقًا", "ft": "انتهت", "ht": "استراحة", "qe": "نهاية الربع {o}", "qr": "الربع {o} · {c}", "pe": "نهاية الفترة {o}", "pr": "الفترة {o} · {c}", "ot": "وقت إضافي", "so": "ركلات الترجيح", "st": {"soon": "قادمة", "go": "بدأت", "live": "جارية", "done": "انتهت", "ppd": "مؤجلة", "can": "ملغاة", "sus": "معلّقة", "del": "متأخرة", "tbc": "النتيجة قيد التأكيد"}, "pend": "⏳ التوقع بانتظار التحقق"}},APP="305653bb-3d42-470a-a673-57451d48f99d";var L=(document.documentElement.lang||"fr").slice(0,2),t=T[L]||T.fr;
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
 /* ---- Installer l'appli (PWA) */
 var standalone=(window.matchMedia&&matchMedia("(display-mode: standalone)").matches)||navigator.standalone;
@@ -44,17 +44,43 @@ Array.prototype.forEach.call(document.querySelectorAll(".vote[data-m]"),function
   fetch("/api/vote",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({m:m,c:k,v:vid})}).then(function(r){return r.json()}).then(function(c){
    if(c&&!c.error)paint(c);else{info.textContent=c&&c.error==="closed"?t.closed:t.err;if(c&&c.error==="closed"){closed=true;return}}dis(false)}).catch(function(){info.textContent=t.err;dis(false)})}});
 });
-/* ---- Score en direct (logos ESPN, /api/live) */
-(function(){var els=[].slice.call(document.querySelectorAll(".mteams[data-live]"));if(!els.length||!window.fetch)return;
- var act=function(){var n=Date.now();return els.filter(function(e){var k=+e.getAttribute("data-ko");return n>k-6e5&&n<k+5*36e5&&!e.getAttribute("data-done")})};
+/* ---- Score et statut en direct (ESPN via /api/live) : le badge suit le score, jamais de verdict de pari invente */
+(function(){
+ var KN={STATUS_POSTPONED:"ppd",STATUS_CANCELED:"can",STATUS_CANCELLED:"can",STATUS_FORFEIT:"can",STATUS_SUSPENDED:"sus",STATUS_ABANDONED:"sus",STATUS_DELAYED:"del",STATUS_RAIN_DELAY:"del"};
+ var card=function(e){return e&&e.closest?e.closest(".mcard"):null};
+ var setSt=function(c,k){if(!c||!t.st)return;var b=c.querySelector(".mstatus[data-st]");if(!b)return;
+  if(b.getAttribute("data-st")!==k){b.setAttribute("data-st",k);b.className="mstatus "+k;b.textContent=t.st[k]||""}
+  var p=c.querySelector(".mpend");if(k==="done"){if(!p){p=document.createElement("p");p.className="mpend";p.textContent=t.pend;var mp=c.querySelector(".mpick");if(mp)mp.parentNode.insertBefore(p,mp.nextSibling);else c.appendChild(p)}}else if(p)p.remove()};
+ var regroup=function(){var up=document.querySelector("[data-hup]"),rc=document.querySelector("[data-hrec]");if(!up||!rc)return;
+  [].slice.call(up.children).forEach(function(c){var b=c.querySelector(".mstatus[data-st]");if(b&&b.getAttribute("data-st")!=="soon")rc.insertBefore(c,rc.firstChild)});
+  rc.parentNode.hidden=!rc.children.length};
+ var loc=function(c,sp){c=String(c||"").trim();if(!c)return"";if(/^(HT|Halftime)$/i.test(c))return t.ht;if(sp==="soccer"||!t.qe)return c;
+  var fem=sp==="hockey",E=fem?t.pe:t.qe,R=fem?t.pr:t.qr,o=function(n){n=+n;return L==="fr"?(n===1?(fem?"1re":"1er"):n+"e"):L==="es"?n+".º":String(n)},m;
+  if(/^SO$|shoot/i.test(c))return t.so;
+  m=c.match(/^End of (?:the )?(\d)(?:st|nd|rd|th)(?: (?:Quarter|Qtr|Period))?$/i);if(m)return E.replace("{o}",o(m[1]));
+  m=c.match(/^(\d{1,2}:\d{2}|\d{1,2}\.\d)\s*-\s*(\d)(?:st|nd|rd|th)(?: (?:Quarter|Qtr|Period))?$/i);if(m)return R.replace("{o}",o(m[2])).replace("{c}",m[1]);
+  m=c.match(/^(\d)(?:st|nd|rd|th)(?: (?:Quarter|Qtr|Period))?$/i);if(m)return R.replace("{o}",o(m[1])).replace(" · {c}","");
+  m=c.match(/^(?:(\d{1,2}:\d{2}|\d{1,2}\.\d)\s*-\s*)?(?:End of )?\d?OT$/i);if(m)return t.ot+(m[1]?" · "+m[1]:"");
+  return c};
+ var clock=function(){var n=Date.now();[].forEach.call(document.querySelectorAll(".mcard[data-ko]"),function(c){if(c.getAttribute("data-lv"))return;
+  var b=c.querySelector(".mstatus[data-st]");if(!b)return;var s=b.getAttribute("data-st");if(s!=="soon"&&s!=="go"&&s!=="tbc")return;
+  var k=+c.getAttribute("data-ko");if(k)setSt(c,n<k?"soon":(n<k+5*36e5?"go":"tbc"))});regroup()};
+ clock();setInterval(clock,6e4);
+ var els=[].slice.call(document.querySelectorAll(".mteams[data-live]"));if(!els.length||!window.fetch)return;
+ var act=function(){var n=Date.now();return els.filter(function(e){var k=+e.getAttribute("data-ko");return n>k-6e5&&n<k+36*36e5&&!e.getAttribute("data-done")})};
  var tick=function(){var a=act();if(!a.length)return;if(document.hidden){setTimeout(tick,15e3);return}
   var q=a.map(function(e){return e.getAttribute("data-live").split("|").slice(0,3).join("|")});
   q=q.filter(function(x,i){return q.indexOf(x)===i}).slice(0,20).join(",");
   fetch("/api/live?q="+encodeURIComponent(q)).then(function(r){return r.ok?r.json():{}}).then(function(o){
-   a.forEach(function(e){var p=e.getAttribute("data-live").split("|"),g=o[p[1]];if(!g||g.s==="pre")return;
-    var v=e.querySelector(".mvs");if(!v)return;var h=g.sc[p[3]],w=g.sc[p[4]];if(h==null||w==null||h===""||w==="")return;
-    var c=g.s==="post"?t.ft:(/^(HT|Halftime)$/i.test(g.c)?t.ht:g.c);
-    v.className="mvs sc "+g.s;v.textContent=h+" - "+w;var sm=document.createElement("small");sm.textContent=c;v.appendChild(sm);
-    if(g.s==="post")e.setAttribute("data-done","1")})}).catch(function(){}).then(function(){setTimeout(tick,45e3)})};
+   a.forEach(function(e){var p=e.getAttribute("data-live").split("|"),g=o[p[1]],c=card(e),x;if(!g)return;
+    x=KN[g.n];var v=e.querySelector(".mvs"),ko=+e.getAttribute("data-ko");
+    if(x){if(c)c.setAttribute("data-lv","1");setSt(c,x);if(x==="ppd"||x==="can")e.setAttribute("data-done","1");return}
+    if(g.s==="pre"){if(Date.now()>ko+9e5&&c){c.setAttribute("data-lv","1");setSt(c,"del")}return}
+    var fin=g.s==="post";if(c)c.setAttribute("data-lv","1");
+    if(fin&&g.k===false){setSt(c,"tbc");return}
+    setSt(c,fin?"done":"live");
+    var h=g.sc[p[3]],w=g.sc[p[4]];
+    if(v&&h!=null&&w!=null&&h!==""&&w!==""){v.className="mvs sc "+g.s;v.textContent=h+" - "+w;var sm=document.createElement("small");sm.textContent=fin?t.ft:loc(g.c,p[0].split("/")[0]);v.appendChild(sm)}
+    if(fin)e.setAttribute("data-done","1")});regroup()}).catch(function(){}).then(function(){setTimeout(tick,45e3)})};
  tick()})();
 })();

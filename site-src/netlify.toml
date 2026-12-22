@@ -408,6 +408,102 @@
   force = true
 
 [[redirects]]
+  from = "/book-analyse-a-match-like-cousin-marc"
+  to = "/book-analyse-a-match-like-cousin-marc.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/book-baseball-analysis-guide"
+  to = "/book-baseball-analysis-guide.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/book-football-analysis-guide"
+  to = "/book-football-analysis-guide.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/book-getting-started-with-sports-betting"
+  to = "/book-getting-started-with-sports-betting.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/book-ice-hockey-analysis-guide"
+  to = "/book-ice-hockey-analysis-guide.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/book-managing-your-stake"
+  to = "/book-managing-your-stake.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/book-odds-analysis"
+  to = "/book-odds-analysis.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/book-prediction-manual-all-sports"
+  to = "/book-prediction-manual-all-sports.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/book-predictions-manual-baseball"
+  to = "/book-predictions-manual-baseball.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/book-predictions-manual-football"
+  to = "/book-predictions-manual-football.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/book-predictions-manual-ice-hockey"
+  to = "/book-predictions-manual-ice-hockey.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/book-predictions-manual-tennis"
+  to = "/book-predictions-manual-tennis.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/book-tennis-analysis-guide"
+  to = "/book-tennis-analysis-guide.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/book-the-art-of-sports-analysis"
+  to = "/book-the-art-of-sports-analysis.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/book-universal-manual-all-sports"
+  to = "/book-universal-manual-all-sports.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/book-virtual-games-and-esports-understand"
+  to = "/book-virtual-games-and-esports-understand.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/bookmaker-promo-codes"
   to = "/bookmaker-promo-codes.html"
   status = 301
@@ -1002,6 +1098,24 @@
   force = true
 
 [[redirects]]
+  from = "/formacion-profesional"
+  to = "/formacion-profesional.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/formation-professionnelle-ar"
+  to = "/formation-professionnelle-ar.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/formation-professionnelle"
+  to = "/formation-professionnelle.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/frosinone-predictions"
   to = "/frosinone-predictions.html"
   status = 301
@@ -1200,6 +1314,102 @@
   force = true
 
 [[redirects]]
+  from = "/libro-analisis-de-las-cuotas"
+  to = "/libro-analisis-de-las-cuotas.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/libro-analizar-un-partido-como-cousin-marc"
+  to = "/libro-analizar-un-partido-como-cousin-marc.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/libro-el-arte-del-analisis-deportivo"
+  to = "/libro-el-arte-del-analisis-deportivo.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/libro-empezar-con-las-apuestas-deportivas"
+  to = "/libro-empezar-con-las-apuestas-deportivas.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/libro-gestionar-la-apuesta"
+  to = "/libro-gestionar-la-apuesta.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/libro-guia-de-analisis-del-beisbol"
+  to = "/libro-guia-de-analisis-del-beisbol.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/libro-guia-de-analisis-del-futbol"
+  to = "/libro-guia-de-analisis-del-futbol.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/libro-guia-de-analisis-del-hockey-sobre-hielo"
+  to = "/libro-guia-de-analisis-del-hockey-sobre-hielo.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/libro-guia-de-analisis-del-tenis"
+  to = "/libro-guia-de-analisis-del-tenis.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/libro-juegos-virtuales-y-esports-entender"
+  to = "/libro-juegos-virtuales-y-esports-entender.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/libro-manual-de-pronosticos-beisbol"
+  to = "/libro-manual-de-pronosticos-beisbol.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/libro-manual-de-pronosticos-futbol"
+  to = "/libro-manual-de-pronosticos-futbol.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/libro-manual-de-pronosticos-hockey-sobre-hielo"
+  to = "/libro-manual-de-pronosticos-hockey-sobre-hielo.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/libro-manual-de-pronosticos-tenis"
+  to = "/libro-manual-de-pronosticos-tenis.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/libro-manual-de-pronosticos-todos-los-deportes"
+  to = "/libro-manual-de-pronosticos-todos-los-deportes.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/libro-manual-universal-todos-los-deportes"
+  to = "/libro-manual-universal-todos-los-deportes.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/liga-mx-predictions"
   to = "/liga-mx-predictions.html"
   status = 301
@@ -1260,8 +1470,230 @@
   force = true
 
 [[redirects]]
+  from = "/livre-analyse-des-cotes-et-des-failles-ar"
+  to = "/livre-analyse-des-cotes-et-des-failles-ar.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-analyse-des-cotes-et-des-failles"
+  to = "/livre-analyse-des-cotes-et-des-failles.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/livre-analyse-match"
   to = "/livre-analyse-match.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-analyser-un-match-comme-cousin-marc-ar"
+  to = "/livre-analyser-un-match-comme-cousin-marc-ar.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-debuter-les-paris-sportifs-ar"
+  to = "/livre-debuter-les-paris-sportifs-ar.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-debuter-les-paris-sportifs"
+  to = "/livre-debuter-les-paris-sportifs.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-gerer-sa-mise-ar"
+  to = "/livre-gerer-sa-mise-ar.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-gerer-sa-mise"
+  to = "/livre-gerer-sa-mise.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-guide-d-analyse-du-baseball-ar"
+  to = "/livre-guide-d-analyse-du-baseball-ar.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-guide-d-analyse-du-baseball"
+  to = "/livre-guide-d-analyse-du-baseball.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-guide-d-analyse-du-football-ar"
+  to = "/livre-guide-d-analyse-du-football-ar.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-guide-d-analyse-du-football"
+  to = "/livre-guide-d-analyse-du-football.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-guide-d-analyse-du-hockey-sur-glace-ar"
+  to = "/livre-guide-d-analyse-du-hockey-sur-glace-ar.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-guide-d-analyse-du-hockey-sur-glace"
+  to = "/livre-guide-d-analyse-du-hockey-sur-glace.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-guide-d-analyse-du-tennis-ar"
+  to = "/livre-guide-d-analyse-du-tennis-ar.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-guide-d-analyse-du-tennis"
+  to = "/livre-guide-d-analyse-du-tennis.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-jeux-virtuels-et-esports-comprendre-ar"
+  to = "/livre-jeux-virtuels-et-esports-comprendre-ar.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-jeux-virtuels-et-esports-comprendre"
+  to = "/livre-jeux-virtuels-et-esports-comprendre.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-l-art-de-l-analyse-sportive-ar"
+  to = "/livre-l-art-de-l-analyse-sportive-ar.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-l-art-de-l-analyse-sportive"
+  to = "/livre-l-art-de-l-analyse-sportive.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-manuel-de-pronostic-tous-les-sports-ar"
+  to = "/livre-manuel-de-pronostic-tous-les-sports-ar.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-manuel-de-pronostic-tous-les-sports"
+  to = "/livre-manuel-de-pronostic-tous-les-sports.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-manuel-de-pronostics-baseball-ar"
+  to = "/livre-manuel-de-pronostics-baseball-ar.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-manuel-de-pronostics-baseball"
+  to = "/livre-manuel-de-pronostics-baseball.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-manuel-de-pronostics-football-ar"
+  to = "/livre-manuel-de-pronostics-football-ar.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-manuel-de-pronostics-football"
+  to = "/livre-manuel-de-pronostics-football.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-manuel-de-pronostics-hockey-sur-glace-ar"
+  to = "/livre-manuel-de-pronostics-hockey-sur-glace-ar.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-manuel-de-pronostics-hockey-sur-glace"
+  to = "/livre-manuel-de-pronostics-hockey-sur-glace.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-manuel-de-pronostics-tennis-ar"
+  to = "/livre-manuel-de-pronostics-tennis-ar.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-manuel-de-pronostics-tennis"
+  to = "/livre-manuel-de-pronostics-tennis.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-manuel-universel-tous-les-sports-ar"
+  to = "/livre-manuel-universel-tous-les-sports-ar.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livre-manuel-universel-tous-les-sports"
+  to = "/livre-manuel-universel-tous-les-sports.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livres-expertise-ar"
+  to = "/livres-expertise-ar.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livres-expertise"
+  to = "/livres-expertise.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livres-formations-ar"
+  to = "/livres-formations-ar.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livres-formations"
+  to = "/livres-formations.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livres-pronostics-par-sport-ar"
+  to = "/livres-pronostics-par-sport-ar.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/livres-pronostics-par-sport"
+  to = "/livres-pronostics-par-sport.html"
   status = 301
   force = true
 
@@ -3908,6 +4340,12 @@
 [[redirects]]
   from = "/premier-league-predictions"
   to = "/premier-league-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/professional-training"
+  to = "/professional-training.html"
   status = 301
   force = true
 
@@ -7842,6 +8280,24 @@
   force = true
 
 [[redirects]]
+  from = "/shop-books-by-sport"
+  to = "/shop-books-by-sport.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/shop-expert-books"
+  to = "/shop-expert-books.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/shop-training-books"
+  to = "/shop-training-books.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/shop"
   to = "/shop.html"
   status = 301
@@ -7898,6 +8354,24 @@
 [[redirects]]
   from = "/tennis-predictions"
   to = "/tennis-predictions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tienda-libros-experto"
+  to = "/tienda-libros-experto.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tienda-libros-formacion"
+  to = "/tienda-libros-formacion.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tienda-libros-por-deporte"
+  to = "/tienda-libros-por-deporte.html"
   status = 301
   force = true
 
