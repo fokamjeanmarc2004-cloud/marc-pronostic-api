@@ -10043,6 +10043,9 @@ _CALX_CSS = """<style>
 .cx-meta{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin:14px 0 4px}
 .cx-n{font-weight:800;font-size:15px;color:#14243A;margin:0}
 .cx-fresh{font-size:13px;line-height:1.5;color:#4B5A70;margin:0 0 6px}
+.cx-cov{margin:0 0 8px;font-size:13px}
+.cx-cov a{display:inline-flex;align-items:center;min-height:36px;color:#8A5F0B!important;font-weight:700}
+.cx-cov a:focus-visible{outline:3px solid #F2B544;outline-offset:2px;border-radius:6px}
 .cx-hits{display:grid;gap:8px;margin:10px 0 0;padding:12px;border-radius:14px;background:#fff;border:1px solid var(--bd,#DDE4EE)}
 .cx-hg{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .cx-hg>b{font-size:13px;color:#4B5A70;margin-inline-end:4px}
@@ -10125,6 +10128,9 @@ _CALX_CSS = """<style>
 @media(max-width:640px){.cx-row{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}.cx-row::-webkit-scrollbar{display:none}.cx-sel{flex:1 1 150px}}
 @media(max-width:480px){.cx-r{gap:8px;padding:10px}.cx-t{flex-basis:46px}.cx-src{font-size:11px}.cx-row.cx-sels{flex-wrap:wrap;overflow:visible;padding-bottom:0}.cx-sels .cx-sel{flex:1 1 100%}}
 </style>"""
+COUV_SLUG = {"fr": "couverture-calendrier.html", "en": "fixtures-coverage.html", "es": "cobertura-calendario.html", "ar": "calendar-coverage-ar.html"}   # page « Couverture du calendrier » (definie plus bas)
+_CALX_COV = {"fr": "Ce que couvre ce calendrier : compétitions, sources et limites", "en": "What this calendar covers: competitions, sources and limits",
+             "es": "Qué cubre este calendario: competiciones, fuentes y límites", "ar": "ما الذي يغطيه هذا الجدول: المسابقات والمصادر والحدود"}
 def calx_page(lang):
     T = _CALX_T[lang]; es = html.escape
     idx = {c["k"]: i for i, c in enumerate(CALX_DATA["comps"])}
@@ -10166,6 +10172,7 @@ def calx_page(lang):
 <div class="cx-f"></div>
 <div class="cx-meta"><p class="cx-n" aria-live="polite"></p></div>
 <p class="cx-fresh"></p>
+<p class="cx-cov"><a href="{COUV_SLUG[lang]}">{_CALX_COV[lang]} <span aria-hidden="true">→</span></a></p>
 <div class="cx-list"><div class="cx-empty">{T["load"]}</div><noscript><div class="cx-empty">{T["nojs"]}</div></noscript></div>
 </div>
 <section class="cx-all" id="competitions"><h2>{T["all_h"]}</h2><p class="calnote" style="margin:0">{T["all_p"]} {T["win"].format(a=dmy(CALX_DATA["min"]), b=dmy(CALX_DATA["max"]))} <a href="{allc}"{hl} style="color:var(--gold);font-weight:700">{T["comps"]} →</a></p>
@@ -10175,6 +10182,321 @@ def calx_page(lang):
 <script src="cal.js?v={CALX_V}" defer></script>"""
 for _lg in ("fr", "en", "es", "ar"):
     open(os.path.join(OUT, CALX_SLUG[_lg]), "w", encoding="utf-8").write(calx_page(_lg)); written.append(CALX_SLUG[_lg]); NEW_PAGES.append(CALX_SLUG[_lg])
+# ---------------------------------------------------------------------------------------------------------------
+# Page « Couverture du calendrier » (etape 2, 22/12/2026) : ce que le calendrier couvre, competition par competition.
+# Aucune collecte supplementaire : tout vient de calendrier.json. La fraicheur affichee est GLOBALE (une mise a jour
+# par nuit) : le site ne mesure pas encore la date de derniere collecte reussie source par source, donc ne l'affiche pas.
+# (COUV_SLUG, les adresses des 4 pages, est defini plus haut, avant calx_page qui s'en sert pour son lien.)
+# Calendriers vides dont la cause a ete verifiee a la source (releve du 22/12/2026, lecture seule). Tous les autres : cause non verifiee.
+COUV_NP_DATE = "2026-12-22"
+COUV_NP = {"Liga argentine", "Chinese Super League", "Allsvenskan", "Eliteserien", "Ligue des champions CONCACAF", "Coupe d'Afrique des Nations 2027", "Ligue Conférence"}
+# Reglages de collecte du site qui raccourcissent le calendrier publie par la ligue (scripts/calendrier.py : horizon de 60 jours, 380 matchs a venir au plus).
+# A RETIRER d'ici le jour ou ces reglages changent dans le script de nuit.
+COUV_CAP = {"NBA": "cap60", "NHL": "cap60", "MLB": "cap380"}
+COUV_CAP_DATE = "2026-12-22"
+_COUV_SPORTS = ("foot", "basket", "hockey", "baseball", "nfl")
+_COUV_ZONES = ("af", "eu", "am", "as", "ww")
+def _couv_src_prevue(lg):
+    """Source configuree pour une competition qui n'a aucun match dans le fichier (rien a lire sur les matchs eux-memes)."""
+    lg = lg or ""
+    return "365scores" if lg.startswith("s365:") else "ESPN" if "." in lg else "LiveScore" if lg else ""
+def couv_rows():
+    """Une ligne par competition suivie par le calendrier nocturne, avec ou sans match."""
+    idx = {c["k"]: c for c in CALX_DATA["comps"]}
+    today = _DLA_NOW.date(); out = []
+    seq = [(fr, fl) for g in COMP_CAT for fr, en, fl in g[2]]
+    seq += [(c, (CAL[c] or {}).get("fl", "")) for c in CAL if c not in {x[0] for x in seq}]
+    for fr, fl in seq:
+        d = CAL.get(fr)
+        if d is None: continue                      # pas dans le calendrier nocturne (tennis)
+        sp = d.get("sport", "foot"); k = _cal_slug(fr); cd = idx.get(k)
+        zone = cd["z"] if cd else _calx_place(fr, fl or d.get("fl", ""), sp)[1]
+        nu = cd["nu"] if cd else 0; d1 = cd["d1"] if cd else ""
+        out.append({"fr": fr, "fl": fl, "k": k, "s": sp, "z": zone, "nu": nu, "d1": d1,
+                    "hz": (datetime.date.fromisoformat(d1) - today).days if d1 else None,
+                    "src": cd["src"] if cd else _couv_src_prevue(d.get("lg")), "lv": cd["lv"] if cd else 0, "w": cd["w"] if cd else 0, "cal": bool(cd),
+                    "why": "" if nu else ("np" if fr in COUV_NP else "nv"), "cap": COUV_CAP.get(fr, "")})
+    return out
+_COUV_T = {
+ "fr": {"title": "Couverture du calendrier : compétitions suivies, sources et limites | Cousin Marc",
+        "desc": "Ce que couvre le calendrier de Cousin Marc : matchs à venir, dernier match annoncé, source et rythme de mise à jour de chaque compétition, avec ses limites.",
+        "eyebrow": "Calendrier", "h1": 'Ce que <span class="hl">couvre</span> le calendrier',
+        "sub": "Pour chaque compétition : combien de matchs sont annoncés, jusqu'à quelle date, d'où vient l'information et à quel rythme elle est mise à jour. Les limites sont écrites telles qu'elles sont.",
+        "back": "Retour au calendrier", "k1": "compétitions suivies", "k2": "avec des matchs à venir", "k3": "matchs à venir annoncés", "k4": "dernier match annoncé",
+        "upd_h": "Mise à jour", "upd_p": "Le calendrier est mis à jour une fois par nuit. Dernière mise à jour : {d} (heure du Cameroun).",
+        "upd_n": "Cette date vaut pour l'ensemble du calendrier. Le site ne mesure pas encore la fraîcheur source par source : il ne l'affiche donc pas.",
+        "src_h": "Sources", "src_c": "Ce que fournit chaque source", "th_src": "Source", "th_nc": "Compétitions", "th_what": "Ce qu'elle fournit",
+        "what": {"ESPN": "Calendrier et résultats. Score pendant le match, relu chaque minute.", "x": "Calendrier et résultats, ajoutés à la mise à jour de nuit. Pas de score pendant le match.", "mix": "Selon le match : voir les sources ci-dessus."},
+        "src_n": "Les dates et heures sont celles que publie la source. Les organisateurs peuvent encore les modifier.",
+        "sp_c": "Par sport", "zn_c": "Par continent", "th_sp": "Sport", "th_zn": "Continent", "th_up": "Matchs à venir", "th_last": "Dernier match annoncé", "th_hz": "Horizon",
+        "sp": {"all": "Tous les sports", "foot": "Football", "basket": "Basket", "hockey": "Hockey", "baseball": "Baseball", "nfl": "Foot US"},
+        "zn": {"all": "Tous les continents", "af": "Afrique", "eu": "Europe", "am": "Amériques", "as": "Asie et Océanie", "ww": "Monde"},
+        "day0": "aujourd'hui", "day1": "1 jour", "dayn": "{n} jours", "none": "—",
+        "lim_h": "Limites connues",
+        "lim": ["Aucun match n'est inventé : si un organisateur n'a pas publié la suite, le calendrier s'arrête au dernier match annoncé.",
+                "Coupes et phases finales : un tour n'apparaît que lorsque les adversaires sont connus.",
+                "Score pendant le match : seulement pour les compétitions suivies par ESPN. Pour les autres, le résultat arrive à la mise à jour de nuit.",
+                "NBA, NHL et MLB : le site ne garde pour l'instant qu'une partie du calendrier publié par la ligue. C'est un réglage du site, rappelé sur chaque fiche concernée.",
+                "Une date ou une heure peut changer après son annonce. « Horaire à confirmer » signale les matchs dont l'heure n'est pas encore fixée.",
+                "Le tennis n'est pas suivi par le calendrier."],
+        "list_h": "Compétition par compétition", "f_sp": "Sport", "f_zn": "Continent", "f_empty": "Sans match à venir", "cnt1": "1 compétition", "cntn": "{n} compétitions",
+        "nores": "Aucune compétition ne correspond à ces filtres.", "raz": "Réinitialiser les filtres",
+        "p_up1": "1 match à venir", "p_upn": "{n} matchs à venir", "p_no": "Aucun match annoncé",
+        "d_up": "Matchs à venir", "d_last": "Dernier match annoncé", "d_hz": "Horizon", "d_src": "Source", "d_upd": "Mise à jour", "d_lim": "Limite", "d_why": "Calendrier vide",
+        "u1": "Calendrier : une fois par nuit. Score : relu chaque minute pendant le match.", "u2": "Calendrier : une fois par nuit. Score pendant le match pour une partie des rencontres seulement.", "u0": "Calendrier et résultats : une fois par nuit. Pas de score pendant le match.",
+        "cap60": "Réglage du site : 60 prochains jours et 380 matchs au plus. La ligue a publié la suite de la saison (relevé du {d}).",
+        "cap380": "Réglage du site : 380 prochains matchs au plus. La ligue a publié la suite de la saison (relevé du {d}).",
+        "w1": "1 résultat pas encore reçu de la source.", "wn": "{n} résultats pas encore reçus de la source.",
+        "np": "La suite n'est pas encore publiée par l'organisateur (vérifié à la source le {d}).", "nv": "La source n'annonce aucun match pour l'instant. Cause non vérifiée.",
+        "go": "Voir ses matchs", "golab": "Voir les matchs de {c} dans le calendrier", "link": "Ce que couvre ce calendrier : compétitions, sources et limites"},
+ "en": {"title": "Fixtures calendar coverage: competitions, sources and limits | Cousin Marc",
+        "desc": "What the Cousin Marc fixtures calendar covers: upcoming games, last announced game, source and update rhythm for each competition, with its limits.",
+        "eyebrow": "Fixtures", "h1": 'What the calendar <span class="hl">covers</span>',
+        "sub": "For each competition: how many games are announced, up to which date, where the information comes from and how often it is updated. The limits are stated as they are.",
+        "back": "Back to the calendar", "k1": "competitions followed", "k2": "with upcoming games", "k3": "upcoming games announced", "k4": "last announced game",
+        "upd_h": "Updates", "upd_p": "The calendar is updated once a night. Last update: {d} (Cameroon time).",
+        "upd_n": "This date applies to the whole calendar. The site does not yet measure freshness source by source, so it does not display it.",
+        "src_h": "Sources", "src_c": "What each source provides", "th_src": "Source", "th_nc": "Competitions", "th_what": "What it provides",
+        "what": {"ESPN": "Fixtures and results. In-play score, re-read every minute.", "x": "Fixtures and results, added at the nightly update. No in-play score.", "mix": "Depends on the game: see the sources above."},
+        "src_n": "Dates and times are those published by the source. Organisers can still change them.",
+        "sp_c": "By sport", "zn_c": "By continent", "th_sp": "Sport", "th_zn": "Continent", "th_up": "Upcoming games", "th_last": "Last announced game", "th_hz": "Horizon",
+        "sp": {"all": "All sports", "foot": "Football", "basket": "Basketball", "hockey": "Hockey", "baseball": "Baseball", "nfl": "NFL"},
+        "zn": {"all": "All continents", "af": "Africa", "eu": "Europe", "am": "Americas", "as": "Asia and Oceania", "ww": "World"},
+        "day0": "today", "day1": "1 day", "dayn": "{n} days", "none": "—",
+        "lim_h": "Known limits",
+        "lim": ["No game is made up: if an organiser has not published what comes next, the calendar stops at the last announced game.",
+                "Cups and knockout stages: a round only appears once the opponents are known.",
+                "In-play score: only for competitions followed through ESPN. For the others, the result arrives at the nightly update.",
+                "NBA, NHL and MLB: for now the site keeps only part of the schedule published by the league. This is a site setting, recalled on each card concerned.",
+                "A date or a time can change after it is announced. “Time TBC” marks games whose time is not set yet.",
+                "Tennis is not followed by the calendar."],
+        "list_h": "Competition by competition", "f_sp": "Sport", "f_zn": "Continent", "f_empty": "No upcoming game", "cnt1": "1 competition", "cntn": "{n} competitions",
+        "nores": "No competition matches these filters.", "raz": "Reset filters",
+        "p_up1": "1 upcoming game", "p_upn": "{n} upcoming games", "p_no": "No game announced",
+        "d_up": "Upcoming games", "d_last": "Last announced game", "d_hz": "Horizon", "d_src": "Source", "d_upd": "Updates", "d_lim": "Limit", "d_why": "Empty calendar",
+        "u1": "Fixtures: once a night. Score: re-read every minute during the game.", "u2": "Fixtures: once a night. In-play score for some of the games only.", "u0": "Fixtures and results: once a night. No in-play score.",
+        "cap60": "Site setting: next 60 days and 380 games at most. The league has published the rest of the season (checked on {d}).",
+        "cap380": "Site setting: next 380 games at most. The league has published the rest of the season (checked on {d}).",
+        "w1": "1 result not yet received from the source.", "wn": "{n} results not yet received from the source.",
+        "np": "The organiser has not published what comes next yet (checked at the source on {d}).", "nv": "The source announces no game for now. Cause not verified.",
+        "go": "See its games", "golab": "See the {c} games in the calendar", "link": "What this calendar covers: competitions, sources and limits"},
+ "es": {"title": "Cobertura del calendario: competiciones, fuentes y límites | Cousin Marc",
+        "desc": "Qué cubre el calendario de Cousin Marc: partidos por jugar, último partido anunciado, fuente y ritmo de actualización de cada competición, con sus límites.",
+        "eyebrow": "Calendario", "h1": 'Qué <span class="hl">cubre</span> el calendario',
+        "sub": "Para cada competición: cuántos partidos están anunciados, hasta qué fecha, de dónde viene la información y con qué ritmo se actualiza. Los límites se indican tal como son.",
+        "back": "Volver al calendario", "k1": "competiciones seguidas", "k2": "con partidos por jugar", "k3": "partidos por jugar anunciados", "k4": "último partido anunciado",
+        "upd_h": "Actualización", "upd_p": "El calendario se actualiza una vez por noche. Última actualización: {d} (hora de Camerún).",
+        "upd_n": "Esta fecha vale para todo el calendario. El sitio aún no mide la frescura fuente por fuente, por eso no la muestra.",
+        "src_h": "Fuentes", "src_c": "Qué aporta cada fuente", "th_src": "Fuente", "th_nc": "Competiciones", "th_what": "Qué aporta",
+        "what": {"ESPN": "Calendario y resultados. Marcador durante el partido, consultado cada minuto.", "x": "Calendario y resultados, añadidos en la actualización nocturna. Sin marcador durante el partido.", "mix": "Según el partido: ver las fuentes de arriba."},
+        "src_n": "Las fechas y horas son las que publica la fuente. Los organizadores aún pueden cambiarlas.",
+        "sp_c": "Por deporte", "zn_c": "Por continente", "th_sp": "Deporte", "th_zn": "Continente", "th_up": "Partidos por jugar", "th_last": "Último partido anunciado", "th_hz": "Horizonte",
+        "sp": {"all": "Todos los deportes", "foot": "Fútbol", "basket": "Baloncesto", "hockey": "Hockey", "baseball": "Béisbol", "nfl": "NFL"},
+        "zn": {"all": "Todos los continentes", "af": "África", "eu": "Europa", "am": "Américas", "as": "Asia y Oceanía", "ww": "Mundo"},
+        "day0": "hoy", "day1": "1 día", "dayn": "{n} días", "none": "—",
+        "lim_h": "Límites conocidos",
+        "lim": ["No se inventa ningún partido: si un organizador no ha publicado lo que sigue, el calendario se detiene en el último partido anunciado.",
+                "Copas y fases finales: una ronda solo aparece cuando se conocen los rivales.",
+                "Marcador durante el partido: solo en las competiciones seguidas con ESPN. En las demás, el resultado llega con la actualización nocturna.",
+                "NBA, NHL y MLB: por ahora el sitio solo guarda una parte del calendario publicado por la liga. Es un ajuste del sitio, recordado en cada ficha afectada.",
+                "Una fecha o una hora puede cambiar después de anunciarse. «Hora por confirmar» señala los partidos cuya hora aún no está fijada.",
+                "El tenis no está en el calendario."],
+        "list_h": "Competición por competición", "f_sp": "Deporte", "f_zn": "Continente", "f_empty": "Sin partidos por jugar", "cnt1": "1 competición", "cntn": "{n} competiciones",
+        "nores": "Ninguna competición coincide con estos filtros.", "raz": "Restablecer filtros",
+        "p_up1": "1 partido por jugar", "p_upn": "{n} partidos por jugar", "p_no": "Ningún partido anunciado",
+        "d_up": "Partidos por jugar", "d_last": "Último partido anunciado", "d_hz": "Horizonte", "d_src": "Fuente", "d_upd": "Actualización", "d_lim": "Límite", "d_why": "Calendario vacío",
+        "u1": "Calendario: una vez por noche. Marcador: consultado cada minuto durante el partido.", "u2": "Calendario: una vez por noche. Marcador durante el partido solo en una parte de los encuentros.", "u0": "Calendario y resultados: una vez por noche. Sin marcador durante el partido.",
+        "cap60": "Ajuste del sitio: próximos 60 días y 380 partidos como máximo. La liga ha publicado el resto de la temporada (comprobado el {d}).",
+        "cap380": "Ajuste del sitio: próximos 380 partidos como máximo. La liga ha publicado el resto de la temporada (comprobado el {d}).",
+        "w1": "1 resultado aún no recibido de la fuente.", "wn": "{n} resultados aún no recibidos de la fuente.",
+        "np": "El organizador aún no ha publicado lo que sigue (comprobado en la fuente el {d}).", "nv": "La fuente no anuncia ningún partido por ahora. Causa no comprobada.",
+        "go": "Ver sus partidos", "golab": "Ver los partidos de {c} en el calendario", "link": "Qué cubre este calendario: competiciones, fuentes y límites"},
+ "ar": {"title": "تغطية جدول المباريات: المسابقات والمصادر والحدود | كوزين مارك Cousin Marc",
+        "desc": "ما الذي يغطيه جدول مباريات كوزين مارك: المباريات القادمة، آخر مباراة معلنة، المصدر ووتيرة التحديث لكل مسابقة، مع حدودها.",
+        "eyebrow": "جدول المباريات", "h1": 'ما الذي <span class="hl">يغطيه</span> الجدول',
+        "sub": "لكل مسابقة: كم مباراة معلنة، حتى أي تاريخ، من أين تأتي المعلومة وبأي وتيرة تُحدَّث. الحدود مذكورة كما هي.",
+        "back": "العودة إلى الجدول", "k1": "مسابقة متابَعة", "k2": "لها مباريات قادمة", "k3": "مباراة قادمة معلنة", "k4": "آخر مباراة معلنة",
+        "upd_h": "التحديث", "upd_p": "يُحدَّث الجدول مرة كل ليلة. آخر تحديث: {d} (بتوقيت الكاميرون).",
+        "upd_n": "هذا التاريخ يخص الجدول كله. الموقع لا يقيس بعدُ حداثة كل مصدر على حدة، لذلك لا يعرضها.",
+        "src_h": "المصادر", "src_c": "ما يقدمه كل مصدر", "th_src": "المصدر", "th_nc": "المسابقات", "th_what": "ما يقدمه",
+        "what": {"ESPN": "المواعيد والنتائج. النتيجة أثناء المباراة، تُقرأ كل دقيقة.", "x": "المواعيد والنتائج، تُضاف في التحديث الليلي. لا نتيجة أثناء المباراة.", "mix": "حسب المباراة: انظر المصادر أعلاه."},
+        "src_n": "التواريخ والمواعيد هي التي ينشرها المصدر. قد يغيّرها المنظمون.",
+        "sp_c": "حسب الرياضة", "zn_c": "حسب القارة", "th_sp": "الرياضة", "th_zn": "القارة", "th_up": "المباريات القادمة", "th_last": "آخر مباراة معلنة", "th_hz": "المدى",
+        "sp": {"all": "كل الرياضات", "foot": "كرة القدم", "basket": "كرة السلة", "hockey": "الهوكي", "baseball": "البيسبول", "nfl": "كرة القدم الأمريكية"},
+        "zn": {"all": "كل القارات", "af": "أفريقيا", "eu": "أوروبا", "am": "الأمريكتان", "as": "آسيا وأوقيانوسيا", "ww": "العالم"},
+        "day0": "اليوم", "day1": "يوم واحد", "dayn": "{n} يومًا", "none": "—",
+        "lim_h": "الحدود المعروفة",
+        "lim": ["لا تُختلق أي مباراة: إذا لم ينشر المنظم بقية المواعيد، يتوقف الجدول عند آخر مباراة معلنة.",
+                "الكؤوس والأدوار الإقصائية: لا يظهر الدور إلا بعد معرفة المتنافسين.",
+                "النتيجة أثناء المباراة: فقط في المسابقات المتابَعة عبر ESPN. في غيرها تصل النتيجة مع التحديث الليلي.",
+                "NBA و NHL و MLB: يحتفظ الموقع حاليًا بجزء فقط من الجدول الذي نشرته الرابطة. هذا إعداد في الموقع، مذكور في كل بطاقة معنية.",
+                "قد يتغير التاريخ أو التوقيت بعد إعلانه. «التوقيت لم يُحدد» تشير إلى المباريات التي لم يُحدد توقيتها بعد.",
+                "التنس غير متابَع في الجدول."],
+        "list_h": "مسابقة بمسابقة", "f_sp": "الرياضة", "f_zn": "القارة", "f_empty": "بلا مباريات قادمة", "cnt1": "مسابقة واحدة", "cntn": "{n} مسابقة",
+        "nores": "لا توجد مسابقة تطابق هذه الاختيارات.", "raz": "إعادة ضبط الاختيارات",
+        "p_up1": "مباراة قادمة واحدة", "p_upn": "{n} مباراة قادمة", "p_no": "لا مباريات معلنة",
+        "d_up": "المباريات القادمة", "d_last": "آخر مباراة معلنة", "d_hz": "المدى", "d_src": "المصدر", "d_upd": "التحديث", "d_lim": "حدّ", "d_why": "جدول فارغ",
+        "u1": "المواعيد: مرة كل ليلة. النتيجة: تُقرأ كل دقيقة أثناء المباراة.", "u2": "المواعيد: مرة كل ليلة. النتيجة أثناء المباراة لجزء من المباريات فقط.", "u0": "المواعيد والنتائج: مرة كل ليلة. لا نتيجة أثناء المباراة.",
+        "cap60": "إعداد في الموقع: الأيام الستون القادمة و380 مباراة على الأكثر. الرابطة نشرت بقية الموسم (تم التحقق يوم {d}).",
+        "cap380": "إعداد في الموقع: 380 مباراة قادمة على الأكثر. الرابطة نشرت بقية الموسم (تم التحقق يوم {d}).",
+        "w1": "نتيجة واحدة لم تصل بعد من المصدر.", "wn": "{n} نتيجة لم تصل بعد من المصدر.",
+        "np": "لم ينشر المنظم بقية المواعيد بعد (تم التحقق من المصدر يوم {d}).", "nv": "المصدر لا يعلن أي مباراة حاليًا. السبب غير مُتحقَّق منه.",
+        "go": "عرض مبارياتها", "golab": "عرض مباريات {c} في الجدول", "link": "ما الذي يغطيه هذا الجدول: المسابقات والمصادر والحدود"},
+}
+_COUV_CSS = """<style>
+.cv-back{display:inline-flex;align-items:center;min-height:40px;margin:14px 0 0;color:#8A5F0B!important;font-weight:700;font-size:14.5px}
+.cv-sum{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:10px 0 0}
+.cv-k{background:#14243A;border-radius:16px;padding:14px 16px}
+.cv-k b{display:block;font-size:26px;line-height:1.1;color:#F2B544;font-variant-numeric:tabular-nums}
+.cv-k span{display:block;margin-top:5px;font-size:13.5px;line-height:1.35;color:#E6ECF5}
+.cv-sec{margin:30px 0 0}
+.cv-sec h2{font-size:22px;margin:0 0 6px;color:#14243A}
+.cv-sec h3{font-size:16px;margin:22px 0 8px;color:#14243A}
+.cv-sec h3 small{font-weight:600;color:#56667C;font-size:13.5px}
+.cv-p{font-size:14.5px;line-height:1.55;color:#2B3E58;margin:0 0 8px;max-width:72ch}
+.cv-p.n{font-size:13.5px;color:#4B5A70}
+.cv-tw{margin:10px 0 0;border:1px solid var(--bd,#DDE4EE);border-radius:14px;background:#fff;overflow-x:auto}
+.cv-t{width:100%;border-collapse:collapse;font-size:14px;color:#14243A}
+.cv-t caption{caption-side:top;text-align:start;font-weight:800;font-size:15px;padding:11px 12px 7px;color:#14243A}
+.cv-t th,.cv-t td{padding:9px 12px;text-align:start;vertical-align:top;border-top:1px solid #EEF1F6;line-height:1.4}
+.cv-t thead th{font-size:12.5px;font-weight:700;color:#4B5A70}
+.cv-t tbody th{font-weight:700}
+.cv-t .num{text-align:end;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cv-lim{margin:8px 0 0;padding-inline-start:20px;font-size:14.5px;line-height:1.55;color:#2B3E58;max-width:72ch}
+.cv-lim li{margin:0 0 6px}
+.cv-f{margin:12px 0 0;display:grid;gap:10px}
+.cv-f[hidden]{display:none}
+.cv-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.cv-f label{display:grid;gap:4px;font-size:13px;font-weight:700;color:#4B5A70}
+.cv-chip{flex:none;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--bd2,#C9D3E1);background:#fff;color:#14243A;font:inherit;font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center}
+.cv-chip.on{background:#14243A;border-color:#14243A;color:#fff}
+.cv-sel{width:100%;max-width:340px;min-height:40px;font:inherit;font-size:15px;font-weight:600;padding:0 10px;border-radius:12px;border:1px solid var(--bd2,#C9D3E1);background:#fff;color:#14243A}
+.cv-chip:focus-visible,.cv-sel:focus-visible,.cv-empty button:focus-visible{outline:3px solid #F2B544;outline-offset:2px}
+.cv-n{margin:12px 0 0;font-weight:800;color:#14243A}
+.cv-g{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:10px}
+.cv-c{background:#fff;border:1px solid var(--bd,#DDE4EE);border-radius:14px;padding:12px 14px}
+.cv-c.no{background:#F7F9FC;border-style:dashed;border-color:#B5C0D0}
+.cv-h{display:flex;align-items:center;gap:10px}
+.cv-h .clogo{width:40px;height:40px;flex:none}
+.cv-h .clogo img{width:32px;height:32px}
+.cv-h b{flex:1;min-width:0;font-size:15.5px;line-height:1.25;color:#14243A}
+.cv-st{display:inline-block;margin:8px 0 0;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:800;background:#14243A;color:#fff}
+.cv-c.no .cv-st{background:#EEF1F6;color:#2B3E58;border:1px dashed #8492A6}
+.cv-c dl{margin:8px 0 0}
+.cv-c dl div{display:flex;justify-content:space-between;gap:14px;padding:6px 0;border-top:1px solid #EEF1F6;font-size:13.5px;line-height:1.4}
+.cv-c dt{color:#4B5A70;flex:none}
+.cv-c dd{margin:0;font-weight:700;color:#14243A;text-align:end}
+.cv-c dl div.w{display:block}
+.cv-c dl div.w dd{text-align:start;font-weight:600;margin-top:2px}
+.cv-go{display:inline-flex;align-items:center;min-height:40px;margin-top:2px;color:#8A5F0B!important;font-weight:700;font-size:14px}
+.cv-back:focus-visible,.cv-go:focus-visible{outline:3px solid #F2B544;outline-offset:2px;border-radius:6px}
+.cv-empty{margin:12px 0 0;padding:18px;border:1px dashed #B5C0D0;border-radius:14px;background:#fff;color:#2B3E58;font-size:14.5px}
+.cv-empty button{margin-inline-start:8px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid #14243A;background:#14243A;color:#fff;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.cv-grp[hidden],.cv-c[hidden],.cv-empty[hidden]{display:none}
+@media(max-width:480px){.cv-t{font-size:13px}.cv-t th,.cv-t td{padding:8px 8px}.cv-k b{font-size:23px}.cv-sel{max-width:none}}
+</style>"""
+def couv_page(lang):
+    T = _COUV_T[lang]; es = html.escape
+    R = couv_rows()
+    def dmy(d): return f"{d[8:10]}/{d[5:7]}/{d[:4]}" if d else T["none"]
+    def num(n): return f"{n:,}".replace(",", "\u202f" if lang == "fr" else "\u00a0" if lang == "es" else ",")
+    def days(n): return T["none"] if n is None else T["day0"] if n <= 0 else T["day1"] if n == 1 else T["dayn"].format(n=n)
+    nup = sum(r["nu"] for r in R); dmax = max((r["d1"] for r in R if r["d1"]), default="")
+    maj = CAL_MAJ.split(" ")
+    majs = (dmy(maj[0]) + (" " + maj[1] if len(maj) > 1 else "")) if maj and maj[0] else T["none"]
+    summ = "".join(f'<li class="cv-k"><b>{v}</b><span>{es(T[k])}</span></li>' for k, v in
+                   (("k1", num(len(R))), ("k2", num(sum(1 for r in R if r["nu"]))), ("k3", num(nup)), ("k4", dmy(dmax))))
+    # sources : seulement celles qui ont au moins un match lu cette nuit (la source « prevue » d'un calendrier vide n'est pas comptee comme active)
+    srcs = {}
+    for r in R:
+        if r["cal"]: srcs[r["src"]] = srcs.get(r["src"], 0) + 1
+    def what(sname): return T["what"]["ESPN"] if sname == "ESPN" else T["what"]["mix"] if "+" in sname else T["what"]["x"]
+    srows = "".join(f'<tr><th scope="row">{es(n)}</th><td class="num">{c}</td><td>{es(what(n))}</td></tr>' for n, c in sorted(srcs.items(), key=lambda x: (-x[1], x[0])))
+    def agg(key, vals, names):
+        out = ""
+        for v in vals:
+            rr = [r for r in R if r[key] == v]
+            if not rr: continue
+            last = max((r["d1"] for r in rr if r["d1"]), default=""); hz = max((r["hz"] for r in rr if r["hz"] is not None), default=None)
+            out += (f'<tr><th scope="row">{es(names[v])}</th><td class="num">{len(rr)}</td><td class="num">{num(sum(r["nu"] for r in rr))}</td>'
+                    f'<td class="num">{dmy(last)}</td><td class="num">{es(days(hz))}</td></tr>')
+        return out
+    def table(cap, first, body):
+        return (f'<div class="cv-tw"><table class="cv-t"><caption>{es(cap)}</caption><thead><tr><th scope="col">{es(first)}</th><th scope="col" class="num">{es(T["th_nc"])}</th>'
+                f'<th scope="col" class="num">{es(T["th_up"])}</th><th scope="col" class="num">{es(T["th_last"])}</th><th scope="col" class="num">{es(T["th_hz"])}</th></tr></thead><tbody>{body}</tbody></table></div>')
+    def card(r):
+        nm = calx_names(r["fr"])[lang]
+        pill = T["p_no"] if not r["nu"] else T["p_up1"] if r["nu"] == 1 else T["p_upn"].format(n=num(r["nu"]))
+        def row(k, v, wide=False):
+            cls = ' class="w"' if wide else ""
+            return f'<div{cls}><dt>{es(T[k])}</dt><dd>{es(v)}</dd></div>'
+        dl = row("d_up", num(r["nu"]))
+        if r["nu"]: dl += row("d_last", dmy(r["d1"])) + row("d_hz", days(r["hz"]))
+        if r["src"]: dl += row("d_src", r["src"])
+        dl += row("d_upd", T["u1"] if r["lv"] == 1 else T["u2"] if r["lv"] == 2 else T["u0"], True)
+        lim = []
+        if r["cap"]: lim.append(T[r["cap"]].format(d=dmy(COUV_CAP_DATE)))
+        if r["w"]: lim.append(T["w1"] if r["w"] == 1 else T["wn"].format(n=r["w"]))
+        if lim: dl += row("d_lim", " ".join(lim), True)
+        if r["why"]: dl += row("d_why", T[r["why"]].format(d=dmy(COUV_NP_DATE)), True)
+        go = (f'<a class="cv-go" href="{CALX_SLUG[lang]}?c={r["k"]}" rel="nofollow" aria-label="{es(T["golab"].format(c=nm))}">{es(T["go"])} <span aria-hidden="true">→</span></a>'
+              if r["cal"] and r["nu"] else "")
+        return (f'<li class="cv-c{"" if r["nu"] else " no"}" data-s="{r["s"]}" data-z="{r["z"]}" data-e="{0 if r["nu"] else 1}">'
+                f'<div class="cv-h">{comp_mark(r["fr"], r["fl"])}<b>{es(nm)}</b></div><span class="cv-st">{es(pill)}</span><dl>{dl}</dl>{go}</li>')
+    groups = ""
+    for sp in _COUV_SPORTS:
+        for z in (_COUV_ZONES if sp == "foot" else (None,)):
+            rr = [r for r in R if r["s"] == sp and (z is None or r["z"] == z)]
+            if not rr: continue
+            ttl = T["sp"][sp] + (" · " + T["zn"][z] if z else "")
+            groups += (f'<section class="cv-grp"><h3>{es(ttl)} <small>({len(rr)})</small></h3>'
+                       f'<ul class="cv-g">{"".join(card(r) for r in rr)}</ul></section>')
+    sps = [s_ for s_ in _COUV_SPORTS if any(r["s"] == s_ for r in R)]; zns = [z for z in _COUV_ZONES if any(r["z"] == z for r in R)]
+    chips = "".join(f'<button type="button" class="cv-chip{" on" if k == "all" else ""}" data-sp="{k}" aria-pressed="{"true" if k == "all" else "false"}">{es(T["sp"][k])}</button>' for k in ["all"] + sps)
+    opts = "".join(f'<option value="{"" if k == "all" else k}">{es(T["zn"][k])}</option>' for k in ["all"] + zns)
+    filt = (f'<div class="cv-f" hidden><div class="cv-row" role="group" aria-label="{es(T["f_sp"])}">{chips}</div>'
+            f'<label>{es(T["f_zn"])}<select class="cv-sel" id="cvz">{opts}</select></label>'
+            f'<div class="cv-row"><button type="button" class="cv-chip" id="cve" aria-pressed="false">{es(T["f_empty"])}</button></div></div>'
+            f'<p class="cv-n" aria-live="polite" data-1="{es(T["cnt1"])}" data-n="{es(T["cntn"])}">{es(T["cnt1"] if len(R) == 1 else T["cntn"].format(n=len(R)))}</p>'
+            f'<p class="cv-empty" hidden>{es(T["nores"])} <button type="button" id="cvr">{es(T["raz"])}</button></p>')
+    navf = {"fr": lambda: nav_fr(en=COUV_SLUG["en"], es=COUV_SLUG["es"], ar=COUV_SLUG["ar"]), "en": lambda: nav_en(fr=COUV_SLUG["fr"], es=COUV_SLUG["es"], ar=COUV_SLUG["ar"]),
+            "es": lambda: nav_es(fr=COUV_SLUG["fr"], en=COUV_SLUG["en"], ar=COUV_SLUG["ar"]), "ar": lambda: nav_ar(fr=COUV_SLUG["fr"], en=COUV_SLUG["en"], es=COUV_SLUG["es"])}[lang]()
+    foot = {"fr": footer_html, "en": footer_html_en, "es": footer_html_es, "ar": footer_html_ar}[lang]()
+    lims = "".join(f"<li>{es(x)}</li>" for x in T["lim"])
+    arrow = "→" if lang == "ar" else "←"
+    return head(T["title"], T["desc"], f"{BASE}/{COUV_SLUG[lang]}", extra=_COMP_CSS + _COUV_CSS, nav=navf, lang=lang, show_youtube=False,
+                alternates=tuple(f"{BASE}/{COUV_SLUG[k]}" for k in ("fr", "en", "es", "ar"))) + f"""
+<header class="hero"><div class="wrap">
+<p class="eyebrow">{T["eyebrow"]}</p>
+<h1>{T["h1"]}</h1>
+<p>{T["sub"]}</p>
+</div></header>
+<main class="wrap">
+<a class="cv-back" href="{CALX_SLUG[lang]}"><span aria-hidden="true">{arrow}</span>&nbsp;{es(T["back"])}</a>
+<ul class="cv-sum">{summ}</ul>
+<section class="cv-sec"><h2>{es(T["upd_h"])}</h2>
+<p class="cv-p">{es(T["upd_p"].format(d=majs))}</p><p class="cv-p n">{es(T["upd_n"])}</p></section>
+<section class="cv-sec"><h2>{es(T["src_h"])}</h2>
+<div class="cv-tw"><table class="cv-t"><caption>{es(T["src_c"])}</caption><thead><tr><th scope="col">{es(T["th_src"])}</th><th scope="col" class="num">{es(T["th_nc"])}</th><th scope="col">{es(T["th_what"])}</th></tr></thead><tbody>{srows}</tbody></table></div>
+<p class="cv-p n" style="margin-top:8px">{es(T["src_n"])}</p>
+{table(T["sp_c"], T["th_sp"], agg("s", _COUV_SPORTS, T["sp"]))}
+{table(T["zn_c"], T["th_zn"], agg("z", _COUV_ZONES, T["zn"]))}</section>
+<section class="cv-sec"><h2>{es(T["lim_h"])}</h2><ul class="cv-lim">{lims}</ul></section>
+<section class="cv-sec" id="cv"><h2>{es(T["list_h"])}</h2>
+{filt}
+{groups}</section>
+</main>
+{foot}
+<script>(function(){{var R=document.getElementById("cv");if(!R)return;var F=R.querySelector(".cv-f"),S={{sp:"all",z:"",e:false}},N=R.querySelector(".cv-n"),E=R.querySelector(".cv-empty"),Z=document.getElementById("cvz"),B=document.getElementById("cve");
+function go(){{var n=0;[].forEach.call(R.querySelectorAll(".cv-grp"),function(g){{var v=0;[].forEach.call(g.querySelectorAll(".cv-c"),function(c){{var ok=(S.sp==="all"||c.getAttribute("data-s")===S.sp)&&(!S.z||c.getAttribute("data-z")===S.z)&&(!S.e||c.getAttribute("data-e")==="1");c.hidden=!ok;if(ok)v++;}});g.hidden=!v;n+=v;}});
+N.textContent=n===1?N.getAttribute("data-1"):N.getAttribute("data-n").replace("{{n}}",n);E.hidden=n>0;
+[].forEach.call(F.querySelectorAll("[data-sp]"),function(b){{var on=b.getAttribute("data-sp")===S.sp;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on?"true":"false");}});
+B.classList.toggle("on",S.e);B.setAttribute("aria-pressed",S.e?"true":"false");Z.value=S.z;}}
+F.addEventListener("click",function(ev){{var b=ev.target.closest&&ev.target.closest("[data-sp]");if(b){{S.sp=b.getAttribute("data-sp");go();}}}});
+Z.addEventListener("change",function(){{S.z=Z.value;go();}});B.addEventListener("click",function(){{S.e=!S.e;go();}});
+document.getElementById("cvr").addEventListener("click",function(){{S={{sp:"all",z:"",e:false}};go();}});F.hidden=false;}})();</script>"""
+for _lg in ("fr", "en", "es", "ar"):
+    open(os.path.join(OUT, COUV_SLUG[_lg]), "w", encoding="utf-8").write(couv_page(_lg)); written.append(COUV_SLUG[_lg]); NEW_PAGES.append(COUV_SLUG[_lg])
 def gains_page(lang):
     L = GAINS_L[lang]
     imgs = "".join(f'<figure class="gcard"><img src="{f}" alt="{html.escape(m)} : ticket gagnant {paid}" loading="lazy" decoding="async">'
