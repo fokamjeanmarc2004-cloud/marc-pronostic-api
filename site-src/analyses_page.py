@@ -231,6 +231,7 @@ CSS = """<style>
 .an-st small{display:block;color:#4A5B70;font-size:13px;margin-top:2px}
 .an-f{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 6px}
 .an-f button{min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid #C9D3E0;background:#fff;color:#14243A;font:inherit;font-weight:700;font-size:14.5px;cursor:pointer}
+.an-f[hidden],.an-n[hidden]{display:none}
 .an-f button.on{background:#14243A;color:#fff;border-color:#14243A}
 .an-n{font-size:14px;color:#4A5B70;margin:0 0 10px}
 .an-c{border:1px solid #D9E0EA;border-radius:16px;background:#fff;margin:0 0 10px;overflow:hidden}
@@ -387,7 +388,7 @@ def page(ana, lang, C):
 <section class="cv-sec"><h2>{es(L["pk_h"])}</h2>{pk}</section>
 <section class="cv-sec" id="an"><h2>{es(L["list_h"])}</h2>
 {filt}
-<p class="an-n" aria-live="polite" data-0="{es(L["cnt0"])}" data-1="{es(L["cnt1"])}" data-n="{es(L["cntn"])}">{es(L["cnt1"] if len(A) == 1 else L["cntn"].format(n=len(A)))}</p>
+<p class="an-n" aria-live="polite"{"" if A else " hidden"} data-0="{es(L["cnt0"])}" data-1="{es(L["cnt1"])}" data-n="{es(L["cntn"])}">{es(L["cnt1"] if len(A) == 1 else L["cntn"].format(n=len(A)))}</p>
 {cards}</section>
 <section class="cv-sec"><h2>{es(L["st_h"])}</h2><ul class="an-st">{st}</ul></section>
 <section class="cv-sec"><h2>{es(L["lim_h"])}</h2><ul class="cv-lim">{"".join(f"<li>{es(x)}</li>" for x in L["lim"])}</ul></section>
