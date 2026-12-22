@@ -13,7 +13,7 @@ MAJ_AR = f"{_MOIS_AR[_NOW.month-1]} {_NOW.year}"
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "site")
 # ---- Alertes sur le telephone (OneSignal, gratuit) : colle ici l'« App ID » de ton compte OneSignal. Vide = alertes desactivees.
 ONESIGNAL_APP_ID = "305653bb-3d42-470a-a673-57451d48f99d"
-APP_JS_V = "4"
+APP_JS_V = "5"
 SCORE_SLUG = {"fr": "pronostic-score-exact", "en": "correct-score-predictions"}
 HIER_SLUG = {"fr": "pronostic-foot-hier", "en": "football-predictions-yesterday"}
 DIRECT_SLUG = {"fr": "matchs-en-direct", "en": "live-scores"}
@@ -1773,12 +1773,7 @@ HOME2_L = {
 }
 HOME_COMPS = ("Ligue des Champions", "Premier League", "Liga", "Serie A", "Bundesliga", "Ligue 1", "NBA", "Ligue Europa")
 def home_matchs_l(lang, n=4):
-    if lang == "fr": return home_matchs_html(n)
-    lim = datetime.datetime.utcnow() + datetime.timedelta(hours=1) - datetime.timedelta(hours=2)
-    nxt = sorted([m for m in MATCHS if not m.get("resultat") and m["dt"] >= lim], key=lambda m: m["dt"])[:n]
-    ids = {id(m) for m in nxt}
-    items = nxt + [m for m in MATCHS if id(m) not in ids][:n - len(nxt)]
-    return f'<div class="mgrid">{"".join(match_card_l(m, lang) for m in items)}</div>' if items else ""
+    return home_cards(lang, n)
 def home_comps_html(lang):
     H2 = HOME2_L[lang]; out = ""
     for c in HOME_COMPS:
@@ -1798,6 +1793,14 @@ def home_comps_html(lang):
             f'<a class="cta alt" href="{allu}">{H2["c_all"]}</a></div><div class="cchips">{out}</div></div></section>')
 
 UX_CSS = r"""
+.mstatus.live{background:#fdecec;color:#b42318}.mstatus.live:before{content:"";display:inline-block;width:7px;height:7px;margin-inline-end:5px;border-radius:50%;background:currentColor;vertical-align:1px;animation:cmlive 1.2s infinite}
+.mstatus.done{background:#e8eefc;color:#1e3a8a}
+.mstatus.go,.mstatus.tbc{background:#eef1f6;color:#3d4a5c}
+.mstatus.ppd,.mstatus.can,.mstatus.sus,.mstatus.del{background:#fff4e5;color:#8a4f00}
+@media (prefers-reduced-motion:reduce){.mstatus.live:before{animation:none}}
+.mpend{margin:8px 0 0;font-size:12.5px;font-weight:700;color:#3d4a5c}
+.hrec{margin-top:22px}.hrec[hidden]{display:none}
+.hrec-h{font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted,#5b6577);margin:0 0 10px;padding-top:14px;border-top:1px solid rgba(128,128,128,.25)}
 /* ---------- 22/12/2026 : heures locales, barre basse, favoris, accueil allege ---------- */
 .tzbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0 0 12px;padding:8px 12px;border-radius:12px;background:#fff7e0;border:1px solid #f5d27a;color:#5a3d00;font-size:13.5px;line-height:1.4}
 .tzbar button{font:inherit;font-weight:700;font-size:13px;color:#0b1d5c;background:#fff;border:1px solid #e9c46a;border-radius:999px;padding:4px 12px;min-height:34px;cursor:pointer}
@@ -3115,12 +3118,8 @@ def bk_logo(b, cls="blogo", size=40):
 BKMORE_L = {"fr": "Voir les {n} bookmakers", "en": "See all {n} bookmakers", "es": "Ver los {n} bookmakers", "ar": "عرض كل المواقع ({n})"}
 
 def home_matchs_html(n=6):
-    """Accueil : les prochains matchs (le plus proche d'abord), complétés par les derniers résultats."""
-    lim = datetime.datetime.utcnow() + datetime.timedelta(hours=1) - datetime.timedelta(hours=2)   # heure de Douala - 2 h
-    nxt = sorted([m for m in MATCHS if not m.get("resultat") and m["dt"] >= lim], key=lambda m: m["dt"])[:n]
-    ids = {id(m) for m in nxt}
-    items = nxt + [m for m in MATCHS if id(m) not in ids][:n - len(nxt)]
-    return f'<div class="mgrid">{"".join(match_card(m) for m in items)}</div>' if items else ""
+    """Accueil : les prochains matchs (le plus proche d'abord), puis « En cours et résultats récents » si la liste est courte."""
+    return home_cards("fr", n)
 
 HERO_M, HERO_D = "fond-accueil-m.webp?v=3", "fond-accueil.webp?v=3"
 
@@ -7094,6 +7093,47 @@ def mteams_html(m, n1, n2, vs="vs", big=False, lang="fr"):
         live = ""
     return f'<div class="{cls}" dir="ltr"{live}>{side(n1, E.get("g1"))}{mid}{side(n2, E.get("g2"))}</div>'
 
+
+# ---- Statut des cartes (22/12/2026) : il suit le score, jamais de verdict de pari invente.
+#  soon = programme ; go = coup d'envoi passe (sans donnee) ; live = en cours ; done = termine (prono en attente de validation)
+#  ppd = reporte ; can = annule ; sus = suspendu ; del = retarde ; tbc = score a confirmer
+STATUS_L = {
+ "fr": {"soon": "À venir", "go": "Commencé", "live": "En cours", "done": "Terminé", "ppd": "Reporté", "can": "Annulé", "sus": "Suspendu", "del": "Retardé", "tbc": "Score à confirmer"},
+ "en": {"soon": "Upcoming", "go": "Started", "live": "Live", "done": "Finished", "ppd": "Postponed", "can": "Cancelled", "sus": "Suspended", "del": "Delayed", "tbc": "Score to be confirmed"},
+ "es": {"soon": "Próximo", "go": "Comenzado", "live": "En juego", "done": "Finalizado", "ppd": "Aplazado", "can": "Cancelado", "sus": "Suspendido", "del": "Retrasado", "tbc": "Marcador por confirmar"},
+ "ar": {"soon": "قادمة", "go": "بدأت", "live": "جارية", "done": "انتهت", "ppd": "مؤجلة", "can": "ملغاة", "sus": "معلّقة", "del": "متأخرة", "tbc": "النتيجة قيد التأكيد"},
+}
+PEND_L = {"fr": "⏳ Prono en attente de validation", "en": "⏳ Pick awaiting validation", "es": "⏳ Pronóstico pendiente de validación", "ar": "⏳ التوقع بانتظار التحقق"}
+HREC_L = {"fr": "En cours et résultats récents", "en": "Live and recent results", "es": "En juego y resultados recientes", "ar": "مباريات جارية ونتائج حديثة"}
+
+def _ko_ms(dt):
+    return int((dt - datetime.datetime(1970, 1, 1)).total_seconds() - 3600) * 1000  # Douala = UTC+1
+
+def card_status(m, lang, verdict=""):
+    """(badge, note) : le verdict saisi (gagne/perdu/rembourse) reste prioritaire ; sinon statut du match."""
+    if verdict: return verdict, ""
+    E = m.get("espn") or {}
+    now = datetime.datetime.utcnow() + datetime.timedelta(hours=1)
+    if E.get("f1") is not None and E.get("f2") is not None: k = "done"
+    elif m["dt"] > now: k = "soon"
+    elif now - m["dt"] < datetime.timedelta(hours=5): k = "go"
+    else: k = "tbc"
+    note = f'<p class="mpend">{PEND_L[lang]}</p>' if k == "done" else ""
+    return f'<span class="mstatus {k}" data-st="{k}">{STATUS_L[lang][k]}</span>', note
+
+def home_cards(lang, n=6):
+    """Accueil : d'abord les prochains matchs (le plus proche en premier) ; si la liste est courte, un groupe
+    distinct « En cours et résultats récents ». app.js deplace en direct une carte qui commence."""
+    now = datetime.datetime.utcnow() + datetime.timedelta(hours=1)
+    card = match_card if lang == "fr" else (lambda m: match_card_l(m, lang))
+    up = sorted([m for m in MATCHS if not m.get("resultat") and m["dt"] > now], key=lambda m: m["dt"])[:n]
+    ids = {id(m) for m in up}
+    rec = sorted([m for m in MATCHS if id(m) not in ids and m["dt"] <= now], key=lambda m: m["dt"], reverse=True)[:max(0, n - len(up))]
+    if not up and not rec: return ""
+    hid = "" if rec else " hidden"
+    return (f'<div class="mgrid" data-hup>{"".join(card(m) for m in up)}</div>'
+            f'<div class="hrec"{hid}><h3 class="hrec-h">{HREC_L[lang]}</h3><div class="mgrid" data-hrec>{"".join(card(m) for m in rec)}</div></div>')
+
 def _date_fr(dt):
     return f'{_JOURS_FR[dt.weekday()]} {dt.day} {_MOIS_FR[dt.month-1]} {dt.year} à {dt:%H:%M}'
 
@@ -7110,12 +7150,13 @@ def emo(m): return SPORT_EMO.get(sport_of(m), "⚽")
 
 def match_card(m, link=True):
     res = _RES_FR.get(m.get("resultat", "").lower())
-    status = f'<span class="mstatus {res[1]}">{res[0]}</span>' if res else '<span class="mstatus soon">À venir</span>'
+    status, pend = card_status(m, "fr", f'<span class="mstatus {res[1]}">{res[0]}</span>' if res else "")
     cote = f'<b>@{html.escape(m["cote"])}</b>' if m.get("cote") else ""
     inner = (f'<div class="mmeta">{"" if is_foot(m) else emo(m) + " "}{html.escape(m.get("competition", "Football"))} · {lt_card(m["dt"], "fr")}</div>'
              + mteams_html(m, m["equipe1"], m["equipe2"], big=not link) +
-             f'<div class="mpick"><span>{html.escape(m["pronostic"])}</span>{cote}</div>{status}')
-    return f'<a class="mcard" href="{m["slug"]}.html">{inner}</a>' if link else f'<div class="mcard big">{inner}</div>'
+             f'<div class="mpick"><span>{html.escape(m["pronostic"])}</span>{cote}</div>{pend}{status}')
+    ko = _ko_ms(m["dt"])
+    return f'<a class="mcard" href="{m["slug"]}.html" data-ko="{ko}">{inner}</a>' if link else f'<div class="mcard big" data-ko="{ko}">{inner}</div>'
 
 def matchs_list_html(limit=6, exclude=None):
     items = [m for m in MATCHS if m["slug"] != exclude][:limit]
@@ -7929,7 +7970,7 @@ def pick_l(m, lang):
 def match_card_l(m, lang):
     L = AN_L[lang]
     res = {"gagne": "win", "gagné": "win", "perdu": "lose", "rembourse": "void", "remboursé": "void"}.get(m.get("resultat", "").lower())
-    status = f'<span class="mstatus {res}">{L[res]}</span>' if res else f'<span class="mstatus soon">{L["soon"]}</span>'
+    status, pend = card_status(m, lang, f'<span class="mstatus {res}">{L[res]}</span>' if res else "")
     comp = COMP_L.get(m.get("competition", ""), {}).get(lang, m.get("competition", "Football"))
     pick = pick_l(m, lang)
     cote = f'<b>@{html.escape(m["cote"])}</b>' if m.get("cote") else ""
@@ -7937,10 +7978,10 @@ def match_card_l(m, lang):
     when = lt_card(d, lang)
     href = (f'{m["slug_en"]}.html"' if lang == "en" and m.get("slug_en") else
             f'{m["slug_ar"]}.html"' if lang == "ar" and m.get("slug_ar") else f'{m["slug"]}.html" hreflang="fr"')
-    return (f'<a class="mcard" href="{href} data-c="{html.escape(comp)}">'
+    return (f'<a class="mcard" href="{href} data-c="{html.escape(comp)}" data-ko="{_ko_ms(d)}">'
             f'<div class="mmeta">{html.escape(comp)} · {when}</div>'
             + mteams_html(m, _team_l(m["equipe1"], lang), _team_l(m["equipe2"], lang), lang=lang) +
-            f'<div class="mpick"><span>{html.escape(pick)}</span>{cote}</div>{status}</a>')
+            f'<div class="mpick"><span>{html.escape(pick)}</span>{cote}</div>{pend}{status}</a>')
 
 def analyses_block(lang):
     L = AN_L[lang]
@@ -9143,17 +9184,22 @@ def direct_page(lang):
 _APP_T = {
  "fr": {"inst": "📲 Installer l'appli", "ios": "Sur iPhone : touche Partager ⬆️ puis « Sur l'écran d'accueil ».", "later": "Plus tard",
         "votes": "votes", "vote1": "vote", "closed": "Votes fermés : le match a commencé.", "err": "Réessaie dans un instant.",
-        "push": "Reçois une alerte quand mes pronos du jour et le code du jour sont en ligne.", "yes": "Oui", "no": "Plus tard", "ft": "Terminé", "ht": "Mi-temps"},
+        "push": "Reçois une alerte quand mes pronos du jour et le code du jour sont en ligne.", "yes": "Oui", "no": "Plus tard", "ft": "Terminé", "ht": "Mi-temps",
+        "qe": "Fin {o} QT", "qr": "{o} QT · {c}", "pe": "Fin {o} période", "pr": "{o} période · {c}", "ot": "Prol.", "so": "Tirs au but"},
  "en": {"inst": "📲 Install the app", "ios": "On iPhone: tap Share ⬆️ then \"Add to Home Screen\".", "later": "Later",
         "votes": "votes", "vote1": "vote", "closed": "Voting closed: the game has started.", "err": "Try again in a moment.",
-        "push": "Get an alert when my daily picks and the booking code are online.", "yes": "Yes", "no": "Later", "ft": "Full time", "ht": "Half time"},
+        "push": "Get an alert when my daily picks and the booking code are online.", "yes": "Yes", "no": "Later", "ft": "Full time", "ht": "Half time",
+        "qe": "End Q{o}", "qr": "Q{o} · {c}", "pe": "End P{o}", "pr": "P{o} · {c}", "ot": "OT", "so": "Shootout"},
  "es": {"inst": "📲 Instalar la app", "ios": "En iPhone: toca Compartir ⬆️ y luego «Añadir a pantalla de inicio».", "later": "Más tarde",
         "votes": "votos", "vote1": "voto", "closed": "Votación cerrada: el partido empezó.", "err": "Inténtalo de nuevo.",
-        "push": "Recibe un aviso cuando mis pronósticos del día estén en línea.", "yes": "Sí", "no": "Más tarde", "ft": "Final", "ht": "Descanso"},
+        "push": "Recibe un aviso cuando mis pronósticos del día estén en línea.", "yes": "Sí", "no": "Más tarde", "ft": "Final", "ht": "Descanso",
+        "qe": "Fin {o} cuarto", "qr": "{o} cuarto · {c}", "pe": "Fin {o} periodo", "pr": "{o} periodo · {c}", "ot": "Prórroga", "so": "Penales"},
  "ar": {"inst": "📲 ثبّت التطبيق", "ios": "على iPhone: اضغط مشاركة ⬆️ ثم «إضافة إلى الشاشة الرئيسية».", "later": "لاحقًا",
         "votes": "صوت", "vote1": "صوت", "closed": "التصويت مغلق: بدأت المباراة.", "err": "حاول مرة أخرى بعد قليل.",
-        "push": "استلم تنبيهًا عند نشر توقعات اليوم.", "yes": "نعم", "no": "لاحقًا", "ft": "انتهت", "ht": "استراحة"},
+        "push": "استلم تنبيهًا عند نشر توقعات اليوم.", "yes": "نعم", "no": "لاحقًا", "ft": "انتهت", "ht": "استراحة",
+        "qe": "نهاية الربع {o}", "qr": "الربع {o} · {c}", "pe": "نهاية الفترة {o}", "pr": "الفترة {o} · {c}", "ot": "وقت إضافي", "so": "ركلات الترجيح"},
 }
+for _lg in _APP_T: _APP_T[_lg].update(st=STATUS_L[_lg], pend=PEND_L[_lg])
 APP_JS = r"""(function(){
 var T=__T__,APP="__APP__";var L=(document.documentElement.lang||"fr").slice(0,2),t=T[L]||T.fr;
 function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
@@ -9200,18 +9246,44 @@ Array.prototype.forEach.call(document.querySelectorAll(".vote[data-m]"),function
   fetch("/api/vote",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({m:m,c:k,v:vid})}).then(function(r){return r.json()}).then(function(c){
    if(c&&!c.error)paint(c);else{info.textContent=c&&c.error==="closed"?t.closed:t.err;if(c&&c.error==="closed"){closed=true;return}}dis(false)}).catch(function(){info.textContent=t.err;dis(false)})}});
 });
-/* ---- Score en direct (logos ESPN, /api/live) */
-(function(){var els=[].slice.call(document.querySelectorAll(".mteams[data-live]"));if(!els.length||!window.fetch)return;
- var act=function(){var n=Date.now();return els.filter(function(e){var k=+e.getAttribute("data-ko");return n>k-6e5&&n<k+5*36e5&&!e.getAttribute("data-done")})};
+/* ---- Score et statut en direct (ESPN via /api/live) : le badge suit le score, jamais de verdict de pari invente */
+(function(){
+ var KN={STATUS_POSTPONED:"ppd",STATUS_CANCELED:"can",STATUS_CANCELLED:"can",STATUS_FORFEIT:"can",STATUS_SUSPENDED:"sus",STATUS_ABANDONED:"sus",STATUS_DELAYED:"del",STATUS_RAIN_DELAY:"del"};
+ var card=function(e){return e&&e.closest?e.closest(".mcard"):null};
+ var setSt=function(c,k){if(!c||!t.st)return;var b=c.querySelector(".mstatus[data-st]");if(!b)return;
+  if(b.getAttribute("data-st")!==k){b.setAttribute("data-st",k);b.className="mstatus "+k;b.textContent=t.st[k]||""}
+  var p=c.querySelector(".mpend");if(k==="done"){if(!p){p=document.createElement("p");p.className="mpend";p.textContent=t.pend;var mp=c.querySelector(".mpick");if(mp)mp.parentNode.insertBefore(p,mp.nextSibling);else c.appendChild(p)}}else if(p)p.remove()};
+ var regroup=function(){var up=document.querySelector("[data-hup]"),rc=document.querySelector("[data-hrec]");if(!up||!rc)return;
+  [].slice.call(up.children).forEach(function(c){var b=c.querySelector(".mstatus[data-st]");if(b&&b.getAttribute("data-st")!=="soon")rc.insertBefore(c,rc.firstChild)});
+  rc.parentNode.hidden=!rc.children.length};
+ var loc=function(c,sp){c=String(c||"").trim();if(!c)return"";if(/^(HT|Halftime)$/i.test(c))return t.ht;if(sp==="soccer"||!t.qe)return c;
+  var fem=sp==="hockey",E=fem?t.pe:t.qe,R=fem?t.pr:t.qr,o=function(n){n=+n;return L==="fr"?(n===1?(fem?"1re":"1er"):n+"e"):L==="es"?n+".º":String(n)},m;
+  if(/^SO$|shoot/i.test(c))return t.so;
+  m=c.match(/^End of (?:the )?(\d)(?:st|nd|rd|th)(?: (?:Quarter|Qtr|Period))?$/i);if(m)return E.replace("{o}",o(m[1]));
+  m=c.match(/^(\d{1,2}:\d{2}|\d{1,2}\.\d)\s*-\s*(\d)(?:st|nd|rd|th)(?: (?:Quarter|Qtr|Period))?$/i);if(m)return R.replace("{o}",o(m[2])).replace("{c}",m[1]);
+  m=c.match(/^(\d)(?:st|nd|rd|th)(?: (?:Quarter|Qtr|Period))?$/i);if(m)return R.replace("{o}",o(m[1])).replace(" · {c}","");
+  m=c.match(/^(?:(\d{1,2}:\d{2}|\d{1,2}\.\d)\s*-\s*)?(?:End of )?\d?OT$/i);if(m)return t.ot+(m[1]?" · "+m[1]:"");
+  return c};
+ var clock=function(){var n=Date.now();[].forEach.call(document.querySelectorAll(".mcard[data-ko]"),function(c){if(c.getAttribute("data-lv"))return;
+  var b=c.querySelector(".mstatus[data-st]");if(!b)return;var s=b.getAttribute("data-st");if(s!=="soon"&&s!=="go"&&s!=="tbc")return;
+  var k=+c.getAttribute("data-ko");if(k)setSt(c,n<k?"soon":(n<k+5*36e5?"go":"tbc"))});regroup()};
+ clock();setInterval(clock,6e4);
+ var els=[].slice.call(document.querySelectorAll(".mteams[data-live]"));if(!els.length||!window.fetch)return;
+ var act=function(){var n=Date.now();return els.filter(function(e){var k=+e.getAttribute("data-ko");return n>k-6e5&&n<k+36*36e5&&!e.getAttribute("data-done")})};
  var tick=function(){var a=act();if(!a.length)return;if(document.hidden){setTimeout(tick,15e3);return}
   var q=a.map(function(e){return e.getAttribute("data-live").split("|").slice(0,3).join("|")});
   q=q.filter(function(x,i){return q.indexOf(x)===i}).slice(0,20).join(",");
   fetch("/api/live?q="+encodeURIComponent(q)).then(function(r){return r.ok?r.json():{}}).then(function(o){
-   a.forEach(function(e){var p=e.getAttribute("data-live").split("|"),g=o[p[1]];if(!g||g.s==="pre")return;
-    var v=e.querySelector(".mvs");if(!v)return;var h=g.sc[p[3]],w=g.sc[p[4]];if(h==null||w==null||h===""||w==="")return;
-    var c=g.s==="post"?t.ft:(/^(HT|Halftime)$/i.test(g.c)?t.ht:g.c);
-    v.className="mvs sc "+g.s;v.textContent=h+" - "+w;var sm=document.createElement("small");sm.textContent=c;v.appendChild(sm);
-    if(g.s==="post")e.setAttribute("data-done","1")})}).catch(function(){}).then(function(){setTimeout(tick,45e3)})};
+   a.forEach(function(e){var p=e.getAttribute("data-live").split("|"),g=o[p[1]],c=card(e),x;if(!g)return;
+    x=KN[g.n];var v=e.querySelector(".mvs"),ko=+e.getAttribute("data-ko");
+    if(x){if(c)c.setAttribute("data-lv","1");setSt(c,x);if(x==="ppd"||x==="can")e.setAttribute("data-done","1");return}
+    if(g.s==="pre"){if(Date.now()>ko+9e5&&c){c.setAttribute("data-lv","1");setSt(c,"del")}return}
+    var fin=g.s==="post";if(c)c.setAttribute("data-lv","1");
+    if(fin&&g.k===false){setSt(c,"tbc");return}
+    setSt(c,fin?"done":"live");
+    var h=g.sc[p[3]],w=g.sc[p[4]];
+    if(v&&h!=null&&w!=null&&h!==""&&w!==""){v.className="mvs sc "+g.s;v.textContent=h+" - "+w;var sm=document.createElement("small");sm.textContent=fin?t.ft:loc(g.c,p[0].split("/")[0]);v.appendChild(sm)}
+    if(fin)e.setAttribute("data-done","1")});regroup()}).catch(function(){}).then(function(){setTimeout(tick,45e3)})};
  tick()})();
 })();"""
 open(os.path.join(OUT, "app.js"), "w", encoding="utf-8").write(APP_JS.replace("__T__", json.dumps(_APP_T, ensure_ascii=False)).replace("__APP__", ONESIGNAL_APP_ID)); written.append("app.js")

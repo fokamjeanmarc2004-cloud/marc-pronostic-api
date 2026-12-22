@@ -2,6 +2,7 @@
 //   GET /api/live?q=soccer/eng.1|401879229|20261129,basketball/nba|401810000|20261203
 //   -> {"401879229":{"s":"in","c":"67'","sc":{"368":"1","364":"2"}}, ...}
 // s = pre (pas commence) / in (en cours) / post (termine) ; c = minute ou quart-temps ; sc = score par id d'equipe.
+// n = statut ESPN (ex. STATUS_POSTPONED, STATUS_CANCELED) ; k = vrai si le match est reellement termine.
 // Reponse mise en cache 30 s par le CDN Netlify : 1 000 visiteurs = 1 appel ESPN toutes les 30 s.
 import { json } from "../lib.mjs";
 
@@ -17,7 +18,7 @@ export function parseBoard(events, wanted) {
     const comp = (e.competitions || [])[0] || {};
     const sc = {};
     for (const c of comp.competitors || []) sc[String((c.team || {}).id || c.id)] = String(c.score ?? "");
-    out[String(e.id)] = { s: ty.state || "pre", c: ty.state === "in" ? (ty.shortDetail || st.displayClock || "") : "", sc };
+    out[String(e.id)] = { s: ty.state || "pre", c: ty.state === "in" ? (ty.shortDetail || st.displayClock || "") : "", n: ty.name || "", k: ty.completed === true, sc };
   }
   return out;
 }
