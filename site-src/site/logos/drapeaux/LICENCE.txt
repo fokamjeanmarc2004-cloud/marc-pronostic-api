@@ -1,0 +1,7 @@
+Drapeaux (fichiers <code-pays>.webp, 80 px de large)
+Source : Flagpedia / flagcdn.com (https://flagpedia.net/about), telecharges le 22/12/2026.
+Licence indiquee par la source : « Flag images are in the public domain (exempt from copyright).
+They are completely free for non-commercial and even commercial use. »
+tailles.json : hauteur en pixels de chaque fichier (pour reserver la place a l'affichage).
+
+intl.svg : icone neutre « competition internationale » dessinee pour le site (aucun logo officiel imite).

@@ -911,7 +911,7 @@ nav.top .logo b{color:var(--green-ink)}
 .tcard,.bkrow,.mcard{transition:transform .18s,box-shadow .18s}
 @media(hover:hover){.tcard:hover,.mcard:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}}
 .related a.flagc{border-left:5px solid var(--fc,#2563eb)}
-.related a.flagc .bk::before{content:attr(data-flag) " ";font-size:20px}
+.related a.flagc .bk .flg{font-size:20px;margin-inline-end:6px}
 .toplinks{display:none;align-items:center;gap:4px;list-style:none}
 .toplinks a{display:block;text-decoration:none;font-weight:600;font-size:14.5px;color:var(--ink2);padding:8px 12px;border-radius:999px;transition:background .15s,color .15s}
 .toplinks a:hover{background:var(--soft);color:var(--ink)}
@@ -1536,11 +1536,11 @@ NAV_L = {
          ("tpi", _I["tpi"], "Total Odd/Even", "total-odd-even.html"), ("resultats", _I["res"], "Results", "results.html"),
          ("livres", _I["shop"], "Shop", "shop.html"), ("vip", _I["vip"], "VIP", "vip-en.html")]},
   "es": {"title": "Menú", "items": [("accueil", _I["home"], "Inicio", "codigos-promocionales.html"), ("codes", _I["codes"], "Códigos promo", "codigos-promocionales-casas.html"),
-         ("analyses", _I["prono"], "Pronósticos", "pronosticos.html"), ("comps", _I["comps"], "Competiciones", "all-competitions.html"), ("cote2", _I["cote2"], "Cuota de 2", "cuota-de-2.html"),
+         ("analyses", _I["prono"], "Pronósticos", "pronosticos.html"), ("comps", _I["comps"], "Competiciones", "calendario.html"), ("cote2", _I["cote2"], "Cuota de 2", "cuota-de-2.html"),
          ("tpi", _I["tpi"], "Total Par/Impar", "total-par-impar.html"), ("resultats", _I["res"], "Resultados", "resultados.html"),
          ("livres", _I["shop"], "Tienda", "tienda.html"), ("vip", _I["vip"], "VIP", "vip-es.html")]},
   "ar": {"title": "القائمة", "items": [("accueil", _I["home"], "الرئيسية", "promo-codes-ar.html"), ("codes", _I["codes"], "الرموز الترويجية", "codes-promo-ar.html"),
-         ("analyses", _I["prono"], "التوقعات", "pronostics-ar.html"), ("comps", _I["comps"], "المسابقات", "all-competitions.html"), ("cote2", _I["cote2"], "رهان بضعف 2", "cote-2-ar.html"),
+         ("analyses", _I["prono"], "التوقعات", "pronostics-ar.html"), ("comps", _I["comps"], "المسابقات", "calendar-ar.html"), ("cote2", _I["cote2"], "رهان بضعف 2", "cote-2-ar.html"),
          ("tpi", _I["tpi"], "زوجي/فردي", "total-pair-impair-ar.html"), ("resultats", _I["res"], "النتائج", "resultats-ar.html"),
          ("livres", _I["shop"], "المتجر", "boutique-ar.html"), ("vip", _I["vip"], "VIP", "vip-ar.html")]},
 }
@@ -1671,7 +1671,56 @@ NAV = nav_fr(es="codigos-promocionales.html")
 # 1) heures de match dans le fuseau du navigateur (<time class="lt">, reecrites par ux.js ; l'heure du Cameroun reste le texte de secours),
 # 2) barre de navigation basse sur mobile, 3) favoris equipes / competitions sans inscription (stockage local du navigateur),
 # 4) accueil allege. Le script commun ux.js (fichier statique, charge en defer, mis en cache) fait tout le travail cote navigateur.
-UX_V = "2026-12-22a"
+# ================================================================ Drapeaux en images (22/12/2026)
+# Les emojis drapeaux ne s'affichent pas sous Windows (lettres « CM », « SN »...). Ils sont remplaces par des images locales :
+# logos/drapeaux/<code>.webp (domaine public, source Flagpedia, voir logos/drapeaux/LICENCE.txt). Fichier absent = pastille avec le code du pays.
+# Une competition internationale sans logo officiel libre recoit une icone neutre (logos/drapeaux/intl.svg), jamais un faux logo.
+FLAG_DIR = "logos/drapeaux"
+try: _FLAG_H = json.load(open(os.path.join(OUT, FLAG_DIR, "tailles.json"), encoding="utf-8"))
+except Exception: _FLAG_H = {}
+_RX_FLAG = re.compile("[\U0001F1E6-\U0001F1FF]{2}|\U0001F3F4[\U000E0061-\U000E007A]{2,6}\U000E007F")
+def flag_cc(s):
+    """Code pays (minuscules) du premier drapeau emoji de s, sinon ''."""
+    m = _RX_FLAG.search(s or "")
+    if not m: return ""
+    g = m.group(0)
+    if g[0] == "\U0001F3F4":
+        t = "".join(chr(ord(c) - 0xE0000) for c in g[1:-1])
+        return t[:2] + "-" + t[2:]
+    return "".join(chr(ord(c) - 0x1F1E6 + 97) for c in g)
+_FLAG_ERR = "this.parentNode.className+=' ko'"
+def flag_img(cc):
+    """Drapeau en image locale (decoratif : le nom est toujours ecrit a cote). cc = code pays, ou « intl » pour l'icone neutre."""
+    cc = (cc or "").lower()
+    if cc == "intl":
+        if not os.path.exists(os.path.join(OUT, FLAG_DIR, "intl.svg")): return '<span class="flg int ko" data-cc="INT" aria-hidden="true"></span>'
+        return f'<span class="flg int" data-cc="INT" aria-hidden="true"><img src="{FLAG_DIR}/intl.svg" alt="" width="48" height="48" loading="lazy" decoding="async" onerror="{_FLAG_ERR}"></span>'
+    lab = html.escape(cc.split("-")[-1].upper()); h = _FLAG_H.get(cc)
+    if not h or not os.path.exists(os.path.join(OUT, FLAG_DIR, cc + ".webp")):
+        return f'<span class="flg ko" data-cc="{lab}" aria-hidden="true"></span>'
+    return f'<span class="flg" data-cc="{lab}" aria-hidden="true"><img src="{FLAG_DIR}/{cc}.webp" alt="" width="80" height="{h}" loading="lazy" decoding="async" onerror="{_FLAG_ERR}"></span>'
+# Competitions dont l'emoji n'est pas le bon drapeau (Angleterre, Ecosse) ou n'est pas un drapeau (Europe)
+_COMP_CC_FIX = {"Premier League": "gb-eng", "Championship": "gb-eng", "FA Cup": "gb-eng", "Carabao Cup": "gb-eng", "Scottish Premiership": "gb-sct", "Ligue des nations UEFA": "eu"}
+def comp_cc(c, fl=""): return _COMP_CC_FIX.get(c) or flag_cc(fl)
+_RX_TAGSPLIT = re.compile(r"(<[^>]*>)")
+_RX_NOFLAG = re.compile(r"<(script|style|title|option|textarea|select)\b", re.I)
+def deflag_html(t):
+    """Remplace chaque emoji drapeau du TEXTE visible par son image (jamais dans une balise, un attribut, un script, un titre ou une liste deroulante)."""
+    if not _RX_FLAG.search(t): return t
+    out = []; skip = None
+    for part in _RX_TAGSPLIT.split(t):
+        if part.startswith("<"):
+            if skip:
+                if part.lower().startswith("</" + skip): skip = None
+            else:
+                m = _RX_NOFLAG.match(part)
+                if m: skip = m.group(1).lower()
+        elif part and not skip:
+            part = _RX_FLAG.sub(lambda m: flag_img(flag_cc(m.group(0))), part)
+        out.append(part)
+    return "".join(out)
+
+UX_V = "2026-12-22c"
 
 def lt(dt, tpl, txt):
     """Heure de match. dt = heure du Cameroun (UTC+1). tpl = modele de reecriture pour ux.js :
@@ -1703,8 +1752,8 @@ def _bn_svg(k): return f'<svg viewBox="0 0 24 24" width="24" height="24" aria-hi
 BNAV_L = {
  "fr": ("Navigation rapide", (("home", "Accueil", "index.html"), ("prono", "Pronostics", "pronostics.html"), ("comps", "Compétitions", "competitions.html"), ("coupon", "Coupon", "cote-de-2.html")), "Favoris"),
  "en": ("Quick navigation", (("home", "Home", "promo-codes.html"), ("prono", "Predictions", "predictions.html"), ("comps", "Competitions", "all-competitions.html"), ("coupon", "Coupon", "odds-of-2.html")), "Favourites"),
- "es": ("Navegación rápida", (("home", "Inicio", "codigos-promocionales.html"), ("prono", "Pronósticos", "pronosticos.html"), ("comps", "Competiciones", "all-competitions.html"), ("coupon", "Cupón", "cuota-de-2.html")), "Favoritos"),
- "ar": ("تنقل سريع", (("home", "الرئيسية", "promo-codes-ar.html"), ("prono", "التوقعات", "pronostics-ar.html"), ("comps", "المسابقات", "all-competitions.html"), ("coupon", "القسيمة", "cote-2-ar.html")), "المفضلة"),
+ "es": ("Navegación rápida", (("home", "Inicio", "codigos-promocionales.html"), ("prono", "Pronósticos", "pronosticos.html"), ("comps", "Competiciones", "calendario.html"), ("coupon", "Cupón", "cuota-de-2.html")), "Favoritos"),
+ "ar": ("تنقل سريع", (("home", "الرئيسية", "promo-codes-ar.html"), ("prono", "التوقعات", "pronostics-ar.html"), ("comps", "المسابقات", "calendar-ar.html"), ("coupon", "القسيمة", "cote-2-ar.html")), "المفضلة"),
 }
 def bnav_html(lang, canonical):
     aria, items, favl = BNAV_L.get(lang, BNAV_L["fr"])
@@ -1764,10 +1813,10 @@ HOME2_L = {
  "en": {"q": (("prono", "Predictions", "predictions.html"), ("comps", "Competitions", "all-competitions.html"), ("cote2", "Daily coupon", "odds-of-2.html"), ("codes", "Promo codes", "#codes-du-moment")),
         "q_aria": "Quick access", "an_k": "To play", "an_h": "My next predictions", "an_all": "All predictions",
         "c_k": "By competition", "c_h": "Competitions", "c_all": "All competitions", "codes_k": "Sign up", "codes_h": "Top promo codes"},
- "es": {"q": (("prono", "Pronósticos", "pronosticos.html"), ("comps", "Competiciones", "all-competitions.html"), ("cote2", "Cupón del día", "cuota-de-2.html"), ("codes", "Códigos promo", "#codes-du-moment")),
+ "es": {"q": (("prono", "Pronósticos", "pronosticos.html"), ("comps", "Competiciones", "calendario.html"), ("cote2", "Cupón del día", "cuota-de-2.html"), ("codes", "Códigos promo", "#codes-du-moment")),
         "q_aria": "Accesos directos", "an_k": "Para jugar", "an_h": "Mis próximos pronósticos", "an_all": "Todos los pronósticos",
         "c_k": "Por competición", "c_h": "Competiciones", "c_all": "Todas las competiciones", "codes_k": "Registro", "codes_h": "Los mejores códigos promo"},
- "ar": {"q": (("prono", "التوقعات", "pronostics-ar.html"), ("comps", "المسابقات", "all-competitions.html"), ("cote2", "قسيمة اليوم", "cote-2-ar.html"), ("codes", "الرموز الترويجية", "#codes-du-moment")),
+ "ar": {"q": (("prono", "التوقعات", "pronostics-ar.html"), ("comps", "المسابقات", "calendar-ar.html"), ("cote2", "قسيمة اليوم", "cote-2-ar.html"), ("codes", "الرموز الترويجية", "#codes-du-moment")),
         "q_aria": "وصول سريع", "an_k": "للعب", "an_h": "توقعاتي القادمة", "an_all": "كل التوقعات",
         "c_k": "حسب المسابقة", "c_h": "المسابقات", "c_all": "كل المسابقات", "codes_k": "التسجيل", "codes_h": "أفضل الرموز الترويجية"},
 }
@@ -1788,11 +1837,46 @@ def home_comps_html(lang):
         img = f'<img src="{lg}"{ss} alt="" width="28" height="28" loading="lazy" decoding="async">' if lg else ""
         out += f'<a class="cchip" href="{u}.html"{hl}>{img}<span>{html.escape(nm)}</span></a>'
     if not out: return ""
-    allu = "competitions.html" if lang == "fr" else "all-competitions.html"
+    allu = {"fr": "competitions.html", "es": "calendario.html", "ar": "calendar-ar.html"}.get(lang, "all-competitions.html")
     return (f'<section class="hsec hsec-comps" id="competitions"><div class="wrap"><div class="hsec-head"><div><p class="kicker">{H2["c_k"]}</p><h2>{H2["c_h"]}</h2></div>'
             f'<a class="cta alt" href="{allu}">{H2["c_all"]}</a></div><div class="cchips">{out}</div></div></section>')
 
 UX_CSS = r"""
+/* ---- drapeaux en images (22/12/2026) : hauteur = 1 ligne de texte ; image absente = pastille avec le code du pays */
+.flg{display:inline-flex;align-items:center;vertical-align:-.16em;line-height:1}
+.flg img{display:block;height:1em;width:auto;border-radius:2px;box-shadow:0 0 0 1px rgba(20,36,58,.28)}
+.flg.int img{box-shadow:none;border-radius:50%}
+.flg.ko img{display:none}
+.flg.ko::after{content:attr(data-cc);display:inline-block;font:800 .6em/1 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.05em;padding:.32em .42em;border-radius:3px;background:#14243A;color:#fff;box-shadow:0 0 0 1px rgba(255,255,255,.45)}
+img[src*="logos/drapeaux/"]{object-fit:contain}
+/* ---- proposition de langue (22/12/2026) : bandeau discret sous l'en-tete, jamais de redirection */
+.langsug{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 12px;padding:9px 14px;background:#14243A;color:#fff;font-size:14px;line-height:1.4;border-bottom:2px solid #F2B544}
+.langsug a{display:inline-flex;align-items:center;min-height:38px;padding:0 14px;border-radius:999px;background:#F2B544;color:#14243A!important;font-weight:800;text-decoration:none!important}
+.langsug button{min-height:38px;padding:0 12px;border-radius:999px;border:1px solid rgba(255,255,255,.55);background:transparent;color:#fff;font:inherit;font-weight:700;font-size:13.5px;cursor:pointer}
+.langsug a:focus-visible,.langsug button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+/* ---- alertes dans le site (22/12/2026) */
+.fs-al{margin-top:14px;padding-top:12px;border-top:2px solid var(--line)}
+.fs-al h3{margin:0 0 6px;font-size:16px}
+.fs-ck{display:flex;align-items:center;gap:10px;min-height:44px;font-size:15px;font-weight:700;color:#14243A;cursor:pointer}
+.fs-ck.sub{font-weight:600;padding-inline-start:14px}
+.fs-ck input{flex:none;width:22px;height:22px;accent-color:#14243A}
+.fs-ck input:disabled+span{opacity:.5}
+.fs-note{margin:8px 0 0;font-size:13px;line-height:1.5;color:#4B5A70}
+.cmalerts{position:fixed;z-index:130;top:calc(10px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);width:min(440px,calc(100vw - 20px));display:grid;gap:8px;pointer-events:none}
+.cmalert{pointer-events:auto;display:flex;align-items:center;gap:10px;padding:10px 10px 10px 14px;border-radius:14px;background:#14243A;color:#fff;box-shadow:0 10px 30px rgba(7,13,26,.35);border-inline-start:5px solid #F2B544}
+.cmalert.ft{border-inline-start-color:#2FBF87}.cmalert.sc{border-inline-start-color:#F07070}
+.cmalert>div{flex:1 1 auto;min-width:0}
+.cmalert b{display:block;font-size:12.5px;font-weight:800;color:#F2B544;letter-spacing:.02em}
+.cmalert span{display:block;font-size:15px;font-weight:700;line-height:1.3;overflow-wrap:anywhere}
+.cmalert a{flex:none;font-size:12.5px;font-weight:800;color:#fff!important;text-decoration:underline!important;text-underline-offset:3px}
+.cmalert button{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;font-size:20px;line-height:1;cursor:pointer}
+@media print{.langsug,.cmalerts{display:none!important}}
+.clogo-fb .flg{font-size:22px}
+.clogo-fb .flg img{width:30px;height:auto;max-height:26px}
+.cmpsec h2 .clogo-fb .flg img{width:36px;max-height:32px}
+.clogo-fb .flg.int img{width:36px;height:36px;max-height:none}
+.cmpsec h2 .clogo-fb .flg.int img{width:44px;height:44px}
+.calday h3 .flg,.calsec h3 .flg{font-size:1.05em;margin-inline-end:4px}
 .mstatus.live{background:#fdecec;color:#b42318}.mstatus.live:before{content:"";display:inline-block;width:7px;height:7px;margin-inline-end:5px;border-radius:50%;background:currentColor;vertical-align:1px;animation:cmlive 1.2s infinite}
 .mstatus.done{background:#e8eefc;color:#1e3a8a}
 .mstatus.go,.mstatus.tbc{background:#eef1f6;color:#3d4a5c}
@@ -1909,6 +1993,7 @@ def footer_html():
 <a href="pronostics.html">Pronostics</a>
 <a href="resultats.html">Résultats</a>
 <a href="competitions.html">Compétitions</a>
+<a href="calendrier.html">Calendrier des matchs</a>
 <a href="bilan.html">Mon bilan</a>
 <a href="livres.html">Boutique</a>
 <a href="actualites.html">Actualités</a>
@@ -4170,6 +4255,7 @@ def footer_html_en():
 <a href="predictions.html">Predictions</a>
 <a href="results.html">Results</a>
 <a href="all-competitions.html">All competitions</a>
+<a href="fixtures.html">Fixtures calendar</a>
 <a href="track-record.html">Track record</a>
 <a href="which-bookmaker.html">Which bookmaker?</a>
 <a href="promo-code-not-working.html">Promo code not working</a>
@@ -4815,6 +4901,7 @@ def footer_html_es():
 <a href="cuota-de-2.html">Cuota de 2</a>
 <a href="total-par-impar.html">Total Par/Impar</a>
 <a href="pronosticos.html">Pronósticos</a>
+<a href="calendario.html">Calendario de partidos</a>
 <a href="resultados.html">Resultados</a>
 <a href="noticias.html">Noticias</a>
 <a href="acerca-de.html">Acerca de</a>
@@ -5457,6 +5544,7 @@ def footer_html_ar():
 <a href="cote-2-ar.html">رهان بضعف 2</a>
 <a href="total-pair-impair-ar.html">إجمالي زوجي/فردي</a>
 <a href="pronostics-ar.html">توقعات</a>
+<a href="calendar-ar.html">جدول المباريات</a>
 <a href="resultats-ar.html">النتائج</a>
 <a href="actualites-ar.html">أخبار</a>
 <a href="a-propos-ar.html">من نحن</a>
@@ -6735,7 +6823,7 @@ def country_index_cards():
     for c in COUNTRIES:
         n = len(c["books"])
         fl, fc = FLAG.get(c["slug"], ("🌍", "#2563eb"))
-        out += (f'<a class="flagc" style="--fc:{fc}" href="{cty_hub_slug(c)}.html"><div class="bk" data-flag="{fl}">{html.escape(c["name"])}</div>'
+        out += (f'<a class="flagc" style="--fc:{fc}" href="{cty_hub_slug(c)}.html"><div class="bk">{flag_img(flag_cc(fl)) if flag_cc(fl) else fl} {html.escape(c["name"])}</div>'
                 f'<div class="cd">{n} bookmakers · {c["cur_short"]}</div></a>\n')
     return out
 
@@ -8356,7 +8444,7 @@ def cal_day_html(d, lang, foot_only=True):
         n += len(evs)
         nm = comp if lang == "fr" else COMP_L.get(comp, {}).get("en", c.get("en", comp))
         lk = (COMP_PAGES[comp][0 if lang == "fr" else 1] + ".html") if comp_page_ok(comp) else None
-        out += (f'<h3>{c.get("fl", "")} ' + (f'<a href="{lk}" style="color:inherit">{html.escape(nm)}</a>' if lk else html.escape(nm)) + "</h3>"
+        out += (f'<h3>{flag_img(comp_cc(comp, c.get("fl", "")) or "intl")} ' + (f'<a href="{lk}" style="color:inherit">{html.escape(nm)}</a>' if lk else html.escape(nm)) + "</h3>"
                 + '<div class="calmo">' + "".join(cal_row(e, lang) for e in evs) + "</div>")
     if not out: return ""
     return f'<section class="calsec calday"><h2><span class="num">📋</span> {T["day"]} ({n})</h2>{out}<p class="calnote">{T["note"]}</p></section>'
@@ -9527,6 +9615,7 @@ open(os.path.join(OUT, BILAN_SLUG), "w", encoding="utf-8").write(bilan_page("fr"
 open(os.path.join(OUT, BILAN_SLUG_EN), "w", encoding="utf-8").write(bilan_page("en")); written.append(BILAN_SLUG_EN)
 # ---------------------------------------------------------------- Page « Toutes les compétitions » : un onglet par compétition, même sans match
 COMP_ALL_SLUG = {"fr": "competitions.html", "en": "all-competitions.html"}
+CALX_SLUG = {"fr": "calendrier.html", "en": "fixtures.html", "es": "calendario.html", "ar": "calendar-ar.html"}
 # (groupe FR, groupe EN, [(nom FR = valeur du champ competition dans matchs.txt, nom EN, drapeau)])
 COMP_CAT = [
  ("Sélections", "National teams", [("Éliminatoires CAN 2027", "AFCON 2027 qualifiers", "🌍"), ("Coupe d'Afrique des Nations 2027", "Africa Cup of Nations 2027", "🌍"), ("Ligue des nations UEFA", "UEFA Nations League", "🇪🇺"),
@@ -9567,13 +9656,18 @@ for _g in COMP_CAT:
 COMP_LOGO = {"Éliminatoires CAN 2027": "logos/comp-caf-nations.webp", "Ligue des nations UEFA": "logos/comp-uefa-nations.webp", "Matchs amicaux": "logos/comp-fifa-friendly.webp", "Ligue des nations CONCACAF": "logos/comp-concacaf-nations-league.webp", "Ligue des Champions": "logos/comp-uefa-champions.webp", "Ligue Europa": "logos/comp-uefa-europa.webp", "Ligue Conférence": "logos/comp-uefa-europa-conf.webp", "Premier League": "logos/comp-eng-1.webp", "Liga": "logos/comp-esp-1.webp", "Serie A": "logos/comp-ita-1.webp", "Bundesliga": "logos/comp-ger-1.webp", "Ligue 1": "logos/comp-fra-1.webp", "Championship": "logos/comp-eng-2.webp", "Liga 2": "logos/comp-esp-2.webp", "Serie B": "logos/comp-ita-2.webp", "2. Bundesliga": "logos/comp-ger-2.webp", "Ligue 2": "logos/comp-fra-2.webp", "Liga Portugal 2": "logos/comp-por-2.webp", "Eerste Divisie": "logos/comp-ned-2.webp", "Eredivisie": "logos/comp-ned-1.webp", "Liga Portugal": "logos/comp-por-1.webp", "Süper Lig": "logos/comp-tur-1.webp", "Pro League": "logos/comp-bel-1.webp", "Scottish Premiership": "logos/comp-sco-1.webp", "Super League Grèce": "logos/comp-gre-1.webp", "Championnat d'Ukraine": "logos/comp-ukr-1.webp", "Championnat de Russie": "logos/comp-rus-1.webp", "Ekstraklasa": "logos/comp-pol-1.webp", "Bundesliga autrichienne": "logos/comp-aut-1.webp", "Super League Suisse": "logos/comp-sui-1.webp", "Superliga Danemark": "logos/comp-den-1.webp", "Allsvenskan": "logos/comp-swe-1.webp", "Eliteserien": "logos/comp-nor-1.webp", "Ligue des champions CAF": "logos/comp-caf-champions.webp", "Coupe de la Confédération CAF": "logos/comp-caf-confed.webp", "Championnat d'Égypte": "logos/comp-egy-1.webp", "Championnat d'Afrique du Sud": "logos/comp-rsa-1.webp", "MLS": "logos/comp-usa-1.webp", "Brasileirão": "logos/comp-bra-1.webp", "Liga argentine": "logos/comp-arg-1.webp", "Liga MX": "logos/comp-mex-1.webp", "J1 League": "logos/comp-jpn-1.webp", "K League 1": "logos/comp-kor-1.webp", "Saudi Pro League": "logos/comp-ksa-1.webp", "A-League": "logos/comp-aus-1.webp", "NBA": "logos/comp-nba.webp", "Tennis": "logos/comp-atp.webp"}
 # Logos ajoutes le 22/12/2026 (sources : ameliorations-2026-12-22/SOURCES-LOGOS.md) ; « Coupe d'Afrique des Nations 2027 » = embleme CAN generique deja present.
 COMP_LOGO.update({"Coupe d'Afrique des Nations 2027": "logos/comp-caf-nations.webp", "FA Cup": "logos/comp-eng-fa.webp", "Carabao Cup": "logos/comp-eng-league-cup.webp", "Copa del Rey": "logos/comp-esp-copa-del-rey.webp", "Supercoupe d'Espagne": "logos/comp-esp-super-cup.webp", "Coupe de France": "logos/comp-fra-coupe.webp", "Coppa Italia": "logos/comp-ita-coppa.webp", "DFB-Pokal": "logos/comp-ger-pokal.webp", "Copa Libertadores": "logos/comp-conmebol-libertadores.webp", "Copa Sudamericana": "logos/comp-conmebol-sudamericana.webp", "Chinese Super League": "logos/comp-chn-1.webp", "Indian Super League": "logos/comp-ind-1.webp", "NHL": "logos/comp-nhl.webp", "MLB": "logos/comp-mlb.webp", "NFL": "logos/comp-nfl.webp", "Ligue 1 Algérie": "logos/comp-alg-1.webp", "Nedbank Cup": "logos/comp-rsa-nedbank.webp"})
+# Logo ajoute le 22/12/2026 (lot fonctions) : Wikimedia Commons « CONCACAF Champions Cup logo.svg », domaine public (PD-textlogo, marque deposee), identite 2024.
+COMP_LOGO["Ligue des champions CONCACAF"] = "logos/comp-concacaf-champions-cup.webp"
 for _lang in (("fr", "en") if DIRECT_ACTIF else ()):
     open(os.path.join(OUT, DIRECT_SLUG[_lang] + ".html"), "w", encoding="utf-8").write(direct_page(_lang)); written.append(DIRECT_SLUG[_lang] + ".html"); NEW_PAGES.append(DIRECT_SLUG[_lang] + ".html")
 def comp_logo(c, size=40):
     src = COMP_LOGO.get(c)
-    if not src:
+    if not src or not os.path.exists(os.path.join(OUT, src)):   # fichier absent : repli drapeau / icone neutre (comp_mark)
         return ""
     return f'<span class="clogo"><img src="{src}" alt="Logo {html.escape(c)}" width="{size}" height="{size}" loading="lazy" decoding="async"></span>'
+def comp_mark(c, fl="", size=40):
+    """Logo officiel s'il existe ; sinon drapeau du pays (image locale) ; sinon icone neutre « competition internationale »."""
+    return comp_logo(c, size) or f'<span class="clogo clogo-fb">{flag_img(comp_cc(c, fl) or "intl")}</span>'
 _COMP_CSS = """<style>
 .cgroup{margin:26px 0 8px;font-size:20px}
 .cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
@@ -9586,6 +9680,7 @@ _COMP_CSS = """<style>
 .cmpsec{margin:30px 0}
 .js .cmpsec{display:none}.js .cmpsec.on{display:block}
 .cmpempty{background:var(--soft);border-radius:16px;padding:20px;text-align:center;color:var(--ink2)}
+.cxlink{margin:10px 0 0}.cxlink a{display:inline-flex;align-items:center;min-height:44px;padding:9px 16px;border-radius:14px;background:#14243A;color:#fff!important;font-weight:800;font-size:14.5px;line-height:1.35;text-decoration:none!important;border-inline-start:4px solid #F2B544}
 .nextall{margin-top:8px}
 </style>"""
 _COMP_T = {
@@ -9613,7 +9708,7 @@ def comps_page(lang):
             u = ups(fr); cu = cal_up(fr); n = len(u) + len(cu); nm = fr if lang == "fr" else en
             st = (T["n1"] if n == 1 else T["nn"].format(n=n)) if n else T["soon"]
             q = es(" ".join({_cal_slug(x).replace("-", " ") for x in (fr, en, COMP_L.get(fr, {}).get("en", en))}))
-            cards += f'<a class="ccard{" has" if n else ""}" href="#{slug_of(fr)}" data-t="{slug_of(fr)}" data-q="{q}">{comp_logo(fr) or f'<span class="clogo clogo-fb" aria-hidden="true"><span class="fl">{fl}</span></span>'}<span><b>{es(nm)}</b><small>{st}</small></span></a>'
+            cards += f'<a class="ccard{" has" if n else ""}" href="#{slug_of(fr)}" data-t="{slug_of(fr)}" data-q="{q}">{comp_mark(fr, fl)}<span><b>{es(nm)}</b><small>{st}</small></span></a>'
             body = ""
             if u: body += f'<h3>{T["up"]}</h3>{_grid(u, lang)}'
             if cu: body += (f'<h3>{_CAL_T[lang]["cal"]}</h3>' if u else "") + cal_section(fr, lang, limit=10)
@@ -9622,7 +9717,7 @@ def comps_page(lang):
             if not body: body = f'<div class="cmpempty">{T["none"]}</div>'
             link = ""
             if comp_page_ok(fr): link = f'<p><a href="{COMP_PAGES[fr][0 if lang == "fr" else 1]}.html" style="color:var(--gold);font-weight:700">{T["all"]} {es(nm)} →</a></p>'
-            secs += f'<section class="cmpsec" id="{slug_of(fr)}"><h2>{comp_logo(fr, 48) or f'<span class="clogo clogo-fb" aria-hidden="true"><span class="fl">{fl}</span></span>'} {es(nm)}{comp_fav(fr, lang)}</h2>{body}{link}</section>'
+            secs += f'<section class="cmpsec" id="{slug_of(fr)}"><h2>{comp_mark(fr, fl, 48)} {es(nm)}{comp_fav(fr, lang)}</h2>{body}{link}</section>'
         grids += f'<h2 class="cgroup">{es(gname)}</h2><div class="cgrid">{cards}</div>'
     nxt = sorted([m for m in MATCHS if not m.get("resultat") and m["dt"] >= now - datetime.timedelta(hours=3)], key=lambda m: m["dt"])[:12]
     nxth = f'<section class="nextall"><h2>{T["next"]}</h2>{_grid(nxt, lang)}</section>' if nxt else ""
@@ -9655,6 +9750,7 @@ def comps_page(lang):
 </div></header>
 <main class="wrap">
 {search}
+<p class="cxlink"><a href="{CALX_SLUG[lang]}">{"Calendrier interactif : tous les matchs par jour, sport et statut" if lang == "fr" else "Interactive calendar: every game by day, sport and status"} →</a></p>
 {grids}
 {secs}
 {nxth}
@@ -9666,6 +9762,303 @@ def comps_page(lang):
 
 for _lg in ("fr", "en"):
     open(os.path.join(OUT, COMP_ALL_SLUG[_lg]), "w", encoding="utf-8").write(comps_page(_lg)); written.append(COMP_ALL_SLUG[_lg])
+
+# ================================================================ Calendrier interactif (22/12/2026)
+# Une page par langue (FR, EN, ES, AR en RTL) : recherche equipes / matchs / competitions, filtres date / sport / competition / statut.
+# Donnees : cal-data.json (fenetre glissante autour d'aujourd'hui), tirees du calendrier nocturne existant. Rendu : site/cal.js.
+# Honnetete : seuls les matchs dont la source est ESPN peuvent avoir un score en direct (/api/live) ; les autres sont annonces « mise a jour de nuit ».
+CALX_PAST, CALX_NEXT = 3, 14     # jours de resultats / jours a venir dans la fenetre
+_CALX_ESPN = {"foot": "soccer", "basket": "basketball", "hockey": "hockey", "baseball": "baseball", "nfl": "football"}
+_CALX_GROUPS = {"Sélections": ("Selecciones", "المنتخبات"), "Coupes d'Europe": ("Copas de Europa", "الكؤوس الأوروبية"), "Grands championnats": ("Grandes ligas", "الدوريات الكبرى"),
+ "Deuxièmes divisions": ("Segundas divisiones", "دوريات الدرجة الثانية"), "Autres championnats d'Europe": ("Otras ligas de Europa", "دوريات أوروبية أخرى"), "Afrique": ("África", "أفريقيا"),
+ "Afrique : 2es divisions et coupes": ("África: segundas divisiones y copas", "أفريقيا: الدرجة الثانية والكؤوس"), "Amériques": ("Américas", "الأمريكتان"), "Asie et Océanie": ("Asia y Oceanía", "آسيا وأوقيانوسيا"),
+ "Coupes nationales": ("Copas nacionales", "الكؤوس المحلية"), "Autres sports": ("Otros deportes", "رياضات أخرى")}
+_CALX_NAMES = {   # nom FR -> (espagnol, arabe) ; absent = nom anglais
+ "Coupe d'Afrique des Nations 2027": ("Copa Africana de Naciones 2027", "كأس أمم أفريقيا 2027"), "Ligue des nations UEFA": ("Liga de Naciones de la UEFA", "دوري الأمم الأوروبية"),
+ "Matchs amicaux": ("Amistosos internacionales", "مباريات ودية دولية"), "Ligue des nations CONCACAF": ("Liga de Naciones de la CONCACAF", "دوري أمم الكونكاكاف"),
+ "Championship": ("Championship (Inglaterra)", "دوري البطولة الإنجليزية"), "Serie B": ("Serie B (Italia)", "الدرجة الثانية الإيطالية"), "2. Bundesliga": ("2. Bundesliga (Alemania)", "الدرجة الثانية الألمانية"),
+ "Ligue 2": ("Ligue 2 (Francia)", "الدرجة الثانية الفرنسية"), "Liga Portugal 2": ("Liga Portugal 2", "الدرجة الثانية البرتغالية"), "Eerste Divisie": ("Eerste Divisie (Países Bajos)", "الدرجة الثانية الهولندية"),
+ "Eredivisie": ("Eredivisie (Países Bajos)", "الدوري الهولندي"), "Liga Portugal": ("Liga Portugal", "الدوري البرتغالي"), "Süper Lig": ("Süper Lig (Turquía)", "الدوري التركي"),
+ "Pro League": ("Pro League (Bélgica)", "الدوري البلجيكي"), "Scottish Premiership": ("Premiership de Escocia", "الدوري الاسكتلندي"), "Super League Grèce": ("Superliga de Grecia", "الدوري اليوناني"),
+ "Championnat d'Ukraine": ("Liga Premier de Ucrania", "الدوري الأوكراني"), "Championnat de Russie": ("Liga Premier de Rusia", "الدوري الروسي"), "Ekstraklasa": ("Ekstraklasa (Polonia)", "الدوري البولندي"),
+ "Bundesliga autrichienne": ("Bundesliga de Austria", "الدوري النمساوي"), "Super League Suisse": ("Superliga de Suiza", "الدوري السويسري"), "Superliga Danemark": ("Superliga de Dinamarca", "الدوري الدنماركي"),
+ "Allsvenskan": ("Allsvenskan (Suecia)", "الدوري السويدي"), "Eliteserien": ("Eliteserien (Noruega)", "الدوري النرويجي"),
+ "Ligue des champions CAF": ("Liga de Campeones de la CAF", "دوري أبطال أفريقيا"), "Coupe de la Confédération CAF": ("Copa Confederación de la CAF", "كأس الكونفدرالية الأفريقية"),
+ "Elite One Cameroun": ("Elite One (Camerún)", "الدوري الكاميروني"), "Ligue 1 Côte d'Ivoire": ("Ligue 1 de Costa de Marfil", "الدوري الإيفواري"), "Ligue 1 Sénégal": ("Ligue 1 de Senegal", "الدوري السنغالي"),
+ "Championnat d'Égypte": ("Liga Premier de Egipto", "الدوري المصري الممتاز"), "Botola Pro Maroc": ("Botola Pro (Marruecos)", "البطولة الاحترافية المغربية"), "Ligue 1 Algérie": ("Ligue 1 de Argelia", "الرابطة المحترفة الأولى الجزائرية"),
+ "Ligue 1 Tunisie": ("Ligue 1 de Túnez", "الرابطة المحترفة الأولى التونسية"), "Championnat d'Afrique du Sud": ("Premiership de Sudáfrica", "الدوري الجنوب أفريقي"), "NPFL Nigeria": ("NPFL (Nigeria)", "الدوري النيجيري"),
+ "Ghana Premier League": ("Liga Premier de Ghana", "الدوري الغاني"), "Ligue 1 Bénin": ("Ligue 1 de Benín", "الدوري البنيني"), "Ligue 1 Burkina Faso": ("Ligue 1 de Burkina Faso", "الدوري البوركينابي"),
+ "Championnat du Gabon": ("Campeonato de Gabón", "الدوري الغابوني"), "Kenya Premier League": ("Liga Premier de Kenia", "الدوري الكيني"),
+ "Ligue 2 Égypte": ("Segunda División de Egipto", "دوري المحترفين المصري (الدرجة الثانية)"), "Ligue 2 Afrique du Sud": ("Segunda División de Sudáfrica", "الدرجة الثانية الجنوب أفريقية"),
+ "Ligue 2 Algérie": ("Ligue 2 de Argelia", "الرابطة الثانية الجزائرية"), "Botola 2 Maroc": ("Botola 2 (Marruecos)", "البطولة الاحترافية المغربية 2"), "Ligue 2 Tunisie": ("Ligue 2 de Túnez", "الرابطة المحترفة الثانية التونسية"),
+ "Supercoupe CAF": ("Supercopa de la CAF", "كأس السوبر الأفريقي"), "CHAN": ("Campeonato Africano de Naciones (CHAN)", "بطولة أمم أفريقيا للمحليين"), "Coupe d'Égypte": ("Copa de Egipto", "كأس مصر"),
+ "Coupe de la Ligue égyptienne": ("Copa de la Liga de Egipto", "كأس الرابطة المصرية"), "Coupe d'Algérie": ("Copa de Argelia", "كأس الجزائر"), "Coupe du Trône": ("Copa del Trono (Marruecos)", "كأس العرش المغربي"),
+ "Coupe de Tunisie": ("Copa de Túnez", "كأس تونس"), "Nedbank Cup": ("Nedbank Cup (Sudáfrica)", "كأس نيدبانك (جنوب أفريقيا)"), "Carling Knockout": ("Carling Knockout (Sudáfrica)", "كأس كارلينغ (جنوب أفريقيا)"),
+ "Coupe du Ghana": ("Copa de Ghana", "كأس غانا"), "Coupe du Kenya": ("Copa de Kenia", "كأس كينيا"),
+ "MLS": ("MLS (EE. UU.)", "الدوري الأمريكي لكرة القدم"), "Brasileirão": ("Brasileirão (Brasil)", "الدوري البرازيلي"), "Liga argentine": ("Liga argentina", "الدوري الأرجنتيني"), "Liga MX": ("Liga MX (México)", "الدوري المكسيكي"),
+ "Copa Libertadores": ("Copa Libertadores", "كأس ليبرتادوريس"), "Copa Sudamericana": ("Copa Sudamericana", "كأس سود أمريكانا"), "Ligue des champions CONCACAF": ("Copa de Campeones de la CONCACAF", "كأس أبطال الكونكاكاف"),
+ "J1 League": ("J1 League (Japón)", "الدوري الياباني"), "K League 1": ("K League 1 (Corea del Sur)", "الدوري الكوري الجنوبي"), "Saudi Pro League": ("Liga Profesional Saudí", "دوري روشن السعودي"),
+ "Ligue des champions AFC": ("Liga de Campeones Élite de la AFC", "دوري أبطال آسيا للنخبة"), "Chinese Super League": ("Superliga de China", "الدوري الصيني"), "Indian Super League": ("Superliga de India", "الدوري الهندي"),
+ "A-League": ("A-League (Australia)", "الدوري الأسترالي"), "FA Cup": ("FA Cup (Inglaterra)", "كأس الاتحاد الإنجليزي"), "Carabao Cup": ("Copa de la Liga inglesa", "كأس الرابطة الإنجليزية"),
+ "Copa del Rey": ("Copa del Rey", "كأس ملك إسبانيا"), "Supercoupe d'Espagne": ("Supercopa de España", "كأس السوبر الإسباني"), "Coupe de France": ("Copa de Francia", "كأس فرنسا"),
+ "Coppa Italia": ("Copa de Italia", "كأس إيطاليا"), "DFB-Pokal": ("Copa de Alemania", "كأس ألمانيا"), "MLB": ("MLB (béisbol)", "دوري البيسبول الأمريكي"), "NFL": ("NFL (fútbol americano)", "دوري كرة القدم الأمريكية"),
+}
+def calx_names(c):
+    en = COMP_L.get(c, {}).get("en") or (CAL.get(c) or {}).get("en") or c
+    x = _CALX_NAMES.get(c, ())
+    es_ = (x[0] if x else None) or (COMP_L.get(c, {}).get("es") if COMP_L.get(c, {}).get("es") != en else None) or en
+    ar_ = (x[1] if len(x) > 1 else None) or COMP_L.get(c, {}).get("ar") or en
+    return {"fr": c, "en": en, "es": es_, "ar": ar_}
+def _calx_comp_urls(c):
+    if comp_page_ok(c):
+        u = {"fr": COMP_PAGES[c][0] + ".html", "en": COMP_PAGES[c][1] + ".html"}
+        if comp_ar_ok(c): u["ar"] = COMP_AR_SLUG[c] + ".html"
+        return u
+    a = _comp_anchor(c)
+    return {"fr": COMP_ALL_SLUG["fr"] + "#" + a, "en": COMP_ALL_SLUG["en"] + "#" + a}
+def calx_data():
+    lo = (_DLA_NOW - datetime.timedelta(days=CALX_PAST)).strftime("%Y-%m-%d")
+    hi = (_DLA_NOW + datetime.timedelta(days=CALX_NEXT + 1)).strftime("%Y-%m-%d")
+    order = [x[0] for g in COMP_CAT for x in g[2]]
+    order += [c for c in CAL if c not in order]
+    fl = {x[0]: x[2] for g in COMP_CAT for x in g[2]}
+    comps, evs, ar = [], [], {}
+    def arn(n):
+        a = _team_l(n, "ar")
+        if a and a != n: ar[n] = a
+    for c in order:
+        d = CAL.get(c)
+        if not d: continue
+        sp = d.get("sport", "foot"); lg = d.get("lg") or ""
+        logo = COMP_LOGO.get(c, "")
+        if not logo or not os.path.exists(os.path.join(OUT, logo)):
+            cc = comp_cc(c, fl.get(c, d.get("fl", "")))
+            logo = f"{FLAG_DIR}/{cc}.webp" if cc and os.path.exists(os.path.join(OUT, FLAG_DIR, cc + ".webp")) else f"{FLAG_DIR}/intl.svg"
+        live = f"{_CALX_ESPN[sp]}/{lg}" if (sp in _CALX_ESPN and lg and ":" not in lg) else ""
+        ci = len(comps); n0 = len(evs)
+        for e in d.get("ev", []):
+            if not (lo <= e["t"][:10] < hi): continue
+            o = {}
+            for k in ("fs", "x", "r", "hf", "af", "pf", "pe"):
+                if e.get(k): o[k] = e[k]
+            if e.get("tb"): o["tb"] = 1
+            if e.get("ok") == 1: o["ok"] = 1
+            if e.get("c") and not e.get("fs"): o["c"] = e["c"]
+            if e.get("x") or e.get("fs") and not e.get("k"): o.pop("pf", None); o.pop("pe", None)
+            m = cal_pub(c, e)
+            if m:
+                u = {"fr": m["slug"] + ".html"}
+                if m.get("slug_en"): u["en"] = m["slug_en"] + ".html"
+                if m.get("slug_ar"): u["ar"] = m["slug_ar"] + ".html"
+                o["u"] = u; o.pop("pf", None); o.pop("pe", None); o.pop("c", None); o.pop("ok", None)
+            arn(e.get("hf") or e["h"]); arn(e.get("af") or e["a"])
+            evs.append([ci, e["t"].replace(" ", "T"), e["h"], e["a"], str(e.get("id", "")), o])
+        if len(evs) == n0 and not d.get("ev"): continue
+        comps.append({"k": _cal_slug(c), "n": calx_names(c), "s": sp, "i": logo, "u": _calx_comp_urls(c), "l": live})
+    # un evenement pointe sur l'indice de sa competition : les competitions sans aucun match dans le fichier ont ete sautees AVANT d'etre numerotees
+    teams = []
+    for t in sorted({x for m in MATCHS for x in (m["equipe1"], m["equipe2"])}):
+        if not team_page_ok(t): continue
+        fr_s, en_s = _team_slugs(t); g = ""
+        for m in _team_ms(t):
+            E = m.get("espn") or {}
+            g = E.get("g1") if m["equipe1"] == t else E.get("g2")
+            if g: break
+        n = {"fr": t, "en": _team_l(t, "en")}
+        if _team_l(t, "ar") != t: n["ar"] = _team_l(t, "ar")
+        teams.append({"n": n, "u": {"fr": fr_s + ".html", "en": en_s + ".html"}, "i": _webp(g)})
+    return {"maj": CAL_MAJ, "lo": lo, "hi": hi, "comps": comps, "teams": teams, "ar": ar, "ev": evs}
+CALX_DATA = calx_data()
+open(os.path.join(OUT, "cal-data.json"), "w", encoding="utf-8").write(json.dumps(CALX_DATA, ensure_ascii=False, separators=(",", ":"))); written.append("cal-data.json")
+print(f"  calendrier interactif : {len(CALX_DATA['ev'])} match(s), {len(CALX_DATA['comps'])} competition(s), {len(CALX_DATA['teams'])} equipe(s) dans cal-data.json")
+CALX_V = "2026-12-22c"
+# Comparaison d'equipes : classements + tous les resultats gardes par le calendrier nocturne (resultats recents), charges seulement a la demande.
+def calx_cmp():
+    tabs, res, since = {}, [], ""
+    for i, c in enumerate(CALX_DATA["comps"]):
+        fr = c["n"]["fr"]; d = CAL.get(fr) or {}
+        t = [{"n": x.get("n", ""), "rows": x["rows"]} for x in (d.get("tab") or []) if x.get("rows")]
+        if t: tabs[c["k"]] = t
+        for e in d.get("ev", []):
+            if e.get("fs") and re.match(r"^\d+-\d+$", str(e["fs"])):
+                res.append([i, e["t"][:10], e["h"], e["a"], e["fs"]])
+                if not since or e["t"][:10] < since: since = e["t"][:10]
+    return {"maj": CAL_MAJ, "since": since, "tabs": tabs, "res": res}
+_CMP = calx_cmp()
+open(os.path.join(OUT, "cal-cmp.json"), "w", encoding="utf-8").write(json.dumps(_CMP, ensure_ascii=False, separators=(",", ":"))); written.append("cal-cmp.json")
+print(f"  comparaison : {len(_CMP['tabs'])} classement(s), {len(_CMP['res'])} resultat(s) depuis le {_CMP['since']}")
+_CALX_T = {
+ "fr": {"title": "Calendrier des matchs : dates, heures, résultats et pronostics | Cousin Marc", "desc": "Tous les matchs suivis par Cousin Marc, jour par jour : football, NBA, NHL. Cherche une équipe ou une compétition, filtre par date, sport et statut. Heures à ton fuseau.",
+        "eyebrow": "Calendrier", "h1": 'Le <span class="hl">calendrier</span> des matchs', "sub": "Cherche une équipe ou un match, puis filtre par jour, sport, compétition et statut. Les heures s'affichent à ton heure locale.",
+        "load": "Chargement du calendrier…", "nojs": "Le calendrier interactif a besoin de JavaScript. Tu peux aussi ouvrir une compétition ci-dessous.", "all_h": "Toutes les compétitions", "all_p": "Touche une compétition pour voir ses matchs dans le calendrier.",
+        "n0": "pas de match dans la fenêtre", "n1": "1 match", "nn": "{n} matchs", "win": "Fenêtre affichée : les {p} derniers jours et les {n} prochains. Le calendrier complet de chaque compétition reste sur sa page.", "comps": "Voir la page Compétitions"},
+ "en": {"title": "Fixtures calendar: dates, kick-off times, results and predictions | Cousin Marc", "desc": "Every game followed by Cousin Marc, day by day: football, NBA, NHL. Search for a team or a competition, filter by date, sport and status. Times in your time zone.",
+        "eyebrow": "Fixtures", "h1": 'The <span class="hl">fixtures</span> calendar', "sub": "Search for a team or a game, then filter by day, sport, competition and status. Times are shown in your local time.",
+        "load": "Loading fixtures…", "nojs": "The interactive calendar needs JavaScript. You can also open a competition below.", "all_h": "All competitions", "all_p": "Tap a competition to see its games in the calendar.",
+        "n0": "no game in the window", "n1": "1 game", "nn": "{n} games", "win": "Window shown: the last {p} days and the next {n}. The full fixture list of each competition stays on its own page.", "comps": "See the Competitions page"},
+ "es": {"title": "Calendario de partidos: fechas, horarios, resultados y pronósticos | Cousin Marc", "desc": "Todos los partidos que sigue Cousin Marc, día a día: fútbol, NBA, NHL. Busca un equipo o una competición y filtra por fecha, deporte y estado. Horas en tu zona horaria.",
+        "eyebrow": "Calendario", "h1": 'El <span class="hl">calendario</span> de partidos', "sub": "Busca un equipo o un partido y filtra por día, deporte, competición y estado. Las horas se muestran en tu hora local.",
+        "load": "Cargando el calendario…", "nojs": "El calendario interactivo necesita JavaScript. También puedes abrir una competición más abajo.", "all_h": "Todas las competiciones", "all_p": "Toca una competición para ver sus partidos en el calendario.",
+        "n0": "sin partidos en la ventana", "n1": "1 partido", "nn": "{n} partidos", "win": "Ventana mostrada: los últimos {p} días y los próximos {n}. Las fichas detalladas de cada competición están en inglés y en francés.", "comps": "Ver la página de competiciones (en inglés)"},
+ "ar": {"title": "جدول المباريات: التواريخ والمواعيد والنتائج والتوقعات | Cousin Marc", "desc": "كل المباريات التي يتابعها كوزين مارك يومًا بيوم: كرة القدم، NBA، NHL. ابحث عن فريق أو مسابقة ورتّب حسب اليوم والرياضة والحالة. المواعيد بتوقيتك المحلي.",
+        "eyebrow": "الجدول", "h1": '<span class="hl">جدول</span> المباريات', "sub": "ابحث عن فريق أو مباراة، ثم اختر اليوم والرياضة والمسابقة والحالة. تظهر المواعيد بتوقيتك المحلي.",
+        "load": "جارٍ تحميل الجدول…", "nojs": "الجدول التفاعلي يحتاج إلى JavaScript. يمكنك أيضًا فتح مسابقة من القائمة أدناه.", "all_h": "كل المسابقات", "all_p": "المس مسابقة لعرض مبارياتها في الجدول.",
+        "n0": "لا مباريات في الفترة المعروضة", "n1": "مباراة واحدة", "nn": "{n} مباراة", "win": "الفترة المعروضة: آخر {p} أيام والأيام {n} القادمة. الصفحات المفصلة لكل مسابقة متوفرة بالإنجليزية والفرنسية.", "comps": "صفحة المسابقات (بالإنجليزية)"},
+}
+_CALX_CSS = """<style>
+.cx{margin:18px 0 8px}
+.cx [hidden]{display:none!important}
+.cx-search label{display:block;font-weight:800;font-size:15px;margin-bottom:6px}
+.cx-srow{display:flex;gap:8px}
+.cx-q{flex:1 1 auto;min-width:0;min-height:48px;font:inherit;font-size:16px;padding:10px 14px;border:1px solid var(--bd2,#C9D3E1);border-radius:12px;background:#fff;color:#14243A}
+.cx-q:focus-visible,.cx-sel:focus-visible,.cx-chip:focus-visible,.cx-hit:focus-visible,.cx-more:focus-visible{outline:3px solid #F2B544;outline-offset:2px}
+.cx-qr{min-height:48px;padding:0 16px;font:inherit;font-weight:800;border-radius:12px;border:1px solid var(--bd2,#C9D3E1);background:#fff;color:#14243A;cursor:pointer}
+.cx-f{margin-top:12px;display:grid;gap:8px}
+.cx-days,.cx-row{display:flex;gap:6px;align-items:center}
+.cx-days{overflow-x:auto;padding:2px 2px 8px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.cx-row{flex-wrap:wrap}
+.cx-chip{flex:none;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--bd2,#C9D3E1);background:#fff;color:#14243A;font:inherit;font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
+.cx-chip i{font-style:normal;font-size:12px;font-weight:700;color:#56667C}
+.cx-chip.today{border-color:#B98512}
+.cx-chip.on{background:#14243A;border-color:#14243A;color:#fff}
+.cx-chip.on i{color:#F2B544}
+.cx-chip.fav.on{background:#F2B544;border-color:#F2B544;color:#14243A}
+.cx-sel{flex:1 1 220px;min-width:0;min-height:40px;font:inherit;font-size:15px;font-weight:600;padding:0 10px;border-radius:12px;border:1px solid var(--bd2,#C9D3E1);background:#fff;color:#14243A}
+.cx-meta{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin:14px 0 4px}
+.cx-n{font-weight:800;font-size:15px;color:#14243A;margin:0}
+.cx-fresh{font-size:13px;line-height:1.5;color:#4B5A70;margin:0 0 6px}
+.cx-hits{display:grid;gap:8px;margin:10px 0 0;padding:12px;border-radius:14px;background:#fff;border:1px solid var(--bd,#DDE4EE)}
+.cx-hg{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.cx-hg>b{font-size:13px;color:#4B5A70;margin-inline-end:4px}
+.cx-hit{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--bd2,#C9D3E1);background:#F1F4F8;color:#14243A!important;font:inherit;font-size:14px;font-weight:700;text-decoration:none!important;cursor:pointer}
+.cx-lg{flex:none;width:24px;height:24px;display:inline-flex;align-items:center;justify-content:center}
+.cx-lg img{width:24px;height:24px;object-fit:contain;display:block}
+.cx-day{margin:22px 0 4px;font-size:17px;color:#14243A}
+.cx-c{display:flex;align-items:center;gap:8px;margin:16px 0 6px;font-size:15px;font-weight:800;color:#14243A}
+.cx-c a{color:#14243A!important;text-decoration:underline;text-decoration-color:rgba(20,36,58,.3);text-underline-offset:3px}
+.cx-src{margin-inline-start:auto;font-size:11.5px;font-weight:700;color:#56667C;white-space:nowrap}
+.cx-src.lv{color:#0A6A43}
+.cx-box{background:#fff;border:1px solid var(--bd,#DDE4EE);border-radius:14px;overflow:hidden}
+.cx-r{display:flex;align-items:center;gap:10px;padding:10px 12px;border-top:1px solid var(--bd,#DDE4EE)}
+.cx-r:first-child,.cx-rw:first-child>.cx-r{border-top:0}
+.cx-t{flex:0 0 52px;text-align:center;color:#14243A;line-height:1.15}
+.cx-t b{display:block;font-size:15px;font-weight:800}
+.cx-t small{display:block;font-size:11.5px;color:#56667C}
+.cx-m{flex:1 1 auto;min-width:0}
+.cx-m b{display:block;font-size:15px;line-height:1.3;color:#14243A;overflow-wrap:anywhere}
+.cx-m small{display:block;font-size:12.5px;line-height:1.45;color:#4B5A70;margin-top:2px}
+.cx-m small em{font-style:normal;font-weight:700;color:#14243A}
+.cx-m small a{color:#8A5F0B!important;font-weight:700}
+.cx-s{flex:0 0 auto;text-align:center;min-width:44px;line-height:1.2}
+.cx-s b{display:block;font-size:16px;font-weight:800;color:#14243A}
+.cx-s small{display:block;font-size:11px;color:#56667C}
+.cx-b{display:inline-block;padding:3px 8px;border-radius:999px;font-size:11.5px;font-weight:800;white-space:nowrap}
+.cx-b.live{background:#C23B3B;color:#fff}
+.cx-b.ft{background:#E7ECF3;color:#14243A}
+.cx-b.ko{background:#FDF4DE;color:#6B4A08}
+.cx-b.wt{background:#E7ECF3;color:#4B5A70}
+.cx-b.off{background:#FFF4E5;color:#8A4F00}
+.cx-r.off .cx-m b{text-decoration:line-through;text-decoration-color:rgba(138,79,0,.45)}
+.cx-r.ok .cx-s small{color:#0A6A43;font-weight:700}
+.cx-empty{background:#fff;border:1px solid var(--bd,#DDE4EE);border-radius:14px;padding:20px;text-align:center;color:#2B3E58}
+.cx-cb{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--bd2,#C9D3E1);background:#fff;color:#14243A;font-size:17px;line-height:1;cursor:pointer}
+.cx-cb[aria-expanded="true"]{background:#14243A;border-color:#14243A;color:#F2B544}
+.cx-cb:focus-visible{outline:3px solid #F2B544;outline-offset:2px}
+.cx-cmp{border-top:1px dashed var(--bd2,#C9D3E1);background:#F7F9FC;padding:12px;font-size:13.5px;color:#14243A}
+.cx-cmp h5{margin:12px 0 6px;font-size:13px;letter-spacing:.02em;color:#4B5A70;text-transform:none}
+.cx-cmp h5:first-child{margin-top:0}
+.cx-ct{width:100%;border-collapse:collapse;table-layout:fixed}
+.cx-ct th,.cx-ct td{padding:6px 4px;text-align:center;border-bottom:1px solid var(--bd,#DDE4EE);font-size:13.5px}
+.cx-ct thead th{font-size:13px;font-weight:800;overflow-wrap:anywhere}
+.cx-ct td:nth-child(2){width:34%;font-size:12.5px;color:#4B5A70;font-weight:600}
+.cx-ct td:first-child,.cx-ct td:last-child{font-weight:800}
+.cx-fm{display:flex;flex-wrap:wrap;gap:4px;justify-content:center}
+.cx-fm i{font-style:normal;display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:24px;padding:0 5px;border-radius:6px;font-size:12px;font-weight:800;color:#fff}
+.cx-fm .w{background:#0D7A4E}.cx-fm .d{background:#56667C}.cx-fm .l{background:#B53434}
+.cx-h2h{list-style:none;margin:0;padding:0}
+.cx-h2h li{padding:4px 0;margin:0}
+.cx-cmp .cx-srcn,.cx-tab .cx-srcn{margin:10px 0 0;font-size:12px;line-height:1.5;color:#4B5A70}
+.cx-tab{background:#fff;border:1px solid var(--bd,#DDE4EE);border-radius:14px;margin:0 0 14px;padding:0 12px}
+.cx-tab summary{cursor:pointer;padding:12px 0;min-height:44px;font-weight:800;color:#14243A;font-size:15px}
+.cx-tab summary:focus-visible{outline:3px solid #F2B544;outline-offset:2px}
+.cx-tab[open]{padding-bottom:12px}
+.cx-tab h5{margin:12px 0 6px;font-size:13px;color:#4B5A70}
+.cx-tw{overflow-x:auto}
+.cx-tt{width:100%;border-collapse:collapse;font-size:13.5px;color:#14243A}
+.cx-tt th,.cx-tt td{padding:7px 6px;text-align:center;border-bottom:1px solid var(--bd,#DDE4EE);white-space:nowrap}
+.cx-tt th,.cx-ct th{text-transform:none;letter-spacing:0}
+.cx-tt thead th{font-size:12px;color:#4B5A70;font-weight:800}
+.cx-tt tbody th{text-align:start;font-weight:700;white-space:normal;min-width:120px}
+.cx-tt td:first-child{color:#4B5A70;font-weight:700;width:28px}
+.cx-tt td:last-child{font-weight:800}
+@media(max-width:480px){.cx-tab{padding:0 8px}.cx-tt{font-size:13px}.cx-tt th,.cx-tt td{padding:7px 3px}.cx-tt tbody th{min-width:0}}
+.cx-empty button,.cx-more{margin-top:10px;min-height:44px;padding:0 18px;border-radius:999px;border:0;background:#14243A;color:#fff;font:inherit;font-weight:800;cursor:pointer}
+.cx-more{display:block;margin:16px auto 0}
+.cx:not(.ready) .cx-f,.cx:not(.ready) .cx-meta{display:none}
+.cx-all{margin:34px 0 10px}
+.cx-all h2{font-size:22px;margin:0 0 4px}
+.cx-all h3{font-size:16px;margin:20px 0 8px}
+.cx-cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px}
+.cx-cc{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:14px;border:1px solid var(--bd,#DDE4EE);background:#fff;color:#14243A!important;text-decoration:none!important}
+.cx-cc:hover{border-color:#F2B544}
+.cx-cc .clogo{width:40px;height:40px}
+.cx-cc .clogo img{width:32px;height:32px}
+.cx-cc b{display:block;font-size:14.5px;line-height:1.25}
+.cx-cc small{display:block;font-size:12.5px;color:#4B5A70;margin-top:1px}
+.cx-cc.has small{color:#0A6A43;font-weight:700}
+@media(max-width:640px){.cx-row{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}.cx-row::-webkit-scrollbar{display:none}.cx-sel{flex:1 1 150px}}
+@media(max-width:480px){.cx-r{gap:8px;padding:10px}.cx-t{flex-basis:46px}.cx-src{font-size:11px}}
+</style>"""
+def calx_page(lang):
+    T = _CALX_T[lang]; es = html.escape
+    cnt = {}
+    for a in CALX_DATA["ev"]: cnt[a[0]] = cnt.get(a[0], 0) + 1
+    idx = {c["k"]: i for i, c in enumerate(CALX_DATA["comps"])}
+    groups = ""
+    gi = {"fr": None, "en": None, "es": 0, "ar": 1}[lang]
+    for g in COMP_CAT:
+        gname = g[0] if lang == "fr" else g[1] if lang == "en" else _CALX_GROUPS.get(g[0], (g[1], g[1]))[gi]
+        cards = ""
+        for fr, en, fl in g[2]:
+            k = _cal_slug(fr); n = cnt.get(idx.get(k, -1), 0); nm = calx_names(fr)[lang]
+            st = T["n0"] if not n else (T["n1"] if n == 1 else T["nn"].format(n=n))
+            cards += (f'<a class="cx-cc{" has" if n else ""}" href="{CALX_SLUG[lang]}?c={k}" data-cx-c="{k}" rel="nofollow">{comp_mark(fr, fl)}'
+                      f'<span><b>{es(nm)}</b><small>{st}</small></span></a>') if k in idx else (
+                      f'<span class="cx-cc">{comp_mark(fr, fl)}<span><b>{es(nm)}</b><small>{T["n0"]}</small></span></span>')
+        groups += f'<h3>{es(gname)}</h3><div class="cx-cg">{cards}</div>'
+    Lq = {"fr": ("Rechercher une équipe, un match, une compétition", "Ex. : Cameroun, PSG, Lakers, Premier League", "Effacer"),
+          "en": ("Search for a team, a game or a competition", "e.g. Cameroon, PSG, Lakers, Premier League", "Clear"),
+          "es": ("Buscar un equipo, un partido o una competición", "Ej.: Camerún, PSG, Lakers, Premier League", "Borrar"),
+          "ar": ("ابحث عن فريق أو مباراة أو مسابقة", "مثال: الكاميرون، باريس، ليكرز", "مسح")}[lang]
+    navf = {"fr": lambda: nav_fr(en=CALX_SLUG["en"], es=CALX_SLUG["es"], ar=CALX_SLUG["ar"]), "en": lambda: nav_en(fr=CALX_SLUG["fr"], es=CALX_SLUG["es"], ar=CALX_SLUG["ar"]),
+            "es": lambda: nav_es(fr=CALX_SLUG["fr"], en=CALX_SLUG["en"], ar=CALX_SLUG["ar"]), "ar": lambda: nav_ar(fr=CALX_SLUG["fr"], en=CALX_SLUG["en"], es=CALX_SLUG["es"])}[lang]()
+    foot = {"fr": footer_html, "en": footer_html_en, "es": footer_html_es, "ar": footer_html_ar}[lang]()
+    allc = COMP_ALL_SLUG["fr"] if lang == "fr" else COMP_ALL_SLUG["en"]
+    hl = "" if lang in ("fr", "en") else ' hreflang="en"'
+    return head(T["title"], T["desc"], f"{BASE}/{CALX_SLUG[lang]}", extra=_COMP_CSS + _CALX_CSS, nav=navf, lang=lang, show_youtube=False,
+                alternates=tuple(f"{BASE}/{CALX_SLUG[k]}" for k in ("fr", "en", "es", "ar"))) + f"""
+<header class="hero"><div class="wrap">
+<p class="eyebrow">{T["eyebrow"]}</p>
+<h1>{T["h1"]}</h1>
+<p>{T["sub"]}</p>
+</div></header>
+<main class="wrap">
+<div class="favstrip" data-favstrip hidden></div>
+<div class="cx" id="cx" data-src="cal-data.json?v={re.sub(r"[^0-9]", "", CAL_MAJ)}" data-cmp="cal-cmp.json?v={re.sub(r"[^0-9]", "", CAL_MAJ)}">
+<div class="cx-search" role="search"><label for="cxq">{Lq[0]}</label><div class="cx-srow"><input class="cx-q" id="cxq" type="search" autocomplete="off" enterkeyhint="search" placeholder="{es(Lq[1])}"><button type="button" class="cx-qr" hidden>{Lq[2]}</button></div></div>
+<div class="cx-hits" hidden></div>
+<div class="cx-f"></div>
+<div class="cx-meta"><p class="cx-n" aria-live="polite"></p></div>
+<p class="cx-fresh"></p>
+<div class="cx-list"><div class="cx-empty">{T["load"]}</div><noscript><div class="cx-empty">{T["nojs"]}</div></noscript></div>
+</div>
+<section class="cx-all" id="competitions"><h2>{T["all_h"]}</h2><p class="calnote" style="margin:0">{T["all_p"]} {T["win"].format(p=CALX_PAST, n=CALX_NEXT)} <a href="{allc}"{hl} style="color:var(--gold);font-weight:700">{T["comps"]} →</a></p>
+{groups}</section>
+</main>
+{foot}
+<script src="cal.js?v={CALX_V}" defer></script>"""
+for _lg in ("fr", "en", "es", "ar"):
+    open(os.path.join(OUT, CALX_SLUG[_lg]), "w", encoding="utf-8").write(calx_page(_lg)); written.append(CALX_SLUG[_lg]); NEW_PAGES.append(CALX_SLUG[_lg])
 def gains_page(lang):
     L = GAINS_L[lang]
     imgs = "".join(f'<figure class="gcard"><img src="{f}" alt="{html.escape(m)} : ticket gagnant {paid}" loading="lazy" decoding="async">'
@@ -11736,7 +12129,11 @@ def _sw_webp(m):
     if k not in _webp_ok: _webp_ok[k] = os.path.exists(os.path.join(OUT, k + ".webp"))
     return m.group(1) + '.webp"' if _webp_ok[k] else m.group(0)
 # favoris : certaines pages de competition sont ecrites avant COMP_LOGO -> logo complete ici
-_slug_logo = {"c:" + _cal_slug(c): v for c, v in COMP_LOGO.items()}
+_slug_logo = {"c:" + _cal_slug(c): v for c, v in COMP_LOGO.items() if os.path.exists(os.path.join(OUT, v))}
+for _g in COMP_CAT:
+    for _fr, _en, _fl in _g[2]:
+        _cc = comp_cc(_fr, _fl); _fp = (FLAG_DIR + "/" + _cc + ".webp") if _cc else (FLAG_DIR + "/intl.svg")
+        if os.path.exists(os.path.join(OUT, _fp)): _slug_logo.setdefault("c:" + _cal_slug(_fr), _fp)
 _rx_bnav = re.compile(r'<nav class="bnav".*?</nav>', re.S)
 _rx_fav = re.compile(r"data-fav='([^']*)'")
 def _fav_logo(m):
@@ -11751,6 +12148,7 @@ for _f in os.listdir(OUT):
     _p = os.path.join(OUT, _f); _t0 = open(_p, encoding="utf-8").read()
     _t = _rx_png.sub(_sw_webp, _t0)
     if "data-fav='" in _t: _t = _rx_fav.sub(_fav_logo, _t)
+    _t = deflag_html(_t)
     if 'class="barre-tel' in _t and '<nav class="bnav"' in _t:  # boutique : elle a deja sa propre barre basse
         _t = _rx_bnav.sub("", _t, 1).replace('<body class="bn">', "<body>", 1)
     if _t != _t0:
