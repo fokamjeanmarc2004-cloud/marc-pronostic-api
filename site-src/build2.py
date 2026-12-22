@@ -10240,7 +10240,7 @@ _COUV_T = {
                 "Une date ou une heure peut changer après son annonce. « Horaire à confirmer » signale les matchs dont l'heure n'est pas encore fixée.",
                 "Le tennis n'est pas suivi par le calendrier."],
         "list_h": "Compétition par compétition", "f_sp": "Sport", "f_zn": "Continent", "f_empty": "Sans match à venir", "cnt1": "1 compétition", "cntn": "{n} compétitions",
-        "nores": "Aucune compétition ne correspond à ces filtres.", "raz": "Réinitialiser les filtres",
+        "until": "jusqu'au {d}", "g_e1": "1 sans match à venir", "g_en": "{n} sans match à venir", "open_all": "Tout déplier", "close_all": "Tout replier", "nores": "Aucune compétition ne correspond à ces filtres.", "raz": "Réinitialiser les filtres",
         "p_up1": "1 match à venir", "p_upn": "{n} matchs à venir", "p_no": "Aucun match annoncé",
         "d_up": "Matchs à venir", "d_last": "Dernier match annoncé", "d_hz": "Horizon", "d_src": "Source", "d_upd": "Mise à jour", "d_lim": "Limite", "d_why": "Calendrier vide",
         "u1": "Calendrier : une fois par nuit. Score : relu chaque minute pendant le match.", "u2": "Calendrier : une fois par nuit. Score pendant le match pour une partie des rencontres seulement.", "u0": "Calendrier et résultats : une fois par nuit. Pas de score pendant le match.",
@@ -10271,7 +10271,7 @@ _COUV_T = {
                 "A date or a time can change after it is announced. “Time TBC” marks games whose time is not set yet.",
                 "Tennis is not followed by the calendar."],
         "list_h": "Competition by competition", "f_sp": "Sport", "f_zn": "Continent", "f_empty": "No upcoming game", "cnt1": "1 competition", "cntn": "{n} competitions",
-        "nores": "No competition matches these filters.", "raz": "Reset filters",
+        "until": "until {d}", "g_e1": "1 with no upcoming game", "g_en": "{n} with no upcoming game", "open_all": "Expand all", "close_all": "Collapse all", "nores": "No competition matches these filters.", "raz": "Reset filters",
         "p_up1": "1 upcoming game", "p_upn": "{n} upcoming games", "p_no": "No game announced",
         "d_up": "Upcoming games", "d_last": "Last announced game", "d_hz": "Horizon", "d_src": "Source", "d_upd": "Updates", "d_lim": "Limit", "d_why": "Empty calendar",
         "u1": "Fixtures: once a night. Score: re-read every minute during the game.", "u2": "Fixtures: once a night. In-play score for some of the games only.", "u0": "Fixtures and results: once a night. No in-play score.",
@@ -10302,7 +10302,7 @@ _COUV_T = {
                 "Una fecha o una hora puede cambiar después de anunciarse. «Hora por confirmar» señala los partidos cuya hora aún no está fijada.",
                 "El tenis no está en el calendario."],
         "list_h": "Competición por competición", "f_sp": "Deporte", "f_zn": "Continente", "f_empty": "Sin partidos por jugar", "cnt1": "1 competición", "cntn": "{n} competiciones",
-        "nores": "Ninguna competición coincide con estos filtros.", "raz": "Restablecer filtros",
+        "until": "hasta el {d}", "g_e1": "1 sin partidos por jugar", "g_en": "{n} sin partidos por jugar", "open_all": "Desplegar todo", "close_all": "Plegar todo", "nores": "Ninguna competición coincide con estos filtros.", "raz": "Restablecer filtros",
         "p_up1": "1 partido por jugar", "p_upn": "{n} partidos por jugar", "p_no": "Ningún partido anunciado",
         "d_up": "Partidos por jugar", "d_last": "Último partido anunciado", "d_hz": "Horizonte", "d_src": "Fuente", "d_upd": "Actualización", "d_lim": "Límite", "d_why": "Calendario vacío",
         "u1": "Calendario: una vez por noche. Marcador: consultado cada minuto durante el partido.", "u2": "Calendario: una vez por noche. Marcador durante el partido solo en una parte de los encuentros.", "u0": "Calendario y resultados: una vez por noche. Sin marcador durante el partido.",
@@ -10333,7 +10333,7 @@ _COUV_T = {
                 "قد يتغير التاريخ أو التوقيت بعد إعلانه. «التوقيت لم يُحدد» تشير إلى المباريات التي لم يُحدد توقيتها بعد.",
                 "التنس غير متابَع في الجدول."],
         "list_h": "مسابقة بمسابقة", "f_sp": "الرياضة", "f_zn": "القارة", "f_empty": "بلا مباريات قادمة", "cnt1": "مسابقة واحدة", "cntn": "{n} مسابقة",
-        "nores": "لا توجد مسابقة تطابق هذه الاختيارات.", "raz": "إعادة ضبط الاختيارات",
+        "until": "حتى {d}", "g_e1": "واحدة بلا مباريات قادمة", "g_en": "{n} بلا مباريات قادمة", "open_all": "فتح الكل", "close_all": "طي الكل", "nores": "لا توجد مسابقة تطابق هذه الاختيارات.", "raz": "إعادة ضبط الاختيارات",
         "p_up1": "مباراة قادمة واحدة", "p_upn": "{n} مباراة قادمة", "p_no": "لا مباريات معلنة",
         "d_up": "المباريات القادمة", "d_last": "آخر مباراة معلنة", "d_hz": "المدى", "d_src": "المصدر", "d_upd": "التحديث", "d_lim": "حدّ", "d_why": "جدول فارغ",
         "u1": "المواعيد: مرة كل ليلة. النتيجة: تُقرأ كل دقيقة أثناء المباراة.", "u2": "المواعيد: مرة كل ليلة. النتيجة أثناء المباراة لجزء من المباريات فقط.", "u0": "المواعيد والنتائج: مرة كل ليلة. لا نتيجة أثناء المباراة.",
@@ -10351,17 +10351,30 @@ _COUV_CSS = """<style>
 .cv-k span{display:block;margin-top:5px;font-size:13.5px;line-height:1.35;color:#E6ECF5}
 .cv-sec{margin:30px 0 0}
 .cv-sec h2{font-size:22px;margin:0 0 6px;color:#14243A}
-.cv-sec h3{font-size:16px;margin:22px 0 8px;color:#14243A}
-.cv-sec h3 small{font-weight:600;color:#56667C;font-size:13.5px}
+.cv-grp{margin:10px 0 0;border:1px solid var(--bd,#DDE4EE);border-radius:16px;background:#fff}
+.cv-grp>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;min-height:56px;padding:10px 14px;border-radius:16px}
+.cv-grp>summary::-webkit-details-marker{display:none}
+.cv-grp>summary:focus-visible{outline:3px solid #F2B544;outline-offset:2px}
+.cv-gt{flex:1;min-width:0}
+.cv-gt h3{font-size:16.5px;line-height:1.25;margin:0;color:#14243A}
+.cv-gs{display:block;margin-top:3px;font-size:13.5px;line-height:1.4;color:#4B5A70}
+.cv-ch{flex:none;width:10px;height:10px;border-inline-end:2px solid #14243A;border-bottom:2px solid #14243A;transform:rotate(45deg);margin-inline-end:6px;transition:transform .15s}
+.cv-grp[open]>summary .cv-ch{transform:rotate(-135deg)}
+.cv-grp[open]>summary{border-bottom:1px solid #EEF1F6;border-radius:16px 16px 0 0}
+.cv-grp .cv-g{padding:12px}
+@media(prefers-reduced-motion:reduce){.cv-ch{transition:none}}
 .cv-p{font-size:14.5px;line-height:1.55;color:#2B3E58;margin:0 0 8px;max-width:72ch}
 .cv-p.n{font-size:13.5px;color:#4B5A70}
 .cv-tw{margin:10px 0 0;border:1px solid var(--bd,#DDE4EE);border-radius:14px;background:#fff;overflow-x:auto}
 .cv-t{width:100%;border-collapse:collapse;font-size:14px;color:#14243A}
 .cv-t caption{caption-side:top;text-align:start;font-weight:800;font-size:15px;padding:11px 12px 7px;color:#14243A}
-.cv-t th,.cv-t td{padding:9px 12px;text-align:start;vertical-align:top;border-top:1px solid #EEF1F6;line-height:1.4}
+.cv-t th,.cv-t td{padding:9px 12px;text-align:start;vertical-align:top;border-top:1px solid #EEF1F6;line-height:1.4;text-transform:none;letter-spacing:0;font-size:14px;color:#14243A}
+.cv-t td,.cv-t td:last-child{font-weight:500}
 .cv-t thead th{font-size:12.5px;font-weight:700;color:#4B5A70}
-.cv-t tbody th{font-weight:700}
-.cv-t .num{text-align:end;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cv-t tbody th{font-weight:700;background:none}
+.cv-t tbody tr:nth-child(even){background:none}
+.cv-t .cv-r{text-align:end;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cv-t thead .cv-r{white-space:normal}
 .cv-lim{margin:8px 0 0;padding-inline-start:20px;font-size:14.5px;line-height:1.55;color:#2B3E58;max-width:72ch}
 .cv-lim li{margin:0 0 6px}
 .cv-f{margin:12px 0 0;display:grid;gap:10px}
@@ -10372,9 +10385,13 @@ _COUV_CSS = """<style>
 .cv-chip.on{background:#14243A;border-color:#14243A;color:#fff}
 .cv-sel{width:100%;max-width:340px;min-height:40px;font:inherit;font-size:15px;font-weight:600;padding:0 10px;border-radius:12px;border:1px solid var(--bd2,#C9D3E1);background:#fff;color:#14243A}
 .cv-chip:focus-visible,.cv-sel:focus-visible,.cv-empty button:focus-visible{outline:3px solid #F2B544;outline-offset:2px}
-.cv-n{margin:12px 0 0;font-weight:800;color:#14243A}
+.cv-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:14px 0 0}
+.cv-n{margin:0;font-weight:800;color:#14243A}
+.cv-all{min-height:40px;padding:0 4px;border:0;background:none;color:#8A5F0B;font:inherit;font-size:14px;font-weight:700;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.cv-all:focus-visible{outline:3px solid #F2B544;outline-offset:2px;border-radius:6px}
+.cv-all[hidden]{display:none}
 .cv-g{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:10px}
-.cv-c{background:#fff;border:1px solid var(--bd,#DDE4EE);border-radius:14px;padding:12px 14px}
+.cv-c{background:#fff;border:1px solid var(--bd,#DDE4EE);border-radius:12px;padding:12px 14px}
 .cv-c.no{background:#F7F9FC;border-style:dashed;border-color:#B5C0D0}
 .cv-h{display:flex;align-items:center;gap:10px}
 .cv-h .clogo{width:40px;height:40px;flex:none}
@@ -10393,7 +10410,8 @@ _COUV_CSS = """<style>
 .cv-empty{margin:12px 0 0;padding:18px;border:1px dashed #B5C0D0;border-radius:14px;background:#fff;color:#2B3E58;font-size:14.5px}
 .cv-empty button{margin-inline-start:8px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid #14243A;background:#14243A;color:#fff;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
 .cv-grp[hidden],.cv-c[hidden],.cv-empty[hidden]{display:none}
-@media(max-width:480px){.cv-t{font-size:13px}.cv-t th,.cv-t td{padding:8px 8px}.cv-k b{font-size:23px}.cv-sel{max-width:none}}
+.cv-mk{display:flex;flex:none}
+@media(max-width:480px){.cv-t th,.cv-t td{padding:8px 8px;font-size:13px}.cv-t thead th{font-size:12px}.cv-k b{font-size:23px}.cv-sel{max-width:none}}
 </style>"""
 def couv_page(lang):
     T = _COUV_T[lang]; es = html.escape
@@ -10411,27 +10429,26 @@ def couv_page(lang):
     for r in R:
         if r["cal"]: srcs[r["src"]] = srcs.get(r["src"], 0) + 1
     def what(sname): return T["what"]["ESPN"] if sname == "ESPN" else T["what"]["mix"] if "+" in sname else T["what"]["x"]
-    srows = "".join(f'<tr><th scope="row">{es(n)}</th><td class="num">{c}</td><td>{es(what(n))}</td></tr>' for n, c in sorted(srcs.items(), key=lambda x: (-x[1], x[0])))
+    srows = "".join(f'<tr><th scope="row">{es(n)}</th><td class="cv-r">{c}</td><td>{es(what(n))}</td></tr>' for n, c in sorted(srcs.items(), key=lambda x: (-x[1], x[0])))
     def agg(key, vals, names):
         out = ""
         for v in vals:
             rr = [r for r in R if r[key] == v]
             if not rr: continue
             last = max((r["d1"] for r in rr if r["d1"]), default=""); hz = max((r["hz"] for r in rr if r["hz"] is not None), default=None)
-            out += (f'<tr><th scope="row">{es(names[v])}</th><td class="num">{len(rr)}</td><td class="num">{num(sum(r["nu"] for r in rr))}</td>'
-                    f'<td class="num">{dmy(last)}</td><td class="num">{es(days(hz))}</td></tr>')
+            out += (f'<tr><th scope="row">{es(names[v])}</th><td class="cv-r">{len(rr)}</td><td class="cv-r">{num(sum(r["nu"] for r in rr))}</td>'
+                    f'<td class="cv-r">{dmy(last)}</td><td class="cv-r">{es(days(hz))}</td></tr>')
         return out
     def table(cap, first, body):
-        return (f'<div class="cv-tw"><table class="cv-t"><caption>{es(cap)}</caption><thead><tr><th scope="col">{es(first)}</th><th scope="col" class="num">{es(T["th_nc"])}</th>'
-                f'<th scope="col" class="num">{es(T["th_up"])}</th><th scope="col" class="num">{es(T["th_last"])}</th><th scope="col" class="num">{es(T["th_hz"])}</th></tr></thead><tbody>{body}</tbody></table></div>')
+        return (f'<div class="cv-tw"><table class="cv-t"><caption>{es(cap)}</caption><thead><tr><th scope="col">{es(first)}</th><th scope="col" class="cv-r">{es(T["th_nc"])}</th>'
+                f'<th scope="col" class="cv-r">{es(T["th_up"])}</th><th scope="col" class="cv-r">{es(T["th_last"])}</th><th scope="col" class="cv-r">{es(T["th_hz"])}</th></tr></thead><tbody>{body}</tbody></table></div>')
     def card(r):
         nm = calx_names(r["fr"])[lang]
         pill = T["p_no"] if not r["nu"] else T["p_up1"] if r["nu"] == 1 else T["p_upn"].format(n=num(r["nu"]))
         def row(k, v, wide=False):
             cls = ' class="w"' if wide else ""
             return f'<div{cls}><dt>{es(T[k])}</dt><dd>{es(v)}</dd></div>'
-        dl = row("d_up", num(r["nu"]))
-        if r["nu"]: dl += row("d_last", dmy(r["d1"])) + row("d_hz", days(r["hz"]))
+        dl = row("d_last", dmy(r["d1"])) + row("d_hz", days(r["hz"])) if r["nu"] else ""
         if r["src"]: dl += row("d_src", r["src"])
         dl += row("d_upd", T["u1"] if r["lv"] == 1 else T["u2"] if r["lv"] == 2 else T["u0"], True)
         lim = []
@@ -10442,22 +10459,27 @@ def couv_page(lang):
         go = (f'<a class="cv-go" href="{CALX_SLUG[lang]}?c={r["k"]}" rel="nofollow" aria-label="{es(T["golab"].format(c=nm))}">{es(T["go"])} <span aria-hidden="true">→</span></a>'
               if r["cal"] and r["nu"] else "")
         return (f'<li class="cv-c{"" if r["nu"] else " no"}" data-s="{r["s"]}" data-z="{r["z"]}" data-e="{0 if r["nu"] else 1}">'
-                f'<div class="cv-h">{comp_mark(r["fr"], r["fl"])}<b>{es(nm)}</b></div><span class="cv-st">{es(pill)}</span><dl>{dl}</dl>{go}</li>')
+                f'<div class="cv-h"><span class="cv-mk" aria-hidden="true">{comp_mark(r["fr"], r["fl"])}</span><b>{es(nm)}</b></div><span class="cv-st">{es(pill)}</span><dl>{dl}</dl>{go}</li>')
     groups = ""
     for sp in _COUV_SPORTS:
         for z in (_COUV_ZONES if sp == "foot" else (None,)):
             rr = [r for r in R if r["s"] == sp and (z is None or r["z"] == z)]
             if not rr: continue
             ttl = T["sp"][sp] + (" · " + T["zn"][z] if z else "")
-            groups += (f'<section class="cv-grp"><h3>{es(ttl)} <small>({len(rr)})</small></h3>'
-                       f'<ul class="cv-g">{"".join(card(r) for r in rr)}</ul></section>')
+            gu = sum(r["nu"] for r in rr); gl = max((r["d1"] for r in rr if r["d1"]), default=""); ge = sum(1 for r in rr if not r["nu"])
+            bits = [T["cnt1"] if len(rr) == 1 else T["cntn"].format(n=len(rr))]
+            bits.append((T["p_up1"] if gu == 1 else T["p_upn"].format(n=num(gu))) + " " + T["until"].format(d=dmy(gl)) if gu else T["p_no"])
+            if ge and gu: bits.append(T["g_e1"] if ge == 1 else T["g_en"].format(n=ge))
+            groups += (f'<details class="cv-grp"><summary><span class="cv-gt"><h3>{es(ttl)}</h3><span class="cv-gs">{es(" · ".join(bits))}</span></span><span class="cv-ch" aria-hidden="true"></span></summary>'
+                       f'<ul class="cv-g">{"".join(card(r) for r in rr)}</ul></details>')
     sps = [s_ for s_ in _COUV_SPORTS if any(r["s"] == s_ for r in R)]; zns = [z for z in _COUV_ZONES if any(r["z"] == z for r in R)]
     chips = "".join(f'<button type="button" class="cv-chip{" on" if k == "all" else ""}" data-sp="{k}" aria-pressed="{"true" if k == "all" else "false"}">{es(T["sp"][k])}</button>' for k in ["all"] + sps)
     opts = "".join(f'<option value="{"" if k == "all" else k}">{es(T["zn"][k])}</option>' for k in ["all"] + zns)
     filt = (f'<div class="cv-f" hidden><div class="cv-row" role="group" aria-label="{es(T["f_sp"])}">{chips}</div>'
             f'<label>{es(T["f_zn"])}<select class="cv-sel" id="cvz">{opts}</select></label>'
             f'<div class="cv-row"><button type="button" class="cv-chip" id="cve" aria-pressed="false">{es(T["f_empty"])}</button></div></div>'
-            f'<p class="cv-n" aria-live="polite" data-1="{es(T["cnt1"])}" data-n="{es(T["cntn"])}">{es(T["cnt1"] if len(R) == 1 else T["cntn"].format(n=len(R)))}</p>'
+            f'<div class="cv-bar"><p class="cv-n" aria-live="polite" data-1="{es(T["cnt1"])}" data-n="{es(T["cntn"])}">{es(T["cnt1"] if len(R) == 1 else T["cntn"].format(n=len(R)))}</p>'
+            f'<button type="button" class="cv-all" id="cva" aria-expanded="false" data-o="{es(T["open_all"])}" data-c="{es(T["close_all"])}" hidden>{es(T["open_all"])}</button></div>'
             f'<p class="cv-empty" hidden>{es(T["nores"])} <button type="button" id="cvr">{es(T["raz"])}</button></p>')
     navf = {"fr": lambda: nav_fr(en=COUV_SLUG["en"], es=COUV_SLUG["es"], ar=COUV_SLUG["ar"]), "en": lambda: nav_en(fr=COUV_SLUG["fr"], es=COUV_SLUG["es"], ar=COUV_SLUG["ar"]),
             "es": lambda: nav_es(fr=COUV_SLUG["fr"], en=COUV_SLUG["en"], ar=COUV_SLUG["ar"]), "ar": lambda: nav_ar(fr=COUV_SLUG["fr"], en=COUV_SLUG["en"], es=COUV_SLUG["es"])}[lang]()
@@ -10477,7 +10499,7 @@ def couv_page(lang):
 <section class="cv-sec"><h2>{es(T["upd_h"])}</h2>
 <p class="cv-p">{es(T["upd_p"].format(d=majs))}</p><p class="cv-p n">{es(T["upd_n"])}</p></section>
 <section class="cv-sec"><h2>{es(T["src_h"])}</h2>
-<div class="cv-tw"><table class="cv-t"><caption>{es(T["src_c"])}</caption><thead><tr><th scope="col">{es(T["th_src"])}</th><th scope="col" class="num">{es(T["th_nc"])}</th><th scope="col">{es(T["th_what"])}</th></tr></thead><tbody>{srows}</tbody></table></div>
+<div class="cv-tw"><table class="cv-t"><caption>{es(T["src_c"])}</caption><thead><tr><th scope="col">{es(T["th_src"])}</th><th scope="col" class="cv-r">{es(T["th_nc"])}</th><th scope="col">{es(T["th_what"])}</th></tr></thead><tbody>{srows}</tbody></table></div>
 <p class="cv-p n" style="margin-top:8px">{es(T["src_n"])}</p>
 {table(T["sp_c"], T["th_sp"], agg("s", _COUV_SPORTS, T["sp"]))}
 {table(T["zn_c"], T["th_zn"], agg("z", _COUV_ZONES, T["zn"]))}</section>
@@ -10487,14 +10509,17 @@ def couv_page(lang):
 {groups}</section>
 </main>
 {foot}
-<script>(function(){{var R=document.getElementById("cv");if(!R)return;var F=R.querySelector(".cv-f"),S={{sp:"all",z:"",e:false}},N=R.querySelector(".cv-n"),E=R.querySelector(".cv-empty"),Z=document.getElementById("cvz"),B=document.getElementById("cve");
-function go(){{var n=0;[].forEach.call(R.querySelectorAll(".cv-grp"),function(g){{var v=0;[].forEach.call(g.querySelectorAll(".cv-c"),function(c){{var ok=(S.sp==="all"||c.getAttribute("data-s")===S.sp)&&(!S.z||c.getAttribute("data-z")===S.z)&&(!S.e||c.getAttribute("data-e")==="1");c.hidden=!ok;if(ok)v++;}});g.hidden=!v;n+=v;}});
-N.textContent=n===1?N.getAttribute("data-1"):N.getAttribute("data-n").replace("{{n}}",n);E.hidden=n>0;
+<script>(function(){{var R=document.getElementById("cv");if(!R)return;var F=R.querySelector(".cv-f"),S={{sp:"all",z:"",e:false}},N=R.querySelector(".cv-n"),E=R.querySelector(".cv-empty"),Z=document.getElementById("cvz"),B=document.getElementById("cve"),A=document.getElementById("cva"),G=[].slice.call(R.querySelectorAll(".cv-grp"));
+function all(o){{G.forEach(function(g){{g.open=o;}});sync();}}
+function sync(){{var o=G.some(function(g){{return !g.hidden&&g.open;}});A.setAttribute("aria-expanded",o?"true":"false");A.textContent=A.getAttribute(o?"data-c":"data-o");}}
+function go(){{var n=0,f=S.sp!=="all"||!!S.z||S.e;G.forEach(function(g){{var v=0;[].forEach.call(g.querySelectorAll(".cv-c"),function(c){{var ok=(S.sp==="all"||c.getAttribute("data-s")===S.sp)&&(!S.z||c.getAttribute("data-z")===S.z)&&(!S.e||c.getAttribute("data-e")==="1");c.hidden=!ok;if(ok)v++;}});g.hidden=!v;g.open=f&&v>0;n+=v;}});
+N.textContent=n===1?N.getAttribute("data-1"):N.getAttribute("data-n").replace("{{n}}",n);E.hidden=n>0;A.hidden=!n;
 [].forEach.call(F.querySelectorAll("[data-sp]"),function(b){{var on=b.getAttribute("data-sp")===S.sp;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on?"true":"false");}});
-B.classList.toggle("on",S.e);B.setAttribute("aria-pressed",S.e?"true":"false");Z.value=S.z;}}
+B.classList.toggle("on",S.e);B.setAttribute("aria-pressed",S.e?"true":"false");Z.value=S.z;sync();}}
 F.addEventListener("click",function(ev){{var b=ev.target.closest&&ev.target.closest("[data-sp]");if(b){{S.sp=b.getAttribute("data-sp");go();}}}});
 Z.addEventListener("change",function(){{S.z=Z.value;go();}});B.addEventListener("click",function(){{S.e=!S.e;go();}});
-document.getElementById("cvr").addEventListener("click",function(){{S={{sp:"all",z:"",e:false}};go();}});F.hidden=false;}})();</script>"""
+A.addEventListener("click",function(){{all(A.getAttribute("aria-expanded")!=="true");}});G.forEach(function(g){{g.addEventListener("toggle",sync);}});
+document.getElementById("cvr").addEventListener("click",function(){{S={{sp:"all",z:"",e:false}};go();}});F.hidden=false;A.hidden=false;}})();</script>"""
 for _lg in ("fr", "en", "es", "ar"):
     open(os.path.join(OUT, COUV_SLUG[_lg]), "w", encoding="utf-8").write(couv_page(_lg)); written.append(COUV_SLUG[_lg]); NEW_PAGES.append(COUV_SLUG[_lg])
 def gains_page(lang):
