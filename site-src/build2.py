@@ -10027,7 +10027,7 @@ _CALX_CSS = """<style>
 .cx-scb{display:none;position:absolute;top:50%;width:34px;height:34px;margin-top:-17px;padding:0 0 3px;border-radius:50%;border:1px solid var(--bd2,#C9D3E1);background:#fff;color:#14243A;font:inherit;font-size:22px;font-weight:700;line-height:1;box-shadow:0 1px 5px rgba(20,36,58,.22);cursor:pointer;z-index:1}
 .cx-scb.l{left:0}.cx-scb.r{right:0}
 .cx-sc.ov-l>.cx-scb.l,.cx-sc.ov-r>.cx-scb.r{display:block}
-.cx-sc>.cx-days+.cx-scb,.cx-sc>.cx-days~.cx-scb{margin-top:-20px}
+.cx-sc>.cx-days~.cx-scb{margin-top:-20px}
 .cx-sc.ov-r>div{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 56px),transparent)}
 .cx-sc.ov-l>div{-webkit-mask-image:linear-gradient(to left,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(to left,#000 calc(100% - 56px),transparent)}
 .cx-sc.ov-l.ov-r>div{-webkit-mask-image:linear-gradient(to right,transparent,#000 56px,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(to right,transparent,#000 56px,#000 calc(100% - 56px),transparent)}
