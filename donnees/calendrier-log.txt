@@ -1,4 +1,4 @@
-Calendrier 2026-12-22 04:28 UTC
+Calendrier 2026-12-22 04:59 UTC
 Éliminatoires CAN 2027                48 a venir (48 pronostics) · 0 termines · prochain 2027-03-24 19:00 · dernier 2027-03-28 19:00
 Ligue des nations UEFA                24 a venir (24 pronostics) · 0 termines · prochain 2027-03-25 18:00 · dernier 2027-03-30 19:45
    Matchs amicaux : 1 match(s) reporte(s) ou annule(s) signale(s)
@@ -94,7 +94,7 @@ Ligue des champions AFC               33 a venir (33 pronostics) · 16 termines 
 Indian Super League                   96 a venir (96 pronostics) · 21 termines · prochain 2026-12-22 12:30 · dernier 2027-04-18 15:00
 A-League                             110 a venir (110 pronostics) · 16 termines · prochain 2026-12-26 09:40 · dernier 2027-05-09 06:00
 NBA                                  380 a venir (380 pronostics) · 77 termines · prochain 2026-12-22 04:00 · dernier 2027-02-10 04:30
-NHL                                  380 a venir (380 pronostics) · 74 termines · prochain 2026-12-22 03:00 · dernier 2027-02-20 18:30
+NHL                                  380 a venir (380 pronostics) · 75 termines · prochain 2026-12-22 04:00 · dernier 2027-02-20 19:30
 MLB                                  380 a venir (380 pronostics) · 0 termines · prochain 2027-03-25 01:10 · dernier 2027-04-23 23:40
 NFL                                   48 a venir (48 pronostics) · 30 termines · prochain 2026-12-25 02:15 · dernier 2027-01-10 06:00
 TOTAL 8450 matchs a venir · 1794 Ko
