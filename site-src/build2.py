@@ -8273,7 +8273,8 @@ def cal_row(e, lang, comp=None):
     if e.get("x"):     # reporte / annule (source officielle) : ni pronostic ni score
         lab = _CAL_X.get(lang, _CAL_X["en"]).get(e["x"], e["x"])
         sub = (es(comp if lang == "fr" else COMP_L.get(comp, {}).get("en", CAL.get(comp, {}).get("en", comp))) + " · " if comp else "") + (es(e["r"]) + " · " if e.get("r") else "")
-        sub += "nouvelle date à confirmer par la ligue" if lang == "fr" else "new date to be confirmed by the league"
+        if e["x"] in ("ppd", "sus"): sub += "nouvelle date à confirmer par la ligue" if lang == "fr" else "new date to be confirmed by the league"
+        else: sub += "selon la source officielle du calendrier" if lang == "fr" else "according to the official fixture source"
         return (f'<div class="calr calx"><span class="calt">{_cal_when(e, lang)}</span><span class="calm"><b>{es(_cal_tn(e, "h", lang))} – {es(_cal_tn(e, "a", lang))}</b>'
                 f'<small>{sub}</small></span><span class="calc"><span class="calxb">{lab}</span></span></div>')
     teams = f'{es(_cal_tn(e, "h", lang))} – {es(_cal_tn(e, "a", lang))}'
