@@ -7663,7 +7663,7 @@ def match_page_ar(m):
     b = m["bk"]
     e1, e2 = _team_l(m["equipe1"], "ar"), _team_l(m["equipe2"], "ar")
     comp = COMP_L.get(m.get("competition", ""), {}).get("ar", m.get("competition") or "كرة القدم")
-    pick = m.get("pronostic_ar") or m["pronostic"]
+    pick = pick_l(m, "ar")
     d = m["dt"]
     when = f'{_JOURS_L["ar"][d.weekday()]} {d.day} {_MOIS_AR[d.month-1]} {d.year}'
     title = f'توقع مباراة {e1} و{e2} ({d:%d/%m}) | كوزين مارك'
@@ -7678,7 +7678,7 @@ def match_page_ar(m):
     ev["name"] = f"{e1} ضد {e2}"
     others = [x for x in MATCHS if x.get("slug_ar") and x is not m][:4]
     _pb = proba_html(m, "ar", e1, e2, pick, f'{when}، الساعة {d:%H:%M}')
-    oth = "".join(f'<li><a href="{x["slug_ar"]}.html">{html.escape(_team_l(x["equipe1"], "ar"))} ضد {html.escape(_team_l(x["equipe2"], "ar"))}</a>: {html.escape(x.get("pronostic_ar") or x["pronostic"])}</li>' for x in others)
+    oth = "".join(f'<li><a href="{x["slug_ar"]}.html">{html.escape(_team_l(x["equipe1"], "ar"))} ضد {html.escape(_team_l(x["equipe2"], "ar"))}</a>: {html.escape(pick_l(x, "ar"))}</li>' for x in others)
     return head(html.escape(title), html.escape(desc), canon, extra=f'<script type="application/ld+json">{json.dumps(ev, ensure_ascii=False)}</script>',
                 nav=nav_ar(fr=f'{m["slug"]}.html', en=f'{m.get("slug_en") or "predictions"}.html', es="pronosticos.html"), lang="ar",
                 alternates=(f'{BASE}/{m["slug"]}.html', f'{BASE}/{m["slug_en"]}.html', None, canon), image=match_og_image(m)) + f"""
@@ -7796,12 +7796,142 @@ def _team_l(t, lang):
     if lang == "ar" and t in TEAM_AR: return TEAM_AR[t]
     return TEAM_L.get(t, {}).get(lang) or TEAM_L.get(t, {}).get("en", t)
 
+# --- Pronostics en arabe (cartes, pages AR) : traduction des marchés à la construction, sans toucher matchs.txt ---
+_TEAM_AR_PLUS = {
+ "1. FC Union Berlin": "يونيون برلين", "Union Berlin": "يونيون برلين", "AS Monaco": "موناكو", "Monaco": "موناكو", "Anderlecht": "أندرلخت",
+ "Atalanta": "أتالانتا", "Athletic Club": "أتلتيك بلباو", "Augsburg": "أوغسبورغ", "Bayer Leverkusen": "باير ليفركوزن", "Besiktas": "بشكتاش",
+ "Bologna": "بولونيا", "Borussia Mönchengladbach": "بوروسيا مونشنغلادباخ", "Mönchengladbach": "بوروسيا مونشنغلادباخ", "Bournemouth": "بورنموث",
+ "Brest": "بريست", "Coventry City": "كوفنتري سيتي", "Deportivo": "ديبورتيفو لاكورونيا", "Eintracht Frankfurt": "آينتراخت فرانكفورت",
+ "Elche": "إلتشي", "Frosinone": "فروزينوني", "Genoa": "جنوى", "Hull City": "هال سيتي", "Internazionale": "إنتر ميلان", "Inter": "إنتر ميلان",
+ "Lazio": "لاتسيو", "Lecce": "ليتشي", "Lincoln Red Imps": "لينكولن ريد إمبس", "Monza": "مونزا", "Málaga": "ملقة", "Napoli": "نابولي",
+ "OFI Crète": "أوفي كريت", "OFI Crete": "أوفي كريت", "Osasuna": "أوساسونا", "Paris FC": "باريس إف سي", "Paris Saint-Germain": "باريس سان جيرمان",
+ "Real Sociedad": "ريال سوسيداد", "TSG Hoffenheim": "هوفنهايم", "Torino": "تورينو", "Troyes": "تروا", "Valencia": "فالنسيا",
+ "VfB Stuttgart": "شتوتغارت", "Viktoria Plzen": "فيكتوريا بلزن", "Werder Bremen": "فيردر بريمن", "Como": "كومو", "Sunderland": "سندرلاند",
+ "Leeds United": "ليدز يونايتد", "Crystal Palace": "كريستال بالاس", "Brentford": "برينتفورد", "Fulham": "فولهام", "Everton": "إيفرتون",
+ "Newcastle": "نيوكاسل", "Nottingham Forest": "نوتنغهام فورست", "Tottenham Hotspur": "توتنهام هوتسبير", "Brighton & Hove Albion": "برايتون",
+ "Sevilla": "إشبيلية", "Real Betis": "ريال بيتيس", "Villarreal": "فياريال", "Getafe": "خيتافي", "Celta Vigo": "سيلتا فيغو", "Espanyol": "إسبانيول",
+ "Alavés": "ألافيس", "Girona": "جيرونا", "Mallorca": "مايوركا", "Rayo Vallecano": "رايو فاييكانو", "Levante": "ليفانتي", "Real Oviedo": "ريال أوفييدو",
+ "Lille": "ليل", "Lyon": "ليون", "Nice": "نيس", "Lens": "لانس", "Strasbourg": "ستراسبورغ", "Toulouse": "تولوز", "Stade Rennais": "رين",
+ "Angers": "أنجيه", "Le Havre AC": "لوهافر", "AJ Auxerre": "أوكسير", "Lorient": "لوريان", "Le Mans": "لومان", "Fiorentina": "فيورنتينا",
+ "Udinese": "أودينيزي", "Cagliari": "كالياري", "Sassuolo": "ساسولو", "Parma": "بارما", "Venezia": "فينيسيا", "AS Roma": "روما", "Mainz": "ماينز",
+ "Freiburg": "فرايبورغ", "Hamburg SV": "هامبورغ", "Cologne": "كولن", "Schalke 04": "شالكه", "Paderborn 07": "بادربورن", "Benfica": "بنفيكا",
+ "Porto": "بورتو", "Sporting CP": "سبورتنغ لشبونة", "Braga": "براغا", "Celtic": "سلتيك", "Galatasaray": "غلطة سراي", "Fenerbahce": "فنربخشة",
+ "Olympiacos": "أولمبياكوس", "Panathinaikos": "باناثينايكوس", "Feyenoord Rotterdam": "فينورد", "Ajax Amsterdam": "أياكس", "Club Brugge": "كلوب بروج",
+ "Shakhtar Donetsk": "شاختار دونيتسك", "Red Star Belgrade": "النجم الأحمر", "Dinamo Zagreb": "دينامو زغرب", "Slavia Prague": "سلافيا براغ",
+ "Sparta Prague": "سبارتا براغ", "RB Salzburg": "سالزبورغ", "Trabzonspor": "طرابزون سبور", "Tenerife": "تينيريفي", "Granada": "غرناطة",
+ "Eibar": "إيبار", "Sabadell": "ساباديل", "CD Sabadell": "ساباديل", "Castellón": "كاستيلون", "Sporting Gijón": "سبورتينغ خيخون", "Burgos": "بورغوس",
+ "Almería": "ألميريا", "Cádiz": "قادش", "Racing Santander": "راسينغ سانتاندير", "Albacete": "ألباسيتي", "Las Palmas": "لاس بالماس", "Ceuta": "سبتة",
+ "Boston Celtics": "بوسطن سلتيكس", "Brooklyn Nets": "بروكلين نتس", "Chicago Bulls": "شيكاغو بولز", "Cleveland Cavaliers": "كليفلاند كافالييرز",
+ "Detroit Pistons": "ديترويت بيستونز", "Houston Rockets": "هيوستن روكتس", "Indiana Pacers": "إنديانا بيسرز", "LA Clippers": "لوس أنجلوس كليبرز",
+ "Los Angeles Lakers": "لوس أنجلوس ليكرز", "Memphis Grizzlies": "ممفيس غريزليز", "Miami Heat": "ميامي هيت", "Milwaukee Bucks": "ميلووكي باكس",
+ "Minnesota Timberwolves": "مينيسوتا تمبروولفز", "New Orleans Pelicans": "نيو أورلينز بيليكانز", "Oklahoma City Thunder": "أوكلاهوما سيتي ثاندر",
+ "Orlando Magic": "أورلاندو ماجيك", "Philadelphia 76ers": "فيلادلفيا سفنتي سيكسرز", "Sacramento Kings": "ساكرامنتو كينغز",
+ "San Antonio Spurs": "سان أنطونيو سبيرز", "Toronto Raptors": "تورونتو رابتورز", "Utah Jazz": "يوتا جاز", "Washington Wizards": "واشنطن ويزاردز",
+ "Dallas Mavericks": "دالاس مافريكس", "Denver Nuggets": "دنفر ناغتس", "Golden State Warriors": "غولدن ستايت ووريورز", "New York Knicks": "نيويورك نيكس",
+ "Phoenix Suns": "فينيكس صنز", "Portland Trail Blazers": "بورتلاند ترايل بليزرز", "Atlanta Hawks": "أتلانتا هوكس", "Charlotte Hornets": "شارلوت هورنتس",
+ "Vegas Golden Knights": "فيغاس غولدن نايتس", "Minnesota Wild": "مينيسوتا وايلد", "Dallas Stars": "دالاس ستارز", "Nashville Predators": "ناشفيل بريداتورز",
+ "Florida Panthers": "فلوريدا بانثرز", "Colorado Avalanche": "كولورادو أفالانش", "Carolina Hurricanes": "كارولينا هوريكينز", "New York Rangers": "نيويورك رينجرز",
+ "Cameroun": "الكاميرون", "Sénégal": "السنغال", "Ghana": "غانا", "Bénin": "بنين", "Guinée": "غينيا", "Zambie": "زامبيا", "Mozambique": "موزمبيق",
+ "Gabon": "الغابون", "Égypte": "مصر", "Angola": "أنغولا", "Nigeria": "نيجيريا", "Côte d'Ivoire": "كوت ديفوار", "Guinée-Bissau": "غينيا بيساو",
+ "Afrique du Sud": "جنوب أفريقيا", "Tunisie": "تونس", "RD Congo": "الكونغو الديمقراطية", "Algérie": "الجزائر", "Ouganda": "أوغندا", "Congo": "الكونغو",
+ "Cap-Vert": "الرأس الأخضر", "Burkina Faso": "بوركينا فاسو", "Mali": "مالي", "Maroc": "المغرب", "Zimbabwe": "زيمبابوي", "Namibie": "ناميبيا",
+ "Soudan": "السودان", "Somalie": "الصومال", "Centrafrique": "أفريقيا الوسطى", "Érythrée": "إريتريا", "Burundi": "بوروندي", "Éthiopie": "إثيوبيا",
+ "Lesotho": "ليسوتو", "Malawi": "مالاوي", "Soudan du Sud": "جنوب السودان", "Tanzanie": "تنزانيا", "Gambie": "غامبيا", "Madagascar": "مدغشقر",
+ "Kenya": "كينيا", "Libye": "ليبيا", "Sierra Leone": "سيراليون", "Togo": "توغو", "Botswana": "بوتسوانا", "Comores": "جزر القمر", "Liberia": "ليبيريا",
+ "Mauritanie": "موريتانيا", "Rwanda": "رواندا", "Niger": "النيجر", "Guinée équatoriale": "غينيا الاستوائية", "France": "فرنسا", "Espagne": "إسبانيا",
+ "Angleterre": "إنجلترا", "Allemagne": "ألمانيا", "Pays-Bas": "هولندا", "Belgique": "بلجيكا", "Italie": "إيطاليا", "Croatie": "كرواتيا",
+ "Tchéquie": "التشيك", "Turquie": "تركيا", "Portugal": "البرتغال", "Pays de Galles": "ويلز", "Suisse": "سويسرا", "Écosse": "اسكتلندا",
+ "Danemark": "الدنمارك", "Norvège": "النرويج", "Suède": "السويد", "Pologne": "بولندا", "Autriche": "النمسا", "Israël": "إسرائيل", "Hongrie": "المجر",
+ "Irlande du Nord": "أيرلندا الشمالية", "Irlande": "أيرلندا", "Kosovo": "كوسوفو", "Ukraine": "أوكرانيا", "Géorgie": "جورجيا", "Grèce": "اليونان",
+ "Serbie": "صربيا", "Slovénie": "سلوفينيا", "Macédoine du Nord": "مقدونيا الشمالية", "Bosnie-Herzégovine": "البوسنة والهرسك", "Roumanie": "رومانيا",
+ "Malte": "مالطا", "Gibraltar": "جبل طارق", "Islande": "آيسلندا", "Luxembourg": "لوكسمبورغ", "Lituanie": "ليتوانيا", "Liechtenstein": "ليختنشتاين",
+ "Estonie": "إستونيا", "Bulgarie": "بلغاريا", "Kazakhstan": "كازاخستان", "Slovaquie": "سلوفاكيا", "Finlande": "فنلندا", "Saint-Marin": "سان مارينو",
+ "Îles Féroé": "جزر فارو", "Moldavie": "مولدوفا", "Albanie": "ألبانيا", "Biélorussie": "بيلاروسيا", "Arménie": "أرمينيا", "Lettonie": "لاتفيا",
+ "Ferencvaros": "فرنتسفاروش", "AZ Alkmaar": "ألكمار", "Pafos": "بافوس", "SK Brann": "بران", "CSU Craiova": "كرايوفا", "Real Sociedad II": "ريال سوسيداد ب",
+ "Monténégro": "الجبل الأسود", "Chypre": "قبرص"}
+for _k, _v in _TEAM_AR_PLUS.items():
+    TEAM_AR.setdefault(_k, _v)
+
+def _pk_norm(x):
+    x = unicodedata.normalize("NFKD", x).encode("ascii", "ignore").decode().lower()
+    x = re.sub(r"^(le |la |les |l')", "", x.strip())
+    return re.sub(r"[^a-z0-9]+", " ", x).strip()
+
+_PK_ALIAS = {"atletico de madrid": "atletico madrid", "barca": "barcelone", "om": "marseille", "inter": "inter", "psg": "psg", "bayern": "bayern munich", "atletico": "atletico madrid"}
+
+def _pk_team(x, m):
+    nx = _PK_ALIAS.get(_pk_norm(x), _pk_norm(x))
+    if not nx: return None
+    for eq in (m.get("equipe1", ""), m.get("equipe2", "")):
+        if not eq: continue
+        names = {_pk_norm(eq), _pk_norm(TEAM_L.get(eq, {}).get("en", eq)), _pk_norm(TEAM_L.get(eq, {}).get("es", eq))}
+        for n in names:
+            if nx == n or (len(nx) >= 3 and (re.search(r"\b" + re.escape(nx) + r"\b", n) or re.search(r"\b" + re.escape(n) + r"\b", nx))):
+                return eq
+    return None
+
+def _pk_num(n):
+    return n.replace(",", ".")
+
+_PK_ART = r"(?:de la |de l'|de l’|du |des |de |d'|d’)"
+
+def pick_ar_auto(m):
+    p = re.sub(r"\s+", " ", (m.get("pronostic") or "").replace("\u00a0", " ")).strip()
+    N = r"(\d+(?:[.,]\d+)?)"
+    def T(x):
+        eq = _pk_team(x, m)
+        return _team_l(eq, "ar") if eq else None
+    r = re.match(rf"^(Plus|Moins) de {N} (buts?|points)(?: dans le match)?$", p, re.I)
+    if r:
+        unit = "نقطة" if r.group(3).lower().startswith("point") else "هدف"
+        return f'{"أكثر" if r.group(1).lower() == "plus" else "أقل"} من {_pk_num(r.group(2))} {unit} في المباراة'
+    if re.match(r"^Les deux équipes marquent$", p, re.I): return "كلا الفريقين يسجل"
+    for rx in (rf"^Victoire {_PK_ART}(.+?) et plus de {N} buts?$", rf"^(.+?) gagnen?t? et plus de {N} buts?$"):
+        r = re.match(rx, p)
+        if r:
+            t = T(r.group(1))
+            return f"فوز {t} وأكثر من {_pk_num(r.group(2))} هدف" if t else None
+    for rx in (rf"^Victoire {_PK_ART}(.+)$", r"^(.+?) gagnen?t?$"):
+        r = re.match(rx, p)
+        if r:
+            t = T(r.group(1))
+            return f"فوز {t}" if t else None
+    r = re.match(r"^(.+?) ou (?:match )?nul à la mi-temps$", p)
+    if r:
+        t = T(r.group(1)); return f"{t} أو التعادل في الشوط الأول" if t else None
+    r = re.match(r"^(.+?) ou (?:match )?nul$", p)
+    if r:
+        t = T(r.group(1)); return f"{t} أو التعادل" if t else None
+    r = re.match(rf"^(.+?) marque au moins (un|{N}) buts?$", p)
+    if r:
+        t = T(r.group(1))
+        if not t: return None
+        n = r.group(2)
+        if n in ("un", "1"): return f"{t} يسجل هدفًا على الأقل"
+        if n == "2": return f"{t} يسجل هدفين أو أكثر"
+        return f"{t} يسجل {_pk_num(n)} أهداف على الأقل"
+    r = re.match(rf"^(.+?) marque plus de {N} buts$", p)
+    if r:
+        t = T(r.group(1)); return f"{t} يسجل أكثر من {_pk_num(r.group(2))} هدف" if t else None
+    r = re.match(rf"^(.+?) plus de {N} points$", p)
+    if r:
+        t = T(r.group(1)); return f"{t} يسجل أكثر من {_pk_num(r.group(2))} نقطة" if t else None
+    r = re.match(r"^(.+?) ([+-]\d+(?:[.,]\d+)?) points \(handicap\)$", p)
+    if r:
+        t = T(r.group(1)); return f"{t} \u200e{_pk_num(r.group(2))}\u200f نقطة (هانديكاب)" if t else None
+    return None
+
+def pick_l(m, lang):
+    if lang == "fr": return m["pronostic"]
+    if lang == "ar": return m.get("pronostic_ar") or pick_ar_auto(m) or m.get("pronostic_en") or m["pronostic"]
+    return m.get("pronostic_" + lang) or m.get("pronostic_en") or m["pronostic"]
+
 def match_card_l(m, lang):
     L = AN_L[lang]
     res = {"gagne": "win", "gagné": "win", "perdu": "lose", "rembourse": "void", "remboursé": "void"}.get(m.get("resultat", "").lower())
     status = f'<span class="mstatus {res}">{L[res]}</span>' if res else f'<span class="mstatus soon">{L["soon"]}</span>'
     comp = COMP_L.get(m.get("competition", ""), {}).get(lang, m.get("competition", "Football"))
-    pick = m.get("pronostic_" + lang) or m["pronostic"]
+    pick = pick_l(m, lang)
     cote = f'<b>@{html.escape(m["cote"])}</b>' if m.get("cote") else ""
     d = m["dt"]
     when = lt_card(d, lang)
@@ -7923,7 +8053,7 @@ def _arc_row(m, lang):
         L = AN_L[lang]; r = {"gagne": "win", "gagné": "win", "perdu": "lose", "rembourse": "void", "remboursé": "void"}.get(m.get("resultat", "").lower())
         lab, cls = (L[r], r) if r else ("—", "soon")
         teams = f'{html.escape(_team_l(m["equipe1"], lang))} – {html.escape(_team_l(m["equipe2"], lang))}'
-        pick = m.get("pronostic_" + lang) or m["pronostic"]
+        pick = pick_l(m, lang)
         href = (f'{m["slug_en"]}.html' if lang == "en" and m.get("slug_en") else f'{m["slug_ar"]}.html' if lang == "ar" and m.get("slug_ar") else f'{m["slug"]}.html')
     return f'<li><a href="{href}"><b>{teams}</b> <span>{html.escape(pick)}{(" @" + html.escape(m["cote"])) if m.get("cote") else ""} · <i class="mstatus {cls}">{lab}</i></span></a></li>'
 
