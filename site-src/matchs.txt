@@ -10827,6 +10827,7 @@ pronostic_en: Over 1.5 goals
 pronostic_es: Más de 1,5 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 42-27-31
 score: 2-1
 analyse_en: Kick-off Monday 21 December: 21:00 in Douala and Lagos, 20:00 in London, Accra and Dakar.
@@ -10834,11 +10835,13 @@ Chelsea are 9th (7-2-6) with 30 goals scored and 27 conceded in 15 games, recent
 Both sides score and concede around 2 goals per game, and the bookmakers set the total at 2.5 goals: at least 2 goals is the safest angle.
 My pick: Over 1.5 goals. Bigger odds: Over 2.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Chelsea 0-2 Aston Villa. Prediction won ✅.
 analyse: Coup d'envoi lundi 21 décembre : 21h à Douala, 20h à Londres, Abidjan et Dakar.
 Chelsea est 9e (7-2-6) avec 30 buts marqués et 27 encaissés en 15 matchs, forme récente N-V-V-D-D. Aston Villa est 11e (5-7-3) avec 27 buts marqués et 23 encaissés, forme récente V-N-N-V-N.
 Les deux équipes marquent et encaissent environ 2 buts par match, et les bookmakers fixent le total à 2,5 buts : au moins 2 buts est l'option la plus solide.
 Mon choix : Plus de 1,5 but dans le match. Option plus grosse cote : Plus de 2,5 buts.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Chelsea 0-2 Aston Villa. Pronostic gagné ✅.
 ---
 date: 2026-12-21 21:00
 competition: Liga
@@ -10849,6 +10852,7 @@ pronostic_en: Over 1.5 goals
 pronostic_es: Más de 1,5 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 40-29-31
 score: 1-1
 analyse_en: Kick-off Monday 21 December: 21:00 in Douala and Lagos, 20:00 in Accra and Dakar.
@@ -10856,11 +10860,13 @@ Athletic Club are 8th (6-6-4) with 26 goals scored and 17 conceded in 16 games, 
 Betis score 1.75 goals per game and the bookmakers set the total at 2.5 goals: at least 2 goals in the match is likely.
 My pick: Over 1.5 goals. Bigger odds: both teams to score.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Athletic Club 2-1 Real Betis. Prediction won ✅.
 analyse: Coup d'envoi lundi 21 décembre : 21h à Douala, 20h à Abidjan et Dakar.
 Athletic Club est 8e (6-6-4) avec 26 buts marqués et 17 encaissés en 16 matchs, forme récente V-N-V-N-V. Le Real Betis est 4e (9-4-3) avec 28 buts marqués et 23 encaissés, forme récente V-N-N-V-V.
 Le Betis marque 1,75 but par match et les bookmakers fixent le total à 2,5 buts : au moins 2 buts dans le match est probable.
 Mon choix : Plus de 1,5 but dans le match. Option plus grosse cote : les deux équipes marquent.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Athletic Club 2-1 Real Betis. Pronostic gagné ✅.
 ---
 date: 2026-12-22 02:00
 competition: NBA
@@ -10872,6 +10878,7 @@ pronostic_en: San Antonio Spurs to win
 pronostic_es: Gana San Antonio Spurs
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 90-10
 score: 118-102
 analyse_en: Tip-off Tuesday 22 December at 02:00 in Douala and Lagos, 01:00 in Accra and Dakar (Monday 19:00 in San Antonio).
@@ -10879,11 +10886,13 @@ San Antonio Spurs (24-6) score 116.2 points per game and allow 106.3. Milwaukee 
 Bookmakers make San Antonio Spurs 14.5-point favourites (expected total: 223.5): the gap is huge, so the straight win is the solid pick.
 My pick: San Antonio Spurs to win. Bigger odds: Spurs -7.5 handicap.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: San Antonio Spurs 118-103 Milwaukee Bucks. Prediction won ✅: San Antonio Spurs to win.
 analyse: Début du match mardi 22 décembre à 2h00 à Douala, 1h00 à Abidjan et Dakar (lundi 19h à San Antonio).
 San Antonio Spurs (24-6) marque 116,2 points par match et en encaisse 106,3. Milwaukee Bucks (5-25) marque 109,8 points par match et en encaisse 120,5, avec 7 défaites de suite.
 Les bookmakers donnent San Antonio Spurs favori de 14,5 points (total attendu : 223,5 points) : l'écart est énorme, la victoire simple est le choix solide.
 Mon choix : Victoire des San Antonio Spurs. Option plus grosse cote : handicap Spurs -7,5.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : San Antonio Spurs 118-103 Milwaukee Bucks. Pronostic gagné ✅ : Victoire des San Antonio Spurs.
 ---
 date: 2026-12-22 04:00
 competition: NBA
