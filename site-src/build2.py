@@ -1720,7 +1720,7 @@ def deflag_html(t):
         out.append(part)
     return "".join(out)
 
-UX_V = "2026-12-22c"
+UX_V = "2026-12-22d"
 
 def lt(dt, tpl, txt):
     """Heure de match. dt = heure du Cameroun (UTC+1). tpl = modele de reecriture pour ux.js :
@@ -9871,7 +9871,7 @@ def calx_data():
 CALX_DATA = calx_data()
 open(os.path.join(OUT, "cal-data.json"), "w", encoding="utf-8").write(json.dumps(CALX_DATA, ensure_ascii=False, separators=(",", ":"))); written.append("cal-data.json")
 print(f"  calendrier interactif : {len(CALX_DATA['ev'])} match(s), {len(CALX_DATA['comps'])} competition(s), {len(CALX_DATA['teams'])} equipe(s) dans cal-data.json")
-CALX_V = "2026-12-22c"
+CALX_V = "2026-12-22d"
 # Comparaison d'equipes : classements + tous les resultats gardes par le calendrier nocturne (resultats recents), charges seulement a la demande.
 def calx_cmp():
     tabs, res, since = {}, [], ""
