@@ -104,6 +104,31 @@ def _logo(league, team):
     return "logos/eq/" + name
 
 
+SPORT_ESPN = {"foot": "soccer", "football": "soccer", "basket": "basketball", "basketball": "basketball", "nba": "basketball", "hockey": "hockey", "nhl": "hockey"}
+_DIRECT = {"n": 0, "ko": False}
+def logo_direct(sport, g, maxi=120):
+    """Logo d'une equipe connue d'ESPN, donne par l'analyse automatique (identifiant + adresse ESPN). Meme fichier que les autres logos.
+    Uniquement une adresse a.espncdn.com : jamais d'autre source. Reseau absent -> pas de logo, le site se construit quand meme."""
+    if not isinstance(g, dict): return ""
+    u, i = str(g.get("u") or ""), str(g.get("i") or "")
+    if not re.match(r"^https://a\.espncdn\.com/i/teamlogos/[A-Za-z0-9/_.-]+\.png$", u) or ".." in u or not re.match(r"^[A-Za-z0-9]+$", i): return ""
+    sp = SPORT_ESPN.get(str(sport or "foot").strip().lower())
+    if not sp: return ""
+    name = f"{sp}-{i.lower()}.png"
+    if os.path.exists(os.path.join(LOGO_DIR, name)): return "logos/eq/" + name
+    if _DIRECT["ko"] or _DIRECT["n"] >= maxi: return ""
+    _DIRECT["n"] += 1
+    r = _logo(sp + "/x", {"logo": u, "id": i})
+    if not r: _DIRECT["ko"] = True               # ESPN ne repond pas : on n'insiste pas pendant cette construction
+    return r
+
+
+def _equipes_analyse():
+    try: d = json.load(open(os.path.join(HERE, "equipes-analyse.json"), encoding="utf-8"))
+    except (OSError, ValueError): return {}
+    return d if isinstance(d, dict) else {}
+
+
 def _find(m, league):
     ko = m["dt"] - datetime.timedelta(hours=1)  # heure de Douala -> UTC
     days = []
@@ -144,7 +169,7 @@ def attach(matchs, max_lookups=400):
     try: cache = json.load(open(CACHE_FILE, encoding="utf-8"))
     except (OSError, ValueError): cache = {}
     now = datetime.datetime.now()
-    changed, lookups, offline = False, 0, False
+    changed, lookups, offline, eqa = False, 0, False, None
     for m in matchs:
         c = cache.get(m["slug"])
         league = LEAGUE.get(m.get("competition", ""))
@@ -167,6 +192,12 @@ def attach(matchs, max_lookups=400):
             for k in ("g1", "g2"):
                 if c.get(k) and not os.path.exists(os.path.join(HERE, "site", c[k])): c[k] = ""
             m["espn"] = c
+        else:
+            # match absent d'ESPN (coupe ou supercoupe lue ailleurs) mais equipes connues d'ESPN : logos seuls, sans score en direct
+            if eqa is None: eqa = _equipes_analyse()
+            sp = (m.get("sport") or "foot").strip().lower()
+            g = [logo_direct(sp, eqa.get(f"{'foot' if sp in ('foot', 'football') else sp}|{m.get(k, '')}")) for k in ("equipe1", "equipe2")]
+            if any(g): m["espn"] = {"g1": g[0], "g2": g[1]}
     if changed:
         json.dump(cache, open(CACHE_FILE, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
     n = sum(1 for m in matchs if m.get("espn"))

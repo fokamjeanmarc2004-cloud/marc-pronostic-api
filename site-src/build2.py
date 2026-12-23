@@ -10553,7 +10553,8 @@ if _ana and ANA:   # page « Matchs etudies sans pari conseille » (4 langues)
                 "es": lambda: nav_es(fr=_S["fr"], en=_S["en"], ar=_S["ar"]), "ar": lambda: nav_ar(fr=_S["fr"], en=_S["en"], es=_S["es"])}[_lg]()
         _foot = {"fr": footer_html, "en": footer_html_en, "es": footer_html_es, "ar": footer_html_ar}[_lg]()
         try:
-            _h = _ana.page(ANA, _lg, {"head": head, "nav": _nav, "foot": _foot, "lt_card": lt_card, "matchs": MATCHS, "pick": pick_l, "base": BASE, "css": _COMP_CSS + _COUV_CSS, "now": _DLA_NOW, "out": OUT})
+            _h = _ana.page(ANA, _lg, {"head": head, "nav": _nav, "foot": _foot, "lt_card": lt_card, "matchs": MATCHS, "pick": pick_l, "base": BASE, "css": _COMP_CSS + _COUV_CSS, "now": _DLA_NOW, "out": OUT,
+                                       "logo": (lambda _sp, _g: team_logos.logo_direct(_sp, _g)) if "team_logos" in globals() and hasattr(team_logos, "logo_direct") else None})
             open(os.path.join(OUT, _S[_lg]), "w", encoding="utf-8").write(_h); written.append(_S[_lg]); NEW_PAGES.append(_S[_lg])
         except Exception as _e:
             print("  ! page des analyses automatiques ignoree :", _lg, _e)

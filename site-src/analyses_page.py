@@ -235,11 +235,14 @@ CSS = """<style>
 .an-f button.on{background:#14243A;color:#fff;border-color:#14243A}
 .an-n{font-size:14px;color:#4A5B70;margin:0 0 10px}
 .an-c{border:1px solid #D9E0EA;border-radius:16px;background:#fff;margin:0 0 10px;overflow:hidden}
-.an-c summary{list-style:none;cursor:pointer;padding:12px 14px;display:grid;gap:4px}
+.an-c summary{list-style:none;cursor:pointer;padding:12px 14px;padding-inline-end:44px;display:grid;gap:4px}
 .an-c summary::-webkit-details-marker{display:none}
 .an-c[open] summary{border-bottom:1px solid #E6ECF5;background:#F7F9FC}
 .an-m{font-size:13px;color:#4A5B70}
-.an-t{font-size:16.5px;font-weight:800;color:#14243A;line-height:1.3}
+.an-t{font-size:16.5px;font-weight:800;color:#14243A;line-height:1.3;display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
+.an-e{display:inline-flex;align-items:center;gap:6px;min-width:0}
+.an-lg{width:24px;height:24px;object-fit:contain;flex:none}
+.an-vs{color:#4A5B70;font-weight:400}
 .an-b{font-size:14px;color:#14243A}
 .an-b b{color:#8A5F0B}
 .an-d{padding:12px 14px 14px;font-size:14.5px;line-height:1.5;color:#14243A}
@@ -256,7 +259,8 @@ CSS = """<style>
 .an-pk a{display:block;text-decoration:none!important;color:#14243A!important;background:#fff;border:1px solid #D9E0EA;border-radius:12px;padding:10px 12px;min-height:44px}
 .an-pk small{display:block;color:#4A5B70;font-size:13px}
 .an-pk b{color:#14243A}
-.an-pk span{display:block;margin-top:3px;color:#8A5F0B;font-weight:700;font-size:13.5px}
+.an-pk a>span{display:block;margin-top:3px;color:#8A5F0B;font-weight:700;font-size:13.5px}
+.an-pk .an-t{font-size:16px;margin:2px 0}
 .an-empty{background:#F7F9FC;border-radius:16px;padding:18px;color:#14243A}
 </style>"""
 
@@ -289,8 +293,16 @@ def marche(code, a, lang):
 def _dt(s): return datetime.datetime.strptime(s, "%Y-%m-%d %H:%M")
 
 
-def _carte(a, lang, lt_card):
+def _duo(n1, n2, g1, g2):
+    """Les deux equipes, chacune avec son logo quand il existe (jamais de logo de remplacement)."""
+    es = html.escape
+    def e(n, g): return '<span class="an-e">' + (f'<img class="an-lg" src="{es(g)}" alt="" width="24" height="24" loading="lazy" decoding="async">' if g else "") + f'{es(n)}</span>'
+    return f'{e(n1, g1)}<span class="an-vs">–</span>{e(n2, g2)}'
+
+
+def _carte(a, lang, lt_card, logo=None):
     L = T[lang]; es = html.escape; sp = a["sp"]; q1, q2 = a["eq"]
+    lg = [(logo(sp, g) if (logo and g) else "") for g in (list(a.get("lg") or []) + [None, None])[:2]]
     pct = lambda n: f"{n} %" if lang in ("fr", "es") else f"{n}٪" if lang == "ar" else f"{n}%"
     top = a["marches"][0] if a.get("marches") else None
     lead = f'<span class="an-b">{es(L["lead"])} : <b>{es(marche(top["code"], a, lang))}</b> ({pct(top["p"])})</span>' if top else ""
@@ -330,7 +342,7 @@ def _carte(a, lang, lt_card):
     if a.get("recoupe"): src += ", " + (L["gap"].format(n=abs(a["ecart_min"])) if abs(a.get("ecart_min", 0)) >= 10 else L["cross"])
     d = _dt(a["dh"]); maj = _dt(a["maj"])
     return (f'<details class="an-c" data-s="{sp}"><summary><span class="an-m">{es(L["sp"][sp])} · {es(a["comp"])} · {lt_card(d, lang)}</span>'
-            f'<span class="an-t" dir="ltr">{es(a["e1"])} – {es(a["e2"])}</span>{lead}</summary>'
+            f'<span class="an-t" dir="ltr">{_duo(a["e1"], a["e2"], lg[0], lg[1])}</span>{lead}</summary>'
             f'<div class="an-d"><div><table class="an-tb"><thead><tr><th scope="col">{es(L["th"])}</th><th scope="col" dir="ltr">{es(a["e1"])}</th><th scope="col" dir="ltr">{es(a["e2"])}</th></tr></thead><tbody>{tb}</tbody></table></div>'
             f'<p class="an-p">{es(mod)}</p><p class="an-p">{es(odds)}</p><p class="an-p">{es(L["mk"])} : {es(mk)}.</p>'
             f'<p class="an-why"><b>{es(L["why"])}</b> {es(why)}</p>'
@@ -359,7 +371,7 @@ def page(ana, lang, C):
     cnt = {s: sum(1 for a in A if a["sp"] == s) for s in SPORTS}
     filt = (f'<div class="an-f" role="group" aria-label="{es(L["list_h"])}" hidden><button type="button" class="on" data-sp="all" aria-pressed="true">{es(L["all"])} ({len(A)})</button>'
             + "".join(f'<button type="button" data-sp="{s}" aria-pressed="false">{es(L["sp"][s])} ({cnt[s]})</button>' for s in SPORTS if cnt[s]) + "</div>")
-    cards = "".join(_carte(a, lang, C["lt_card"]) for a in A) or f'<p class="an-empty">{es(L["none"])}</p>'
+    cards = "".join(_carte(a, lang, C["lt_card"], C.get("logo")) for a in A) or f'<p class="an-empty">{es(L["none"])}</p>'
     # paris conseilles du jour : lien vers la fiche du site quand elle existe
     idx = {(m["equipe1"], m["equipe2"], f'{m["dt"]:%Y-%m-%d}'): m for m in C["matchs"]}
     pk = ""
@@ -369,7 +381,7 @@ def page(ana, lang, C):
         href = (m["slug"] if lang == "fr" else m.get("slug_" + lang) or m.get("slug_en") or m["slug"]) + ".html"
         if not os.path.exists(os.path.join(C["out"], href)): href = m["slug"] + ".html"
         pk += (f'<li><a href="{href}"><small>{es(L["sp"].get(p["sp"], ""))} · {es(p["comp"])} · {C["lt_card"](m["dt"], lang)}</small>'
-               f'<b dir="ltr">{es(m["equipe1"])} – {es(m["equipe2"])}</b><br>{es(C["pick"](m, lang))} <span>{es(L["pk_see"])}&nbsp;{"←" if lang == "ar" else "→"}</span></a></li>')
+               f'<b class="an-t" dir="ltr">{_duo(m["equipe1"], m["equipe2"], (m.get("espn") or {}).get("g1"), (m.get("espn") or {}).get("g2"))}</b>{es(C["pick"](m, lang))} <span>{es(L["pk_see"])}&nbsp;{"←" if lang == "ar" else "→"}</span></a></li>')
     pk = f'<ul class="an-pk">{pk}</ul>' if pk else f'<p class="cv-p">{es(L["pk_none"])}</p>'
     day = L["day"].format(a=f"{j0:%d/%m}", b=f"{j1:%d/%m}")
     arrow = "→" if lang == "ar" else "←"
