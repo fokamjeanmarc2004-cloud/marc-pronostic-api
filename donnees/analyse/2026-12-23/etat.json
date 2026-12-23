@@ -76,6 +76,18 @@
    "match": "Melbourne United – Cairns Taipans",
    "sport": "basket"
   },
+  "s4771498": {
+   "match": "Siauliai – Turk Telekom",
+   "sport": "basket"
+  },
+  "s4772781": {
+   "match": "Bnei Hertzliya – Joventut de Badalona",
+   "sport": "basket"
+  },
+  "s4798528": {
+   "match": "BC Dubai – Panathinaikos",
+   "sport": "basket"
+  },
   "s4800279": {
    "match": "AS Marsa – Club Africain Tunis",
    "sport": "foot"
@@ -111,6 +123,82 @@
   "s4863435": {
    "match": "Tianjin Gold Lions – Shenzhen Leopards",
    "sport": "basket"
+  },
+  "s4865133": {
+   "match": "BC Vienna – Nitra Blue Wings",
+   "sport": "basket"
+  },
+  "s4865136": {
+   "match": "Landau Lions – Benfica",
+   "sport": "basket"
+  },
+  "s4866886": {
+   "match": "Kalba – Baniyas",
+   "sport": "foot"
+  },
+  "s4866887": {
+   "match": "Hatta Club – Dubai United",
+   "sport": "foot"
+  },
+  "s4870746": {
+   "match": "Lugazi FC – Kataka FC",
+   "sport": "foot"
+  },
+  "s4870747": {
+   "match": "Ntugasaze FC – UPDF FC",
+   "sport": "foot"
+  },
+  "s4870748": {
+   "match": "Kigezi Homeboyz FC – Blacks Power Fc",
+   "sport": "foot"
+  },
+  "s4874161": {
+   "match": "Neftchi IK – Lokomotiv Plovdiv",
+   "sport": "basket"
+  },
+  "s4900774": {
+   "match": "Wiliete Sc – Petro Luanda",
+   "sport": "foot"
+  },
+  "s4902823": {
+   "match": "Al Tagadum Port Sudan FC – Hilal Alsahil Sc Port Sudan",
+   "sport": "foot"
+  },
+  "s4905097": {
+   "match": "PAOK – AE Larissa",
+   "sport": "foot"
+  },
+  "s4905098": {
+   "match": "Kifisia – Kalamata",
+   "sport": "foot"
+  },
+  "s4905099": {
+   "match": "OFI Crete – Asteras Tripolis",
+   "sport": "foot"
+  },
+  "s4905100": {
+   "match": "Aris – Niki Volos",
+   "sport": "foot"
+  },
+  "s4906108": {
+   "match": "Sidama Bunna – Ethiopian Insurance",
+   "sport": "foot"
+  },
+  "s4906147": {
+   "match": "Erzurumspor FK – Antalyaspor",
+   "sport": "foot"
+  },
+  "s4906157": {
+   "match": "Alanyaspor – 1461 Trabzon",
+   "sport": "foot"
+  },
+  "s4906159": {
+   "match": "Galatasaray – Muş Spor",
+   "sport": "foot"
+  },
+  "s4906160": {
+   "match": "Fatih Karagümrük – Rizespor",
+   "sport": "foot"
   },
   "s4922875": {
    "match": "RSB Berkane – Wydad Temara",
@@ -155,6 +243,14 @@
   "s4927009": {
    "match": "Severstal Cherepovets – Avangard Omsk",
    "sport": "hockey"
+  },
+  "s4929484": {
+   "match": "Hilal Al Fashir – Kober Khartoum",
+   "sport": "foot"
+  },
+  "s4929485": {
+   "match": "Al Nasir Omdurman – Hay Al Wadi",
+   "sport": "foot"
   }
  },
  "paris": {
@@ -177,6 +273,29 @@
    "sport": "basket",
    "utc": "2026-12-24T00:30Z"
   },
+  "s4863432": {
+   "chemin": null,
+   "comp": "CBA (Chine)",
+   "cote": null,
+   "douala": "2026-12-23 13:35",
+   "e1": "Ningbo Rockets",
+   "e2": "Zhejiang Golden Bulls",
+   "lg": [
+    null,
+    null
+   ],
+   "libelle": "Victoire de Zhejiang Golden Bulls",
+   "libelle_en": "Zhejiang Golden Bulls to win",
+   "ligne": null,
+   "match": "Ningbo Rockets – Zhejiang Golden Bulls",
+   "p": 0.781,
+   "pari": "2",
+   "prepare_a": "2026-12-23 08:18",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "basket",
+   "utc": "2026-12-23T12:35Z"
+  },
   "s4863434": {
    "chemin": null,
    "comp": "CBA (Chine)",
@@ -196,6 +315,29 @@
    "sport": "basket",
    "utc": "2026-12-23T11:35Z"
   },
+  "s4866882": {
+   "chemin": null,
+   "comp": "UAE Pro League (Émirats arabes unis)",
+   "cote": null,
+   "douala": "2026-12-23 16:35",
+   "e1": "Ajman Club",
+   "e2": "Al Wasl",
+   "lg": [
+    null,
+    null
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Ajman Club – Al Wasl",
+   "p": 0.892,
+   "pari": "O15",
+   "prepare_a": "2026-12-23 08:18",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "foot",
+   "utc": "2026-12-23T15:35Z"
+  },
   "s4927004": {
    "chemin": null,
    "comp": "KHL",
@@ -214,6 +356,35 @@
    "source": "s365",
    "sport": "hockey",
    "utc": "2026-12-23T16:10Z"
+  },
+  "s4927320": {
+   "chemin": null,
+   "comp": "Supercoupe d'Arabie saoudite",
+   "cote": null,
+   "douala": "2026-12-23 17:00",
+   "e1": "Al Ahli",
+   "e2": "Al Nassr",
+   "lg": [
+    {
+     "i": "8346",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png"
+    },
+    {
+     "i": "817",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Al Ahli – Al Nassr",
+   "p": 0.837,
+   "pari": "O15",
+   "prepare_a": "2026-12-23 08:18",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "foot",
+   "utc": "2026-12-23T16:00Z"
   }
  }
 }
