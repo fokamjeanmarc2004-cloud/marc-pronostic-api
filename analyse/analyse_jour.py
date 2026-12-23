@@ -19,7 +19,7 @@ CRENEAUX_BOT = (6, 13, 16, 21)        # heures (Douala) ou le bot annonce sur Te
 MARGE_AVANT_MATCH_MIN = 15            # un match n'est retenu que s'il commence au moins 15 min apres l'annonce
 DELAI_PUBLICATION_MIN = 20            # temps laisse au site pour se reconstruire avant une annonce
 VARIETE_MAX_MEME_PARI = 3             # au-dela, on prefere un autre pari valable du meme match s'il existe (jamais force)
-MAX_APPROFONDIS = {"foot": 30, "basket": 22, "hockey": 26}   # matchs etudies en detail par passage
+MAX_APPROFONDIS = {"foot": 40, "basket": 22, "hockey": 26}   # matchs etudies en detail par passage
 MAX_PARIS = {"foot": 6, "basket": 4, "hockey": 3}            # paris conseilles par journee
 MIN_MATCHS = {"foot": 6, "basket": 8, "hockey": 8}           # matchs officiels joues par equipe avant l'instant
 ECART_MODELE_MARCHE = 0.15            # au-dela, le modele et les cotes ne sont pas d'accord : pas de pari
@@ -55,6 +55,19 @@ PAYS_FR = {"Cameroon": "Cameroun", "Ivory Coast": "Côte d'Ivoire", "Senegal": "
            "South Korea": "Corée du Sud", "Spain": "Espagne", "Italy": "Italie", "Germany": "Allemagne", "Greece": "Grèce", "Turkey": "Turquie", "Türkiye": "Turquie",
            "Argentina": "Argentine", "Brazil": "Brésil", "Japan": "Japon", "Sweden": "Suède", "Switzerland": "Suisse", "Finland": "Finlande", "Slovakia": "Slovaquie",
            "Austria": "Autriche", "Israel": "Israël", "Lithuania": "Lituanie", "Belgium": "Belgique", "Netherlands": "Pays-Bas", "Hungary": "Hongrie", "Uruguay": "Uruguay"}
+PAYS_FR.update({"Saudi Arabia": "Arabie saoudite", "UAE": "Émirats arabes unis", "Turkiye": "Turquie", "Scotland": "Écosse", "Sudan": "Soudan", "Ethiopia": "Éthiopie",
+                "Libya": "Libye", "Netherlands": "Pays-Bas", "Qatar": "Qatar", "Portugal": "Portugal", "France": "France", "Nigeria": "Nigeria", "Kenya": "Kenya"})
+# 365scores, football hors Afrique : seulement les supercoupes, coupes nationales et premieres divisions des pays ci-dessous, quand ESPN ne les donne pas
+SUIVIS_365 = {"Saudi Arabia", "UAE", "Qatar", "Italy", "Spain", "France", "Germany", "Portugal", "Netherlands", "Turkiye", "Turkey", "Türkiye", "Greece", "Belgium", "Scotland"}
+AFRIQUE_PLUS = {"Uganda", "Sudan", "Angola", "Ethiopia", "Tanzania", "Libya", "Zambia", "Zimbabwe", "Rwanda", "Mauritania", "Niger", "Burundi", "Botswana", "Namibia",
+                "Mozambique", "Malawi", "Gambia", "Liberia", "Sierra Leone", "Cape Verde", "Chad", "Madagascar", "Equatorial Guinea", "Central African Republic"}
+SUPERCOUPE = re.compile(r"super ?cup|supercopp?a|supercopa|super ?coupe|troph[ée]e des champions", re.I)
+COUPE_365 = re.compile(r"\bcup\b|\bcopa\b|\bcoupe\b|\bcoppa\b|pokal|ta[cç]a", re.I)
+LIGUES_365 = ("UAE Pro League", "Stars League", "Pro League (Arabie saoudite)", "Saudi Pro League")
+# ligue ESPN ou chercher le vrai nom et le logo d'une equipe lue chez 365scores (meme pays, une seule equipe possible, sinon rien)
+LIGUE_PAYS = {"Saudi Arabia": "ksa.1", "Turkiye": "tur.1", "Turkey": "tur.1", "Türkiye": "tur.1", "Greece": "gre.1", "Italy": "ita.1", "Spain": "esp.1", "France": "fra.1",
+              "Germany": "ger.1", "Portugal": "por.1", "Netherlands": "ned.1", "Belgium": "bel.1", "Scotland": "sco.1", "South Africa": "rsa.1", "Nigeria": "nga.1",
+              "Ghana": "gha.1", "Kenya": "ken.1", "Uganda": "uga.1"}
 SANS_PAYS = {"", "Europe", "International", "World", "Africa", "USA", "Asia", "South America", "North & Central America"}
 DEUXIEME = re.compile(r"division 2|ligue 2|league 2|second|2nd|1st division|national 2|pro b|\bb\b|liga 2|segunda", re.I)
 BASKET_TOP = ("NBA", "EuroLeague", "Eurocup", "FIBA Champions League", "Basketball Africa League", "BAL", "LNB Élite", "Liga ACB", "ACB", "Liga Endesa",
@@ -174,17 +187,19 @@ def match_espn(ev, sport, chemin):
         return {"id": str(ev["id"]), "src": "espn", "sport": sport, "chemin": chemin, "slug": slug, "saison": saison,
                 "comp": FR_LIGUE.get(slug) or {"nba": "NBA", "nhl": "NHL"}.get(slug) or re.sub(r"^\d{4}(-\d\d)?-", "", saison).replace("-", " ").strip().title() or "?",
                 "utc": iso(ev["date"]), "x": ETATS_ESPN.get(st.get("name")), "etat": st.get("state"), "a_confirmer": c.get("timeValid") is False,
-                "dom": {"id": str(h["team"]["id"]), "n": h["team"].get("displayName") or h["team"].get("name")},
-                "ext": {"id": str(a["team"]["id"]), "n": a["team"].get("displayName") or a["team"].get("name")},
+                "dom": {"id": str(h["team"]["id"]), "n": h["team"].get("displayName") or h["team"].get("name"), "eid": str(h["team"]["id"]), "logo": h["team"].get("logo")},
+                "ext": {"id": str(a["team"]["id"]), "n": a["team"].get("displayName") or a["team"].get("name"), "eid": str(a["team"]["id"]), "logo": a["team"].get("logo")},
                 "neutre": bool(c.get("neutralSite")), "sc": (sc(h), sc(a)) if st.get("completed") else None,
                 "detail_fin": st.get("shortDetail") or st.get("detail") or ""}
     except (KeyError, IndexError, TypeError, ValueError):
         return None
 
+NOMS_365 = {("Super Cup", "Saudi Arabia"): "Supercoupe d'Arabie saoudite", ("Turkiye Cup", "Turkiye"): "Coupe de Turquie", ("Greece Cup", "Greece"): "Coupe de Grèce",
+            ("Kings Cup", "Saudi Arabia"): "Coupe du Roi (Arabie saoudite)", ("King Cup", "Saudi Arabia"): "Coupe du Roi (Arabie saoudite)"}
 def nom_365(nom, pays):
-    nom = re.sub(r"\s*-\s*(Regular Season|Group Stage|Group [A-Z0-9]+|Championship Round|Relegation Round|Playoffs?)$", "", nom).strip()
+    nom = re.sub(r"\s*-\s*(Regular Season|Group Stage|Group [A-Z0-9]+|Championship Round|Relegation Round|Playoffs?|Final|Semi Finals?|Quarter Finals?|Round of \d+|\d+(st|nd|rd|th) Round|3rd Place)$", "", nom).strip()
     if nom in ("NBA", "NHL", "KHL") or pays in SANS_PAYS: return nom
-    return f"{nom} ({PAYS_FR.get(pays, pays)})"
+    return NOMS_365.get((nom, pays)) or f"{nom} ({PAYS_FR.get(pays, pays)})"
 
 def match_365(g, sport, comps, pays):
     try:
@@ -196,7 +211,8 @@ def match_365(g, sport, comps, pays):
         return {"id": "s" + str(g["id"]), "src": "s365", "sport": sport, "cid": g.get("competitionId"), "slug": None, "saison": "",
                 "comp": nom_365(g.get("competitionDisplayName") or cp.get("name") or "?", pays.get(cp.get("countryId"), "")), "pays": pays.get(cp.get("countryId"), ""),
                 "utc": iso(g["startTime"]), "x": x, "etat": "post" if sg == 4 else "in" if sg == 3 else "pre", "a_confirmer": False,
-                "dom": {"id": str(h["id"]), "n": h.get("name")}, "ext": {"id": str(a["id"]), "n": a.get("name")}, "neutre": False,
+                "dom": {"id": str(h["id"]), "n": h.get("name"), "court": h.get("shortName")}, "ext": {"id": str(a["id"]), "n": a.get("name"), "court": a.get("shortName")},
+                "finale": (g.get("stageName") or "").strip().lower() == "final", "neutre": (g.get("stageName") or "").strip().lower() == "final",
                 "sc": (s(h), s(a)) if sg == 4 else None, "detail_fin": g.get("statusText") or ""}
     except (KeyError, TypeError, ValueError):
         return None
@@ -267,7 +283,40 @@ def collecte(net, debut, fin):
                 pris.add(q["id"])
                 m["recoupe"] = {"ecart_min": round((q["utc"] - m["utc"]).total_seconds() / 60), "x": q["x"], "id365": (q["dom"]["id"], q["ext"]["id"])}
                 break
+    for q in s:
+        if q["id"] in pris or q["sport"] != "foot": continue
+        for m in e:
+            if m["sport"] == "foot" and abs((q["utc"] - m["utc"]).total_seconds()) <= 20 * 60 and (meme_equipe(m["dom"]["n"], q["dom"]["n"]) or meme_equipe(m["ext"]["n"], q["ext"]["n"])
+                                                                                               or meme_equipe(m["dom"]["n"], q["ext"]["n"]) or meme_equipe(m["ext"]["n"], q["dom"]["n"])):
+                pris.add(q["id"]); break                   # noms ecrits differemment (« Inter Milan » / « Internazionale ») : jamais deux analyses du meme match
     return e + [q for q in s if q["id"] not in pris], lect
+
+
+def equipes_espn(net, slug):
+    """Equipes d'une ligue ESPN (nom, nom court, logo). Une lecture par ligue et par passage."""
+    memo = net.__dict__.setdefault("_equipes", {})
+    if slug not in memo:
+        d = net.lire("espn", f"HOST/apis/site/v2/sports/soccer/{slug}/teams?limit=200"); L = []
+        try:
+            for t in d["sports"][0]["leagues"][0]["teams"]:
+                t = t["team"]; logo = next((x.get("href") for x in t.get("logos") or [] if x.get("href")), None)
+                L.append({"id": str(t["id"]), "n": t.get("displayName") or t.get("name"), "court": t.get("shortDisplayName"), "logo": logo})
+        except (KeyError, IndexError, TypeError):
+            L = []
+        memo[slug] = L
+    return memo[slug]
+
+def equipe_espn(net, pays, e):
+    """L'equipe ESPN qui correspond a cette equipe 365scores, dans la premiere division du meme pays. Aucun a-peu-pres : une seule equipe possible, sinon None."""
+    slug = LIGUE_PAYS.get(pays)
+    if not slug or re.search(r"\b(b|ii|2|u\d\d|reserves?|youth)$", " ".join(nrm(e["n"]))): return None
+    L = equipes_espn(net, slug); noms = [nrm(x) for x in (e["n"], e.get("court")) if x]
+    egal = [t for t in L if any(nrm(y) and nrm(y) in noms for y in (t["n"], t["court"]) if y)]
+    if len(egal) == 1: return egal[0]
+    if egal: return None
+    long_ = nrm(e["n"])
+    debut = [t for t in L if nrm(t["n"]) and long_[:len(nrm(t["n"]))] == nrm(t["n"])]
+    return debut[0] if len(debut) == 1 else None
 
 
 def priorite(m):
@@ -283,7 +332,11 @@ def priorite(m):
             if re.search(r"cup|copa|coupe|pokal|coppa|taca|super", s + m["saison"]): return 4
             return 5 if s else 6
         if DEUXIEME.search(m["comp"]): return 8
-        return 2 if (m.get("pays") in AFRIQUE or re.search(r"caf|africa", m["comp"], re.I)) else 8   # 365scores : premieres divisions et coupes d'Afrique
+        if m.get("pays") in AFRIQUE or re.search(r"caf|africa", m["comp"], re.I): return 2      # 365scores : premieres divisions et coupes d'Afrique
+        if m.get("pays") in SUIVIS_365:
+            if SUPERCOUPE.search(m["comp"]) or m["comp"].startswith("Supercoupe"): return 2
+            if (COUPE_365.search(m["comp"]) and not re.search(r"league cup|trophy", m["comp"], re.I)) or m["comp"].startswith(LIGUES_365) or m["comp"].startswith("Coupe d"): return 4
+        return 5 if m.get("pays") in AFRIQUE_PLUS else 8
     if m["sport"] == "basket":
         if m["comp"] == "NBA": return 1
         if DEUXIEME.search(m["comp"]): return 8
@@ -382,9 +435,11 @@ def implicites(cotes, cles):
     inv = [1 / x for x in v]; s = sum(inv)
     return [x / s for x in inv]
 
-def marches_foot(sh, sa, cotes):
+def marches_foot(sh, sa, cotes, neutre=False):
     ah = lisse(sh["pdom"], sh["ndom"], lisse(sh["p"], sh["n"], 1.45, 6), 4); da = lisse(sa["cext"], sa["next"], lisse(sa["c"], sa["n"], 1.45, 6), 4)
     aa = lisse(sa["pext"], sa["next"], lisse(sa["p"], sa["n"], 1.15, 6), 4); dh = lisse(sh["cdom"], sh["ndom"], lisse(sh["c"], sh["n"], 1.15, 6), 4)
+    if neutre:                                   # terrain neutre : moyennes de toute la saison, sans avantage du terrain
+        ah, da = lisse(sh["p"], sh["n"], 1.30, 6), lisse(sa["c"], sa["n"], 1.30, 6); aa, dh = lisse(sa["p"], sa["n"], 1.30, 6), lisse(sh["c"], sh["n"], 1.30, 6)
     lh = .7 * (ah + da) / 2 + .3 * (sh["p6"] + sa["c6"]) / 2; la = .7 * (aa + dh) / 2 + .3 * (sa["p6"] + sh["c6"]) / 2
     g = grille(max(lh, .2), max(la, .2))
     p1, px = P(g, lambda i, j: i > j), P(g, lambda i, j: i == j); p2 = 1 - p1 - px
@@ -539,7 +594,8 @@ def rediger(m, sh, sa, info, J, cotes, absents, simulation):
     best = J[0] if J and J[0]["ok"] else None
     L = [AUTO_FR, f"{'Coup d’envoi' if sp == 'foot' else 'Début du match'} {quand(m['utc'])} (heure de Douala)" + (f", nuit du {(m['utc'].astimezone(DLA) - datetime.timedelta(days=1)).day} au {m['utc'].astimezone(DLA).day}" if m["utc"].astimezone(DLA).hour < 6 else "") + f". {m['comp']}."]
     L.append(phrase_equipe(h, sh, sp, True)); L.append(phrase_equipe(a, sa, sp, False))
-    if sp == "foot": L.append(f"Buts attendus par le modèle : {fr(info['lh'], 2)} pour {h}, {fr(info['la'], 2)} pour {a}. Probabilités : {pc(info['p1'])} {h}, {pc(info['px'])} nul, {pc(info['p2'])} {a}.")
+    if sp == "foot": L.append(f"Buts attendus par le modèle : {fr(info['lh'], 2)} pour {h}, {fr(info['la'], 2)} pour {a}. Probabilités : {pc(info['p1'])} {h}, {pc(info['px'])} nul, {pc(info['p2'])} {a}."
+                              + ((" La source annonce une finale" if m.get("finale") else " La source annonce un terrain neutre") + " : le modèle ne compte aucun avantage du terrain." if m.get("neutre") else ""))
     elif sp == "basket": L.append(f"Score attendu par le modèle : {round(info['eh'])}-{round(info['ea'])} (écart {fr(abs(info['marge']))} points pour {h if info['marge'] > 0 else a}, total {fr(info['total'], 0)} points).")
     else: L.append(f"Buts attendus par le modèle : {fr(info['eh'], 2)} pour {h}, {fr(info['ea'], 2)} pour {a}. Probabilité d'égalité après 60 minutes : {pc(info['nul60'])}.")
     if cotes:
@@ -668,6 +724,12 @@ def passage(instant, net, etat=None, simulation=False, site=None):
         S["non_etudies"] = max(0, len(cand) - MAX_APPROFONDIS[sport]); cand = cand[:MAX_APPROFONDIS[sport]]
         retenus = []
         for m in cand:
+            if sport == "foot" and m["src"] == "s365" and m.get("pays") in LIGUE_PAYS:
+                for k in ("dom", "ext"):
+                    t = equipe_espn(net, m["pays"], dict(m[k], n=m[k].get("src_n", m[k]["n"])))
+                    if t:
+                        m[k].setdefault("src_n", m[k]["n"]); m[k].update({"eid": t["id"], "logo": t["logo"]})
+                        if m[k]["n"] == m[k]["src_n"]: m[k]["n"] = site.nom(sport, t["n"]) if site else t["n"]
             if m["src"] == "espn":
                 ch = "soccer/all" if sport == "foot" else m["chemin"]
                 hh, ha = hist_espn(net, ch, m["dom"]["id"]), hist_espn(net, ch, m["ext"]["id"])
@@ -678,7 +740,7 @@ def passage(instant, net, etat=None, simulation=False, site=None):
             S["etudies"] += 1
             if sh["n"] < MIN_MATCHS[sport] or sa["n"] < MIN_MATCHS[sport] or sh["ndom"] < 2 or sa["next"] < 2: S["insuffisant"] += 1; continue
             cotes, absents = lire_cotes(net, m, simulation)
-            M, info = marches_foot(sh, sa, cotes) if sport == "foot" else marches_us(sport, sh, sa, cotes, m["neutre"])
+            M, info = marches_foot(sh, sa, cotes, m["neutre"]) if sport == "foot" else marches_us(sport, sh, sa, cotes, m["neutre"])
             J = juger(sport, M, cotes, bool(set(sh["comps"]) & set(sa["comps"])))
             retenus.append((m, sh, sa, info, J, cotes, absents))
         retenus.sort(key=lambda r: -(r[4][0]["p"] - r[4][0]["seuil"]) if r[4][0]["ok"] else 9)
@@ -699,6 +761,7 @@ def passage(instant, net, etat=None, simulation=False, site=None):
                      "douala": m["utc"].astimezone(DLA).strftime("%Y-%m-%d %H:%M"), "source": m["src"], "chemin": m.get("chemin"), "slug_ligue": m.get("slug"), "prio": m["prio"],
                      "ids": [m["dom"]["id"], m["ext"]["id"]], "noms_source": [m["dom"].get("src_n", m["dom"]["n"]), m["ext"].get("src_n", m["ext"]["n"])],
                      "recoupe": m.get("recoupe"), "cotes": cotes, "faits": faits(m, sh, sa, info, J, cotes),
+                     "lg": [({"i": m[k]["eid"], "u": m[k]["logo"]} if m[k].get("eid") and m[k].get("logo") else None) for k in ("dom", "ext")],
                      "marches": [{k: (round(v, 3) if isinstance(v, float) else v) for k, v in x.items()} for x in J], "texte": txt,
                      "ligne": info.get("ligne"), "score_final": m["sc"], "prepare_a": R["instant"], "annonce": R["annonce"]}
             if best:
@@ -707,7 +770,7 @@ def passage(instant, net, etat=None, simulation=False, site=None):
                 R["paris"].append(fiche); R["blocs"].append(bloc_site(m, sh, sa, info, best, cotes, txt))
                 etat["paris"][m["id"]] = {"sport": sport, "match": fiche["match"], "e1": fiche["e1"], "e2": fiche["e2"], "comp": m["comp"], "utc": fiche["utc"], "douala": fiche["douala"],
                                           "pari": best["code"], "ligne": info.get("ligne"), "libelle": fiche["libelle"], "libelle_en": fiche["libelle_en"], "p": fiche["p"], "cote": best["cote"],
-                                          "source": m["src"], "chemin": m.get("chemin"), "slug_ligue": m.get("slug"), "prepare_a": R["instant"]}
+                                          "source": m["src"], "chemin": m.get("chemin"), "slug_ligue": m.get("slug"), "prepare_a": R["instant"], "lg": fiche["lg"]}
                 etat["analyses"].pop(m["id"], None)
                 R["nouveaux"].append(m["id"])
             else:

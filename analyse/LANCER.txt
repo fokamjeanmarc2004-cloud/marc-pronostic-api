@@ -1,3 +1,4 @@
 reel
 # Premiere ligne : « essai » (rapport seulement, rien sur le site) ou « reel » (passage complet).
 # Modifier ce fichier et l'envoyer sur main lance un passage tout de suite. Les passages automatiques n'en dependent pas.
+# Dernier lancement manuel : 23/12/2026 a 8 h 30 (heure de Douala), apres elargissement du perimetre football.

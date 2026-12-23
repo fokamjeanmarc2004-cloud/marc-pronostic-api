@@ -280,8 +280,9 @@ def analyses_site(R, ancien, journee, etat):
         n = {"id": f["id"], "sp": f["sport"], "comp": f["comp"], "e1": f["e1"], "e2": f["e2"], "dh": f["douala"], "src": f["source"], "prio": f["prio"],
              "recoupe": bool(f.get("recoupe")), "ecart_min": (f.get("recoupe") or {}).get("ecart_min", 0), "maj": R["instant"]}
         n.update(f["faits"])
+        if any(f.get("lg") or []): n["lg"] = f["lg"]
         o = prec.get(f["id"])
-        cle = lambda x: ((x["marches"][0]["code"] if x.get("marches") else None), (x.get("raison") or {}).get("k"), x["dh"])
+        cle = lambda x: ((x["marches"][0]["code"] if x.get("marches") else None), (x.get("raison") or {}).get("k"), x["dh"], bool(x.get("lg")))
         if o is None or cle(o) != cle(n): prec[f["id"]] = n
     for i in etat["paris"]: prec.pop(i, None)
     L = sorted(prec.values(), key=lambda a: (a["prio"], a["dh"], a["e1"]))[:MAX_ANALYSES_SITE]
@@ -293,7 +294,7 @@ def analyses_site(R, ancien, journee, etat):
                 "SÉLECTION": "selection", "AUCUNE SÉLECTION": "aucune_selection"}.get(d, "aucune_selection")
         if code in ("aucune_selection", "rien_a_etudier") and any(p["sport"] == k for p in etat["paris"].values()): code = "selection"
         sports[k] = {"diag": code, "trouves": s["trouves"], "reportes": len(s["reportes"]), "sources": s["lectures"]}
-    paris = sorted(({"sp": p["sport"], "comp": p["comp"], "e1": p["e1"], "e2": p["e2"], "dh": p["douala"], "code": p["pari"], "ligne": p.get("ligne")} for p in etat["paris"].values()), key=lambda x: x["dh"])
+    paris = sorted(({"sp": p["sport"], "comp": p["comp"], "e1": p["e1"], "e2": p["e2"], "dh": p["douala"], "code": p["pari"], "ligne": p.get("ligne"), **({"lg": p["lg"]} if any(p.get("lg") or []) else {})} for p in etat["paris"].values()), key=lambda x: x["dh"])
     return {"journee": journee, "sports": sports, "analyses": L, "paris": paris}
 
 
@@ -368,11 +369,15 @@ def main():
     nouveaux = [p for p in R["paris"] if p["id"] in R["nouveaux"]]
     ligues = lire(os.path.join(a.depot, "site-src", "ligues-analyse.json"), {})
     ligues_avant = json.dumps(ligues, sort_keys=True)
+    equipes = lire(os.path.join(a.depot, "site-src", "equipes-analyse.json"), {})      # logos ESPN des equipes des paris publies (le site les garde pour ses fiches)
+    equipes_avant = json.dumps(equipes, sort_keys=True)
     for p, bloc in zip(R["paris"], R["blocs"]):
         if p["id"] not in R["nouveaux"]: continue
         site.ajouter(bloc)
         suivi["paris"].append(dict(etat["paris"][p["id"]], id=p["id"], journee=jour))
         if p["source"] == "espn" and p.get("slug_ligue") and p["sport"] == "foot": ligues.setdefault(p["comp"], "soccer/" + p["slug_ligue"])
+        for nom, g in zip((p["e1"], p["e2"]), p.get("lg") or []):
+            if g and p["source"] != "espn": equipes.setdefault(f"{p['sport']}|{nom}", g)
 
     # 4. analyses sans pari conseille
     fa = os.path.join(a.depot, "site-src", "analyses.json")
@@ -397,6 +402,7 @@ def main():
     if site_modifie: site.enregistrer()
     if analyses_changees: ecrire_json(fa, contenu, indent=None)
     if json.dumps(ligues, sort_keys=True) != ligues_avant: ecrire_json(os.path.join(a.depot, "site-src", "ligues-analyse.json"), ligues)
+    if json.dumps(equipes, sort_keys=True) != equipes_avant: ecrire_json(os.path.join(a.depot, "site-src", "equipes-analyse.json"), equipes)
     suivi["dernier_passage"] = now.strftime("%Y-%m-%dT%H:%MZ"); suivi["bilan"] = suivi["bilan"][-600:]
     ecrire_json(fs, suivi); ecrire_json(fe, etat)
     ecrire(os.path.join(base, "dernier-rapport.md"), txt)
