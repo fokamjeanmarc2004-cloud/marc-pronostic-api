@@ -1,0 +1,219 @@
+{
+ "analyses": {
+  "401878500": {
+   "match": "Ayr United – Greenock Morton",
+   "sport": "foot"
+  },
+  "401878501": {
+   "match": "Arbroath – Inverness Caledonian Thistle",
+   "sport": "foot"
+  },
+  "401896717": {
+   "match": "Olympiacos – AEK Athènes",
+   "sport": "foot"
+  },
+  "401910172": {
+   "match": "Atlanta Hawks – Detroit Pistons",
+   "sport": "basket"
+  },
+  "401910173": {
+   "match": "Orlando Magic – Charlotte Hornets",
+   "sport": "basket"
+  },
+  "401910174": {
+   "match": "Washington Wizards – Cleveland Cavaliers",
+   "sport": "basket"
+  },
+  "401910176": {
+   "match": "Brooklyn Nets – San Antonio Spurs",
+   "sport": "basket"
+  },
+  "401910177": {
+   "match": "Miami Heat – Chicago Bulls",
+   "sport": "basket"
+  },
+  "401910178": {
+   "match": "New York Knicks – Utah Jazz",
+   "sport": "basket"
+  },
+  "401910179": {
+   "match": "Philadelphia 76ers – Houston Rockets",
+   "sport": "basket"
+  },
+  "401910180": {
+   "match": "Memphis Grizzlies – Toronto Raptors",
+   "sport": "basket"
+  },
+  "401910181": {
+   "match": "Milwaukee Bucks – Minnesota Timberwolves",
+   "sport": "basket"
+  },
+  "401910182": {
+   "match": "New Orleans Pelicans – Oklahoma City Thunder",
+   "sport": "basket"
+  },
+  "401910183": {
+   "match": "Phoenix Suns – Indiana Pacers",
+   "sport": "basket"
+  },
+  "401910184": {
+   "match": "Los Angeles Lakers – Denver Nuggets",
+   "sport": "basket"
+  },
+  "401910185": {
+   "match": "Sacramento Kings – Dallas Mavericks",
+   "sport": "basket"
+  },
+  "401910186": {
+   "match": "LA Clippers – Golden State Warriors",
+   "sport": "basket"
+  },
+  "401915250": {
+   "match": "Alajuelense – Cartaginés",
+   "sport": "foot"
+  },
+  "s4761804": {
+   "match": "Melbourne United – Cairns Taipans",
+   "sport": "basket"
+  },
+  "s4800279": {
+   "match": "AS Marsa – Club Africain Tunis",
+   "sport": "foot"
+  },
+  "s4804818": {
+   "match": "Al Masry – El Gounah",
+   "sport": "foot"
+  },
+  "s4804819": {
+   "match": "Smouha – Pyramids",
+   "sport": "foot"
+  },
+  "s4804820": {
+   "match": "Zamalek SC – El Geish",
+   "sport": "foot"
+  },
+  "s4812624": {
+   "match": "Los Angeles Clippers – Golden State Warriors",
+   "sport": "basket"
+  },
+  "s4863430": {
+   "match": "Guangzhou Loong Lions – Zhejiang Lions",
+   "sport": "basket"
+  },
+  "s4863431": {
+   "match": "Liaoning Flying Leopards – Fujian Sturgeons",
+   "sport": "basket"
+  },
+  "s4863433": {
+   "match": "Nanjing Monkey King – Shanxi Brave Dragons",
+   "sport": "basket"
+  },
+  "s4863435": {
+   "match": "Tianjin Gold Lions – Shenzhen Leopards",
+   "sport": "basket"
+  },
+  "s4922875": {
+   "match": "RSB Berkane – Wydad Temara",
+   "sport": "foot"
+  },
+  "s4922876": {
+   "match": "Maghreb Fès – Maghreb Tétouan",
+   "sport": "foot"
+  },
+  "s4922877": {
+   "match": "AS Far Rabat – Amal Tiznit",
+   "sport": "foot"
+  },
+  "s4924637": {
+   "match": "USFAS Bamako – AS Real Bamako",
+   "sport": "foot"
+  },
+  "s4925596": {
+   "match": "Union Sportive d'Abong – Gazelle",
+   "sport": "foot"
+  },
+  "s4925867": {
+   "match": "Colombe – Canon Yaounde",
+   "sport": "foot"
+  },
+  "s4927005": {
+   "match": "Neftekhimik Nizhnekamsk – Salavat Yulayev Ufa",
+   "sport": "hockey"
+  },
+  "s4927006": {
+   "match": "Barys Astana – AK Bars",
+   "sport": "hockey"
+  },
+  "s4927007": {
+   "match": "Metallurg Magnitogorsk – Traktor Chelyabinsk",
+   "sport": "hockey"
+  },
+  "s4927008": {
+   "match": "Sibir Novosibirsk – Admiral Vladivostok",
+   "sport": "hockey"
+  },
+  "s4927009": {
+   "match": "Severstal Cherepovets – Avangard Omsk",
+   "sport": "hockey"
+  }
+ },
+ "paris": {
+  "401910175": {
+   "chemin": "basketball/nba",
+   "comp": "NBA",
+   "cote": 1.24,
+   "douala": "2026-12-24 01:30",
+   "e1": "Boston Celtics",
+   "e2": "Portland Trail Blazers",
+   "libelle": "Victoire de Boston Celtics",
+   "libelle_en": "Boston Celtics to win",
+   "ligne": 215.5,
+   "match": "Boston Celtics – Portland Trail Blazers",
+   "p": 0.763,
+   "pari": "1",
+   "prepare_a": "2026-12-23 05:30",
+   "slug_ligue": "nba",
+   "source": "espn",
+   "sport": "basket",
+   "utc": "2026-12-24T00:30Z"
+  },
+  "s4863434": {
+   "chemin": null,
+   "comp": "CBA (Chine)",
+   "cote": null,
+   "douala": "2026-12-23 12:35",
+   "e1": "Shanghai Sharks",
+   "e2": "Sichuan Blue Whales",
+   "libelle": "Victoire de Shanghai Sharks",
+   "libelle_en": "Shanghai Sharks to win",
+   "ligne": null,
+   "match": "Shanghai Sharks – Sichuan Blue Whales",
+   "p": 0.788,
+   "pari": "1",
+   "prepare_a": "2026-12-23 05:30",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "basket",
+   "utc": "2026-12-23T11:35Z"
+  },
+  "s4927004": {
+   "chemin": null,
+   "comp": "KHL",
+   "cote": null,
+   "douala": "2026-12-23 17:10",
+   "e1": "Dinamo Minsk",
+   "e2": "HC Sochi",
+   "libelle": "Victoire de Dinamo Minsk (prolongation incluse)",
+   "libelle_en": "Dinamo Minsk to win (incl. overtime)",
+   "ligne": 5.5,
+   "match": "Dinamo Minsk – HC Sochi",
+   "p": 0.7,
+   "pari": "1",
+   "prepare_a": "2026-12-23 05:30",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "hockey",
+   "utc": "2026-12-23T16:10Z"
+  }
+ }
+}
