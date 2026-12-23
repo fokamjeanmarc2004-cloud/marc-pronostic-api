@@ -84,8 +84,20 @@
    "match": "Siauliai – Turk Telekom",
    "sport": "basket"
   },
+  "s4771499": {
+   "match": "Tofas – Napoli Basket",
+   "sport": "basket"
+  },
   "s4772781": {
    "match": "Bnei Hertzliya – Joventut de Badalona",
+   "sport": "basket"
+  },
+  "s4773690": {
+   "match": "Galatasaray – KK Cibona Zagreb",
+   "sport": "basket"
+  },
+  "s4773691": {
+   "match": "Legia Warszawa – Strasbourg",
    "sport": "basket"
   },
   "s4798528": {
@@ -130,6 +142,10 @@
   },
   "s4865133": {
    "match": "BC Vienna – Nitra Blue Wings",
+   "sport": "basket"
+  },
+  "s4865134": {
+   "match": "CSM Oradea – Mykonos",
    "sport": "basket"
   },
   "s4865136": {

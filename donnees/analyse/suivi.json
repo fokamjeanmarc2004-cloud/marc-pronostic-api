@@ -1,6 +1,19 @@
 {
- "bilan": [],
- "dernier_passage": "2026-12-23T11:30Z",
+ "bilan": [
+  {
+   "comp": "CBA (Chine)",
+   "cote": null,
+   "j": "2026-12-23",
+   "m": "Shanghai Sharks – Sichuan Blue Whales",
+   "p": 0.788,
+   "par": "moteur",
+   "pari": "1",
+   "res": "gagne",
+   "sc": "120-91",
+   "sp": "basket"
+  }
+ ],
+ "dernier_passage": "2026-12-23T14:30Z",
  "paris": [
   {
    "chemin": "basketball/nba",
@@ -22,27 +35,6 @@
    "source": "espn",
    "sport": "basket",
    "utc": "2026-12-24T00:30Z"
-  },
-  {
-   "chemin": null,
-   "comp": "CBA (Chine)",
-   "cote": null,
-   "douala": "2026-12-23 12:35",
-   "e1": "Shanghai Sharks",
-   "e2": "Sichuan Blue Whales",
-   "id": "s4863434",
-   "journee": "2026-12-23",
-   "libelle": "Victoire de Shanghai Sharks",
-   "libelle_en": "Shanghai Sharks to win",
-   "ligne": null,
-   "match": "Shanghai Sharks – Sichuan Blue Whales",
-   "p": 0.788,
-   "pari": "1",
-   "prepare_a": "2026-12-23 05:30",
-   "slug_ligue": null,
-   "source": "s365",
-   "sport": "basket",
-   "utc": "2026-12-23T11:35Z"
   },
   {
    "chemin": null,

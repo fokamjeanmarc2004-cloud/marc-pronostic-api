@@ -10962,6 +10962,7 @@ pronostic_es: Gana Shanghai Sharks
 pronostic_ar: فوز Shanghai Sharks
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 79-21
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Wednesday 23 December at 12:35 in Douala and Lagos, 11:35 in Accra and Dakar. CBA (Chine).
@@ -10969,6 +10970,7 @@ Shanghai Sharks: won 13, lost 6 of 19 competitive games this season, 94.26 score
 Sichuan Blue Whales: won 2, lost 14 of 16 competitive games this season, 76.62 scored and 93.06 conceded per game. Last five: L-L-L-L-L.
 Analysis pick: Shanghai Sharks to win. Estimated probability 79%. No odds supplied by the source for this bet.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Shanghai Sharks 120-91 Sichuan Blue Whales. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match mercredi 23 décembre à 12 h 35 (heure de Douala). CBA (Chine).
 Shanghai Sharks : 13 victoires et 6 défaites, 94,3 points marqués et 90,8 encaissés par match. À domicile : 8 victoires en 9 matchs. Sur ses 10 derniers matchs : 8 victoires, 94,3 points marqués et 88,1 encaissés en moyenne. Cinq derniers : V 90-85 chez Shandong Golden Stars (11/12), V 89-75 chez Nanjing Monkey King (13/12), V 82-76 contre Ningbo Rockets (16/12), V 104-98 chez Nanjing Monkey King (18/12), V 87-72 contre Jiangsu Dragons (20/12).
@@ -10981,6 +10983,7 @@ Raisonnement : Shanghai Sharks a un meilleur bilan (13-6 contre 2-14) et un meil
 Principal risque : Un relâchement de Shanghai Sharks, qui a perdu 2 de ses 10 derniers matchs.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Shanghai Sharks 120-91 Sichuan Blue Whales. Pronostic gagné ✅.
 ---
 date: 2026-12-23 17:10
 competition: KHL
