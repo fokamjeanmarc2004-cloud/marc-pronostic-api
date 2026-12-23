@@ -498,7 +498,7 @@ JS_CHOIX = ('<script>(function(){var K="cm-theme",d=document.documentElement,b=d
             'd.setAttribute("data-theme","dark")}else d.removeAttribute("data-theme");'
             '[].forEach.call(b.querySelectorAll("button[data-th]"),function(x){var o=x.getAttribute("data-th")===c;x.setAttribute("aria-pressed",o?"true":"false");'
             'if(o&&b.querySelector(".thv"))b.querySelector(".thv").textContent=x.title})}'
-            'b.hidden=false;poser();'
+            'if(window.getComputedStyle&&getComputedStyle(b).getPropertyValue("--cm-th"))b.hidden=false;poser();'
             'b.addEventListener("click",function(e){var x=e.target.closest("button[data-th]");if(!x)return;var v=x.getAttribute("data-th");'
             'try{if(v==="system")localStorage.removeItem(K);else localStorage.setItem(K,v)}catch(err){}poser()});'
             'if(q){if(q.addEventListener)q.addEventListener("change",poser);else if(q.addListener)q.addListener(poser)}'

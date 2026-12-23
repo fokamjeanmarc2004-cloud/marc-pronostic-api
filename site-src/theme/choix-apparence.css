@@ -5,9 +5,11 @@
    (leur nom est lu par les lecteurs d’écran et s’affiche au survol).
    Ni apostrophe droite ni guillemet dans ce fichier : le minifieur de build2.py coupe d’abord sur les guillemets, et un guillemet
    resté ouvert plus haut dans la feuille empêcherait de retirer ces commentaires.
-   Le bloc reste caché (attribut hidden) tant que le script n’a pas vérifié que le navigateur sait afficher le mode sombre.
+   Le bloc reste caché (attribut hidden) tant que le script n’a pas vérifié que le navigateur sait afficher le mode sombre
+   ET que cette feuille est bien celle qui contient ces règles : --cm-th sert de témoin. Un téléphone qui a gardé en mémoire
+   l’ancienne feuille (le service worker la sert d’abord, puis la rafraîchit) n’affiche donc pas une ligne sans mise en forme.
    ========================================================== */
-.navpanel-theme{margin-top:auto;padding-top:12px;border-top:1px solid var(--bd);display:flex;align-items:center;justify-content:space-between;gap:12px}
+.navpanel-theme{--cm-th:1;margin-top:auto;padding-top:12px;border-top:1px solid var(--bd);display:flex;align-items:center;justify-content:space-between;gap:12px}
 .navpanel-theme[hidden]{display:none!important}
 .navpanel-theme:not([hidden])+.navpanel-lang{margin-top:12px}
 .navpanel-theme .thl{display:flex;flex-direction:column;gap:2px;min-width:0;margin:0 2px}
