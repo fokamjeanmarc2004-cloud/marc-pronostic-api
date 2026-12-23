@@ -284,6 +284,8 @@ def analyses_site(R, ancien, journee, etat):
         o = prec.get(f["id"])
         cle = lambda x: ((x["marches"][0]["code"] if x.get("marches") else None), (x.get("raison") or {}).get("k"), x["dh"], bool(x.get("lg")))
         if o is None or cle(o) != cle(n): prec[f["id"]] = n
+    for i, j in R.get("doubles") or []:                    # lecture 365scores d'un passage precedent, reconnue depuis comme le meme match qu'une lecture ESPN :
+        if j in prec or j in etat["paris"]: prec.pop(i, None)   # elle ne reste pas a cote d'elle (retiree seulement si l'autre est bien affichee)
     for i in etat["paris"]: prec.pop(i, None)
     L = sorted(prec.values(), key=lambda a: (a["prio"], a["dh"], a["e1"]))[:MAX_ANALYSES_SITE]
     L.sort(key=lambda a: (a["dh"], a["e1"]))

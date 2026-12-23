@@ -299,11 +299,12 @@ def collecte(net, debut, fin):
         for q in s:
             if q["id"] in pris or q["sport"] != m["sport"] or abs((q["utc"] - m["utc"]).total_seconds()) > 26 * 3600: continue
             if meme_equipe(m["dom"]["n"], q["dom"]["n"]) and meme_equipe(m["ext"]["n"], q["ext"]["n"]):
-                pris.add(q["id"])
+                pris.add(q["id"]); m.setdefault("doubles", []).append(q["id"])
                 m["recoupe"] = {"ecart_min": round((q["utc"] - m["utc"]).total_seconds() / 60), "x": q["x"], "id365": (q["dom"]["id"], q["ext"]["id"])}
                 break
     for q in s:                                            # noms ecrits differemment (« Inter Milan » / « Internazionale », « LA Clippers » / « Los Angeles Clippers ») : jamais deux analyses du meme match
-        if q["id"] not in pris and any(jumeau(m, q) for m in e): pris.add(q["id"])
+        m = None if q["id"] in pris else next((m for m in e if jumeau(m, q)), None)
+        if m: pris.add(q["id"]); m.setdefault("doubles", []).append(q["id"])
     return e + [q for q in s if q["id"] not in pris], lect
 
 
@@ -708,6 +709,7 @@ def passage(instant, net, etat=None, simulation=False, site=None):
             for k in ("dom", "ext"): m[k]["src_n"] = m[k]["n"]; m[k]["n"] = site.nom(m["sport"], m[k]["n"])
     R = {"instant": instant.astimezone(DLA).strftime("%Y-%m-%d %H:%M"), "journee": [deb.astimezone(DLA).strftime("%Y-%m-%d %H:%M"), fin.astimezone(DLA).strftime("%Y-%m-%d %H:%M")],
          "annonce": annonce.astimezone(DLA).strftime("%Y-%m-%d %H:%M"), "simulation": simulation, "sports": {}, "paris": [], "analyses": [], "suivi": [], "suivi_horaires": [], "blocs": [], "nouveaux": []}
+    R["doubles"] = sorted([i, m["id"]] for m in tous for i in m.get("doubles", []))      # [lecture 365scores ecartee, lecture ESPN gardee] du meme match
     for sport in ("foot", "basket", "hockey"):
         L = [m for m in tous if m["sport"] == sport]
         for m in L: m["prio"] = priorite(m)
