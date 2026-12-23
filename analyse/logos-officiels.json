@@ -1097,6 +1097,140 @@
     "o": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logo_1508503989.png",
     "src": "uae"
    }
+  },
+  "hockey": {
+   "10231": {
+    "f": "khl-avtomobilist-yekaterinburg",
+    "n": "Avtomobilist Yekaterinburg",
+    "o": "https://img.khl.ru/clubs/en/190/200.png",
+    "src": "khl"
+   },
+   "13796": {
+    "f": "khl-admiral-vladivostok",
+    "n": "Admiral Vladivostok",
+    "o": "https://img.khl.ru/clubs/en/418/200.png",
+    "src": "khl"
+   },
+   "21839": {
+    "f": "khl-hc-sochi",
+    "n": "HC Sochi",
+    "o": "https://img.khl.ru/clubs/en/451/200.png",
+    "src": "khl"
+   },
+   "30981": {
+    "f": "khl-shanghai-dragons",
+    "n": "Shanghai Dragons",
+    "o": "https://img.khl.ru/clubs/en/568/200.png",
+    "src": "khl"
+   },
+   "8703": {
+    "f": "khl-avangard-omsk",
+    "n": "Avangard Omsk",
+    "o": "https://img.khl.ru/clubs/en/34/200.png",
+    "src": "khl"
+   },
+   "8706": {
+    "f": "khl-cska-moscow",
+    "n": "CSKA Moscow",
+    "o": "https://img.khl.ru/clubs/en/2/200.png",
+    "src": "khl"
+   },
+   "8707": {
+    "f": "khl-metallurg-magnitogorsk",
+    "n": "Metallurg Magnitogorsk",
+    "o": "https://img.khl.ru/clubs/en/37/200.png",
+    "src": "khl"
+   },
+   "8708": {
+    "f": "khl-traktor-chelyabinsk",
+    "n": "Traktor Chelyabinsk",
+    "o": "https://img.khl.ru/clubs/en/25/200.png",
+    "src": "khl"
+   },
+   "8710": {
+    "f": "khl-severstal-cherepovets",
+    "n": "Severstal Cherepovets",
+    "o": "https://img.khl.ru/clubs/en/56/200.png",
+    "src": "khl"
+   },
+   "8711": {
+    "f": "khl-spartak-moscow",
+    "n": "Spartak Moscow",
+    "o": "https://img.khl.ru/clubs/en/7/200.png",
+    "src": "khl"
+   },
+   "8712": {
+    "f": "khl-neftekhimik-nizhnekamsk",
+    "n": "Neftekhimik Nizhnekamsk",
+    "o": "https://img.khl.ru/clubs/en/71/200.png",
+    "src": "khl"
+   },
+   "8713": {
+    "f": "khl-ska-st-petersburg",
+    "n": "SKA St. Petersburg",
+    "o": "https://img.khl.ru/clubs/en/24/200.png",
+    "src": "khl"
+   },
+   "8727": {
+    "f": "khl-torpedo-nizhny-novgorod",
+    "n": "Torpedo Nizhny Novgorod",
+    "o": "https://img.khl.ru/clubs/en/26/200.png",
+    "src": "khl"
+   },
+   "8728": {
+    "f": "khl-dinamo-minsk",
+    "n": "Dinamo Minsk",
+    "o": "https://img.khl.ru/clubs/en/207/200.png",
+    "src": "khl"
+   },
+   "8729": {
+    "f": "khl-amur-khabarovsk",
+    "n": "Amur Khabarovsk",
+    "o": "https://img.khl.ru/clubs/en/54/200.png",
+    "src": "khl"
+   },
+   "8732": {
+    "f": "khl-ak-bars",
+    "n": "AK Bars",
+    "o": "https://img.khl.ru/clubs/en/53/200.png",
+    "src": "khl"
+   },
+   "8733": {
+    "f": "khl-sibir-novosibirsk",
+    "n": "Sibir Novosibirsk",
+    "o": "https://img.khl.ru/clubs/en/29/200.png",
+    "src": "khl"
+   },
+   "8734": {
+    "f": "khl-barys-astana",
+    "n": "Barys Astana",
+    "o": "https://img.khl.ru/clubs/en/198/200.png",
+    "src": "khl"
+   },
+   "8736": {
+    "f": "khl-salavat-yulayev-ufa",
+    "n": "Salavat Yulayev Ufa",
+    "o": "https://img.khl.ru/clubs/en/38/200.png",
+    "src": "khl"
+   },
+   "8762": {
+    "f": "khl-dynamo-moscow",
+    "n": "Dynamo Moscow",
+    "o": "https://img.khl.ru/clubs/en/719/200.png",
+    "src": "khl"
+   },
+   "8984": {
+    "f": "khl-lada-togliatti",
+    "n": "Lada Togliatti",
+    "o": "https://img.khl.ru/clubs/en/66/200.png",
+    "src": "khl"
+   },
+   "9002": {
+    "f": "khl-lokomotiv-yaroslavl",
+    "n": "Lokomotiv Yaroslavl",
+    "o": "https://img.khl.ru/clubs/en/1/200.png",
+    "src": "khl"
+   }
   }
  },
  "sources": {
@@ -1123,6 +1257,10 @@
   "fec": {
    "nom": "FIBA Europe Cup",
    "page": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27/teams"
+  },
+  "khl": {
+   "nom": "KHL",
+   "page": "https://en.khl.ru/clubs/"
   },
   "uae": {
    "nom": "UAE Pro League (Émirats arabes unis)",

@@ -12,6 +12,7 @@ Releve du 23/12/2026.
   fec-  FIBA Europe Cup                      https://www.fiba.basketball/en/events/fiba-europe-cup-26-27/teams
   uae-  UAE Pro League                       https://www.uaeproleague.ae/en/clubs
   egy-  Premier League (Egypte)              https://www.egyptianproleague.com/
+  khl-  KHL (hockey sur glace)               https://en.khl.ru/clubs/
 
 Un club ou une ligue qui souhaite le retrait de son logo peut le demander aux coordonnees donnees dans les mentions legales du site
 (mentions-legales.html) : il sera retire.

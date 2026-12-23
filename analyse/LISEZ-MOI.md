@@ -28,6 +28,8 @@ un horaire GitHub de secours suit quatre minutes plus tard. Deux réveils rappro
   (décision du 23/12/2026) : `analyse/logos-officiels.json` donne le fichier, rangé dans `site-src/site/logos/off/` avec la
   liste des sources (`SOURCES.txt`). La clé est l'identifiant de l'équipe chez 365scores, jamais son nom. Équipe absente du
   fichier : pas de logo. Pour retirer un logo : supprimer son fichier et sa ligne, puis publier.
+  KHL : le site officiel refuse les programmes ; ses 22 logos viennent de la page des clubs enregistrée à la main par
+  Jean-Marc le 23/12/2026 (même contrôle, même rangement).
 
 ## Lancer à la main
 
