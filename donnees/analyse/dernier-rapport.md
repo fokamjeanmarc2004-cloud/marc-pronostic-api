@@ -1,20 +1,18 @@
-# Analyse automatique — passage du 2026-12-23 08:18 (heure de Douala)
+# Analyse automatique — passage du 2026-12-23 12:30 (heure de Douala)
 
-Journée étudiée : du 2026-12-23 06:00 au 2026-12-24 06:00. Prochaine annonce du bot : 13:00. Durée : 40 s.
+Journée étudiée : du 2026-12-23 06:00 au 2026-12-24 06:00. Prochaine annonce du bot : 13:00. Durée : 45 s.
 
 | Sport | Matchs trouvés | Étudiés | Nouveaux paris | Analyses sans pari | Déjà sur le site | Diagnostic |
 |---|---|---|---|---|---|---|
-| Football | 92 | 35 | 2 | 32 | 0 | SÉLECTION : 2 pari(s) conseillé(s). |
-| Basket | 115 | 22 | 1 | 21 | 0 | SÉLECTION : 1 pari(s) conseillé(s). |
+| Football | 92 | 33 | 0 | 31 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
+| Basket | 115 | 22 | 0 | 22 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
 | Hockey sur glace | 6 | 5 | 0 | 5 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
 
-Lectures : {'espn': 64, 's365': 94} ; échecs : aucun.
+Lectures : {'espn': 62, 's365': 90} ; échecs : aucun.
 
 ## Nouveaux paris publiés sur le site
 
-- 2026-12-23 16:35 · Ajman Club – Al Wasl (UAE Pro League (Émirats arabes unis)) : Plus de 1,5 but dans le match — 89 %, cote non fournie par la source
-- 2026-12-23 17:00 · Al Ahli – Al Nassr (Supercoupe d'Arabie saoudite) : Plus de 1,5 but dans le match — 84 %, cote non fournie par la source
-- 2026-12-23 13:35 · Ningbo Rockets – Zhejiang Golden Bulls (CBA (Chine)) : Victoire de Zhejiang Golden Bulls — 78 %, cote non fournie par la source
+Aucun à ce passage.
 
 ## Résultats validés à ce passage
 
