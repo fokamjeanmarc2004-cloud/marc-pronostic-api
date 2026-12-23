@@ -7,3 +7,7 @@
    et disparaissent sur le bleu nuit. Même plaque blanche que les autres logos du site ; l'ombre portée sans flou agrandit la plaque
    de 1 px sans déplacer le logo ni le texte voisin. Les couleurs des logos ne sont pas modifiées. */
 html[data-theme=dark] img.an-lg,html[data-theme=dark] .cchip img{background:#FFFFFF;border-radius:6px;box-shadow:0 0 0 1px #FFFFFF}
+
+/* Bouton Menu : ses trois traits sont blancs sur la barre du haut, qui reste bleu nuit dans les deux modes.
+   La couche générée les prenait pour une surface claire et les fonçait (traits presque invisibles). */
+html[data-theme=dark] .burger span{background:#FFFFFF!important}
