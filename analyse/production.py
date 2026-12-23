@@ -369,15 +369,15 @@ def main():
     nouveaux = [p for p in R["paris"] if p["id"] in R["nouveaux"]]
     ligues = lire(os.path.join(a.depot, "site-src", "ligues-analyse.json"), {})
     ligues_avant = json.dumps(ligues, sort_keys=True)
-    equipes = lire(os.path.join(a.depot, "site-src", "equipes-analyse.json"), {})      # logos ESPN des equipes des paris publies (le site les garde pour ses fiches)
+    equipes = lire(os.path.join(a.depot, "site-src", "equipes-analyse.json"), {})      # logos des equipes des paris publies, ranges par match (le site les garde pour ses fiches)
     equipes_avant = json.dumps(equipes, sort_keys=True)
     for p, bloc in zip(R["paris"], R["blocs"]):
         if p["id"] not in R["nouveaux"]: continue
         site.ajouter(bloc)
         suivi["paris"].append(dict(etat["paris"][p["id"]], id=p["id"], journee=jour))
         if p["source"] == "espn" and p.get("slug_ligue") and p["sport"] == "foot": ligues.setdefault(p["comp"], "soccer/" + p["slug_ligue"])
-        for nom, g in zip((p["e1"], p["e2"]), p.get("lg") or []):
-            if g and p["source"] != "espn": equipes.setdefault(f"{p['sport']}|{nom}", g)
+        lg = (list(p.get("lg") or []) + [None, None])[:2]
+        if p["source"] != "espn" and any(lg): equipes[f"{p['sport']}|{p['e1']}|{p['e2']}|{p['douala'][:10]}"] = lg     # par match et par jour : un club homonyme ne recoit jamais ce logo
 
     # 4. analyses sans pari conseille
     fa = os.path.join(a.depot, "site-src", "analyses.json")

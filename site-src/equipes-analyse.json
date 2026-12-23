@@ -1,10 +1,36 @@
 {
- "foot|Al Ahli": {
-  "i": "8346",
-  "u": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png"
- },
- "foot|Al Nassr": {
-  "i": "817",
-  "u": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png"
- }
+ "basket|Ningbo Rockets|Zhejiang Golden Bulls|2026-12-23": [
+  {
+   "f": "cba-ningbo-rockets"
+  },
+  {
+   "f": "cba-zhejiang-golden-bulls"
+  }
+ ],
+ "basket|Shanghai Sharks|Sichuan Blue Whales|2026-12-23": [
+  {
+   "f": "cba-shanghai-sharks"
+  },
+  {
+   "f": "cba-sichuan-blue-whales"
+  }
+ ],
+ "foot|Ajman Club|Al Wasl|2026-12-23": [
+  {
+   "f": "uae-ajman-club"
+  },
+  {
+   "f": "uae-al-wasl"
+  }
+ ],
+ "foot|Al Ahli|Al Nassr|2026-12-23": [
+  {
+   "i": "8346",
+   "u": "https://a.espncdn.com/i/teamlogos/soccer/500/8346.png"
+  },
+  {
+   "i": "817",
+   "u": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png"
+  }
+ ]
 }

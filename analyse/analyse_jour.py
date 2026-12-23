@@ -99,6 +99,11 @@ def meme_equipe(a, b):
     if x <= y or y <= x: return True
     return len(x & y) >= max(1, min(len(x), len(y)) - 0) and len(x & y) / len(x | y) >= 0.6
 
+def jumeau(m, q):
+    """Meme match lu dans les deux sources sous deux ecritures : meme sport, coups d'envoi a 20 minutes pres, une equipe commune."""
+    return (m["sport"] == q["sport"] and abs((q["utc"] - m["utc"]).total_seconds()) <= 20 * 60
+            and any(meme_equipe(m[x]["n"], q[y]["n"]) for x in ("dom", "ext") for y in ("dom", "ext")))
+
 def dec(us):                       # cote americaine -> cote decimale
     try: us = float(us)
     except (TypeError, ValueError): return None
@@ -218,6 +223,20 @@ def match_365(g, sport, comps, pays):
         return None
 
 FICHIER_LIGUES = os.environ.get("CM_LIGUES") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "ligues-espn.json")
+FICHIER_LOGOS = os.environ.get("CM_LOGOS") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "logos-officiels.json")
+_LOGOS_OFF = None
+def logo_officiel(sport, m, k):
+    """Logo pris sur le site officiel de la ligue (fichier logos-officiels.json), pour une equipe lue chez 365scores et sans logo ESPN.
+    La cle est le sport et l'identifiant de l'equipe chez 365scores, jamais son nom : deux clubs homonymes ne peuvent pas etre confondus."""
+    global _LOGOS_OFF
+    if _LOGOS_OFF is None:
+        try:
+            with open(FICHIER_LOGOS, encoding="utf-8") as h: _LOGOS_OFF = (json.load(h) or {}).get("s365") or {}
+        except (OSError, ValueError, AttributeError): _LOGOS_OFF = {}
+    if m.get("src") != "s365": return None
+    g = (_LOGOS_OFF.get(sport) or {}).get(str((m.get(k) or {}).get("id")))
+    f = g.get("f") if isinstance(g, dict) else None
+    return {"f": f} if isinstance(f, str) and re.match(r"^[a-z0-9]+(?:-[a-z0-9]+)*$", f) else None
 def ligues_espn(net, evs, maxi=70):
     """Nom et code de chaque ligue de football ESPN (le tableau general ne les donne pas). Une lecture par ligue inconnue, puis memoire."""
     carte = {}
@@ -283,12 +302,8 @@ def collecte(net, debut, fin):
                 pris.add(q["id"])
                 m["recoupe"] = {"ecart_min": round((q["utc"] - m["utc"]).total_seconds() / 60), "x": q["x"], "id365": (q["dom"]["id"], q["ext"]["id"])}
                 break
-    for q in s:
-        if q["id"] in pris or q["sport"] != "foot": continue
-        for m in e:
-            if m["sport"] == "foot" and abs((q["utc"] - m["utc"]).total_seconds()) <= 20 * 60 and (meme_equipe(m["dom"]["n"], q["dom"]["n"]) or meme_equipe(m["ext"]["n"], q["ext"]["n"])
-                                                                                               or meme_equipe(m["dom"]["n"], q["ext"]["n"]) or meme_equipe(m["ext"]["n"], q["dom"]["n"])):
-                pris.add(q["id"]); break                   # noms ecrits differemment (« Inter Milan » / « Internazionale ») : jamais deux analyses du meme match
+    for q in s:                                            # noms ecrits differemment (« Inter Milan » / « Internazionale », « LA Clippers » / « Los Angeles Clippers ») : jamais deux analyses du meme match
+        if q["id"] not in pris and any(jumeau(m, q) for m in e): pris.add(q["id"])
     return e + [q for q in s if q["id"] not in pris], lect
 
 
@@ -761,7 +776,7 @@ def passage(instant, net, etat=None, simulation=False, site=None):
                      "douala": m["utc"].astimezone(DLA).strftime("%Y-%m-%d %H:%M"), "source": m["src"], "chemin": m.get("chemin"), "slug_ligue": m.get("slug"), "prio": m["prio"],
                      "ids": [m["dom"]["id"], m["ext"]["id"]], "noms_source": [m["dom"].get("src_n", m["dom"]["n"]), m["ext"].get("src_n", m["ext"]["n"])],
                      "recoupe": m.get("recoupe"), "cotes": cotes, "faits": faits(m, sh, sa, info, J, cotes),
-                     "lg": [({"i": m[k]["eid"], "u": m[k]["logo"]} if m[k].get("eid") and m[k].get("logo") else None) for k in ("dom", "ext")],
+                     "lg": [({"i": m[k]["eid"], "u": m[k]["logo"]} if m[k].get("eid") and m[k].get("logo") else logo_officiel(sport, m, k)) for k in ("dom", "ext")],
                      "marches": [{k: (round(v, 3) if isinstance(v, float) else v) for k, v in x.items()} for x in J], "texte": txt,
                      "ligne": info.get("ligne"), "score_final": m["sc"], "prepare_a": R["instant"], "annonce": R["annonce"]}
             if best:

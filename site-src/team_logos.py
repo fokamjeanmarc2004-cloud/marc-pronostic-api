@@ -106,10 +106,14 @@ def _logo(league, team):
 
 SPORT_ESPN = {"foot": "soccer", "football": "soccer", "basket": "basketball", "basketball": "basketball", "nba": "basketball", "hockey": "hockey", "nhl": "hockey"}
 _DIRECT = {"n": 0, "ko": False}
+_OFF = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 def logo_direct(sport, g, maxi=120):
-    """Logo d'une equipe connue d'ESPN, donne par l'analyse automatique (identifiant + adresse ESPN). Meme fichier que les autres logos.
-    Uniquement une adresse a.espncdn.com : jamais d'autre source. Reseau absent -> pas de logo, le site se construit quand meme."""
+    """Logo d'une equipe donne par l'analyse automatique : soit ESPN (identifiant + adresse a.espncdn.com, meme fichier que les autres logos),
+    soit un logo de site officiel de ligue deja range dans logos/off (cle « f »). Jamais d'autre source. Reseau absent -> pas de logo, le site se construit quand meme."""
     if not isinstance(g, dict): return ""
+    f = str(g.get("f") or "")
+    if f:                                        # logo pris sur le site officiel de la ligue, deja range dans le depot (logos/off) : rien a telecharger
+        return "logos/off/" + f + ".webp" if _OFF.match(f) and os.path.exists(os.path.join(HERE, "site", "logos", "off", f + ".webp")) else ""
     u, i = str(g.get("u") or ""), str(g.get("i") or "")
     if not re.match(r"^https://a\.espncdn\.com/i/teamlogos/[A-Za-z0-9/_.-]+\.png$", u) or ".." in u or not re.match(r"^[A-Za-z0-9]+$", i): return ""
     sp = SPORT_ESPN.get(str(sport or "foot").strip().lower())
@@ -193,10 +197,12 @@ def attach(matchs, max_lookups=400):
                 if c.get(k) and not os.path.exists(os.path.join(HERE, "site", c[k])): c[k] = ""
             m["espn"] = c
         else:
-            # match absent d'ESPN (coupe ou supercoupe lue ailleurs) mais equipes connues d'ESPN : logos seuls, sans score en direct
+            # match absent d'ESPN (lu ailleurs par l'analyse automatique) : logos seuls, sans score en direct.
+            # Les logos sont ranges par match et par jour (sport|equipe1|equipe2|date), jamais par simple nom d'equipe.
             if eqa is None: eqa = _equipes_analyse()
             sp = (m.get("sport") or "foot").strip().lower()
-            g = [logo_direct(sp, eqa.get(f"{'foot' if sp in ('foot', 'football') else sp}|{m.get(k, '')}")) for k in ("equipe1", "equipe2")]
+            g = eqa.get(f"{'foot' if sp in ('foot', 'football') else sp}|{m.get('equipe1', '')}|{m.get('equipe2', '')}|{m['dt']:%Y-%m-%d}")
+            g = [logo_direct(sp, x) for x in g] if isinstance(g, list) and len(g) == 2 else []
             if any(g): m["espn"] = {"g1": g[0], "g2": g[1]}
     if changed:
         json.dump(cache, open(CACHE_FILE, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)

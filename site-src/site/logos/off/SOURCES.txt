@@ -1,0 +1,17 @@
+Logos des clubs de ce dossier
+=============================
+
+Ces logos appartiennent a leurs clubs et a leurs ligues. Ils sont repris des sites officiels des ligues,
+sans modification (seules les marges vides sont rognees), pour identifier les equipes dans les analyses de matchs.
+Releve du 23/12/2026.
+
+  cba-  CBA (Chine)                          https://www.cbaleague.com/
+  el-   EuroLeague                           https://www.euroleaguebasketball.net/euroleague/teams/
+  ec-   EuroCup                              https://www.euroleaguebasketball.net/eurocup/teams/
+  bcl-  Basketball Champions League (FIBA)   https://www.championsleague.basketball/en/teams
+  fec-  FIBA Europe Cup                      https://www.fiba.basketball/en/events/fiba-europe-cup-26-27/teams
+  uae-  UAE Pro League                       https://www.uaeproleague.ae/en/clubs
+  egy-  Premier League (Egypte)              https://www.egyptianproleague.com/
+
+Un club ou une ligue qui souhaite le retrait de son logo peut le demander aux coordonnees donnees dans les mentions legales du site
+(mentions-legales.html) : il sera retire.

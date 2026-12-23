@@ -1,0 +1,1132 @@
+{
+ "maj": "2026-12-23",
+ "note": "Logos pris sur les sites officiels des ligues (decision de Jean-Marc, 23/12/2026). Cle : sport puis identifiant d'equipe chez 365scores.",
+ "s365": {
+  "basket": {
+   "10054": {
+    "f": "fec-mzt-skopje",
+    "n": "Mzt Skopje",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_788.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_788--competition_209129",
+    "src": "fec"
+   },
+   "1041": {
+    "f": "el-panathinaikos",
+    "n": "Panathinaikos",
+    "o": "https://media-cdn.incrowdsports.com/e3dff28a-9ec6-4faf-9d96-ecbc68f75780.png",
+    "src": "el"
+   },
+   "1042": {
+    "f": "el-olympiacos",
+    "n": "Olympiacos",
+    "o": "https://media-cdn.incrowdsports.com/789423ac-3cdf-4b89-b11c-b458aa5f59a6.png",
+    "src": "el"
+   },
+   "1043": {
+    "f": "ec-aris-bsa",
+    "n": "Aris Bsa",
+    "o": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHGF4tl/056002af-8da9-4134-b3b6-8d3ac5e8945b.png",
+    "src": "ec"
+   },
+   "1047": {
+    "f": "bcl-aek",
+    "n": "AEK",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_308.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_308--competition_209123",
+    "src": "bcl"
+   },
+   "10504": {
+    "f": "ec-bc-balkan-botevgrad",
+    "n": "BC Balkan Botevgrad",
+    "o": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/ba6e2d99-3ea9-4730-a0ce-830cccca4657.png",
+    "src": "ec"
+   },
+   "1052": {
+    "f": "ec-paok",
+    "n": "PAOK",
+    "o": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHH/0506e7c4-ec4b-460a-bc59-b033ad9e336c.png",
+    "src": "ec"
+   },
+   "1053": {
+    "f": "fec-kolossos-rhodes",
+    "n": "Kolossos Rhodes",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_58478.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_58478--competition_209129",
+    "src": "fec"
+   },
+   "10590": {
+    "f": "ec-lietkabelis",
+    "n": "Lietkabelis",
+    "o": "https://media-cdn.cortextech.io/ffcb6e37-31f4-48f6-91c2-a8c9a6f791a9.png",
+    "src": "ec"
+   },
+   "11749": {
+    "f": "fec-manchester-giants",
+    "n": "Manchester Giants",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_76961.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_76961--competition_209129",
+    "src": "fec"
+   },
+   "11776": {
+    "f": "ec-dolomiti-energia-trento",
+    "n": "Dolomiti Energia Trento",
+    "o": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCcz1CG/e4ce6137-6d3f-4072-9480-c0b9a9cd617d.png",
+    "src": "ec"
+   },
+   "11778": {
+    "f": "ec-maxima-roma",
+    "n": "Maxima Roma",
+    "o": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHH/f1547a87-c0bf-41ab-bf7e-a0001649430d.png",
+    "src": "ec"
+   },
+   "11794": {
+    "f": "ec-london-lions",
+    "n": "London Lions",
+    "o": "https://media-cdn.cortextech.io/102de468-9e41-4b8e-b44d-23bebb9e916f.png",
+    "src": "ec"
+   },
+   "11804": {
+    "f": "fec-prievidza",
+    "n": "Prievidza",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_302.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_302--competition_209129",
+    "src": "fec"
+   },
+   "12199": {
+    "f": "fec-vef-riga",
+    "n": "VEF Riga",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_378.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_378--competition_209129",
+    "src": "fec"
+   },
+   "12439": {
+    "f": "ec-slask-wroclaw",
+    "n": "Slask Wroclaw",
+    "o": "https://media-cdn.incrowdsports.com/0415061b-5374-4a0d-bc04-8fcbc8ad0bb3.png",
+    "src": "ec"
+   },
+   "12440": {
+    "f": "ec-kk-bosna",
+    "n": "KK Bosna",
+    "o": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOJl/0024f0d4-55d9-4ed0-be41-68c0e90c41d5.png",
+    "src": "ec"
+   },
+   "13141": {
+    "f": "fec-csm-oradea",
+    "n": "CSM Oradea",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_9118.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_9118--competition_209129",
+    "src": "fec"
+   },
+   "13143": {
+    "f": "fec-bc-vienna",
+    "n": "BC Vienna",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_73436.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_73436--competition_209129",
+    "src": "fec"
+   },
+   "13145": {
+    "f": "fec-bakken-bears",
+    "n": "Bakken Bears",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_7880.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_7880--competition_209129",
+    "src": "fec"
+   },
+   "13222": {
+    "f": "bcl-sc-rasta-vechta",
+    "n": "SC Rasta Vechta",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_57788.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_57788--competition_209123",
+    "src": "bcl"
+   },
+   "14007": {
+    "f": "cba-beijing-ducks",
+    "n": "Beijing Ducks",
+    "o": "https://image.cbaleague.com/cbaleague/teamlogo/300x300/29115_300.png",
+    "src": "cba"
+   },
+   "14051": {
+    "f": "ec-san-pablo-burgos",
+    "n": "San Pablo Burgos",
+    "o": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCxM/40c97670-177e-4c74-9f5f-76b528a0da86.png",
+    "src": "ec"
+   },
+   "15207": {
+    "f": "fec-csu-craiova",
+    "n": "CSU Craiova",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_8787.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_8787--competition_209129",
+    "src": "fec"
+   },
+   "17443": {
+    "f": "ec-jl-bourg",
+    "n": "JL Bourg",
+    "o": "https://media-cdn.incrowdsports.com/d4225e1b-7c1b-4382-98d4-ca8511c64441.png",
+    "src": "ec"
+   },
+   "17454": {
+    "f": "fec-korvpalliklubi-parnu",
+    "n": "Korvpalliklubi Parnu",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_58616.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_58616--competition_209129",
+    "src": "fec"
+   },
+   "17467": {
+    "f": "ec-bv-chemnitz-99",
+    "n": "Bv Chemnitz 99",
+    "o": "https://media-cdn.cortextech.io/75ae96be-69f9-4e48-b5bd-b1056842db57.png",
+    "src": "ec"
+   },
+   "17557": {
+    "f": "cba-guangdong-southern-tigers",
+    "n": "Guangdong Southern Tigers",
+    "o": "https://image.cbaleague.com/cbaleague/teamlogo/300x300/29124_300.png",
+    "src": "cba"
+   },
+   "17558": {
+    "f": "cba-zhejiang-golden-bulls",
+    "n": "Zhejiang Golden Bulls",
+    "o": "https://image.cbaleague.com/cbaleague/teamlogo/300x300/29140_300.png",
+    "src": "cba"
+   },
+   "17559": {
+    "f": "cba-fujian-sturgeons",
+    "n": "Fujian Sturgeons",
+    "o": "https://image.cbaleague.com/cbaleague/teamlogo/300x300/29134_300.png",
+    "src": "cba"
+   },
+   "17561": {
+    "f": "cba-sichuan-blue-whales",
+    "n": "Sichuan Blue Whales",
+    "o": "https://image.cbaleague.com/cbaleague/teamlogo/300x300/29127_300.png",
+    "src": "cba"
+   },
+   "17562": {
+    "f": "cba-shanxi-brave-dragons",
+    "n": "Shanxi Brave Dragons",
+    "o": "https://image.cbaleague.com/cbaleague/teamlogo/300x300/29132_300.png",
+    "src": "cba"
+   },
+   "17563": {
+    "f": "cba-guangzhou-loong-lions",
+    "n": "Guangzhou Loong Lions",
+    "o": "https://image.cbaleague.com/cbaleague/teamlogo/300x300/29139_300.png",
+    "src": "cba"
+   },
+   "17564": {
+    "f": "cba-shanghai-sharks",
+    "n": "Shanghai Sharks",
+    "o": "https://image.cbaleague.com/cbaleague/teamlogo/300x300/29125_300.png",
+    "src": "cba"
+   },
+   "17565": {
+    "f": "cba-jiangsu-dragons",
+    "n": "Jiangsu Dragons",
+    "o": "https://image.cbaleague.com/cbaleague/teamlogo/300x300/29118_300.png",
+    "src": "cba"
+   },
+   "17566": {
+    "f": "cba-zhejiang-lions",
+    "n": "Zhejiang Lions",
+    "o": "https://image.cbaleague.com/cbaleague/teamlogo/300x300/29128_300.png",
+    "src": "cba"
+   },
+   "17567": {
+    "f": "cba-shandong-golden-stars",
+    "n": "Shandong Golden Stars",
+    "o": "https://image.cbaleague.com/cbaleague/teamlogo/300x300/29130_300.png",
+    "src": "cba"
+   },
+   "17568": {
+    "f": "cba-xinjiang-flying-tigers",
+    "n": "Xinjiang Flying Tigers",
+    "o": "https://image.cbaleague.com/cbaleague/teamlogo/300x300/29117_300.png",
+    "src": "cba"
+   },
+   "17569": {
+    "f": "cba-qingdao-eagles",
+    "n": "Qingdao Eagles",
+    "o": "https://image.cbaleague.com/cbaleague/teamlogo/300x300/29135_300.png",
+    "src": "cba"
+   },
+   "17570": {
+    "f": "cba-tianjin-gold-lions",
+    "n": "Tianjin Gold Lions",
+    "o": "https://image.cbaleague.com/cbaleague/teamlogo/300x300/29138_300.png",
+    "src": "cba"
+   },
+   "17572": {
+    "f": "cba-liaoning-flying-leopards",
+    "n": "Liaoning Flying Leopards",
+    "o": "https://image.cbaleague.com/cbaleague/teamlogo/300x300/29129_300.png",
+    "src": "cba"
+   },
+   "17573": {
+    "f": "cba-jilin-northeast-tigers",
+    "n": "Jilin Northeast Tigers",
+    "o": "https://image.cbaleague.com/cbaleague/teamlogo/300x300/29137_300.png",
+    "src": "cba"
+   },
+   "17574": {
+    "f": "fec-aek-larnaca",
+    "n": "Aek Larnaca",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_551.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_551--competition_209129",
+    "src": "fec"
+   },
+   "17586": {
+    "f": "bcl-szombathely",
+    "n": "Szombathely",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_1753.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_1753--competition_209123",
+    "src": "bcl"
+   },
+   "17596": {
+    "f": "fec-fribourg-olympic",
+    "n": "Fribourg Olympic",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_698.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_698--competition_209129",
+    "src": "fec"
+   },
+   "17597": {
+    "f": "fec-geneve-lions",
+    "n": "Genève Lions",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_57936.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_57936--competition_209129",
+    "src": "fec"
+   },
+   "17616": {
+    "f": "bcl-slavia-praha",
+    "n": "Slavia Praha",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_3892.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_3892--competition_209123",
+    "src": "bcl"
+   },
+   "18450": {
+    "f": "bcl-fc-porto",
+    "n": "FC Porto",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_561.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_561--competition_209123",
+    "src": "bcl"
+   },
+   "18830": {
+    "f": "fec-king-szczecin",
+    "n": "King Szczecin",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_66528.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_66528--competition_209129",
+    "src": "fec"
+   },
+   "204": {
+    "f": "el-real-madrid",
+    "n": "Real Madrid",
+    "o": "https://media-cdn.incrowdsports.com/371b0d9b-9250-4c09-bda7-0686cf024657.png",
+    "src": "el"
+   },
+   "205": {
+    "f": "bcl-joventut-de-badalona",
+    "n": "Joventut de Badalona",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_262.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_262--competition_209123",
+    "src": "bcl"
+   },
+   "206": {
+    "f": "el-barcelona",
+    "n": "Barcelona",
+    "o": "https://media-cdn.incrowdsports.com/35dfa503-e417-481f-963a-bdf6f013763e.png",
+    "src": "el"
+   },
+   "208": {
+    "f": "el-valencia-basket",
+    "n": "Valencia Basket",
+    "o": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHL/bc3e00b2-fea4-40be-a7ec-1e633129bde3.png",
+    "src": "el"
+   },
+   "209": {
+    "f": "bcl-bilbao-basket",
+    "n": "Bilbao Basket",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_8579.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_8579--competition_209123",
+    "src": "bcl"
+   },
+   "210": {
+    "f": "bcl-unicaja-malaga",
+    "n": "Unicaja Málaga",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_1012.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_1012--competition_209123",
+    "src": "bcl"
+   },
+   "211": {
+    "f": "fec-basquet-girona",
+    "n": "Basquet Girona",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_66578.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_66578--competition_209129",
+    "src": "fec"
+   },
+   "21208": {
+    "f": "ec-rostock-seawolves",
+    "n": "Rostock Seawolves",
+    "o": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/de14cdb9-c0f7-485f-84ac-f305ace44723.png",
+    "src": "ec"
+   },
+   "214": {
+    "f": "bcl-ucam-murcia",
+    "n": "UCAM Murcia",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_10096.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_10096--competition_209123",
+    "src": "bcl"
+   },
+   "217": {
+    "f": "ec-baxi-manresa",
+    "n": "Baxi Manresa",
+    "o": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/06792bed-0383-4de2-80b9-95ecca3fd973.png",
+    "src": "ec"
+   },
+   "22711": {
+    "f": "bcl-legia-warszawa",
+    "n": "Legia Warszawa",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_9697.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_9697--competition_209123",
+    "src": "bcl"
+   },
+   "22817": {
+    "f": "cba-beijing-royal-fighters",
+    "n": "Beijing Royal Fighters",
+    "o": "https://image.cbaleague.com/cbaleague/teamlogo/300x300/29136_300.png",
+    "src": "cba"
+   },
+   "23026": {
+    "f": "cba-nanjing-monkey-king",
+    "n": "Nanjing Monkey King",
+    "o": "https://image.cbaleague.com/cbaleague/teamlogo/300x300/29133_300.png",
+    "src": "cba"
+   },
+   "24779": {
+    "f": "ec-derthona-basket-tortona",
+    "n": "Derthona Basket Tortona",
+    "o": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnONv/4976fa46-8eb4-471c-b6dd-4704866c5769.png",
+    "src": "ec"
+   },
+   "27168": {
+    "f": "fec-kb-bashkimi",
+    "n": "Kb Bashkimi",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_66963.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_66963--competition_209129",
+    "src": "fec"
+   },
+   "275": {
+    "f": "el-olimpia-milano",
+    "n": "Olimpia Milano",
+    "o": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHH/5c2f0ab6-f86a-4df0-b2f3-f9ab92f7267b.png",
+    "src": "el"
+   },
+   "27633": {
+    "f": "fec-asp-promitheas-patras",
+    "n": "ASP Promitheas Patras",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_57868.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_57868--competition_209129",
+    "src": "fec"
+   },
+   "283": {
+    "f": "ec-napoli-basket",
+    "n": "Napoli Basket",
+    "o": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/c2de1d20-72f4-4453-95de-b4534db6d57f.png",
+    "src": "ec"
+   },
+   "28465": {
+    "f": "cba-shenzhen-leopards",
+    "n": "Shenzhen Leopards",
+    "o": "https://image.cbaleague.com/cbaleague/teamlogo/300x300/29131_300.png",
+    "src": "cba"
+   },
+   "287": {
+    "f": "bcl-pallacanestro-varese",
+    "n": "Pallacanestro Varese",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_370.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_370--competition_209123",
+    "src": "bcl"
+   },
+   "288": {
+    "f": "el-virtus-bologna",
+    "n": "Virtus Bologna",
+    "o": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezvk/a92d4c3b-9f9c-4163-8a10-bcf8fc15893e.png",
+    "src": "el"
+   },
+   "372": {
+    "f": "bcl-alba-berlin",
+    "n": "Alba Berlin",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_257.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_257--competition_209123",
+    "src": "bcl"
+   },
+   "375": {
+    "f": "bcl-brose-bamberg",
+    "n": "Brose Bamberg",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_708.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_708--competition_209123",
+    "src": "bcl"
+   },
+   "377": {
+    "f": "bcl-telekom-baskets-bonn",
+    "n": "Telekom Baskets Bonn",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_1789.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_1789--competition_209123",
+    "src": "bcl"
+   },
+   "378": {
+    "f": "ec-skyliners-frankfurt",
+    "n": "Skyliners Frankfurt",
+    "o": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/6afb32b8-e6dc-4f79-b14a-2d99fdb34cde.png",
+    "src": "ec"
+   },
+   "380": {
+    "f": "ec-ratiopharm-ulm",
+    "n": "Ratiopharm Ulm",
+    "o": "https://media-cdn.cortextech.io/5750bc8b-dd63-48e4-8586-10d4e5e2b4e2.png",
+    "src": "ec"
+   },
+   "388": {
+    "f": "fec-tbb-trier",
+    "n": "TBB Trier",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_96069.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_96069--competition_209129",
+    "src": "fec"
+   },
+   "45151": {
+    "f": "fec-kb-trepca",
+    "n": "KB Trepça",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_59546.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_59546--competition_209129",
+    "src": "fec"
+   },
+   "49974": {
+    "f": "ec-bahcesehir-koleji",
+    "n": "Bahçeşehir Koleji",
+    "o": "https://media-cdn.incrowdsports.com/1d3274d8-da86-4d21-9e97-6810ab88babe.png",
+    "src": "ec"
+   },
+   "50287": {
+    "f": "fec-dinamo-bucharest",
+    "n": "Dinamo Bucharest",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_670.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_670--competition_209129",
+    "src": "fec"
+   },
+   "50290": {
+    "f": "ec-cluj-napoca",
+    "n": "Cluj Napoca",
+    "o": "https://media-cdn.incrowdsports.com/ae3e2844-0615-41bb-a788-a4f0d54b8d5e.png",
+    "src": "ec"
+   },
+   "542": {
+    "f": "ec-le-mans",
+    "n": "Le Mans",
+    "o": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/b8ec3298-5030-4865-8469-722a21b471c3.png",
+    "src": "ec"
+   },
+   "543": {
+    "f": "el-asvel-villeurbanne",
+    "n": "ASVEL Villeurbanne",
+    "o": "https://media-cdn.incrowdsports.com/e33c6d1a-95ca-4dbc-b8cb-0201812104cc.png",
+    "src": "el"
+   },
+   "544": {
+    "f": "fec-nancy",
+    "n": "Nancy",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_1129.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_1129--competition_209129",
+    "src": "fec"
+   },
+   "548": {
+    "f": "bcl-cholet",
+    "n": "Cholet",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_282.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_282--competition_209123",
+    "src": "bcl"
+   },
+   "549": {
+    "f": "bcl-strasbourg",
+    "n": "Strasbourg",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_924.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_924--competition_209123",
+    "src": "bcl"
+   },
+   "5506": {
+    "f": "el-zalgiris-kaunas",
+    "n": "Zalgiris Kaunas",
+    "o": "https://media-cdn.incrowdsports.com/0aa09358-3847-4c4e-b228-3582ee4e536d.png",
+    "src": "el"
+   },
+   "5508": {
+    "f": "bcl-kk-cibona-zagreb",
+    "n": "KK Cibona Zagreb",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_350.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_350--competition_209123",
+    "src": "bcl"
+   },
+   "5509": {
+    "f": "el-kk-partizan",
+    "n": "KK Partizan",
+    "o": "https://media-cdn.incrowdsports.com/2681304e-77dd-4331-88b1-683078c0fb49.png",
+    "src": "el"
+   },
+   "551": {
+    "f": "fec-chalon-saone",
+    "n": "Chalon/Saone",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_2417.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_2417--competition_209129",
+    "src": "fec"
+   },
+   "5510": {
+    "f": "ec-kk-cedevita-olimpija",
+    "n": "KK Cedevita Olimpija",
+    "o": "https://media-cdn.incrowdsports.com/73b33d13-570e-4e49-a9cb-fe806831eaa7.png",
+    "src": "ec"
+   },
+   "5515": {
+    "f": "bcl-rytas",
+    "n": "Rytas",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_680.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_680--competition_209123",
+    "src": "bcl"
+   },
+   "5520": {
+    "f": "ec-kk-buducnost",
+    "n": "KK Budućnost",
+    "o": "https://media-cdn.incrowdsports.com/47161285-94b3-4266-9d23-b722e8600945.png",
+    "src": "ec"
+   },
+   "55269": {
+    "f": "el-paris-basketball",
+    "n": "Paris Basketball",
+    "o": "https://media-cdn.incrowdsports.com/a033e5b3-0de7-48a3-98d9-d9a4b9df1f39.png",
+    "src": "el"
+   },
+   "5528": {
+    "f": "el-crvena-zvezda",
+    "n": "Crvena Zvezda",
+    "o": "https://media-cdn.incrowdsports.com/d2eef4a8-62df-4fdd-9076-276004268515.png",
+    "src": "el"
+   },
+   "5661": {
+    "f": "fec-keravnos",
+    "n": "Keravnos",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_729.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_729--competition_209129",
+    "src": "fec"
+   },
+   "5664": {
+    "f": "fec-tartu-ulikool",
+    "n": "Tartu Ülikool",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_2710.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_2710--competition_209129",
+    "src": "fec"
+   },
+   "5668": {
+    "f": "fec-bc-kalev-cramo",
+    "n": "BC Kalev/Cramo",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_8015.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_8015--competition_209129",
+    "src": "fec"
+   },
+   "5669": {
+    "f": "fec-bc-oostende",
+    "n": "BC Oostende",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_396.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_396--competition_209129",
+    "src": "fec"
+   },
+   "57261": {
+    "f": "fec-sporting-cp",
+    "n": "Sporting CP",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_59515.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_59515--competition_209129",
+    "src": "fec"
+   },
+   "631": {
+    "f": "el-maccabi-tel-aviv",
+    "n": "Maccabi Tel Aviv",
+    "o": "https://media-cdn.cortextech.io/1b533342-78f5-4932-b714-a7d80b5826b5.png",
+    "src": "el"
+   },
+   "632": {
+    "f": "bcl-bnei-hertzliya",
+    "n": "Bnei Hertzliya",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_952.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_952--competition_209123",
+    "src": "bcl"
+   },
+   "633": {
+    "f": "bcl-hapoel-holon",
+    "n": "Hapoel Holon",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_560.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_560--competition_209123",
+    "src": "bcl"
+   },
+   "634": {
+    "f": "ec-hapoel-jerusalem",
+    "n": "Hapoel Jerusalem",
+    "o": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezvp/6d6e8da8-550f-4d1f-8a06-4611227e0c31.png",
+    "src": "ec"
+   },
+   "6349": {
+    "f": "el-baskonia-vitoria",
+    "n": "Baskonia Vitoria",
+    "o": "https://media-cdn.cortextech.io/cbc49cb0-99ce-4462-bdb7-56983ee03cf4.png",
+    "src": "el"
+   },
+   "6351": {
+    "f": "ec-roma-basketball",
+    "n": "Roma Basketball",
+    "o": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCjnOS1/1e9e0379-db30-4234-89b0-19576709c285.png",
+    "src": "ec"
+   },
+   "6384": {
+    "f": "ec-tofas",
+    "n": "Tofas",
+    "o": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjChWbHH/72e5c4e0-abe1-43ce-bfb7-dcb025bb4adc.png",
+    "src": "ec"
+   },
+   "654": {
+    "f": "el-hapoel-tel-aviv",
+    "n": "Hapoel Tel Aviv",
+    "o": "https://media-cdn.incrowdsports.com/cbb1c3ad-03d5-426a-b5ef-2832a4eee484.png",
+    "src": "el"
+   },
+   "6770": {
+    "f": "fec-iraklis",
+    "n": "Iraklis",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_307.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_307--competition_209129",
+    "src": "fec"
+   },
+   "6782": {
+    "f": "ec-neptunas",
+    "n": "Neptūnas",
+    "o": "https://media-cdn.cortextech.io/ed0df5cd-c9e4-4387-bcd4-3606270cd255.png",
+    "src": "ec"
+   },
+   "6783": {
+    "f": "bcl-salon-vilpas",
+    "n": "Salon Vilpas",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_67476.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_67476--competition_209123",
+    "src": "bcl"
+   },
+   "6840": {
+    "f": "fec-bk-opava",
+    "n": "BK Opava",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_1774.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_1774--competition_209129",
+    "src": "fec"
+   },
+   "6906": {
+    "f": "bcl-windrose-giants-antwerp",
+    "n": "Windrose Giants Antwerp",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_8672.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_8672--competition_209123",
+    "src": "bcl"
+   },
+   "6917": {
+    "f": "fec-benfica",
+    "n": "Benfica",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_237.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_237--competition_209129",
+    "src": "fec"
+   },
+   "6938": {
+    "f": "fec-split",
+    "n": "Split",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_258.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_258--competition_209129",
+    "src": "fec"
+   },
+   "6951": {
+    "f": "ec-reyer-venezia",
+    "n": "Reyer Venezia",
+    "o": "https://media-cdn.incrowdsports.com/104f5074-9f23-47da-a21f-f2078db8244c.png",
+    "src": "ec"
+   },
+   "6952": {
+    "f": "bcl-pallacanestro-reggiana",
+    "n": "Pallacanestro Reggiana",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_2102.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_2102--competition_209123",
+    "src": "bcl"
+   },
+   "6988": {
+    "f": "bcl-juventus",
+    "n": "Juventus",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_10012.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_10012--competition_209123",
+    "src": "bcl"
+   },
+   "6990": {
+    "f": "fec-valmiera",
+    "n": "Valmiera",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_80143.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_80143--competition_209129",
+    "src": "fec"
+   },
+   "7023": {
+    "f": "ec-siauliai",
+    "n": "Siauliai",
+    "o": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/55a49aa3-e91f-45cc-88d0-670896ce5825.png",
+    "src": "ec"
+   },
+   "71620": {
+    "f": "bcl-kk-spartak-subotica",
+    "n": "Kk Spartak Subotica",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_709.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_709--competition_209123",
+    "src": "bcl"
+   },
+   "72120": {
+    "f": "cba-ningbo-rockets",
+    "n": "Ningbo Rockets",
+    "o": "https://image.cbaleague.com/cbaleague/teamlogo/300x300/100074683_300.png",
+    "src": "cba"
+   },
+   "76622": {
+    "f": "bcl-sabah-baku",
+    "n": "Sabah Baku",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_81441.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_81441--competition_209123",
+    "src": "bcl"
+   },
+   "76825": {
+    "f": "fec-dziki-warszawa",
+    "n": "Dziki Warszawa",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_64933.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_64933--competition_209129",
+    "src": "fec"
+   },
+   "76915": {
+    "f": "fec-esenler-erokspor",
+    "n": "Esenler Erokspor",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_84842.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_84842--competition_209129",
+    "src": "fec"
+   },
+   "7798": {
+    "f": "bcl-trabzonspor",
+    "n": "Trabzonspor",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_9249.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_9249--competition_209123",
+    "src": "bcl"
+   },
+   "7820": {
+    "f": "bcl-pardubice",
+    "n": "Pardubice",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_797.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_797--competition_209123",
+    "src": "bcl"
+   },
+   "7828": {
+    "f": "fec-szolnoki-olajbanyasz",
+    "n": "Szolnoki Olajbanyasz",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_537.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_537--competition_209129",
+    "src": "fec"
+   },
+   "79499": {
+    "f": "fec-lokomotiv-plovdiv",
+    "n": "Lokomotiv Plovdiv",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_72935.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_72935--competition_209129",
+    "src": "fec"
+   },
+   "81588": {
+    "f": "fec-nitra-blue-wings",
+    "n": "Nitra Blue Wings",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_89491.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_89491--competition_209129",
+    "src": "fec"
+   },
+   "8197": {
+    "f": "bcl-kk-igokea",
+    "n": "KK Igokea",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_2734.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_2734--competition_209123",
+    "src": "bcl"
+   },
+   "83343": {
+    "f": "el-bc-dubai",
+    "n": "BC Dubai",
+    "o": "https://media-cdn.incrowdsports.com/1efae090-16e2-4963-ae47-4b94f249c244.png",
+    "src": "el"
+   },
+   "8648": {
+    "f": "el-bayern-munich",
+    "n": "Bayern Munich",
+    "o": "https://media-cdn.incrowdsports.com/817b0e58-d595-4b09-ab0b-1e7cc26249ff.png",
+    "src": "el"
+   },
+   "8649": {
+    "f": "fec-wurzburg-baskets",
+    "n": "Wurzburg Baskets",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_10098.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_10098--competition_209129",
+    "src": "fec"
+   },
+   "8655": {
+    "f": "bcl-nanterre",
+    "n": "Nanterre",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_9242.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_9242--competition_209123",
+    "src": "bcl"
+   },
+   "8666": {
+    "f": "fec-rilski-sportist",
+    "n": "Rilski Sportist",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_9123.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_9123--competition_209129",
+    "src": "fec"
+   },
+   "9033": {
+    "f": "fec-levice",
+    "n": "Levice",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_57798.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_57798--competition_209129",
+    "src": "fec"
+   },
+   "91337": {
+    "f": "fec-landau-lions",
+    "n": "Landau Lions",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_96135.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_96135--competition_209129",
+    "src": "fec"
+   },
+   "91912": {
+    "f": "fec-neftchi-ik",
+    "n": "Neftchi IK",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_81526.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_81526--competition_209129",
+    "src": "fec"
+   },
+   "96062": {
+    "f": "ec-rigas-zelli",
+    "n": "Rīgas Zelli",
+    "o": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/0ab8fe2a-5972-48c5-bdff-f5159ca0abe7.png",
+    "src": "ec"
+   },
+   "966": {
+    "f": "el-anadolu-efes",
+    "n": "Anadolu Efes",
+    "o": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCxM/a844756c-a58d-4666-93b8-48f7337bc79d.png",
+    "src": "el"
+   },
+   "967": {
+    "f": "el-besiktas",
+    "n": "Besiktas",
+    "o": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjHHNTU0/07707827-9461-400d-8acc-355150011194.png",
+    "src": "el"
+   },
+   "969": {
+    "f": "ec-turk-telekom",
+    "n": "Turk Telekom",
+    "o": "https://media-cdn.incrowdsports.com/4ba35608-54ca-4800-a59c-f2571e6f8e13.png",
+    "src": "ec"
+   },
+   "970": {
+    "f": "el-fenerbahce",
+    "n": "Fenerbahçe",
+    "o": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCiezrk/aa39750a-6203-49ee-a87d-edd0c6f0397d.png",
+    "src": "el"
+   },
+   "97103": {
+    "f": "fec-bc-batumi-2010",
+    "n": "BC Batumi 2010",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_2751.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_2751--competition_209129",
+    "src": "fec"
+   },
+   "972": {
+    "f": "bcl-galatasaray",
+    "n": "Galatasaray",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_254.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_254--competition_209123",
+    "src": "bcl"
+   },
+   "98857": {
+    "f": "fec-gence-bc",
+    "n": "Gence BC",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_68796.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_68796--competition_209129",
+    "src": "fec"
+   },
+   "9899": {
+    "f": "ec-la-laguna-tenerife",
+    "n": "La Laguna Tenerife",
+    "o": "https://media-cdn.cortextech.io/1dU3kpCqReRp93/1BSdBWIjCgOCpC/59bf7582-6c0b-4e14-bce6-1380aad90f34.png",
+    "src": "ec"
+   },
+   "9909": {
+    "f": "fec-zastal-zielona-gora",
+    "n": "Zastal Zielona Góra",
+    "o": "https://assets.fiba.basketball/image/upload/d_.logoflag--light--organisation_10024.webp/w_200/f_auto/q_auto/.logoflag--light--organisation_10024--competition_209129",
+    "src": "fec"
+   }
+  },
+  "foot": {
+   "11134": {
+    "f": "uae-khor-fakkan",
+    "n": "Khor Fakkan",
+    "o": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_146800710.png",
+    "src": "uae"
+   },
+   "11135": {
+    "f": "uae-hatta-club",
+    "n": "Hatta Club",
+    "o": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_137455115.png",
+    "src": "uae"
+   },
+   "12252": {
+    "f": "egy-el-qanah-fc",
+    "n": "El Qanah FC",
+    "o": "https://library.egyptianproleague.com/Images/Teams/ff954e17-1295-4f9c-836d-2c478ad61d31.png",
+    "src": "egy"
+   },
+   "12254": {
+    "f": "egy-petrol-asyut",
+    "n": "Petrol Asyut",
+    "o": "https://library.egyptianproleague.com/Images/Teams/ace2b75c-2c47-4840-a487-5468f1ebe8dd.png",
+    "src": "egy"
+   },
+   "19480": {
+    "f": "egy-abo-qir-semad",
+    "n": "Abo Qir Semad",
+    "o": "https://library.egyptianproleague.com/Images/Teams/a9e8a4b0-0353-4192-bc8f-2deaf63cbd72.png",
+    "src": "egy"
+   },
+   "22143": {
+    "f": "egy-pyramids",
+    "n": "Pyramids",
+    "o": "https://library.egyptianproleague.com/Images/Teams/747d0298-756f-4e88-bbcf-a9c9630f1603.png",
+    "src": "egy"
+   },
+   "29732": {
+    "f": "egy-zed-fc",
+    "n": "Zed FC",
+    "o": "https://library.egyptianproleague.com/Images/Teams/08b6ea47-beef-4a46-83f5-cfea5277f99d.png",
+    "src": "egy"
+   },
+   "50527": {
+    "f": "egy-national-bank-of-egypt",
+    "n": "National Bank Of Egypt",
+    "o": "https://library.egyptianproleague.com/Images/Teams/c67e943c-bda4-4065-9628-f9f9223fe503.png",
+    "src": "egy"
+   },
+   "50877": {
+    "f": "egy-modern-sport-fc",
+    "n": "Modern Sport FC",
+    "o": "https://library.egyptianproleague.com/Images/Teams/7a153645-665a-43ed-93eb-97f1d4920f4c.jpg",
+    "src": "egy"
+   },
+   "50882": {
+    "f": "egy-ceramica-cleopatra",
+    "n": "Ceramica Cleopatra",
+    "o": "https://library.egyptianproleague.com/Images/Teams/fd12d045-a0be-4fb6-930a-31c6159f8ce7.png",
+    "src": "egy"
+   },
+   "77221": {
+    "f": "uae-dubai-united",
+    "n": "Dubai United",
+    "o": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1482482210.png",
+    "src": "uae"
+   },
+   "8200": {
+    "f": "egy-al-ahly-sc",
+    "n": "Al Ahly SC",
+    "o": "https://library.egyptianproleague.com/Images/Teams/23322854-2512-456d-847f-e4e47bab0551.jpg",
+    "src": "egy"
+   },
+   "8201": {
+    "f": "egy-zamalek-sc",
+    "n": "Zamalek SC",
+    "o": "https://library.egyptianproleague.com/Images/Teams/6f02b253-7185-43ce-ba92-548a1e99a179.png",
+    "src": "egy"
+   },
+   "8300": {
+    "f": "egy-enppi",
+    "n": "ENPPI",
+    "o": "https://library.egyptianproleague.com/Images/Teams/c99de9c4-4a4d-4646-bfc1-204769efe1ff.png",
+    "src": "egy"
+   },
+   "8302": {
+    "f": "egy-petrojet",
+    "n": "Petrojet",
+    "o": "https://library.egyptianproleague.com/Images/Teams/c866eb5d-a315-407c-b0f9-6e7de8b94b5e.jpeg",
+    "src": "egy"
+   },
+   "8303": {
+    "f": "egy-al-masry",
+    "n": "Al Masry",
+    "o": "https://library.egyptianproleague.com/Images/Teams/6d94a331-f831-48e5-a567-d9f9612de8ff.png",
+    "src": "egy"
+   },
+   "8306": {
+    "f": "egy-el-geish",
+    "n": "El Geish",
+    "o": "https://library.egyptianproleague.com/Images/Teams/7a805e2d-a285-4521-8ddb-09927933f72b.png",
+    "src": "egy"
+   },
+   "8308": {
+    "f": "egy-el-gounah",
+    "n": "El Gounah",
+    "o": "https://library.egyptianproleague.com/Images/Teams/fe654be4-351c-445b-8349-ed6ced63c50a.png",
+    "src": "egy"
+   },
+   "8309": {
+    "f": "egy-smouha",
+    "n": "Smouha",
+    "o": "https://library.egyptianproleague.com/Images/Teams/19f1b884-3d59-4b8c-a652-93073eb9e3a7.png",
+    "src": "egy"
+   },
+   "8310": {
+    "f": "egy-al-mokawloon-al-arab",
+    "n": "Al Mokawloon Al Arab",
+    "o": "https://library.egyptianproleague.com/Images/Teams/8d38af19-9fac-474b-adad-b21bcc3db430.png",
+    "src": "egy"
+   },
+   "8311": {
+    "f": "egy-wadi-degla",
+    "n": "Wadi Degla",
+    "o": "https://library.egyptianproleague.com/Images/Teams/6200dc40-96c1-4b7a-b38c-9e448e4354e0.png",
+    "src": "egy"
+   },
+   "8312": {
+    "f": "egy-al-ittehad",
+    "n": "Al Ittehad",
+    "o": "https://library.egyptianproleague.com/Images/Teams/10c249f2-3994-4740-975a-cddab3f2956e.png",
+    "src": "egy"
+   },
+   "8344": {
+    "f": "uae-jazira-abu-dhabi",
+    "n": "Jazira Abu Dhabi",
+    "o": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_456481928.png",
+    "src": "uae"
+   },
+   "8345": {
+    "f": "uae-baniyas",
+    "n": "Baniyas",
+    "o": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_52994345.png",
+    "src": "uae"
+   },
+   "8346": {
+    "f": "uae-al-wasl",
+    "n": "Al Wasl",
+    "o": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1166767662.png",
+    "src": "uae"
+   },
+   "8347": {
+    "f": "uae-shabab-al-ahly",
+    "n": "Shabab Al Ahly",
+    "o": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_189865615.png",
+    "src": "uae"
+   },
+   "8349": {
+    "f": "uae-al-nasr-dubai",
+    "n": "Al Nasr Dubai",
+    "o": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_250542630.png",
+    "src": "uae"
+   },
+   "8350": {
+    "f": "uae-al-wahda",
+    "n": "Al-Wahda",
+    "o": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1537285655.png",
+    "src": "uae"
+   },
+   "8351": {
+    "f": "uae-sharjah-sc",
+    "n": "Sharjah SC",
+    "o": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1463264784.png",
+    "src": "uae"
+   },
+   "8352": {
+    "f": "uae-al-dhafra",
+    "n": "Al Dhafra",
+    "o": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_868914474.png",
+    "src": "uae"
+   },
+   "8353": {
+    "f": "uae-al-ain",
+    "n": "Al Ain",
+    "o": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_188866697.png",
+    "src": "uae"
+   },
+   "8355": {
+    "f": "uae-kalba",
+    "n": "Kalba",
+    "o": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logoL_1012842572.png",
+    "src": "uae"
+   },
+   "8610": {
+    "f": "egy-ghazl-el-mehalla",
+    "n": "Ghazl El-Mehalla",
+    "o": "https://library.egyptianproleague.com/Images/Teams/0d9c30d0-0880-4db7-8b7c-486b71825d1d.jpeg",
+    "src": "egy"
+   },
+   "8652": {
+    "f": "uae-ajman-club",
+    "n": "Ajman Club",
+    "o": "https://uae-proleague-web.s3.eu-central-1.amazonaws.com/uploads/team/images/logo_1508503989.png",
+    "src": "uae"
+   }
+  }
+ },
+ "sources": {
+  "bcl": {
+   "nom": "Basketball Champions League (FIBA)",
+   "page": "https://www.championsleague.basketball/en/teams"
+  },
+  "cba": {
+   "nom": "CBA (Chine)",
+   "page": "https://www.cbaleague.com/"
+  },
+  "ec": {
+   "nom": "EuroCup",
+   "page": "https://www.euroleaguebasketball.net/eurocup/teams/"
+  },
+  "egy": {
+   "nom": "Premier League (Égypte)",
+   "page": "https://www.egyptianproleague.com/"
+  },
+  "el": {
+   "nom": "EuroLeague",
+   "page": "https://www.euroleaguebasketball.net/euroleague/teams/"
+  },
+  "fec": {
+   "nom": "FIBA Europe Cup",
+   "page": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27/teams"
+  },
+  "uae": {
+   "nom": "UAE Pro League (Émirats arabes unis)",
+   "page": "https://www.uaeproleague.ae/en/clubs"
+  }
+ }
+}

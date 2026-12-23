@@ -23,7 +23,11 @@ un horaire GitHub de secours suit quatre minutes plus tard. Deux réveils rappro
 - Aucun pari forcé : sous le seuil, le match va dans les analyses sans pari conseillé.
 - Panne de source, absence de rencontre et absence de sélection sont trois diagnostics distincts.
 - Un match déjà présent dans `matchs.txt` n'est jamais ajouté une deuxième fois.
-- Sources : ESPN et 365scores, déjà utilisées par le calendrier. Aucun logo hors ESPN.
+- Sources : ESPN et 365scores, déjà utilisées par le calendrier.
+- Logos : ESPN d'abord. Pour une équipe absente d'ESPN, le logo vient du site officiel de sa ligue quand il a été relevé
+  (décision du 23/12/2026) : `analyse/logos-officiels.json` donne le fichier, rangé dans `site-src/site/logos/off/` avec la
+  liste des sources (`SOURCES.txt`). La clé est l'identifiant de l'équipe chez 365scores, jamais son nom. Équipe absente du
+  fichier : pas de logo. Pour retirer un logo : supprimer son fichier et sa ligne, puis publier.
 
 ## Lancer à la main
 
