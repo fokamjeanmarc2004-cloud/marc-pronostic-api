@@ -3,6 +3,8 @@
    Nouvelles classes seulement : aucune règle existante n’est modifiée.
    Une seule ligne, qui tient sur un téléphone de 320 px : à gauche le titre et le choix en cours, à droite trois boutons de 44 px
    (leur nom est lu par les lecteurs d’écran et s’affiche au survol).
+   Ni apostrophe droite ni guillemet dans ce fichier : le minifieur de build2.py coupe d’abord sur les guillemets, et un guillemet
+   resté ouvert plus haut dans la feuille empêcherait de retirer ces commentaires.
    Le bloc reste caché (attribut hidden) tant que le script n’a pas vérifié que le navigateur sait afficher le mode sombre.
    ========================================================== */
 .navpanel-theme{margin-top:auto;padding-top:12px;border-top:1px solid var(--bd);display:flex;align-items:center;justify-content:space-between;gap:12px}
@@ -18,6 +20,6 @@
 .thseg button svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .thseg button span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .thseg button:hover{color:#14243A}
-.thseg button[aria-pressed="true"]{background:#FFFFFF;color:#14243A;border-color:#16A36A;box-shadow:0 1px 2px rgba(20,36,58,.10),0 4px 10px -6px rgba(20,36,58,.35)}
+.thseg button[aria-pressed=true]{background:#FFFFFF;color:#14243A;border-color:#16A36A;box-shadow:0 1px 2px rgba(20,36,58,.10),0 4px 10px -6px rgba(20,36,58,.35)}
 .thseg button:focus-visible{outline:3px solid #16A36A;outline-offset:2px}
 @media(prefers-reduced-motion:reduce){.thseg button{transition:none}}
