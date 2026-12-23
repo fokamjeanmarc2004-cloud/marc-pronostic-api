@@ -1,0 +1,23 @@
+/* ==========================================================
+   CHOIX D’APPARENCE (23/12/2026) : Système / Clair / Sombre, en bas du menu, au-dessus des langues.
+   Nouvelles classes seulement : aucune règle existante n’est modifiée.
+   Une seule ligne, qui tient sur un téléphone de 320 px : à gauche le titre et le choix en cours, à droite trois boutons de 44 px
+   (leur nom est lu par les lecteurs d’écran et s’affiche au survol).
+   Le bloc reste caché (attribut hidden) tant que le script n’a pas vérifié que le navigateur sait afficher le mode sombre.
+   ========================================================== */
+.navpanel-theme{margin-top:auto;padding-top:12px;border-top:1px solid var(--bd);display:flex;align-items:center;justify-content:space-between;gap:12px}
+.navpanel-theme[hidden]{display:none!important}
+.navpanel-theme:not([hidden])+.navpanel-lang{margin-top:12px}
+.navpanel-theme .thl{display:flex;flex-direction:column;gap:2px;min-width:0;margin:0 2px}
+.navpanel-theme .thl b{font-size:14px;font-weight:700;line-height:1.3;color:#14243A}
+.navpanel-theme .thv{font-size:13px;font-weight:500;line-height:1.3;color:#56667C;min-height:17px}
+.thseg{flex:none;display:flex;gap:2px;padding:3px;border-radius:999px;background:#F1F4F8;border:1px solid #DDE4EE}
+.thseg button{position:relative;width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;padding:0;
+  border:1px solid transparent;border-radius:50%;background:transparent;color:#56667C;cursor:pointer;
+  -webkit-tap-highlight-color:transparent;transition:background-color .18s ease-out,color .18s ease-out,border-color .18s ease-out}
+.thseg button svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.thseg button span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.thseg button:hover{color:#14243A}
+.thseg button[aria-pressed="true"]{background:#FFFFFF;color:#14243A;border-color:#16A36A;box-shadow:0 1px 2px rgba(20,36,58,.10),0 4px 10px -6px rgba(20,36,58,.35)}
+.thseg button:focus-visible{outline:3px solid #16A36A;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.thseg button{transition:none}}

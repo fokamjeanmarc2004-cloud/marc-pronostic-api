@@ -1,5 +1,8 @@
 # -*- coding: utf-8 -*-
 import os, re, html, json, shutil, datetime, unicodedata, urllib.parse
+import sys as _sys
+_sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "theme"))
+import sombre_gen   # mode sombre (23/12/2026) : couche generee en fin de construction, le mode clair n'est pas modifie
 _MOIS_FR = ["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"]
 _MOIS_EN = ["January","February","March","April","May","June","July","August","September","October","November","December"]
 _MOIS_ES = ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"]
@@ -1554,8 +1557,9 @@ def navpanel_html(lang="fr", lang_links=""):
     return (f'<div class="navmask"></div>\n<nav class="navpanel">\n'
             f'<div class="navpanel-head"><span>{d["title"]}</span></div>\n'
             f'<div class="navpanel-links">{items}</div>\n'
+            f'{sombre_gen.choix(lang)}'
             f'<div class="navpanel-lang">{lang_links}</div>\n'
-            f'</nav>{BURGER_SCRIPT}')
+            f'</nav>{BURGER_SCRIPT}{sombre_gen.JS_CHOIX}')
 
 VIP_SLUG = {"fr":"vip.html","en":"vip-en.html","es":"vip-es.html","ar":"vip-ar.html"}
 TOPLINKS_L = {
@@ -2373,7 +2377,7 @@ if(navigator.clipboard&&window.isSecureContext){{navigator.clipboard.writeText(t
   }}
 }}catch(err){{}}}});
 document.addEventListener("keydown",function(e){{var f=e.target.closest&&e.target.closest(".yt-facade");if(f&&(e.key==="Enter"||e.key===" ")){{e.preventDefault();f.click();}}}});</script>
-<link rel="stylesheet" href="style.css?v=2026-12n"><script>
+<link rel="stylesheet" href="style.css?v=2026-12n">{sombre_gen.TETE}<script>
 document.addEventListener("DOMContentLoaded",function(){{
   try{{
     var b=Math.floor(Date.now()/600000); /* recharge les coupons toutes les 10 min */
@@ -12304,6 +12308,7 @@ def _mini_css(css):
         out.append(seg)
     return re.sub(r';}', '}', ''.join(out)).strip()
 CSS += UX_CSS
+CSS += "\n/*==CHOIX-APPARENCE==*/\n" + open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "theme", "choix-apparence.css"), encoding="utf-8").read()
 _css_avant = len(CSS)
 CSS = _mini_css(CSS)
 print(f"  style.css : {_css_avant//1024} Ko -> {len(CSS)//1024} Ko apres minification")
@@ -12660,3 +12665,11 @@ for _lg, _hf in HOME_L.items():
         _t = open(_p, encoding="utf-8").read()
         if "<!--CM_HOME_COMPS-->" in _t: open(_p, "w", encoding="utf-8").write(_t.replace("<!--CM_HOME_COMPS-->", home_comps_html(_lg)))
 
+
+# ---------------------------------------------------------------- Mode sombre (23/12/2026)
+# Toutes les pages et style.css sont ecrits : la couche sombre est deduite de ce qui existe (theme/sombre_gen.py),
+# puis corrigee par quelques reglages ecrits a la main (theme/sombre-reglages.css). Fichier a part : sombre.css,
+# demande par le navigateur seulement quand le mode sombre est actif.
+# VIP et boutique restent en clair, identiques a l'octet pres (consigne : ne modifier ni le VIP ni la boutique).
+_res_sombre = sombre_gen.construire(OUT, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "theme", "sombre-reglages.css"), encoding="utf-8").read(),
+                                    claires=tuple(VIP_SLUG.values()))

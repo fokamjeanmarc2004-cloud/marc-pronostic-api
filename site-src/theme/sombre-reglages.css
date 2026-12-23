@@ -1,0 +1,9 @@
+/* ==========================================================
+   MODE SOMBRE : réglages écrits à la main, ajoutés APRÈS la couche générée (theme/sombre_gen.py).
+   Tout est sous html[data-theme=dark] : rien ici ne peut changer le mode clair.
+   ========================================================== */
+
+/* Petits logos posés sans cadre (matchs étudiés, puces de compétitions de l'accueil) : beaucoup sont dessinés pour un fond clair
+   et disparaissent sur le bleu nuit. Même plaque blanche que les autres logos du site ; l'ombre portée sans flou agrandit la plaque
+   de 1 px sans déplacer le logo ni le texte voisin. Les couleurs des logos ne sont pas modifiées. */
+html[data-theme=dark] img.an-lg,html[data-theme=dark] .cchip img{background:#FFFFFF;border-radius:6px;box-shadow:0 0 0 1px #FFFFFF}
