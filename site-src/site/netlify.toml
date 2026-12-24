@@ -2140,6 +2140,18 @@
   force = true
 
 [[redirects]]
+  from = "/prediction-al-ahli-tripoli-al-madina-2026-12-24"
+  to = "/prediction-al-ahli-tripoli-al-madina-2026-12-24.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/prediction-al-nasr-dubai-khor-fakkan-2026-12-24"
+  to = "/prediction-al-nasr-dubai-khor-fakkan-2026-12-24.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/prediction-alaves-deportivo-2026-11-21"
   to = "/prediction-alaves-deportivo-2026-11-21.html"
   status = 301
@@ -2508,6 +2520,12 @@
 [[redirects]]
   from = "/prediction-boston-celtics-charlotte-hornets-2026-12-03"
   to = "/prediction-boston-celtics-charlotte-hornets-2026-12-03.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/prediction-boston-celtics-miami-heat-2026-12-25"
+  to = "/prediction-boston-celtics-miami-heat-2026-12-25.html"
   status = 301
   force = true
 
@@ -3094,6 +3112,12 @@
   force = true
 
 [[redirects]]
+  from = "/prediction-goztepe-corum-fk-2026-12-24"
+  to = "/prediction-goztepe-corum-fk-2026-12-24.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/prediction-granada-las-palmas-2026-11-15"
   to = "/prediction-granada-las-palmas-2026-11-15.html"
   status = 301
@@ -3418,6 +3442,12 @@
   force = true
 
 [[redirects]]
+  from = "/prediction-lokomotiv-yaroslavl-cska-moscow-2026-12-24"
+  to = "/prediction-lokomotiv-yaroslavl-cska-moscow-2026-12-24.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/prediction-lorient-stade-rennais-2026-11-22"
   to = "/prediction-lorient-stade-rennais-2026-11-22.html"
   status = 301
@@ -3708,6 +3738,12 @@
 [[redirects]]
   from = "/prediction-new-york-knicks-portland-trail-blazers-2026-11-22"
   to = "/prediction-new-york-knicks-portland-trail-blazers-2026-11-22.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/prediction-new-york-knicks-san-antonio-spurs-2026-12-25"
+  to = "/prediction-new-york-knicks-san-antonio-spurs-2026-12-25.html"
   status = 301
   force = true
 
@@ -4552,6 +4588,18 @@
   force = true
 
 [[redirects]]
+  from = "/pronostic-al-ahli-tripoli-al-madina-2026-12-24"
+  to = "/pronostic-al-ahli-tripoli-al-madina-2026-12-24.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-al-nasr-dubai-khor-fakkan-2026-12-24"
+  to = "/pronostic-al-nasr-dubai-khor-fakkan-2026-12-24.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronostic-alaves-deportivo-2026-11-21"
   to = "/pronostic-alaves-deportivo-2026-11-21.html"
   status = 301
@@ -5070,6 +5118,12 @@
 [[redirects]]
   from = "/pronostic-boston-celtics-charlotte-hornets-2026-12-03"
   to = "/pronostic-boston-celtics-charlotte-hornets-2026-12-03.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-boston-celtics-miami-heat-2026-12-25"
+  to = "/pronostic-boston-celtics-miami-heat-2026-12-25.html"
   status = 301
   force = true
 
@@ -6070,6 +6124,12 @@
   force = true
 
 [[redirects]]
+  from = "/pronostic-goztepe-corum-fk-2026-12-24"
+  to = "/pronostic-goztepe-corum-fk-2026-12-24.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronostic-granada-las-palmas-2026-11-15"
   to = "/pronostic-granada-las-palmas-2026-11-15.html"
   status = 301
@@ -6676,6 +6736,12 @@
   force = true
 
 [[redirects]]
+  from = "/pronostic-lokomotiv-yaroslavl-cska-moscow-2026-12-24"
+  to = "/pronostic-lokomotiv-yaroslavl-cska-moscow-2026-12-24.html"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/pronostic-lorient-stade-rennais-2026-11-22"
   to = "/pronostic-lorient-stade-rennais-2026-11-22.html"
   status = 301
@@ -7110,6 +7176,12 @@
 [[redirects]]
   from = "/pronostic-new-york-knicks-portland-trail-blazers-2026-11-22"
   to = "/pronostic-new-york-knicks-portland-trail-blazers-2026-11-22.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pronostic-new-york-knicks-san-antonio-spurs-2026-12-25"
+  to = "/pronostic-new-york-knicks-san-antonio-spurs-2026-12-25.html"
   status = 301
   force = true
 

@@ -11282,3 +11282,39 @@ Raisonnement : le modèle attend 4,64 buts pour une ligne à 5,5, et 70 % des 20
 Principal risque : Un match fermé ou un but dans une cage vide change le total en fin de rencontre.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-25 18:00
+competition: NBA
+sport: basket
+equipe1: New York Knicks
+equipe2: San Antonio Spurs
+pronostic: Victoire de San Antonio Spurs
+pronostic_en: San Antonio Spurs to win
+pronostic_es: Gana San Antonio Spurs
+pronostic_ar: فوز San Antonio Spurs
+cote:
+bookmaker: 1xbet
+proba: 30-70
+score: 105-112
+analyse_en: Tip-off Friday 25 December: 18:00 in Douala and Lagos, 17:00 in London, Accra and Dakar (12:00 in New York). NBA Christmas Day game. San Antonio has the best record in the league (26-6) with 14 wins in 16 road games, and averages 115.6 points scored against 105.7 conceded. New York is 15-15 at 109.2 scored and 107.3 conceded, with a 7-7 home record and 3 losses in a row. ESPN makes San Antonio the favourite (-4.5). My pick: San Antonio Spurs to win. Bigger odds: San Antonio -4.5 handicap.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Début du match vendredi 25 décembre : 18 h à Douala et Lagos, 17 h à Londres, Accra et Dakar (12 h à New York). Match de Noël en NBA. San Antonio a le meilleur bilan de la ligue (26 victoires, 6 défaites) avec 14 victoires en 16 matchs à l'extérieur, pour 115,6 points marqués et 105,7 encaissés par match. New York est à 15-15 avec 109,2 points marqués et 107,3 encaissés, 7-7 à domicile et 3 défaites de suite. ESPN donne San Antonio favori (-4,5). Mon choix : victoire de San Antonio Spurs. Option plus grosse cote : San Antonio avec handicap -4,5.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-25 20:30
+competition: NBA
+sport: basket
+equipe1: Boston Celtics
+equipe2: Miami Heat
+pronostic: Victoire de Boston Celtics
+pronostic_en: Boston Celtics to win
+pronostic_es: Gana Boston Celtics
+pronostic_ar: فوز Boston Celtics
+cote:
+bookmaker: 1xbet
+proba: 72-28
+score: 114-106
+analyse_en: Tip-off Friday 25 December: 20:30 in Douala and Lagos, 19:30 in London, Accra and Dakar (14:30 in Boston). NBA Christmas Day game. Boston is 22-8 with 12 wins in 14 home games and a 10-game winning streak, scoring 113.6 and conceding 104.5 per game. Miami is 20-10 (118.5 scored, 116.8 conceded), 7-6 on the road, and comes off a heavy 143-110 loss in Chicago. ESPN makes Boston the favourite (-6.5). My pick: Boston Celtics to win. Bigger odds: Boston -6.5 handicap.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Début du match vendredi 25 décembre : 20 h 30 à Douala et Lagos, 19 h 30 à Londres, Accra et Dakar (14 h 30 à Boston). Match de Noël en NBA. Boston est à 22-8 avec 12 victoires en 14 matchs à domicile et 10 victoires de suite, pour 113,6 points marqués et 104,5 encaissés par match. Miami est à 20-10 (118,5 marqués, 116,8 encaissés), 7-6 à l'extérieur, et sort d'une lourde défaite 143-110 à Chicago. ESPN donne Boston favori (-6,5). Mon choix : victoire de Boston Celtics. Option plus grosse cote : Boston avec handicap -6,5.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
