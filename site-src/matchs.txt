@@ -11173,6 +11173,7 @@ pronostic_es: Más de 1,5 goles
 pronostic_ar: أكثر من 1.5 هدف
 cote:
 bookmaker: 1xbet
+resultat: perdu
 proba: 44-23-33
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Kick-off Thursday 24 December at 15:00 in Douala and Lagos, 14:00 in Accra and Dakar. Turkiye Cup - Qualification (Turquie).
@@ -11180,6 +11181,7 @@ Goztepe: won 7, lost 6, drew 4 of 17 competitive games this season, 1.76 scored 
 Çorum FK: won 6, lost 10, drew 1 of 17 competitive games this season, 1.59 scored and 2.06 conceded per game. Last five: L-W-L-L-L.
 Analysis pick: Over 1.5 goals. Estimated probability 85%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Goztepe 0-1 Çorum FK (regular time). Prediction lost ❌.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Coup d’envoi jeudi 24 décembre à 15 h 00 (heure de Douala). Turkiye Cup - Qualification (Turquie).
 Goztepe : 7 victoires, 4 nuls, 6 défaites en 17 matchs officiels cette saison, 1,76 buts marqués et 1,59 encaissés par match en moyenne. À domicile : 3 victoires en 8 matchs. Sur ses 10 derniers matchs : 8 avec 2 buts ou plus, 6 où les deux équipes ont marqué, 2 sans marquer. Cinq derniers : D 0-1 contre Trabzonspor (30/11), V 3-2 contre Erciyesspor (03/12), N 1-1 chez Kasimpasa (07/12), V 3-1 contre Konyaspor (13/12), D 0-3 chez Amed SK (18/12).
@@ -11192,6 +11194,7 @@ Raisonnement : les deux équipes pèsent ensemble 3,41 buts attendus, et 17 de l
 Principal risque : Un match fermé : 3 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Goztepe 0-1 Çorum FK (score à la fin du temps réglementaire). Pronostic perdu ❌.
 ---
 date: 2026-12-24 14:30
 competition: Premier League (Libye)
@@ -11203,6 +11206,7 @@ pronostic_es: Al Ahli Tripoli o empate
 pronostic_ar: Al Ahli Tripoli أو تعادل
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 69-18-13
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Kick-off Thursday 24 December at 14:30 in Douala and Lagos, 13:30 in Accra and Dakar. Premier League (Libye).
@@ -11210,6 +11214,7 @@ Al Ahli Tripoli: won 13, lost 0, drew 0 of 13 competitive games this season, 3.5
 Al Madina: won 13, lost 9, drew 6 of 28 competitive games this season, 1.36 scored and 1.25 conceded per game. Last five: W-W-D-W-W.
 Analysis pick: Al Ahli Tripoli or draw. Estimated probability 87%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Al Ahli Tripoli 2-0 Al Madina. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Coup d’envoi jeudi 24 décembre à 14 h 30 (heure de Douala). Premier League (Libye).
 Al Ahli Tripoli : 13 victoires, 0 nul, 0 défaite en 13 matchs officiels cette saison, 3,54 buts marqués et 0,23 encaissés par match en moyenne. À domicile : 6 victoires en 6 matchs. Sur ses 10 derniers matchs : 10 avec 2 buts ou plus, 3 où les deux équipes ont marqué, 0 sans marquer. Cinq derniers : V 2-1 chez Azam FC (27/11), V 2-0 contre AS Far Rabat (05/12), V 2-1 chez Assabah Club (09/12), V 4-0 chez Al Watan (13/12), V 5-0 chez Durban City (19/12).
@@ -11222,6 +11227,7 @@ Raisonnement : Al Ahli Tripoli marque 3,54 buts par match et en encaisse 0,23, e
 Principal risque : Une victoire de Al Madina, estimée à 13 %.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Al Ahli Tripoli 2-0 Al Madina. Pronostic gagné ✅.
 ---
 date: 2026-12-24 13:50
 competition: UAE Pro League (Émirats arabes unis)
@@ -11233,6 +11239,7 @@ pronostic_es: Más de 1,5 goles
 pronostic_ar: أكثر من 1.5 هدف
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 52-22-26
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Kick-off Thursday 24 December at 13:50 in Douala and Lagos, 12:50 in Accra and Dakar. UAE Pro League (Émirats arabes unis).
@@ -11240,6 +11247,7 @@ Al Nasr Dubai: won 9, lost 8, drew 3 of 20 competitive games this season, 1.60 s
 Khor Fakkan: won 3, lost 9, drew 3 of 15 competitive games this season, 1.47 scored and 2.33 conceded per game. Last five: W-L-D-D-L.
 Analysis pick: Over 1.5 goals. Estimated probability 85%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Al Nasr Dubai 3-1 Khor Fakkan. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Coup d’envoi jeudi 24 décembre à 13 h 50 (heure de Douala). UAE Pro League (Émirats arabes unis).
 Al Nasr Dubai : 9 victoires, 3 nuls, 8 défaites en 20 matchs officiels cette saison, 1,60 buts marqués et 1,10 encaissés par match en moyenne. À domicile : 7 victoires en 11 matchs. Sur ses 10 derniers matchs : 6 avec 2 buts ou plus, 4 où les deux équipes ont marqué, 5 sans marquer. Cinq derniers : D 1-2 chez Baniyas (21/11), D 0-2 chez Qatar SC (25/11), D 0-1 contre Shabab Al Ahly (04/12), V 3-1 chez Riffa Club (09/12), D 0-1 chez Al Dhafra (13/12).
@@ -11252,6 +11260,7 @@ Raisonnement : les deux équipes pèsent ensemble 3,33 buts attendus, et 16 de l
 Principal risque : Un match fermé : 4 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Al Nasr Dubai 3-1 Khor Fakkan. Pronostic gagné ✅.
 ---
 date: 2026-12-24 17:30
 competition: KHL
@@ -11264,12 +11273,14 @@ pronostic_es: Menos de 5,5 goles (prórroga incluida)
 pronostic_ar: أقل من 5.5 هدف (شاملاً الوقت الإضافي)
 cote:
 bookmaker: 1xbet
+resultat: gagne
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Thursday 24 December at 17:30 in Douala and Lagos, 16:30 in Accra and Dakar. KHL.
 Lokomotiv Yaroslavl: won 25, lost 11 of 36 competitive games this season, 2.78 scored and 1.69 conceded per game. Last five: L-L-W-W-W.
 CSKA Moscow: won 26, lost 11 of 37 competitive games this season, 3.03 scored and 1.84 conceded per game. Last five: W-W-L-L-W.
 Analysis pick: Under 5.5 goals (incl. overtime). Estimated probability 68%. No odds supplied by the source for this bet.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Lokomotiv Yaroslavl 2-3 CSKA Moscow (after overtime). Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match jeudi 24 décembre à 17 h 30 (heure de Douala). KHL.
 Lokomotiv Yaroslavl : 25 victoires et 11 défaites (prolongations comprises) en 36 matchs, 2,78 buts marqués et 1,69 encaissés par match. À domicile : 11 victoires en 16 matchs. Sur ses 10 derniers matchs : 6 victoires, 1 allé(s) en prolongation. Cinq derniers : D 2-3 contre Dynamo Moscow (02/12), D 3-5 contre Severstal Cherepovets (04/12), V 4-2 chez Shanghai Dragons (15/12), V 3-1 chez HC Sochi (17/12), V 4-0 chez Torpedo Nizhny Novgorod (19/12).
@@ -11282,6 +11293,7 @@ Raisonnement : le modèle attend 4,64 buts pour une ligne à 5,5, et 70 % des 20
 Principal risque : Un match fermé ou un but dans une cage vide change le total en fin de rencontre.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Lokomotiv Yaroslavl 2-3 CSKA Moscow (après prolongation). Pronostic gagné ✅.
 ---
 date: 2026-12-25 18:00
 competition: NBA

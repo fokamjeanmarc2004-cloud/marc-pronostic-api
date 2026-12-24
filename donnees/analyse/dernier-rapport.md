@@ -1,14 +1,14 @@
-# Analyse automatique — passage du 2026-12-24 15:31 (heure de Douala)
+# Analyse automatique — passage du 2026-12-24 20:30 (heure de Douala)
 
-Journée étudiée : du 2026-12-24 06:00 au 2026-12-25 06:00. Prochaine annonce du bot : 16:00. Durée : 5 s.
+Journée étudiée : du 2026-12-24 06:00 au 2026-12-25 06:00. Prochaine annonce du bot : 21:00. Durée : 4 s.
 
 | Sport | Matchs trouvés | Étudiés | Nouveaux paris | Analyses sans pari | Déjà sur le site | Diagnostic |
 |---|---|---|---|---|---|---|
-| Football | 68 | 11 | 0 | 11 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
-| Basket | 13 | 0 | 0 | 0 | 0 | AUCUNE RENCONTRE À ÉTUDIER : matchs déjà commencés, reportés ou hors périmètre. |
-| Hockey sur glace | 3 | 1 | 0 | 1 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
+| Football | 67 | 0 | 0 | 0 | 0 | AUCUNE RENCONTRE À ÉTUDIER : matchs déjà commencés, reportés ou hors périmètre. |
+| Basket | 12 | 0 | 0 | 0 | 0 | AUCUNE RENCONTRE À ÉTUDIER : matchs déjà commencés, reportés ou hors périmètre. |
+| Hockey sur glace | 3 | 0 | 0 | 0 | 0 | AUCUNE RENCONTRE À ÉTUDIER : matchs déjà commencés, reportés ou hors périmètre. |
 
-Lectures : {'espn': 7, 's365': 30} ; échecs : aucun.
+Lectures : {'s365': 10, 'espn': 6} ; échecs : aucun.
 
 ## Nouveaux paris publiés sur le site
 
@@ -16,13 +16,13 @@ Aucun à ce passage.
 
 ## Résultats validés à ce passage
 
-Aucun.
+- ⚽ Goztepe – Çorum FK 0-1 : Plus de 1,5 but dans le match → perdu (score à la fin du temps réglementaire)
+- ⚽ Al Ahli Tripoli – Al Madina 2-0 : Al Ahli Tripoli ou match nul → gagne
+- ⚽ Al Nasr Dubai – Khor Fakkan 3-1 : Plus de 1,5 but dans le match → gagne
+- 🏒 Lokomotiv Yaroslavl – CSKA Moscow 2-3 : Moins de 5,5 buts dans le match (prolongation incluse) → gagne (après prolongation)
 
 ## Paris en attente de résultat
 
-- 2026-12-24 15:00 · Goztepe – Çorum FK : Plus de 1,5 but dans le match
-- 2026-12-24 14:30 · Al Ahli Tripoli – Al Madina : Al Ahli Tripoli ou match nul
-- 2026-12-24 13:50 · Al Nasr Dubai – Khor Fakkan : Plus de 1,5 but dans le match
-- 2026-12-24 17:30 · Lokomotiv Yaroslavl – CSKA Moscow : Moins de 5,5 buts dans le match (prolongation incluse)
+Aucun.
 
-Bilan des paris automatiques validés depuis la mise en service : 6 gagné(s), 0 perdu(s) sur 6.
+Bilan des paris automatiques validés depuis la mise en service : 9 gagné(s), 1 perdu(s) sur 10.
