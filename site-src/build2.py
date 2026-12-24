@@ -8,10 +8,12 @@ _MOIS_EN = ["January","February","March","April","May","June","July","August","S
 _MOIS_ES = ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"]
 _MOIS_AR = ["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"]
 _NOW = datetime.date.today()
-MAJ_FR = f"{_MOIS_FR[_NOW.month-1]} {_NOW.year}"
-MAJ_EN = f"{_MOIS_EN[_NOW.month-1]} {_NOW.year}"
-MAJ_ES = f"{_MOIS_ES[_NOW.month-1]} de {_NOW.year}"
-MAJ_AR = f"{_MOIS_AR[_NOW.month-1]} {_NOW.year}"
+# Lot 1 « Google » (24/12/2026) : plus de « Mis à jour <mois en cours> » automatique. La date vient de dates-pages.json
+# (vraie dernière modification du texte) ; les pages du jour (accueils, Analyses) prennent la date de la dernière donnée.
+import dates_pages
+def maj_donnees(lang):
+    """Mois de la dernière analyse publiée : si les données s'arrêtent, la date affichée s'arrête aussi."""
+    return dates_pages.mois(lang, max((m["dt"].date() for m in MATCHS if m["dt"].date() <= _NOW), default=_NOW).isoformat())
 
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "site")
 # ---- Alertes sur le telephone (OneSignal, gratuit) : colle ici l'« App ID » de ton compte OneSignal. Vide = alertes desactivees.
@@ -3032,7 +3034,7 @@ def _bookmaker_page(b):
         {"@type": "ListItem", "position": 2, "name": "Codes promo", "item": f"{BASE}/codes-promo.html"},
         {"@type": "ListItem", "position": 3, "name": f"Code promo {name}", "item": f"{BASE}/{slug}.html"}]}
     _art = {"@context": "https://schema.org", "@type": "Article", "headline": f"Code promo {name} 2026 : {code}", "inLanguage": "fr",
-            "dateModified": _NOW.isoformat(), "datePublished": "2026-06-01", "mainEntityOfPage": f"{BASE}/{slug}.html",
+            **({"dateModified": dates_pages.iso(slug + ".html")} if dates_pages.iso(slug + ".html") else {}), "datePublished": "2026-06-01", "mainEntityOfPage": f"{BASE}/{slug}.html",
             "image": f"{BASE}/affiche-" + AFFICHE_FICHIER.get(slug.replace("code-promo-", ""), slug.replace("code-promo-", "")) + ".jpg",
             "author": {"@type": "Person", "name": "Cousin Marc", "url": f"{BASE}/a-propos.html"},
             "publisher": {"@type": "Organization", "name": "Cousin Marc Pronostic", "logo": {"@type": "ImageObject", "url": f"{BASE}/logo-cm-512.png"}}}
@@ -3046,7 +3048,7 @@ def _bookmaker_page(b):
         f"{BASE}/{slug}.html", extra, nav=nav_fr(en=f"{en_slug(b)}.html", es=f"{es_slug(b)}.html", ar=f"{ar_slug(b)}.html"), alternates=(f"{BASE}/{slug}.html", f"{BASE}/{en_slug(b)}.html", f"{BASE}/{es_slug(b)}.html", f"{BASE}/{ar_slug(b)}.html"), image=f"{BASE}/affiche-" + AFFICHE_FICHIER.get(slug.replace("code-promo-",""), slug.replace("code-promo-","")) + ".jpg") + f"""
 <header class="hero"><div class="wrap">
 <nav class="crumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> › <a href="codes-promo.html">Codes promo</a> › <span>Code promo {name}</span></nav>
-<p class="eyebrow">Cousin Marc Pronostic · Mis à jour {MAJ_FR}</p>
+<p class="eyebrow">Cousin Marc Pronostic{dates_pages.phrase("fr", slug + ".html")}</p>
 <h1>Code Promo <span class="hl" translate="no">{name}</span> 2026</h1>
 <p class="sub">Active ton bonus de bienvenue <b>({bk_bonus(b,'fr')})</b> avec le code officiel ci-dessous. Vérifié et testé par Cousin Marc.</p>
 <div class="codebox">{bk_logo(b, "cblogo", 64)}<div class="stamp"><span class="st-txt">Vérifié par CM</span></div>
@@ -3224,7 +3226,7 @@ HERO_M, HERO_D = "fond-accueil-m.webp?v=3", "fond-accueil.webp?v=3"
 
 def home_page(lang, title, desc, canonical, nav, alternates, footer):
     T = HOME_T[lang]
-    maj = {"fr": MAJ_FR, "en": MAJ_EN, "es": MAJ_ES, "ar": MAJ_AR}[lang]
+    maj = maj_donnees(lang)
     U = T["urls"]
     top = ""
     for i, sl in enumerate(["code-promo-1xbet", "code-promo-melbet", "code-promo-paripesa"], 1):
@@ -3429,7 +3431,7 @@ def pronostics_page():
 .daygroup h3{{font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--green-ink);margin-bottom:8px}}
 </style>
 <header class="hero hero-photo hero-analyse"><div class="wrap">
-<p class="eyebrow">📊 Analyses · mis à jour {MAJ_FR}</p>
+<p class="eyebrow">📊 Analyses · mis à jour {maj_donnees("fr")}</p>
 <h1>Pronostics foot <span class="hl">du jour</span></h1>
 <p class="sub">Mes analyses des grands matchs : Ligue des champions, Premier League, Liga, Ligue 1, CAN… Pour chaque match : mon pronostic, la cote, mon avis, puis le résultat.</p>
 <div class="astats">{stats}</div>
@@ -4037,7 +4039,7 @@ def sitemap():
             return _words(os.path.join(OUT, p)) >= 300
         return True
     pages = [p for p in dict.fromkeys(pages) if _keep(p)]
-    items = "\n".join(f"  <url><loc>{BASE}/{p}</loc><changefreq>weekly</changefreq></url>" for p in pages)
+    items = "\n".join(f"  <url><loc>{BASE}/{p}</loc></url>" for p in pages)   # la date <lastmod> est ajoutee tout a la fin (dates_pages.dater_plan)
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{items}\n</urlset>'
 
 def article_jsonld(a):
@@ -4407,7 +4409,7 @@ def country_page_en(c):
         f"Best betting promo codes in {c['name']} for 2026: 1xBet, Melbet, Paripesa, 1win and more. 300% bonus with promo code FFN, deposits by {c['pay'][0][0]}. Guide by Cousin Marc.",
         f"{BASE}/{slug}.html", f'<script type="application/ld+json">{faq}</script>', nav=nav_en(), lang="en") + f"""
 <header class="hero"><div class="wrap">
-<p class="eyebrow">⚽ Sports betting {c['name']} · Updated {MAJ_EN}</p>
+<p class="eyebrow">⚽ Sports betting {c['name']}{dates_pages.phrase("en", slug + ".html")}</p>
 <h1>Betting Promo Codes <span class="hl">{c['name']}</span> 2026</h1>
 <p class="sub">The best bookmakers for players in {c['name']}, their welcome bonus and the promo code to use. Deposits with {c['pay'][0][0]} and more.</p>
 <div class="btnrow"><a class="cta" href="#bookmakers">See the codes</a><a class="cta alt" href="https://t.me/marc_prono" rel="nofollow">✈️ Telegram</a></div>
@@ -4670,7 +4672,7 @@ def promo_guide_en():
         extra='<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in _GUIDE_FAQ_EN]}, ensure_ascii=False) + '</script>') + f"""
 <header class="hero"><div class="wrap">
-<p class="eyebrow">Guide · Updated {MAJ_EN}</p>
+<p class="eyebrow">Guide{dates_pages.phrase("en", GUIDE_EN_SLUG + ".html")}</p>
 <h1>How betting <span class="hl">promo codes</span> work</h1>
 <p class="sub">The rules that are the same on every bookmaker, written once: bonus terms, promo code vs booking code, payment methods by country.</p>
 </div></header>
@@ -4798,7 +4800,7 @@ def _trust_en(b):
     else:
         app_t = "registration goes through the website, since no app link is given for it here"
     return (f"On this {b['name']} page you will find the partner code {b['code']}, the bonus table for {ctry}, and the steps to register; "
-            f"{app_t}. The page is dated {MAJ_EN}.")
+            f"{app_t}.{dates_pages.phrase('en', en_slug(b) + '.html', ' ', 'The page is dated ')}" + ("." if dates_pages.iso(en_slug(b) + ".html") else ""))
 
 def bookmaker_page_en(b):
     name, code, slug = b["name"], b["code"], b["slug"]
@@ -4808,7 +4810,7 @@ def bookmaker_page_en(b):
         {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{BASE}/promo-codes.html"},
         {"@type": "ListItem", "position": 2, "name": f"{name} promo code", "item": canonical}]}
     _art = {"@context": "https://schema.org", "@type": "Article", "headline": f"{name} promo code {code}", "inLanguage": "en",
-            "dateModified": _NOW.isoformat(), "mainEntityOfPage": canonical,
+            **({"dateModified": dates_pages.iso(es + ".html")} if dates_pages.iso(es + ".html") else {}), "mainEntityOfPage": canonical,
             "author": {"@type": "Person", "name": "Cousin Marc", "url": f"{BASE}/about.html"},
             "publisher": {"@type": "Organization", "name": "Cousin Marc Pronostic", "logo": {"@type": "ImageObject", "url": f"{BASE}/logo-cm-512.png"}}}
     extra = (f'<script type="application/ld+json">\n{faq_jsonld_en(name, code, faq_x)}\n</script>'
@@ -4822,7 +4824,7 @@ def bookmaker_page_en(b):
     return head(_t, _d,
         canonical, extra, nav=nav_en(fr=f"{slug}.html", es=f"{es_slug(b)}.html", ar=f"{ar_slug(b)}.html"), lang="en", alternates=alternates) + f"""
 <header class="hero"><div class="wrap">
-<p class="eyebrow">Cousin Marc Pronostic · Updated {MAJ_EN}</p>
+<p class="eyebrow">Cousin Marc Pronostic{dates_pages.phrase("en", es + ".html")}</p>
 <h1><span class="hl" translate="no">{name}</span> Promo Code 2026</h1>
 <p class="sub">Activate your <b>welcome bonus ({bk_bonus(b,'en')})</b> with the official code below. Checked and tested by Cousin Marc.</p>
 <div class="codebox">{bk_logo(b, "cblogo", 64)}<div class="stamp"><span class="st-txt">Verified by CM</span></div>
@@ -4962,7 +4964,7 @@ def bookmaker_page_es(b):
         f"Código promocional {name} 2026: usa {code} al registrarte y activa tu bono ({bk_bonus(b,'es')}). Guía paso a paso por Cousin Marc.",
         canonical, extra, nav=nav_es(fr=f"{slug}.html", en=f"{en_slug(b)}.html", ar=f"{ar_slug(b)}.html"), lang="es", alternates=alternates) + f"""
 <header class="hero"><div class="wrap">
-<p class="eyebrow">Cousin Marc Pronostic · Actualizado en {MAJ_ES}</p>
+<p class="eyebrow">Cousin Marc Pronostic{dates_pages.phrase("es", ess + ".html")}</p>
 <h1>Código Promocional <span class="hl" translate="no">{name}</span> 2026</h1>
 <p class="sub">Activa tu <b>bono de bienvenida ({bk_bonus(b,'es')})</b> con el código oficial de abajo. Verificado y probado por Cousin Marc.</p>
 <div class="codebox">{bk_logo(b, "cblogo", 64)}<div class="stamp"><span class="st-txt">Verificado por CM</span></div>
@@ -5606,7 +5608,7 @@ def bookmaker_page_ar(b):
         f"الرمز الترويجي {name} 2026: استخدم {code} عند التسجيل وفعّل مكافأتك ({bk_bonus(b,'ar')}). دليل خطوة بخطوة من Cousin Marc.",
         canonical, extra, nav=nav_ar(fr=f"{slug}.html", en=f"{en_slug(b)}.html", es=f"{es_slug(b)}.html"), lang="ar", alternates=alternates) + f"""
 <header class="hero"><div class="wrap">
-<p class="eyebrow">Cousin Marc Pronostic · تحديث {MAJ_AR}</p>
+<p class="eyebrow">Cousin Marc Pronostic{dates_pages.phrase("ar", ars + ".html")}</p>
 <h1>الرمز الترويجي <span class="hl" translate="no">{name}</span> 2026</h1>
 <p class="sub">فعّل <b>مكافأة الترحيب ({bk_bonus(b,'ar')})</b> بالرمز الرسمي أدناه. مُتحقَّق منه ومُجرَّب من Cousin Marc.</p>
 <div class="codebox">{bk_logo(b, "cblogo", 64)}<div class="stamp"><span class="st-txt">موثّق من CM</span></div>
@@ -6344,7 +6346,7 @@ def country_bk_page(b, c):
         f"{BASE}/{slug}.html", extra, nav=nav_fr(), lang="fr",
         image=f"{BASE}/affiche-" + _short(b) + ".jpg") + f"""
 <header class="hero"><div class="wrap">
-<p class="eyebrow">Cousin Marc Pronostic · {c['name']} · Mis à jour {MAJ_FR}</p>
+<p class="eyebrow">Cousin Marc Pronostic · {c['name']}{dates_pages.phrase("fr", slug + ".html")}</p>
 <h1>Code Promo <span class="hl" translate="no">{name}</span> {c['name']} 2026</h1>
 <p class="sub">Le code officiel pour les parieurs {c['adj'] if c['adj'].endswith(('s','x')) else c['adj']+'s'}. Bonus de bienvenue <b>{bonus}</b>, dépôt par {momo}.</p>
 <div class="codebox">{bk_logo(b, "cblogo", 64)}<div class="stamp"><span class="st-txt">Vérifié par CM</span></div>
@@ -6732,7 +6734,7 @@ def country_hub_page(c):
         CTY_EXTRA.get(c['slug'], {}).get("desc") or f"Tous les codes promo paris sportifs {c['name']} 2026 : {', '.join(_bk(s)['name'] for s in c['books'])}. Bonus de bienvenue jusqu'à 300% avec le code promo FFN, dépôt {momo}. Guide de Cousin Marc.",
         f"{BASE}/{slug}.html", extra, nav=nav_fr(), lang="fr") + f"""
 <header class="hero"><div class="wrap">
-<p class="eyebrow">⚽ Paris sportifs {c['name']} · Mis à jour {MAJ_FR}</p>
+<p class="eyebrow">⚽ Paris sportifs {c['name']}{dates_pages.phrase("fr", slug + ".html")}</p>
 <h1>Codes Promo <span class="hl">{c['name']}</span> 2026</h1>
 <p class="sub">Les meilleurs bookmakers disponibles {c['the']}, leur bonus en {c['cur_short']} et le code promo à utiliser. Dépôt par {momo}.</p>
 <div class="btnrow"><a class="cta" href="#bookmakers">Voir les codes</a><a class="cta alt" href="https://t.me/marc_prono" rel="nofollow">✈️ Telegram</a></div>
@@ -6919,7 +6921,7 @@ def compare_page():
         "Trouve en 10 secondes le meilleur bookmaker pour ton pays et ton moyen de paiement (MTN, Orange Money, Wave, crypto), avec le bonus et le code promo.",
         f"{BASE}/{COMPARE_SLUG}", nav=nav_fr(en=COMPARE_SLUG_EN), alternates=(f"{BASE}/{COMPARE_SLUG}", f"{BASE}/{COMPARE_SLUG_EN}")) + f"""
 <header class="hero"><div class="wrap">
-<p class="eyebrow">Comparateur · Mis à jour {MAJ_FR}</p>
+<p class="eyebrow">Comparateur{dates_pages.phrase("fr", COMPARE_SLUG)}</p>
 <h1>Quel bookmaker <span class="hl">pour moi ?</span></h1>
 <p class="sub">Choisis ton pays et ton moyen de paiement : je te montre les 3 bookmakers les plus adaptés, avec le bonus et le code promo à utiliser.</p>
 </div></header>
@@ -6991,7 +6993,7 @@ def compare_page_en():
         f"{BASE}/{COMPARE_SLUG_EN}", nav=nav_en(fr=COMPARE_SLUG), lang="en",
         alternates=(f"{BASE}/{COMPARE_SLUG}", f"{BASE}/{COMPARE_SLUG_EN}")) + f"""
 <header class="hero"><div class="wrap">
-<p class="eyebrow">Comparison · Updated {MAJ_EN}</p>
+<p class="eyebrow">Comparison{dates_pages.phrase("en", COMPARE_SLUG_EN)}</p>
 <h1>Which bookmaker <span class="hl">is right for me?</span></h1>
 <p class="sub">Pick your country and your payment method: I show you the 3 best-suited bookmakers, with the bonus and the promo code to use.</p>
 </div></header>
@@ -7037,7 +7039,7 @@ def help_page():
         f"{BASE}/{HELP_SLUG}", extra=f'<script type="application/ld+json">{jsonld}</script>', nav=nav_fr(en=HELP_SLUG_EN),
         alternates=(f"{BASE}/{HELP_SLUG}", f"{BASE}/{HELP_SLUG_EN}")) + f"""
 <header class="hero"><div class="wrap">
-<p class="eyebrow">Aide · Mis à jour {MAJ_FR}</p>
+<p class="eyebrow">Aide{dates_pages.phrase("fr", HELP_SLUG)}</p>
 <h1>Mon code promo <span class="hl">ne marche pas ?</span></h1>
 <p class="sub">Code refusé, oublié, bonus absent ou retrait bloqué : voici les solutions qui marchent dans 9 cas sur 10.</p>
 <div class="btnrow"><a class="cta" href="#solutions">Voir les solutions</a><a class="cta alt" href="https://t.me/marc_prono" rel="nofollow">Me poser la question</a></div>
@@ -7089,7 +7091,7 @@ def help_page_en():
         f"{BASE}/{HELP_SLUG_EN}", extra=f'<script type="application/ld+json">{jsonld}</script>', nav=nav_en(fr=HELP_SLUG), lang="en",
         alternates=(f"{BASE}/{HELP_SLUG}", f"{BASE}/{HELP_SLUG_EN}")) + f"""
 <header class="hero"><div class="wrap">
-<p class="eyebrow">Help · Updated {MAJ_EN}</p>
+<p class="eyebrow">Help{dates_pages.phrase("en", HELP_SLUG_EN)}</p>
 <h1>My promo code <span class="hl">isn't working?</span></h1>
 <p class="sub">Code refused, forgotten, bonus missing or withdrawal blocked: here are the fixes that work 9 times out of 10.</p>
 <div class="btnrow"><a class="cta" href="#solutions">See the fixes</a><a class="cta alt" href="https://t.me/marc_prono" rel="nofollow">Ask me</a></div>
@@ -7311,20 +7313,50 @@ ORGANIZER = {"Ligue des Champions": ("UEFA", "https://www.uefa.com"), "Ligue Eur
              "Ligue 1": ("Ligue de Football Professionnel", "https://www.lfp.fr"), "Premier League": ("Premier League", "https://www.premierleague.com"),
              "Liga": ("LaLiga", "https://www.laliga.com"), "Liga 2": ("LaLiga Hypermotion", "https://www.laliga.com"), "CAN": ("CAF", "https://www.cafonline.com")}
 
+# ---- Lot 1 « Google » (24/12/2026) : pour les matchs a partir de cette date, le bloc SportsEvent n'est donne a Google que si
+# le lieu est certain (Google l'exige). Les fiches plus anciennes ne changent pas : leur sort sera etudie a part.
+MATCHS_GOOGLE_DEPUIS = datetime.date(2026, 12, 17)
+# Stades verifies le 24/12/2026 (atalanta.it ; accord Fenerbahce-Chobani 2025-26 ; travaux du Villamarin, Betis a La Cartuja ; realmadrid.com 02/11/2026).
+HOME_VENUE_2026_27 = {"Atalanta": ("New Balance Arena", "Bergame", "IT"), "Fenerbahçe": ("Chobani Stadyumu", "Istanbul", "TR"),
+                      "Real Betis": ("Estadio de La Cartuja", "Séville", "ES"), "AEK Athènes": ("Allwyn Arena", "Athènes", "GR")}
+# Championnats et coupes d'Europe : l'equipe qui recoit joue dans son stade. Coupes nationales, supercoupes, selections : terrain
+# parfois neutre, donc aucun lieu annonce.
+COMP_A_DOMICILE = {"Premier League", "Liga", "Serie A", "Bundesliga", "Ligue 1", "Ligue des Champions", "Ligue Europa", "Ligue Conférence"}
+_NEUTRES = None
+def terrain_neutre(m):
+    """Vrai si la source du calendrier annonce un terrain neutre, ou si c'est une finale europeenne (a partir du 20 mai)."""
+    global _NEUTRES
+    if _NEUTRES is None:
+        try:
+            _c = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "calendrier.json"), encoding="utf-8"))
+            _NEUTRES = {str(e.get("id")) for v in _c.get("comps", {}).values() for e in (v.get("ev") or []) if e.get("ns")}
+        except (OSError, ValueError):
+            _NEUTRES = set()
+    europe = m.get("competition") in ("Ligue des Champions", "Ligue Europa", "Ligue Conférence")
+    return str((m.get("espn") or {}).get("e", "")) in _NEUTRES or (europe and (m["dt"].month, m["dt"].day) >= (5, 20) and m["dt"].month <= 6)
+def stade_verifie(m):
+    """(stade, ville, pays) de l'equipe qui recoit, ou None : dans ce cas la page n'a pas de bloc SportsEvent."""
+    if not is_foot(m) or m.get("competition") not in COMP_A_DOMICILE or terrain_neutre(m): return None
+    return HOME_VENUE_2026_27.get(m["equipe1"]) or HOME_VENUE.get(m["equipe1"])
+def event_script(ev):
+    return f'<script type="application/ld+json">{json.dumps(ev, ensure_ascii=False)}</script>' if ev else ""
+
 def sports_event_ld(m, desc):
     e1, e2 = m["equipe1"], m["equipe2"]
+    recent = m["dt"].date() >= MATCHS_GOOGLE_DEPUIS
+    if recent and not stade_verifie(m): return None
     _typ = "Person" if sport_of(m) == "tennis" else "SportsTeam"
     t1, t2 = {"@type": _typ, "name": e1}, {"@type": _typ, "name": e2}
     start = m["dt"]; end = start + datetime.timedelta(hours=2 if is_foot(m) else 3)
     # Lieu : uniquement si le stade de l'equipe a domicile est dans HOME_VENUE (verifie). Sinon on n'invente rien : pas de "location".
-    _venue = HOME_VENUE.get(e1) if is_foot(m) else None
+    _venue = stade_verifie(m) if recent else (HOME_VENUE.get(e1) if is_foot(m) else None)
     _loc = None
     if _venue:
         stade, ville, pays = _venue
         addr = {"@type": "PostalAddress", "addressLocality": ville}
         if pays: addr["addressCountry"] = pays
         _loc = {"@type": "Place", "name": stade, "address": addr}
-    org = ORGANIZER.get(m.get("competition", ""), (m.get("competition", "Football"), BASE))
+    org = ORGANIZER.get(m.get("competition", ""), None if recent else (m.get("competition", "Football"), BASE))   # recent : jamais notre site comme organisateur
     return {"@context": "https://schema.org", "@type": "SportsEvent", "name": f"{e1} vs {e2}",
             "description": desc, "sport": SPORT_LD.get(sport_of(m), "Football"),
             "startDate": start.strftime("%Y-%m-%dT%H:%M") + "+01:00",   # heures saisies en heure du Cameroun
@@ -7334,7 +7366,7 @@ def sports_event_ld(m, desc):
             "image": [f"{BASE}/og-cousinmarc-v3.jpg"],
             **({"homeTeam": t1, "awayTeam": t2} if _typ == "SportsTeam" else {}), "competitor": [t1, t2], "performer": [t1, t2],
             **({"location": _loc} if _loc else {}),
-            "organizer": {"@type": "Organization", "name": org[0], "url": org[1]}}
+            **({"organizer": {"@type": "Organization", "name": org[0], "url": org[1]}} if org else {})}
 
 # ---------------------------------------------------------------- Probabilites + score probable + FAQ (comme Forebet)
 _PB_TXT = {
@@ -7727,13 +7759,13 @@ def match_page(m):
     imgs = [i.strip() for i in (m.get("images") or m.get("image") or "").split(",") if i.strip()]
     tickets = ("".join(f'<figure class="vproof-card"><img src="{html.escape(i)}" alt="Coupon Cousin Marc : {html.escape(e1)} vs {html.escape(e2)}" loading="lazy"></figure>' for i in imgs))
     tickets = f'<div class="vproofs" style="margin-top:16px">{tickets}</div>' if imgs else ""
-    jsonld = json.dumps(sports_event_ld(m, desc), ensure_ascii=False)
+    jsonld = event_script(sports_event_ld(m, desc))
     _pb = proba_html(m, "fr", e1, e2, m["pronostic"], _date_fr(m["dt"]).replace(":", "h", 1))
     others = matchs_list_html(4, exclude=m["slug"])
     alt = ((f'{BASE}/{m["slug"]}.html', f'{BASE}/{m["slug_en"]}.html') + ((None, f'{BASE}/{m["slug_ar"]}.html') if m.get("slug_ar") else ())) if m.get("slug_en") else None
     en_link = f' · <a href="{m["slug_en"]}.html" hreflang="en" style="color:inherit">🇬🇧 English</a>' if m.get("slug_en") else ""
     if m.get("slug_ar"): en_link += f' · <a href="{m["slug_ar"]}.html" hreflang="ar" style="color:inherit">العربية</a>'
-    return head(html.escape(title), html.escape(desc), f'{BASE}/{m["slug"]}.html', extra=f'<script type="application/ld+json">{jsonld}</script>', alternates=alt, image=match_og_image(m)) + f"""
+    return head(html.escape(title), html.escape(desc), f'{BASE}/{m["slug"]}.html', extra=jsonld, alternates=alt, image=match_og_image(m)) + f"""
 <header class="hero"><div class="wrap">
 <p class="eyebrow"><a href="pronostics.html" style="color:inherit">📊 Toutes les analyses</a> · {comp_link(m.get("competition", "Football"))} · {lt(m["dt"], "%A %d %B %Y à %H:%M", _date_fr(m["dt"]))}{en_link}</p>
 <h1>Pronostic {html.escape(e1)} <span class="hl">vs</span> {html.escape(e2)}</h1>
@@ -7780,11 +7812,11 @@ def match_page_en(m):
     res = {"gagne": "✅ Won", "gagné": "✅ Won", "perdu": "❌ Lost", "rembourse": "↩️ Void", "remboursé": "↩️ Void"}.get(m.get("resultat", "").lower(), "")
     canon = f'{BASE}/{m["slug_en"]}.html'
     ev = sports_event_ld(m, desc)
-    ev["name"] = f"{e1} vs {e2}"
+    if ev: ev["name"] = f"{e1} vs {e2}"
     others = [x for x in MATCHS if x.get("slug_en") and x is not m][:4]
     _pb = proba_html(m, "en", e1, e2, pick, f'{when} at {d:%H:%M}')
     oth = "".join(f'<li><a href="{x["slug_en"]}.html">{html.escape(TEAM_L.get(x["equipe1"], {}).get("en", x["equipe1"]))} vs {html.escape(TEAM_L.get(x["equipe2"], {}).get("en", x["equipe2"]))}</a>: {html.escape(x.get("pronostic_en") or x["pronostic"])}</li>' for x in others)
-    return head(html.escape(title), html.escape(desc), canon, extra=f'<script type="application/ld+json">{json.dumps(ev, ensure_ascii=False)}</script>',
+    return head(html.escape(title), html.escape(desc), canon, extra=event_script(ev),
                 nav=nav_en(fr=f'{m["slug"]}.html', ar=f'{m.get("slug_ar") or "pronostics-ar"}.html'), lang="en", alternates=(f'{BASE}/{m["slug"]}.html', canon) + ((None, f'{BASE}/{m["slug_ar"]}.html') if m.get("slug_ar") else ()), image=match_og_image(m, "en")) + f"""
 <header class="hero"><div class="wrap">
 <p class="eyebrow"><a href="predictions.html" style="color:inherit">📊 All predictions</a> · {comp_link(m.get("competition", ""), "en")} · {lt(d, "%A %B %d, %Y", when)} · <a href="{m["slug"]}.html" hreflang="fr" style="color:inherit">🇫🇷 Français</a>{f' · <a href="{m["slug_ar"]}.html" hreflang="ar" style="color:inherit">العربية</a>' if m.get("slug_ar") else ""}</p>
@@ -7833,11 +7865,11 @@ def match_page_ar(m):
     res = {"gagne": "✅ ربح", "gagné": "✅ ربح", "perdu": "❌ خسارة", "rembourse": "↩️ استرداد", "remboursé": "↩️ استرداد"}.get(m.get("resultat", "").lower(), "")
     canon = f'{BASE}/{m["slug_ar"]}.html'
     ev = sports_event_ld(m, desc)
-    ev["name"] = f"{e1} ضد {e2}"
+    if ev: ev["name"] = f"{e1} ضد {e2}"
     others = [x for x in MATCHS if x.get("slug_ar") and x is not m][:4]
     _pb = proba_html(m, "ar", e1, e2, pick, f'{when}، الساعة {d:%H:%M}')
     oth = "".join(f'<li><a href="{x["slug_ar"]}.html">{html.escape(_team_l(x["equipe1"], "ar"))} ضد {html.escape(_team_l(x["equipe2"], "ar"))}</a>: {html.escape(pick_l(x, "ar"))}</li>' for x in others)
-    return head(html.escape(title), html.escape(desc), canon, extra=f'<script type="application/ld+json">{json.dumps(ev, ensure_ascii=False)}</script>',
+    return head(html.escape(title), html.escape(desc), canon, extra=event_script(ev),
                 nav=nav_ar(fr=f'{m["slug"]}.html', en=f'{m.get("slug_en") or "predictions"}.html', es="pronosticos.html"), lang="ar",
                 alternates=(f'{BASE}/{m["slug"]}.html', f'{BASE}/{m["slug_en"]}.html', None, canon), image=match_og_image(m)) + f"""
 <header class="hero"><div class="wrap">
@@ -9488,7 +9520,7 @@ m.oninput=c.oninput=go;go()})();</script></section>"""
         "1X2, double chance, handicap, plus/moins de buts, combiné, système, cash out… Toutes les options d'un bookmaker expliquées simplement, avec des exemples, pour débutants.",
         f"{BASE}/{GUIDE_SLUG}", extra=_GUIDE_CSS + f'<script type="application/ld+json">{jsonld}</script>', nav=nav_fr()) + f"""
 <header class="hero"><div class="wrap">
-<p class="eyebrow">📖 Guide pour débutants · Mis à jour {MAJ_FR}</p>
+<p class="eyebrow">📖 Guide pour débutants{dates_pages.phrase("fr", GUIDE_SLUG)}</p>
 <h1>Toutes les options de paris <span class="hl">expliquées simplement</span></h1>
 <p class="sub">Tu ouvres 1xBet, Melbet ou Paripesa et tu ne comprends rien aux options ? Ici, chaque pari est expliqué avec des mots simples et un exemple de vrai match : ce que ça veut dire, quand tu gagnes, quand tu perds.</p>
 <div class="gtoc">{toc}</div>
@@ -11265,7 +11297,8 @@ MANIFEST = {
   "name": "Cousin Marc Pronostic",
   "short_name": "Cousin Marc",
   "description": "Codes promo paris sportifs, pronostics et coupons du jour.",
-  "start_url": "/index.html",
+  "id": "/index.html",   # identite de l'application deja installee : ne pas changer
+  "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
@@ -12673,6 +12706,23 @@ for _lg, _hf in HOME_L.items():
         if "<!--CM_HOME_COMPS-->" in _t: open(_p, "w", encoding="utf-8").write(_t.replace("<!--CM_HOME_COMPS-->", home_comps_html(_lg)))
 
 
+# ---------------------------------------------------------------- Accueil : une seule adresse (lot 1 « Google », 24/12/2026)
+# Les liens internes menent a « / » (l'adresse que Google a choisie) et plus a « /index.html », qui continue de repondre.
+# Restent identiques a l'octet pres : VIP, boutique, Cote de 2 et fiches de matchs d'avant MATCHS_GOOGLE_DEPUIS.
+_rx_date_slug = re.compile(r"-(20\d\d-\d\d-\d\d)(?:-ar)?\.html$")
+def page_figee(nom, contenu):
+    d = _rx_date_slug.search(nom)
+    return (nom in VIP_SLUG.values() or nom in ("cote-de-2.html", "odds-of-2.html", "cuota-de-2.html", "cote-2-ar.html") or "boutique.css" in contenu
+            or bool(d and d[1] < MATCHS_GOOGLE_DEPUIS.isoformat()))
+_naccueil = 0
+for _f in os.listdir(OUT):
+    if not _f.endswith(".html"): continue
+    _p = os.path.join(OUT, _f); _t0 = open(_p, encoding="utf-8").read()
+    if 'href="index.html' not in _t0 or page_figee(_f, _t0): continue
+    open(_p, "w", encoding="utf-8").write(re.sub(r'href="index\.html(#[^"]*)?"', lambda m_: 'href="/' + (m_.group(1) or "") + '"', _t0)); _naccueil += 1
+print(f"  accueil : {_naccueil} pages menent a l'adresse unique /")
+
+
 # ---------------------------------------------------------------- Mode sombre (23/12/2026)
 # Toutes les pages et style.css sont ecrits : la couche sombre est deduite de ce qui existe (theme/sombre_gen.py),
 # puis corrigee par quelques reglages ecrits a la main (theme/sombre-reglages.css). Fichier a part : sombre.css,
@@ -12680,3 +12730,11 @@ for _lg, _hf in HOME_L.items():
 # VIP et boutique restent en clair, identiques a l'octet pres (consigne : ne modifier ni le VIP ni la boutique).
 _res_sombre = sombre_gen.construire(OUT, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "theme", "sombre-reglages.css"), encoding="utf-8").read(),
                                     claires=tuple(VIP_SLUG.values()))
+
+# ---------------------------------------------------------------- Dates reelles (lot 1 « Google », 24/12/2026)
+# <lastmod> dans le plan du site : seulement pour les pages dont la date est connue ET dont le texte n'a pas change depuis.
+_change, _absentes = dates_pages.controler(OUT)
+_ndates = dates_pages.dater_plan(os.path.join(OUT, "sitemap.xml"), exclues=_change)
+print(f"  plan du site : {_ndates} pages avec leur vraie date de modification")
+if _change: print("  ATTENTION : texte modifie sans nouvelle date (python dates_pages.py --enregistrer AAAA-MM-JJ) : " + ", ".join(_change))
+if _absentes: print("  ATTENTION : pages datees mais absentes du site : " + ", ".join(_absentes))
