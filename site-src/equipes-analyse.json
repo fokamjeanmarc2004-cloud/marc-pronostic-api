@@ -33,12 +33,38 @@
    "u": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png"
   }
  ],
+ "foot|Al Nasr Dubai|Khor Fakkan|2026-12-24": [
+  {
+   "f": "uae-al-nasr-dubai"
+  },
+  {
+   "f": "uae-khor-fakkan"
+  }
+ ],
+ "foot|Goztepe|Çorum FK|2026-12-24": [
+  {
+   "i": "789",
+   "u": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png"
+  },
+  {
+   "i": "132334",
+   "u": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png"
+  }
+ ],
  "hockey|Dinamo Minsk|HC Sochi|2026-12-23": [
   {
    "f": "khl-dinamo-minsk"
   },
   {
    "f": "khl-hc-sochi"
+  }
+ ],
+ "hockey|Lokomotiv Yaroslavl|CSKA Moscow|2026-12-24": [
+  {
+   "f": "khl-lokomotiv-yaroslavl"
+  },
+  {
+   "f": "khl-cska-moscow"
   }
  ]
 }

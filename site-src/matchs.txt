@@ -10931,6 +10931,7 @@ pronostic_es: Gana Boston Celtics
 pronostic_ar: فوز Boston Celtics
 cote: 1.24
 bookmaker: 1xbet
+resultat: gagne
 proba: 75-25
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Thursday 24 December at 01:30 in Douala and Lagos, 00:30 in Accra and Dakar. NBA.
@@ -10938,6 +10939,7 @@ Boston Celtics: won 22, lost 8 of 30 competitive games this season, 113.17 score
 Portland Trail Blazers: won 17, lost 12 of 29 competitive games this season, 113.17 scored and 110.48 conceded per game. Last five: L-L-W-W-L.
 Analysis pick: Boston Celtics to win. Estimated probability 76%. Recorded odds: 1.24 (DraftKings via ESPN).
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Boston Celtics 107-104 Portland Trail Blazers (after overtime). Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match jeudi 24 décembre à 1 h 30 (heure de Douala), nuit du 23 au 24. NBA.
 Boston Celtics : 22 victoires et 8 défaites, 113,2 points marqués et 103,8 encaissés par match. À domicile : 12 victoires en 14 matchs. Sur ses 10 derniers matchs : 10 victoires, 118,2 points marqués et 105,0 encaissés en moyenne. Cinq derniers : V 115-105 chez Brooklyn Nets (13/12), V 134-103 contre Washington Wizards (15/12), V 119-114 contre Washington Wizards (17/12), V 144-129 contre Utah Jazz (19/12), V 118-115 contre Detroit Pistons (21/12).
@@ -10950,6 +10952,7 @@ Raisonnement : Boston Celtics a un meilleur bilan (22-8 contre 17-12) et un meil
 Principal risque : Un relâchement de Boston Celtics, qui a perdu 0 de ses 10 derniers matchs.
 Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Boston Celtics 107-104 Portland Trail Blazers (après prolongation). Pronostic gagné ✅.
 ---
 date: 2026-12-23 12:35
 competition: CBA (Chine)
@@ -11152,4 +11155,124 @@ score: 105-120
 analyse_en: Tip-off Thursday 24 December: 02:00 in Douala and Lagos, 01:00 in London, Accra and Dakar (8:00 PM in New York, 7:00 PM in Milwaukee). Minnesota is 20-10 (10-3 on the road) and scores 115.9 points while conceding 108.9. Milwaukee is 5-26, on an 8-game losing streak, with just 4-12 at home, and concedes 120.4 points per game. ESPN makes the Timberwolves 10.5-point favourites. My pick: Minnesota Timberwolves to win. Bigger odds: Timberwolves -10.5 handicap, riskier.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
 analyse: Début du match jeudi 24 décembre à 2 h 00 à Douala et Lagos, 1 h 00 à Londres, Accra et Dakar (20 h 00 à New York, 19 h 00 à Milwaukee). Minnesota est à 20-10 (10-3 à l'extérieur) et marque 115,9 points par match pour 108,9 encaissés. Milwaukee est à 5-26, sur 8 défaites de suite, avec 4-12 à domicile, et encaisse 120,4 points par match. ESPN donne les Timberwolves favoris de 10,5 points. Mon choix : victoire des Minnesota Timberwolves. Option plus grosse cote : handicap Timberwolves -10,5, plus risqué.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-24 15:00
+competition: Turkiye Cup - Qualification (Turquie)
+equipe1: Goztepe
+equipe2: Çorum FK
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+pronostic_ar: أكثر من 1.5 هدف
+cote:
+bookmaker: 1xbet
+proba: 44-23-33
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Kick-off Thursday 24 December at 15:00 in Douala and Lagos, 14:00 in Accra and Dakar. Turkiye Cup - Qualification (Turquie).
+Goztepe: won 7, lost 6, drew 4 of 17 competitive games this season, 1.76 scored and 1.59 conceded per game. Last five: L-W-D-W-L.
+Çorum FK: won 6, lost 10, drew 1 of 17 competitive games this season, 1.59 scored and 2.06 conceded per game. Last five: L-W-L-L-L.
+Analysis pick: Over 1.5 goals. Estimated probability 85%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Coup d’envoi jeudi 24 décembre à 15 h 00 (heure de Douala). Turkiye Cup - Qualification (Turquie).
+Goztepe : 7 victoires, 4 nuls, 6 défaites en 17 matchs officiels cette saison, 1,76 buts marqués et 1,59 encaissés par match en moyenne. À domicile : 3 victoires en 8 matchs. Sur ses 10 derniers matchs : 8 avec 2 buts ou plus, 6 où les deux équipes ont marqué, 2 sans marquer. Cinq derniers : D 0-1 contre Trabzonspor (30/11), V 3-2 contre Erciyesspor (03/12), N 1-1 chez Kasimpasa (07/12), V 3-1 contre Konyaspor (13/12), D 0-3 chez Amed SK (18/12).
+Çorum FK : 6 victoires, 1 nul, 10 défaites en 17 matchs officiels cette saison, 1,59 buts marqués et 2,06 encaissés par match en moyenne. À l'extérieur : 4 victoires en 10 matchs. Sur ses 10 derniers matchs : 9 avec 2 buts ou plus, 4 où les deux équipes ont marqué, 5 sans marquer. Cinq derniers : D 0-1 contre Kocaelispor (29/11), V 3-0 chez Karacabey Birlikspor (02/12), D 0-3 chez Trabzonspor (06/12), D 0-4 contre Amed SK (11/12), D 1-2 chez Genclerbirligi (20/12).
+Buts attendus par le modèle : 1,84 pour Goztepe, 1,57 pour Çorum FK. Probabilités : 44 % Goztepe, 22 % nul, 33 % Çorum FK.
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Plus de 1,5 but dans le match 85 % (constaté sur les 10 derniers matchs : 85 %) ; Les deux équipes marquent 67 % (constaté sur les 10 derniers matchs : 50 %) ; Plus de 2,5 buts dans le match 66 % (constaté sur les 10 derniers matchs : 70 %).
+Choix de l'analyse : Plus de 1,5 but dans le match. Probabilité estimée 85 %, confiance élevée. Cote non fournie par la source pour ce pari. Le pari porte sur le temps réglementaire (90 minutes et arrêts de jeu), sans prolongation ni tirs au but.
+Raisonnement : les deux équipes pèsent ensemble 3,41 buts attendus, et 17 de leurs 20 derniers matchs ont eu au moins 2 buts. Il suffit de 2 buts, peu importe qui marque.
+Principal risque : Un match fermé : 3 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
+Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-24 14:30
+competition: Premier League (Libye)
+equipe1: Al Ahli Tripoli
+equipe2: Al Madina
+pronostic: Al Ahli Tripoli ou match nul
+pronostic_en: Al Ahli Tripoli or draw
+pronostic_es: Al Ahli Tripoli o empate
+pronostic_ar: Al Ahli Tripoli أو تعادل
+cote:
+bookmaker: 1xbet
+proba: 69-18-13
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Kick-off Thursday 24 December at 14:30 in Douala and Lagos, 13:30 in Accra and Dakar. Premier League (Libye).
+Al Ahli Tripoli: won 13, lost 0, drew 0 of 13 competitive games this season, 3.54 scored and 0.23 conceded per game. Last five: W-W-W-W-W.
+Al Madina: won 13, lost 9, drew 6 of 28 competitive games this season, 1.36 scored and 1.25 conceded per game. Last five: W-W-D-W-W.
+Analysis pick: Al Ahli Tripoli or draw. Estimated probability 87%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Coup d’envoi jeudi 24 décembre à 14 h 30 (heure de Douala). Premier League (Libye).
+Al Ahli Tripoli : 13 victoires, 0 nul, 0 défaite en 13 matchs officiels cette saison, 3,54 buts marqués et 0,23 encaissés par match en moyenne. À domicile : 6 victoires en 6 matchs. Sur ses 10 derniers matchs : 10 avec 2 buts ou plus, 3 où les deux équipes ont marqué, 0 sans marquer. Cinq derniers : V 2-1 chez Azam FC (27/11), V 2-0 contre AS Far Rabat (05/12), V 2-1 chez Assabah Club (09/12), V 4-0 chez Al Watan (13/12), V 5-0 chez Durban City (19/12).
+Al Madina : 13 victoires, 6 nuls, 9 défaites en 28 matchs officiels cette saison, 1,36 buts marqués et 1,25 encaissés par match en moyenne. À l'extérieur : 6 victoires en 16 matchs. Sur ses 10 derniers matchs : 7 avec 2 buts ou plus, 5 où les deux équipes ont marqué, 2 sans marquer. Cinq derniers : V 3-2 chez Al-Athad Misrata (20/10), V 1-0 chez Al-Magd (28/10), N 1-1 chez Al Ittihad (23/11), V 3-1 contre Al Shomooa SC (27/11), V 1-0 chez Libyan Stadium (03/12).
+Buts attendus par le modèle : 2,27 pour Al Ahli Tripoli, 0,89 pour Al Madina. Probabilités : 68 % Al Ahli Tripoli, 18 % nul, 13 % Al Madina.
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Al Ahli Tripoli ou match nul 87 % ; Plus de 1,5 but dans le match 82 % (constaté sur les 10 derniers matchs : 85 %) ; Victoire de Al Ahli Tripoli 68 %.
+Choix de l'analyse : Al Ahli Tripoli ou match nul. Probabilité estimée 87 %, confiance élevée. Cote non fournie par la source pour ce pari. Le pari porte sur le temps réglementaire (90 minutes et arrêts de jeu), sans prolongation ni tirs au but.
+Raisonnement : Al Ahli Tripoli marque 3,54 buts par match et en encaisse 0,23, et le modèle comme les cotes le placent devant à domicile ; le nul en plus couvre deux résultats sur trois.
+Principal risque : Une victoire de Al Madina, estimée à 13 %.
+Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-24 13:50
+competition: UAE Pro League (Émirats arabes unis)
+equipe1: Al Nasr Dubai
+equipe2: Khor Fakkan
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+pronostic_ar: أكثر من 1.5 هدف
+cote:
+bookmaker: 1xbet
+proba: 52-22-26
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Kick-off Thursday 24 December at 13:50 in Douala and Lagos, 12:50 in Accra and Dakar. UAE Pro League (Émirats arabes unis).
+Al Nasr Dubai: won 9, lost 8, drew 3 of 20 competitive games this season, 1.60 scored and 1.10 conceded per game. Last five: L-L-L-W-L.
+Khor Fakkan: won 3, lost 9, drew 3 of 15 competitive games this season, 1.47 scored and 2.33 conceded per game. Last five: W-L-D-D-L.
+Analysis pick: Over 1.5 goals. Estimated probability 85%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Coup d’envoi jeudi 24 décembre à 13 h 50 (heure de Douala). UAE Pro League (Émirats arabes unis).
+Al Nasr Dubai : 9 victoires, 3 nuls, 8 défaites en 20 matchs officiels cette saison, 1,60 buts marqués et 1,10 encaissés par match en moyenne. À domicile : 7 victoires en 11 matchs. Sur ses 10 derniers matchs : 6 avec 2 buts ou plus, 4 où les deux équipes ont marqué, 5 sans marquer. Cinq derniers : D 1-2 chez Baniyas (21/11), D 0-2 chez Qatar SC (25/11), D 0-1 contre Shabab Al Ahly (04/12), V 3-1 chez Riffa Club (09/12), D 0-1 chez Al Dhafra (13/12).
+Khor Fakkan : 3 victoires, 3 nuls, 9 défaites en 15 matchs officiels cette saison, 1,47 buts marqués et 2,33 encaissés par match en moyenne. À l'extérieur : 1 victoire en 6 matchs. Sur ses 10 derniers matchs : 10 avec 2 buts ou plus, 9 où les deux équipes ont marqué, 1 sans marquer. Cinq derniers : V 2-1 chez Hatta Club (07/11), D 1-3 chez Al-Wahda (15/11), N 1-1 contre Jazira Abu Dhabi (21/11), N 2-2 chez Sharjah SC (05/12), D 4-5 contre Ajman Club (13/12).
+Buts attendus par le modèle : 1,97 pour Al Nasr Dubai, 1,36 pour Khor Fakkan. Probabilités : 52 % Al Nasr Dubai, 22 % nul, 26 % Khor Fakkan.
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Plus de 1,5 but dans le match 85 % (constaté sur les 10 derniers matchs : 80 %) ; Les deux équipes marquent 64 % (constaté sur les 10 derniers matchs : 65 %) ; Plus de 2,5 buts dans le match 65 % (constaté sur les 10 derniers matchs : 60 %).
+Choix de l'analyse : Plus de 1,5 but dans le match. Probabilité estimée 85 %, confiance élevée. Cote non fournie par la source pour ce pari. Le pari porte sur le temps réglementaire (90 minutes et arrêts de jeu), sans prolongation ni tirs au but.
+Raisonnement : les deux équipes pèsent ensemble 3,33 buts attendus, et 16 de leurs 20 derniers matchs ont eu au moins 2 buts. Il suffit de 2 buts, peu importe qui marque.
+Principal risque : Un match fermé : 4 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
+Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-24 17:30
+competition: KHL
+sport: hockey
+equipe1: Lokomotiv Yaroslavl
+equipe2: CSKA Moscow
+pronostic: Moins de 5,5 buts dans le match (prolongation incluse)
+pronostic_en: Under 5.5 goals (incl. overtime)
+pronostic_es: Menos de 5,5 goles (prórroga incluida)
+pronostic_ar: أقل من 5.5 هدف (شاملاً الوقت الإضافي)
+cote:
+bookmaker: 1xbet
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Start Thursday 24 December at 17:30 in Douala and Lagos, 16:30 in Accra and Dakar. KHL.
+Lokomotiv Yaroslavl: won 25, lost 11 of 36 competitive games this season, 2.78 scored and 1.69 conceded per game. Last five: L-L-W-W-W.
+CSKA Moscow: won 26, lost 11 of 37 competitive games this season, 3.03 scored and 1.84 conceded per game. Last five: W-W-L-L-W.
+Analysis pick: Under 5.5 goals (incl. overtime). Estimated probability 68%. No odds supplied by the source for this bet.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Début du match jeudi 24 décembre à 17 h 30 (heure de Douala). KHL.
+Lokomotiv Yaroslavl : 25 victoires et 11 défaites (prolongations comprises) en 36 matchs, 2,78 buts marqués et 1,69 encaissés par match. À domicile : 11 victoires en 16 matchs. Sur ses 10 derniers matchs : 6 victoires, 1 allé(s) en prolongation. Cinq derniers : D 2-3 contre Dynamo Moscow (02/12), D 3-5 contre Severstal Cherepovets (04/12), V 4-2 chez Shanghai Dragons (15/12), V 3-1 chez HC Sochi (17/12), V 4-0 chez Torpedo Nizhny Novgorod (19/12).
+CSKA Moscow : 26 victoires et 11 défaites (prolongations comprises) en 37 matchs, 3,03 buts marqués et 1,84 encaissés par match. À l'extérieur : 14 victoires en 20 matchs. Sur ses 10 derniers matchs : 6 victoires, 2 allé(s) en prolongation. Cinq derniers : V 2-1 chez Neftekhimik Nizhnekamsk (04/12), V 3-2 chez Lada Togliatti (06/12), D 0-3 chez Torpedo Nizhny Novgorod (17/12), D 1-2 chez Dinamo Minsk (19/12), V 1-0 contre Avtomobilist Yekaterinburg (22/12).
+Buts attendus par le modèle : 2,41 pour Lokomotiv Yaroslavl, 2,23 pour CSKA Moscow. Probabilité d'égalité après 60 minutes : 19 %.
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Moins de 5,5 buts dans le match (prolongation incluse) 68 % (constaté sur les 10 derniers matchs : 70 %) ; Victoire de Lokomotiv Yaroslavl (prolongation incluse) 53 % ; Victoire de CSKA Moscow (prolongation incluse) 47 %.
+Choix de l'analyse : Moins de 5,5 buts dans le match (prolongation incluse). Probabilité estimée 68 %, confiance spéculative. Cote non fournie par la source pour ce pari.
+Raisonnement : le modèle attend 4,64 buts pour une ligne à 5,5, et 70 % des 20 derniers matchs des deux équipes sont allés dans ce sens.
+Principal risque : Un match fermé ou un but dans une cage vide change le total en fin de rencontre.
+Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.

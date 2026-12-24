@@ -59,30 +59,135 @@
    "res": "gagne",
    "sc": "66-75",
    "sp": "basket"
-  }
- ],
- "dernier_passage": "2026-12-23T19:31Z",
- "paris": [
+  },
   {
-   "chemin": "basketball/nba",
    "comp": "NBA",
    "cote": 1.24,
-   "douala": "2026-12-24 01:30",
-   "e1": "Boston Celtics",
-   "e2": "Portland Trail Blazers",
-   "id": "401910175",
-   "journee": "2026-12-23",
-   "libelle": "Victoire de Boston Celtics",
-   "libelle_en": "Boston Celtics to win",
-   "ligne": 215.5,
-   "match": "Boston Celtics – Portland Trail Blazers",
+   "j": "2026-12-24",
+   "m": "Boston Celtics – Portland Trail Blazers",
    "p": 0.763,
+   "par": "moteur",
    "pari": "1",
-   "prepare_a": "2026-12-23 05:30",
-   "slug_ligue": "nba",
-   "source": "espn",
-   "sport": "basket",
-   "utc": "2026-12-24T00:30Z"
+   "res": "gagne",
+   "sc": "107-104",
+   "sp": "basket"
+  }
+ ],
+ "dernier_passage": "2026-12-24T04:31Z",
+ "paris": [
+  {
+   "chemin": null,
+   "comp": "Turkiye Cup - Qualification (Turquie)",
+   "cote": null,
+   "douala": "2026-12-24 15:00",
+   "e1": "Goztepe",
+   "e2": "Çorum FK",
+   "id": "s4906156",
+   "journee": "2026-12-24",
+   "lg": [
+    {
+     "i": "789",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png"
+    },
+    {
+     "i": "132334",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Goztepe – Çorum FK",
+   "p": 0.855,
+   "pari": "O15",
+   "prepare_a": "2026-12-24 05:31",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "foot",
+   "utc": "2026-12-24T14:00Z"
+  },
+  {
+   "chemin": null,
+   "comp": "Premier League (Libye)",
+   "cote": null,
+   "douala": "2026-12-24 14:30",
+   "e1": "Al Ahli Tripoli",
+   "e2": "Al Madina",
+   "id": "s4919215",
+   "journee": "2026-12-24",
+   "lg": [
+    null,
+    null
+   ],
+   "libelle": "Al Ahli Tripoli ou match nul",
+   "libelle_en": "Al Ahli Tripoli or draw",
+   "ligne": null,
+   "match": "Al Ahli Tripoli – Al Madina",
+   "p": 0.867,
+   "pari": "1X",
+   "prepare_a": "2026-12-24 05:31",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "foot",
+   "utc": "2026-12-24T13:30Z"
+  },
+  {
+   "chemin": null,
+   "comp": "UAE Pro League (Émirats arabes unis)",
+   "cote": null,
+   "douala": "2026-12-24 13:50",
+   "e1": "Al Nasr Dubai",
+   "e2": "Khor Fakkan",
+   "id": "s4866885",
+   "journee": "2026-12-24",
+   "lg": [
+    {
+     "f": "uae-al-nasr-dubai"
+    },
+    {
+     "f": "uae-khor-fakkan"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Al Nasr Dubai – Khor Fakkan",
+   "p": 0.845,
+   "pari": "O15",
+   "prepare_a": "2026-12-24 05:31",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "foot",
+   "utc": "2026-12-24T12:50Z"
+  },
+  {
+   "chemin": null,
+   "comp": "KHL",
+   "cote": null,
+   "douala": "2026-12-24 17:30",
+   "e1": "Lokomotiv Yaroslavl",
+   "e2": "CSKA Moscow",
+   "id": "s4927406",
+   "journee": "2026-12-24",
+   "lg": [
+    {
+     "f": "khl-lokomotiv-yaroslavl"
+    },
+    {
+     "f": "khl-cska-moscow"
+    }
+   ],
+   "libelle": "Moins de 5,5 buts dans le match (prolongation incluse)",
+   "libelle_en": "Under 5.5 goals (incl. overtime)",
+   "ligne": 5.5,
+   "match": "Lokomotiv Yaroslavl – CSKA Moscow",
+   "p": 0.679,
+   "pari": "TOT-",
+   "prepare_a": "2026-12-24 05:31",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "hockey",
+   "utc": "2026-12-24T16:30Z"
   }
  ]
 }

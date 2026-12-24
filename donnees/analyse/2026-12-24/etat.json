@@ -1,0 +1,220 @@
+{
+ "analyses": {
+  "s4761805": {
+   "match": "ADELAIDE 36ers – Perth Wildcats",
+   "sport": "basket"
+  },
+  "s4800282": {
+   "match": "Olympique Béja – CS Sfaxien",
+   "sport": "foot"
+  },
+  "s4804821": {
+   "match": "Al Ittehad – Zed FC",
+   "sport": "foot"
+  },
+  "s4804822": {
+   "match": "Petrojet – Modern Sport FC",
+   "sport": "foot"
+  },
+  "s4804823": {
+   "match": "Ceramica Cleopatra – Al Ahly SC",
+   "sport": "foot"
+  },
+  "s4823125": {
+   "match": "NEC FC – Vipers SC",
+   "sport": "foot"
+  },
+  "s4863437": {
+   "match": "Beijing Royal Fighters – Qingdao Eagles",
+   "sport": "basket"
+  },
+  "s4866881": {
+   "match": "Sharjah SC – Al Ain",
+   "sport": "foot"
+  },
+  "s4902847": {
+   "match": "Al Shabab SC Al Managil – Al Hilal Al Manaqil",
+   "sport": "foot"
+  },
+  "s4902848": {
+   "match": "Al Zamala Umm Ruwaba – Ahli Wad Madani",
+   "sport": "foot"
+  },
+  "s4902849": {
+   "match": "Rabita Kosti – Merikh Kosti",
+   "sport": "foot"
+  },
+  "s4902850": {
+   "match": "Umm Mughad – Al Merreikh El Obeid",
+   "sport": "foot"
+  },
+  "s4906146": {
+   "match": "Trabzonspor – Sebat Genclikspor",
+   "sport": "foot"
+  },
+  "s4906149": {
+   "match": "Gaziantep FK – Balikesirspor",
+   "sport": "foot"
+  },
+  "s4906150": {
+   "match": "Besiktas – Eskisehirspor",
+   "sport": "foot"
+  },
+  "s4906152": {
+   "match": "Keciorengucu – Kocaelispor",
+   "sport": "foot"
+  },
+  "s4918909": {
+   "match": "Simba SC – Mbeya City",
+   "sport": "foot"
+  },
+  "s4922878": {
+   "match": "Raja Casablanca – Wydad AC",
+   "sport": "foot"
+  },
+  "s4923350": {
+   "match": "Darnes – Al Akhdar",
+   "sport": "foot"
+  },
+  "s4923351": {
+   "match": "Al Taawun – Military Union SC",
+   "sport": "foot"
+  },
+  "s4923352": {
+   "match": "Tahaddy Benghazi – Al Butnan FC",
+   "sport": "foot"
+  },
+  "s4925597": {
+   "match": "Apejes Academy – Coton Sport Garoua",
+   "sport": "foot"
+  },
+  "s4927407": {
+   "match": "Shanghai Dragons – Dynamo Moscow",
+   "sport": "hockey"
+  },
+  "s4927408": {
+   "match": "Lada Togliatti – Avtomobilist Yekaterinburg",
+   "sport": "hockey"
+  },
+  "s4927472": {
+   "match": "Dodoma Jiji – Young Africans",
+   "sport": "foot"
+  },
+  "s4928027": {
+   "match": "Bakaridjan – CS Bamako",
+   "sport": "foot"
+  },
+  "s4930984": {
+   "match": "Djoliba Ac – AS Kayes",
+   "sport": "foot"
+  }
+ },
+ "paris": {
+  "s4866885": {
+   "chemin": null,
+   "comp": "UAE Pro League (Émirats arabes unis)",
+   "cote": null,
+   "douala": "2026-12-24 13:50",
+   "e1": "Al Nasr Dubai",
+   "e2": "Khor Fakkan",
+   "lg": [
+    {
+     "f": "uae-al-nasr-dubai"
+    },
+    {
+     "f": "uae-khor-fakkan"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Al Nasr Dubai – Khor Fakkan",
+   "p": 0.845,
+   "pari": "O15",
+   "prepare_a": "2026-12-24 05:31",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "foot",
+   "utc": "2026-12-24T12:50Z"
+  },
+  "s4906156": {
+   "chemin": null,
+   "comp": "Turkiye Cup - Qualification (Turquie)",
+   "cote": null,
+   "douala": "2026-12-24 15:00",
+   "e1": "Goztepe",
+   "e2": "Çorum FK",
+   "lg": [
+    {
+     "i": "789",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png"
+    },
+    {
+     "i": "132334",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Goztepe – Çorum FK",
+   "p": 0.855,
+   "pari": "O15",
+   "prepare_a": "2026-12-24 05:31",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "foot",
+   "utc": "2026-12-24T14:00Z"
+  },
+  "s4919215": {
+   "chemin": null,
+   "comp": "Premier League (Libye)",
+   "cote": null,
+   "douala": "2026-12-24 14:30",
+   "e1": "Al Ahli Tripoli",
+   "e2": "Al Madina",
+   "lg": [
+    null,
+    null
+   ],
+   "libelle": "Al Ahli Tripoli ou match nul",
+   "libelle_en": "Al Ahli Tripoli or draw",
+   "ligne": null,
+   "match": "Al Ahli Tripoli – Al Madina",
+   "p": 0.867,
+   "pari": "1X",
+   "prepare_a": "2026-12-24 05:31",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "foot",
+   "utc": "2026-12-24T13:30Z"
+  },
+  "s4927406": {
+   "chemin": null,
+   "comp": "KHL",
+   "cote": null,
+   "douala": "2026-12-24 17:30",
+   "e1": "Lokomotiv Yaroslavl",
+   "e2": "CSKA Moscow",
+   "lg": [
+    {
+     "f": "khl-lokomotiv-yaroslavl"
+    },
+    {
+     "f": "khl-cska-moscow"
+    }
+   ],
+   "libelle": "Moins de 5,5 buts dans le match (prolongation incluse)",
+   "libelle_en": "Under 5.5 goals (incl. overtime)",
+   "ligne": 5.5,
+   "match": "Lokomotiv Yaroslavl – CSKA Moscow",
+   "p": 0.679,
+   "pari": "TOT-",
+   "prepare_a": "2026-12-24 05:31",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "hockey",
+   "utc": "2026-12-24T16:30Z"
+  }
+ }
+}

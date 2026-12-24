@@ -1,38 +1,31 @@
-# Analyse automatique — passage du 2026-12-23 20:31 (heure de Douala)
+# Analyse automatique — passage du 2026-12-24 05:31 (heure de Douala)
 
-Journée étudiée : du 2026-12-23 06:00 au 2026-12-24 06:00. Prochaine annonce du bot : 21:00. Durée : 23 s.
+Journée étudiée : du 2026-12-24 06:00 au 2026-12-25 06:00. Prochaine annonce du bot : 06:00. Durée : 21 s.
 
 | Sport | Matchs trouvés | Étudiés | Nouveaux paris | Analyses sans pari | Déjà sur le site | Diagnostic |
 |---|---|---|---|---|---|---|
-| Football | 92 | 1 | 0 | 0 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
-| Basket | 114 | 12 | 0 | 12 | 2 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
-| Hockey sur glace | 6 | 0 | 0 | 0 | 0 | AUCUNE RENCONTRE À ÉTUDIER : matchs déjà commencés, reportés ou hors périmètre. |
+| Football | 69 | 26 | 3 | 23 | 0 | SÉLECTION : 3 pari(s) conseillé(s). |
+| Basket | 13 | 2 | 0 | 2 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
+| Hockey sur glace | 3 | 3 | 1 | 2 | 0 | SÉLECTION : 1 pari(s) conseillé(s). |
 
-Lectures : {'s365': 10, 'espn': 44} ; échecs : aucun.
+Lectures : {'espn': 9, 's365': 68} ; échecs : aucun.
 
 ## Nouveaux paris publiés sur le site
 
-Aucun à ce passage.
+- 2026-12-24 15:00 · Goztepe – Çorum FK (Turkiye Cup - Qualification (Turquie)) : Plus de 1,5 but dans le match — 86 %, cote non fournie par la source
+- 2026-12-24 14:30 · Al Ahli Tripoli – Al Madina (Premier League (Libye)) : Al Ahli Tripoli ou match nul — 87 %, cote non fournie par la source
+- 2026-12-24 13:50 · Al Nasr Dubai – Khor Fakkan (UAE Pro League (Émirats arabes unis)) : Plus de 1,5 but dans le match — 84 %, cote non fournie par la source
+- 2026-12-24 17:30 · Lokomotiv Yaroslavl – CSKA Moscow (KHL) : Moins de 5,5 buts dans le match (prolongation incluse) — 68 %, cote non fournie par la source
 
 ## Résultats validés à ce passage
 
-- 🏒 Dinamo Minsk – HC Sochi 5-1 : Victoire de Dinamo Minsk (prolongation incluse) → gagne
-- ⚽ Ajman Club – Al Wasl 2-2 : Plus de 1,5 but dans le match → gagne
-- ⚽ Al Ahli – Al Nassr 1-3 : Plus de 1,5 but dans le match → gagne
-- 🏀 Ningbo Rockets – Zhejiang Golden Bulls 66-75 : Victoire de Zhejiang Golden Bulls → gagne
-
-## Football : matchs reportés ou annulés (écartés)
-
-- Retró – ABC (Club Friendly) : annulé
-- Caxias do Sul – Monsoon (Club Friendly) : annulé
-- Durban City – Chippa United (Premiership (Afrique du Sud)) : reporté
-- Homs Al Fidaa SC – Al Karamah (Syrian Premier League (Syria)) : reporté
-- Al Shorta Damascus – Al Ittihad Aleppo (Syrian Premier League (Syria)) : reporté
-- Foutoua – Al Taliya Hama (Syrian Premier League (Syria)) : reporté
-- Horriya – Jaish (Syrian Premier League (Syria)) : reporté
+- 🏀 Boston Celtics – Portland Trail Blazers 107-104 : Victoire de Boston Celtics → gagne (après prolongation)
 
 ## Paris en attente de résultat
 
-- 2026-12-24 01:30 · Boston Celtics – Portland Trail Blazers : Victoire de Boston Celtics
+- 2026-12-24 15:00 · Goztepe – Çorum FK : Plus de 1,5 but dans le match
+- 2026-12-24 14:30 · Al Ahli Tripoli – Al Madina : Al Ahli Tripoli ou match nul
+- 2026-12-24 13:50 · Al Nasr Dubai – Khor Fakkan : Plus de 1,5 but dans le match
+- 2026-12-24 17:30 · Lokomotiv Yaroslavl – CSKA Moscow : Moins de 5,5 buts dans le match (prolongation incluse)
 
-Bilan des paris automatiques validés depuis la mise en service : 5 gagné(s), 0 perdu(s) sur 5.
+Bilan des paris automatiques validés depuis la mise en service : 6 gagné(s), 0 perdu(s) sur 6.
