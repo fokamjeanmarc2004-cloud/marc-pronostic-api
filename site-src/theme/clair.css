@@ -81,6 +81,8 @@ nav.top,html.cm-lite nav.top{background:var(--navy)!important;border-bottom:0!im
 }
 .hero::after,.home-hero::after{filter:drop-shadow(0 18px 30px rgba(0,0,0,.4))}
 .hero .wrap>p,.hero .wrap>.sub,.vhero p{color:#D5DEEB!important}
+/* I2 : la barre « heure locale » est posee dans ce bandeau par ux.js, mais sur un fond creme. Mode clair seulement : en sombre son fond est sombre. */
+html:not([data-theme=dark]) .hero .wrap>p.tzbar{color:#5a3d00!important}
 .hero h1,.vhero h1,.home-hero h1,.hero h2,.vhero h2{color:#FFFFFF}
 .eyebrow{color:#F2B544!important}
 .kicker{background:rgba(242,181,68,.16)!important;color:#F6C566!important;border:1px solid rgba(242,181,68,.4)!important}

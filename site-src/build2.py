@@ -1937,6 +1937,7 @@ img[src*="logos/drapeaux/"]{object-fit:contain}
 @media(max-width:959px){
  body.bn{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
  .bnav{position:fixed;left:0;right:0;bottom:0;z-index:72;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:rgba(7,13,26,.97);border-top:1px solid rgba(250,204,21,.3);padding:2px 2px env(safe-area-inset-bottom,0px);box-shadow:0 -6px 18px rgba(7,13,26,.18);transition:transform .2s ease}
+ .bnav[data-mots]{grid-template-columns:repeat(5,minmax(auto,1fr))}
  .bnav a{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:58px;padding:6px 2px 5px;color:#c9d3e6;text-decoration:none;font-size:11px;font-weight:600;line-height:1.1;text-align:center;-webkit-tap-highlight-color:transparent}
  .bnav a span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
  .bnav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
@@ -1964,6 +1965,10 @@ img[src*="logos/drapeaux/"]{object-fit:contain}
 .qlink:focus-visible{outline:2px solid #facc15;outline-offset:2px}
 .qlink .qi{flex:none;width:34px;height:34px}
 @media(min-width:420px){.qlink{gap:10px;padding:10px 12px;font-size:15px}.qlink .qi{width:40px;height:40px}}
+/* I3 : petits telephones et tablettes (4 tuiles de front des 720 px) : place pour « Competitions » / « Competiciones » sur une seule ligne */
+@media(max-width:389px),(min-width:720px) and (max-width:839px){.qlink{gap:6px;padding:10px 8px}.qlink .qi{width:26px;height:26px}}
+@media(max-width:359px){.qlinks{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}}
+@media(max-width:344px){.qlink{font-size:13px}.qlink .qi{width:24px;height:24px}}
 .home-hero.hv2 .heromaj{margin:12px 0 0!important;font-size:12.5px!important;color:#b9c5dd!important}
 .hsec.hsec-an,.hsec.hsec-comps,.hsec.hsec-codes{padding:30px 0!important}
 .hsec-an+.hsec-comps,.hsec-comps+.hsec-codes{padding-top:6px!important}
@@ -10010,7 +10015,7 @@ _CALX_CSS = """<style>
 .cx-q{flex:1 1 auto;min-width:0;min-height:48px;font:inherit;font-size:16px;padding:10px 14px;border:1px solid var(--bd2,#C9D3E1);border-radius:12px;background:#fff;color:#14243A}
 .cx-q:focus-visible,.cx-sel:focus-visible,.cx-chip:focus-visible,.cx-hit:focus-visible,.cx-more:focus-visible{outline:3px solid #F2B544;outline-offset:2px}
 .cx-qr{min-height:48px;padding:0 16px;font:inherit;font-weight:800;border-radius:12px;border:1px solid var(--bd2,#C9D3E1);background:#fff;color:#14243A;cursor:pointer}
-.cx-f{margin-top:12px;display:grid;gap:8px}
+.cx-f{margin-top:12px;display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
 .cx-days,.cx-row{display:flex;gap:6px;align-items:center}
 .cx-days{overflow-x:auto;padding:2px 2px 8px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
 .cx-row{flex-wrap:wrap}
@@ -12216,7 +12221,7 @@ nav.top .logo img{width:30px!important;height:30px!important}
 .clogo-fb .fl{font-size:24px;line-height:1}
 .cmpsec h2 .clogo-fb .fl{font-size:28px}
 /* ---- Correctif 21/12/2026 : menu des langues, repli vers un accueil annonce */
-.langmenu a small.repli{margin-left:auto;padding-left:8px;font-size:11px;font-weight:600;opacity:.75;white-space:nowrap}
+.langmenu a small.repli{margin-left:auto;padding-left:8px;font-size:11px;font-weight:600;white-space:nowrap}
 /* ---- Correctif 21/12/2026 : coupon Cote de 2 en attente quand il ne date pas du jour */
 .c2box{text-align:center}
 .c2box [hidden],a[data-c2-jouer][hidden]{display:none!important}
@@ -12655,6 +12660,8 @@ for _f in os.listdir(OUT):
     _t = deflag_html(_t)
     if 'class="barre-tel' in _t and '<nav class="bnav"' in _t:  # boutique : elle a deja sa propre barre basse
         _t = _rx_bnav.sub("", _t, 1).replace('<body class="bn">', "<body>", 1)
+    if _f not in ("vip.html", "vip-en.html", "vip-es.html", "vip-ar.html"):  # I4 : mots entiers dans la barre du bas, sauf sur le VIP qui garde sa barre d'origine
+        _t = _t.replace('<nav class="bnav" aria-label', '<nav class="bnav" data-mots aria-label', 1)
     if _t != _t0:
         open(_p, "w", encoding="utf-8").write(_t); _nwebp += 1
 print(f"  logos WebP : {_nwebp} pages allegees")
