@@ -1,14 +1,14 @@
-# Analyse automatique — passage du 2026-12-24 12:31 (heure de Douala)
+# Analyse automatique — passage du 2026-12-24 15:31 (heure de Douala)
 
-Journée étudiée : du 2026-12-24 06:00 au 2026-12-25 06:00. Prochaine annonce du bot : 13:00. Durée : 18 s.
+Journée étudiée : du 2026-12-24 06:00 au 2026-12-25 06:00. Prochaine annonce du bot : 16:00. Durée : 5 s.
 
 | Sport | Matchs trouvés | Étudiés | Nouveaux paris | Analyses sans pari | Déjà sur le site | Diagnostic |
 |---|---|---|---|---|---|---|
-| Football | 68 | 20 | 0 | 20 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
+| Football | 68 | 11 | 0 | 11 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
 | Basket | 13 | 0 | 0 | 0 | 0 | AUCUNE RENCONTRE À ÉTUDIER : matchs déjà commencés, reportés ou hors périmètre. |
-| Hockey sur glace | 3 | 2 | 0 | 2 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
+| Hockey sur glace | 3 | 1 | 0 | 1 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
 
-Lectures : {'espn': 7, 's365': 50} ; échecs : aucun.
+Lectures : {'espn': 7, 's365': 30} ; échecs : aucun.
 
 ## Nouveaux paris publiés sur le site
 
