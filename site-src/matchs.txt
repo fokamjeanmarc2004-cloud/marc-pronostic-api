@@ -11330,3 +11330,33 @@ analyse_en: Tip-off Friday 25 December: 20:30 in Douala and Lagos, 19:30 in Lond
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
 analyse: Début du match vendredi 25 décembre : 20 h 30 à Douala et Lagos, 19 h 30 à Londres, Accra et Dakar (14 h 30 à Boston). Match de Noël en NBA. Boston est à 22-8 avec 12 victoires en 14 matchs à domicile et 10 victoires de suite, pour 113,6 points marqués et 104,5 encaissés par match. Miami est à 20-10 (118,5 marqués, 116,8 encaissés), 7-6 à l'extérieur, et sort d'une lourde défaite 143-110 à Chicago. ESPN donne Boston favori (-6,5). Mon choix : victoire de Boston Celtics. Option plus grosse cote : Boston avec handicap -6,5.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-25 10:00
+competition: KHL
+sport: hockey
+equipe1: Amur Khabarovsk
+equipe2: Admiral Vladivostok
+pronostic: Moins de 5,5 buts dans le match (prolongation incluse)
+pronostic_en: Under 5.5 goals (incl. overtime)
+pronostic_es: Menos de 5,5 goles (prórroga incluida)
+pronostic_ar: أقل من 5.5 هدف (شاملاً الوقت الإضافي)
+cote:
+bookmaker: 1xbet
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Start Friday 25 December at 10:00 in Douala and Lagos, 09:00 in Accra and Dakar. KHL.
+Amur Khabarovsk: won 18, lost 18 of 36 competitive games this season, 2.08 scored and 1.89 conceded per game. Last five: L-L-W-W-L.
+Admiral Vladivostok: won 13, lost 24 of 37 competitive games this season, 2.43 scored and 3.08 conceded per game. Last five: W-L-L-L-L.
+Analysis pick: Under 5.5 goals (incl. overtime). Estimated probability 66%. No odds supplied by the source for this bet.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Début du match vendredi 25 décembre à 10 h 00 (heure de Douala). KHL.
+Amur Khabarovsk : 18 victoires et 18 défaites (prolongations comprises) en 36 matchs, 2,08 buts marqués et 1,89 encaissés par match. À domicile : 7 victoires en 14 matchs. Sur ses 10 derniers matchs : 3 victoires, 4 allé(s) en prolongation. Cinq derniers : D 2-3 chez Salavat Yulayev Ufa (04/12), D 2-3 chez Avangard Omsk (06/12), V 2-0 chez Admiral Vladivostok (15/12), V 2-0 chez Sibir Novosibirsk (17/12), D 1-3 chez Barys Astana (19/12).
+Admiral Vladivostok : 13 victoires et 24 défaites (prolongations comprises) en 37 matchs, 2,43 buts marqués et 3,08 encaissés par match. À l'extérieur : 7 victoires en 22 matchs. Sur ses 10 derniers matchs : 2 victoires, 3 allé(s) en prolongation. Cinq derniers : V 5-2 chez Shanghai Dragons (06/12), D 0-2 contre Amur Khabarovsk (15/12), D 1-2 chez Salavat Yulayev Ufa (19/12), D 2-5 chez Sibir Novosibirsk (21/12), D 1-2 chez Sibir Novosibirsk (23/12).
+Buts attendus par le modèle : 2,70 pour Amur Khabarovsk, 2,07 pour Admiral Vladivostok. Probabilité d'égalité après 60 minutes : 18 %.
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Moins de 5,5 buts dans le match (prolongation incluse) 66 % (constaté sur les 10 derniers matchs : 70 %) ; Victoire de Amur Khabarovsk (prolongation incluse) 60 % ; Victoire de Admiral Vladivostok (prolongation incluse) 40 %.
+Choix de l'analyse : Moins de 5,5 buts dans le match (prolongation incluse). Probabilité estimée 66 %, confiance spéculative. Cote non fournie par la source pour ce pari.
+Raisonnement : le modèle attend 4,77 buts pour une ligne à 5,5, et 70 % des 20 derniers matchs des deux équipes sont allés dans ce sens.
+Principal risque : Un match fermé ou un but dans une cage vide change le total en fin de rencontre.
+Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.

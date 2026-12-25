@@ -1,28 +1,25 @@
-# Analyse automatique — passage du 2026-12-24 20:30 (heure de Douala)
+# Analyse automatique — passage du 2026-12-25 05:30 (heure de Douala)
 
-Journée étudiée : du 2026-12-24 06:00 au 2026-12-25 06:00. Prochaine annonce du bot : 21:00. Durée : 4 s.
+Journée étudiée : du 2026-12-25 06:00 au 2026-12-26 06:00. Prochaine annonce du bot : 06:00. Durée : 37 s.
 
 | Sport | Matchs trouvés | Étudiés | Nouveaux paris | Analyses sans pari | Déjà sur le site | Diagnostic |
 |---|---|---|---|---|---|---|
-| Football | 67 | 0 | 0 | 0 | 0 | AUCUNE RENCONTRE À ÉTUDIER : matchs déjà commencés, reportés ou hors périmètre. |
-| Basket | 12 | 0 | 0 | 0 | 0 | AUCUNE RENCONTRE À ÉTUDIER : matchs déjà commencés, reportés ou hors périmètre. |
-| Hockey sur glace | 3 | 0 | 0 | 0 | 0 | AUCUNE RENCONTRE À ÉTUDIER : matchs déjà commencés, reportés ou hors périmètre. |
+| Football | 86 | 12 | 0 | 12 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
+| Basket | 30 | 13 | 0 | 13 | 2 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
+| Hockey sur glace | 4 | 4 | 1 | 3 | 0 | SÉLECTION : 1 pari(s) conseillé(s). |
 
-Lectures : {'s365': 10, 'espn': 6} ; échecs : aucun.
+Lectures : {'espn': 16, 's365': 58} ; échecs : aucun.
 
 ## Nouveaux paris publiés sur le site
 
-Aucun à ce passage.
+- 2026-12-25 10:00 · Amur Khabarovsk – Admiral Vladivostok (KHL) : Moins de 5,5 buts dans le match (prolongation incluse) — 66 %, cote non fournie par la source
 
 ## Résultats validés à ce passage
 
-- ⚽ Goztepe – Çorum FK 0-1 : Plus de 1,5 but dans le match → perdu (score à la fin du temps réglementaire)
-- ⚽ Al Ahli Tripoli – Al Madina 2-0 : Al Ahli Tripoli ou match nul → gagne
-- ⚽ Al Nasr Dubai – Khor Fakkan 3-1 : Plus de 1,5 but dans le match → gagne
-- 🏒 Lokomotiv Yaroslavl – CSKA Moscow 2-3 : Moins de 5,5 buts dans le match (prolongation incluse) → gagne (après prolongation)
+Aucun.
 
 ## Paris en attente de résultat
 
-Aucun.
+- 2026-12-25 10:00 · Amur Khabarovsk – Admiral Vladivostok : Moins de 5,5 buts dans le match (prolongation incluse)
 
 Bilan des paris automatiques validés depuis la mise en service : 9 gagné(s), 1 perdu(s) sur 10.

@@ -1,0 +1,145 @@
+{
+ "analyses": {
+  "401909099": {
+   "match": "Los Angeles Lakers – Philadelphia 76ers",
+   "sport": "basket"
+  },
+  "401909100": {
+   "match": "Minnesota Timberwolves – Oklahoma City Thunder",
+   "sport": "basket"
+  },
+  "401909101": {
+   "match": "Golden State Warriors – Denver Nuggets",
+   "sport": "basket"
+  },
+  "s4761806": {
+   "match": "Sydney Kings – Illawarra Hawks",
+   "sport": "basket"
+  },
+  "s4800267": {
+   "match": "Stade Tunisien – Jeunesse Sportive Omrane",
+   "sport": "foot"
+  },
+  "s4800268": {
+   "match": "CA Bizertin – Progres Sakiet",
+   "sport": "foot"
+  },
+  "s4803179": {
+   "match": "USM Alger – MC Alger",
+   "sport": "foot"
+  },
+  "s4816873": {
+   "match": "Parma – MBA Moscow",
+   "sport": "basket"
+  },
+  "s4846358": {
+   "match": "BC Dubai – KK Bosna",
+   "sport": "basket"
+  },
+  "s4863438": {
+   "match": "Xinjiang Flying Tigers – Fujian Sturgeons",
+   "sport": "basket"
+  },
+  "s4863439": {
+   "match": "Liaoning Flying Leopards – Tianjin Gold Lions",
+   "sport": "basket"
+  },
+  "s4863440": {
+   "match": "Nanjing Monkey King – Zhejiang Golden Bulls",
+   "sport": "basket"
+  },
+  "s4863441": {
+   "match": "Ningbo Rockets – Jiangsu Dragons",
+   "sport": "basket"
+  },
+  "s4863442": {
+   "match": "Shanghai Sharks – Shandong Golden Stars",
+   "sport": "basket"
+  },
+  "s4863443": {
+   "match": "Shenzhen Leopards – Zhejiang Lions",
+   "sport": "basket"
+  },
+  "s4863444": {
+   "match": "Sichuan Blue Whales – Guangzhou Loong Lions",
+   "sport": "basket"
+  },
+  "s4866883": {
+   "match": "Shabab Al Ahly – Al-Wahda",
+   "sport": "foot"
+  },
+  "s4866884": {
+   "match": "Jazira Abu Dhabi – Al Dhafra",
+   "sport": "foot"
+  },
+  "s4891804": {
+   "match": "Port City – Swedru All Blacks",
+   "sport": "foot"
+  },
+  "s4905438": {
+   "match": "Singida Black Stars SC – Tabora United",
+   "sport": "foot"
+  },
+  "s4922879": {
+   "match": "Kawkab Marrakech – FUS Rabat",
+   "sport": "foot"
+  },
+  "s4923354": {
+   "match": "Al Sharara – Al Nasr Benghazi",
+   "sport": "foot"
+  },
+  "s4923355": {
+   "match": "Al Ahli Benghazi – Al Sadaqa",
+   "sport": "foot"
+  },
+  "s4923360": {
+   "match": "Al Watan – Al-Magd",
+   "sport": "foot"
+  },
+  "s4923361": {
+   "match": "Assabah Club – Al Ittihad",
+   "sport": "foot"
+  },
+  "s4928028": {
+   "match": "Neftekhimik Nizhnekamsk – AK Bars",
+   "sport": "hockey"
+  },
+  "s4928029": {
+   "match": "Metallurg Magnitogorsk – Avangard Omsk",
+   "sport": "hockey"
+  },
+  "s4928030": {
+   "match": "Barys Astana – Traktor Chelyabinsk",
+   "sport": "hockey"
+  }
+ },
+ "paris": {
+  "s4928031": {
+   "chemin": null,
+   "comp": "KHL",
+   "cote": null,
+   "douala": "2026-12-25 10:00",
+   "e1": "Amur Khabarovsk",
+   "e2": "Admiral Vladivostok",
+   "lg": [
+    {
+     "f": "khl-amur-khabarovsk"
+    },
+    {
+     "f": "khl-admiral-vladivostok"
+    }
+   ],
+   "libelle": "Moins de 5,5 buts dans le match (prolongation incluse)",
+   "libelle_en": "Under 5.5 goals (incl. overtime)",
+   "ligne": 5.5,
+   "match": "Amur Khabarovsk – Admiral Vladivostok",
+   "p": 0.657,
+   "pari": "TOT-",
+   "prepare_a": "2026-12-25 05:30",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "hockey",
+   "utc": "2026-12-25T09:00Z"
+  }
+ }
+}
