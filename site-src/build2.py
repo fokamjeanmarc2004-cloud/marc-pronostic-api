@@ -7261,7 +7261,7 @@ ORGANIZER = {"Ligue des Champions": ("UEFA", "https://www.uefa.com"), "Ligue Eur
              "Liga": ("LaLiga", "https://www.laliga.com"), "Liga 2": ("LaLiga Hypermotion", "https://www.laliga.com"), "CAN": ("CAF", "https://www.cafonline.com")}
 
 # ---- Lot 1 « Google » (24/12/2026) : pour les matchs a partir de cette date, le bloc SportsEvent n'est donne a Google que si
-# le lieu est certain (Google l'exige). Les fiches plus anciennes ne changent pas : leur sort sera etudie a part.
+# le lieu est certain (Google l'exige). Fiches plus anciennes : bloc garde seulement si le stade est connu (25/12/2026).
 MATCHS_GOOGLE_DEPUIS = datetime.date(2026, 12, 17)
 # Stades verifies le 24/12/2026 (atalanta.it ; accord Fenerbahce-Chobani 2025-26 ; travaux du Villamarin, Betis a La Cartuja ; realmadrid.com 02/11/2026).
 HOME_VENUE_2026_27 = {"Atalanta": ("New Balance Arena", "Bergame", "IT"), "Fenerbahçe": ("Chobani Stadyumu", "Istanbul", "TR"),
@@ -7303,6 +7303,7 @@ def sports_event_ld(m, desc):
         addr = {"@type": "PostalAddress", "addressLocality": ville}
         if pays: addr["addressCountry"] = pays
         _loc = {"@type": "Place", "name": stade, "address": addr}
+    if not _loc: return None   # 25/12/2026 : Google exige un lieu ; une fiche ancienne sans stade connu n'a plus de bloc (alerte « Champ location manquant »)
     org = ORGANIZER.get(m.get("competition", ""), None if recent else (m.get("competition", "Football"), BASE))   # recent : jamais notre site comme organisateur
     return {"@context": "https://schema.org", "@type": "SportsEvent", "name": f"{e1} vs {e2}",
             "description": desc, "sport": SPORT_LD.get(sport_of(m), "Football"),
@@ -7312,7 +7313,7 @@ def sports_event_ld(m, desc):
             "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
             "image": [f"{BASE}/og-cousinmarc-v3.jpg"],
             **({"homeTeam": t1, "awayTeam": t2} if _typ == "SportsTeam" else {}), "competitor": [t1, t2], "performer": [t1, t2],
-            **({"location": _loc} if _loc else {}),
+            "location": _loc,
             **({"organizer": {"@type": "Organization", "name": org[0], "url": org[1]}} if org else {})}
 
 # ---------------------------------------------------------------- Probabilites + score probable + FAQ (comme Forebet)
