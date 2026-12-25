@@ -11,6 +11,7 @@ _NOW = datetime.date.today()
 # Lot 1 « Google » (24/12/2026) : plus de « Mis à jour <mois en cours> » automatique. La date vient de dates-pages.json
 # (vraie dernière modification du texte) ; les pages du jour (accueils, Analyses) prennent la date de la dernière donnée.
 import dates_pages
+import page_1xbet
 def maj_donnees(lang):
     """Mois de la dernière analyse publiée : si les données s'arrêtent, la date affichée s'arrête aussi."""
     return dates_pages.mois(lang, max((m["dt"].date() for m in MATCHS if m["dt"].date() <= _NOW), default=_NOW).isoformat())
@@ -2550,7 +2551,7 @@ TITLE_OVERRIDE = {
  },
  "code-promo-1xbet": {
    "fr": ("Code Promo 1xBet 2026 : FFN → Bonus 300% jusqu'à 300 000 FCFA | Cousin Marc",
-          "Code promo 1xBet 100% gratuit et vérifié : utilise FFN à l'inscription pour activer ton bonus de bienvenue de 300% jusqu'à 300 000 FCFA. Dépôt Mobile Money, guide complet par Cousin Marc."),
+          "Code promo 1xBet FFN : 300% sur le 1er dépôt, jusqu'à 300 000 FCFA. Les vrais écrans de l'inscription, les limites Orange Money et les conditions à lire avant de déposer."),
    "en": ("1xBet Promo Code 2026: FFN → 300% Bonus up to 300,000 FCFA | Cousin Marc",
           "Free, verified 1xBet promo code: use FFN at signup to activate your 300% welcome bonus up to 300,000 FCFA. Mobile Money deposits, full guide by Cousin Marc."),
  },
@@ -2750,69 +2751,7 @@ def _ffn_common(b, links=None):
 </section>
 """
 
-BK_GUIDE_FR["code-promo-1xbet"] = lambda b: f"""
-{_ffn_common(b, {"Sénégal": "code-promo-1xbet-senegal.html"})}
-<section id="meilleur-code">
-<h2>Quel est le meilleur code promo 1xBet ?</h2>
-<p>Il existe des centaines de codes promo 1xBet sur internet. Pour choisir, regarde deux choses : <b>le pourcentage du bonus</b> et <b>le plafond dans ta devise</b>. Avec <b>FFN</b>, tu reçois <b>300% de ton premier dépôt, jusqu'à 300 000 FCFA</b>, soit trois fois le bonus de base de 100%.</p>
-<p>Tu ne peux utiliser qu'<b>un seul code</b>, une seule fois, au moment de créer ton compte. Il ne s'ajoute pas à un compte qui existe déjà.</p>
-</section>
-<section id="generateur">
-<h2>« Générateur de code promo 1xBet » : attention aux arnaques</h2>
-<p>Beaucoup de gens cherchent un « générateur de code promo 1xBet ». <b>Ça n'existe pas.</b> Un code promo n'est pas fabriqué au hasard par une application : c'est un code partenaire fixe, attribué par 1xBet à une personne (comme FFN pour Cousin Marc).</p>
-<ul class="steps">
-<li>Un site ou une appli qui « génère » des codes, des bonus gratuits ou des coupons gagnants à coup sûr cherche ton argent ou tes identifiants.</li>
-<li>Ne donne jamais ton mot de passe 1xBet, ton code Mobile Money ou un code reçu par SMS.</li>
-<li>Le bonus officiel se débloque seulement avec un code partenaire à l'inscription, puis un vrai dépôt.</li>
-</ul>
-</section>
-<section id="facultatif">
-<h2>Le champ « Code promo (si vous en avez un) » sur 1xBet</h2>
-<p>Dans le formulaire d'inscription 1xBet, le champ code promo (« Code promo (si vous en avez un) ») est facultatif : tu peux créer ton compte sans le remplir. <b>Mais si tu le laisses vide, tu n'auras pas le bonus de 300%.</b> Et après l'inscription, il est trop tard pour l'ajouter.</p>
-<p>Avant de valider, vérifie donc que <b>FFN</b> est bien écrit dans ce champ, en majuscules, sans espace. Le guide en images : <a href="comment-sinscrire-1xbet-2026.html">comment s'inscrire sur 1xBet en 2026</a>.</p>
-</section>
-<section id="par-pays">
-<h2>Code promo 1xBet par pays : la liste 2026</h2>
-<p><b>Le code promo 1xBet est le même partout : FFN.</b> Il est valable aujourd'hui. Seuls la devise du bonus et les moyens de paiement changent selon ton pays.</p>
-<h3>Code promo 1xBet Côte d'Ivoire</h3>
-<p>En Côte d'Ivoire, inscris-toi en francs CFA (XOF) avec <b>FFN</b>. Dépôts et retraits avec Orange Money, MTN, Moov Money ou Wave.</p>
-<h3>Code promo 1xBet Burkina Faso et Mali</h3>
-<p>Au Burkina Faso et au Mali, c'est aussi <b>FFN</b>, en francs CFA. Orange Money et Moov Money sont les plus utilisés pour déposer.</p>
-<h3>Code promo 1xBet Sénégal</h3>
-<p>Au Sénégal, le code <b>FFN</b> s'utilise avec Wave, Orange Money ou Free Money. Le guide dédié : <a href="code-promo-1xbet-senegal.html">code promo 1xBet Sénégal</a>.</p>
-<h3>Code promo 1xBet Cameroun</h3>
-<p>Au Cameroun, choisis le franc CFA (XAF), mets <b>FFN</b> et dépose avec MTN Mobile Money ou Orange Money.</p>
-<h3>Code promo 1xBet RDC et Congo-Brazzaville</h3>
-<p>En RDC, <b>FFN</b> marche avec un compte en francs congolais ou en dollars (M-Pesa, Orange Money, Airtel Money). Au Congo-Brazzaville, inscris-toi en francs CFA (XAF) avec le même code.</p>
-<h3>Code promo 1xBet Maroc et Tunisie</h3>
-<p>FFN est un code partenaire international : il se saisit de la même façon partout où 1xBet accepte les inscriptions. Choisis ta devise (dirham, dinar…) dans le formulaire : le plafond du bonus s'affiche dans cette devise.</p>
-</section>
-<section id="codes-celebrites">
-<h2>Codes promo 1xBet de célébrités : ça change quoi ?</h2>
-<p>Tu as peut-être vu des codes promo 1xBet associés à des artistes ou des influenceurs. Ce sont aussi des codes partenaires : ils activent le bonus de bienvenue de la même façon. Ce qui compte, ce n'est pas le nom derrière le code, c'est <b>le bonus réellement obtenu dans ta devise</b>.</p>
-<p>Pour l'Afrique francophone, FFN te donne 300% jusqu'à 300 000 FCFA, avec en plus mes coupons, mes analyses et l'aide de la communauté si tu bloques.</p>
-</section>
-<section id="inscription-methodes">
-<h2>Les façons de s'inscrire sur 1xBet</h2>
-<p>1xBet propose plusieurs formulaires : en un clic, par numéro de téléphone, par e-mail ou via un réseau social. <b>Dans tous les cas, le champ code promo est présent</b> : colle FFN avant de valider.</p>
-<p>Je te conseille l'inscription <b>par numéro de téléphone</b> : ton compte est lié à ton numéro, ce qui facilite les dépôts et retraits Mobile Money et la récupération du compte.</p>
-</section>
-<section id="application">
-<h2>Application 1xBet : Android et iPhone</h2>
-<p>L'application 1xBet est plus rapide que le site sur un petit réseau. Sur Android, elle s'installe depuis le lien officiel (fichier APK : autorise l'installation depuis cette source si ton téléphone le demande). Sur iPhone, elle se trouve sur l'App Store. Le code promo FFN fonctionne de la même manière dans l'application.</p>
-</section>
-"""
-
-BK_FAQ_FR["code-promo-1xbet"] = [
-  ("Quel est le meilleur code promo 1xBet en 2026 ?", "Le code promo FFN : il donne 300% sur le premier dépôt, jusqu'à 300 000 FCFA, contre 100% pour le bonus de base. Il s'utilise une seule fois, à l'inscription."),
-  ("Un générateur de code promo 1xBet, ça marche ?", "Non. Les codes promo 1xBet sont des codes partenaires fixes : aucun site ni application ne peut en générer. Ces « générateurs » sont des arnaques ; ne donne jamais ton mot de passe ni ton code Mobile Money."),
-  ("Pourquoi le code promo est « facultatif » sur 1xBet ?", "Parce que tu peux t'inscrire sans code. Mais sans code, tu n'as pas le bonus de 300%, et tu ne peux plus l'ajouter après l'inscription. Mets FFN avant de valider."),
-  ("J'ai oublié le code promo 1xBet à l'inscription, que faire ?", "Contacte le support 1xBet depuis ton compte avant de faire ton premier dépôt et explique que tu voulais utiliser le code promo FFN. Ne crée pas de deuxième compte : il risque d'être bloqué."),
-  ("Combien de bonus pour 10 000 FCFA déposés sur 1xBet ?", "Avec 300%, un dépôt de 10 000 FCFA donne 30 000 FCFA de bonus, soit 40 000 FCFA pour parier. Le bonus maximum de 300 000 FCFA est atteint avec un dépôt de 100 000 FCFA."),
-  ("Quel est le code promo 1xBet au Burkina Faso, au Mali ou en Côte d'Ivoire ?", "C'est FFN dans tous ces pays. Le code est le même partout : seuls la devise du bonus et les moyens de paiement (Orange Money, Moov Money, MTN, Wave) changent."),
-]
-
-
+# 1xBet : contenu propre dans page_1xbet.py (lot 2 Google, dec. 2026)
 def _ffn_best(name, code="FFN"):
     return f"""
 <section id="meilleur-code">
@@ -3027,42 +2966,13 @@ def _bk_toc(page):
 def bookmaker_page(b):
     return _bk_toc(_bookmaker_page(b))
 
-def _bookmaker_page(b):
+def _corps_bk(b):
+    """Contenu propre a la page FR d'un bookmaker, entre l'affiche et « Autres bookmakers »."""
     name, code, slug = b["name"], b["code"], b["slug"]
-    _crumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Accueil", "item": f"{BASE}/"},
-        {"@type": "ListItem", "position": 2, "name": "Codes promo", "item": f"{BASE}/codes-promo.html"},
-        {"@type": "ListItem", "position": 3, "name": f"Code promo {name}", "item": f"{BASE}/{slug}.html"}]}
-    _art = {"@context": "https://schema.org", "@type": "Article", "headline": f"Code promo {name} 2026 : {code}", "inLanguage": "fr",
-            **({"dateModified": dates_pages.iso(slug + ".html")} if dates_pages.iso(slug + ".html") else {}), "datePublished": "2026-06-01", "mainEntityOfPage": f"{BASE}/{slug}.html",
-            "image": f"{BASE}/affiche-" + AFFICHE_FICHIER.get(slug.replace("code-promo-", ""), slug.replace("code-promo-", "")) + ".jpg",
-            "author": {"@type": "Person", "name": "Cousin Marc", "url": f"{BASE}/a-propos.html"},
-            "publisher": {"@type": "Organization", "name": "Cousin Marc Pronostic", "logo": {"@type": "ImageObject", "url": f"{BASE}/logo-cm-512.png"}}}
-    extra = (f'<script type="application/ld+json">\n{faq_jsonld(name, code, BK_FAQ_FR.get(slug, ()))}\n</script>'
-             f'<script type="application/ld+json">{json.dumps(_crumb, ensure_ascii=False)}</script>'
-             f'<script type="application/ld+json">{json.dumps(_art, ensure_ascii=False)}</script>')
-    _t, _d = _title_desc(b, "fr",
-        f"Code Promo {name} 2026 : {code} → {bk_bonus(b,'fr')} | Cousin Marc",
-        f"Code promo {name} 2026 : utilise {code} à l'inscription et active ton bonus ({bk_bonus(b,'fr')}). Guide d'inscription pas à pas par Cousin Marc.")
-    return head(_t, _d,
-        f"{BASE}/{slug}.html", extra, nav=nav_fr(en=f"{en_slug(b)}.html", es=f"{es_slug(b)}.html", ar=f"{ar_slug(b)}.html"), alternates=(f"{BASE}/{slug}.html", f"{BASE}/{en_slug(b)}.html", f"{BASE}/{es_slug(b)}.html", f"{BASE}/{ar_slug(b)}.html"), image=f"{BASE}/affiche-" + AFFICHE_FICHIER.get(slug.replace("code-promo-",""), slug.replace("code-promo-","")) + ".jpg") + f"""
-<header class="hero"><div class="wrap">
-<nav class="crumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> › <a href="codes-promo.html">Codes promo</a> › <span>Code promo {name}</span></nav>
-<p class="eyebrow">Cousin Marc Pronostic{dates_pages.phrase("fr", slug + ".html")}</p>
-<h1>Code Promo <span class="hl" translate="no">{name}</span> 2026</h1>
-<p class="sub">Active ton bonus de bienvenue <b>({bk_bonus(b,'fr')})</b> avec le code officiel ci-dessous. Vérifié et testé par Cousin Marc.</p>
-<div class="codebox">{bk_logo(b, "cblogo", 64)}<div class="stamp"><span class="st-txt">Vérifié par CM</span></div>
-<div class="lab">Code promo officiel</div>
-<div class="code">{code}</div>
-<small>À coller dans le champ « Code promo » à l'inscription</small>
-<div><button class="copybtn" aria-label="Copier le code promo {code}" onclick="copyCode(this,'{code}')">📋 Copier le code</button></div>
-{reg_block(b)}
-</div>
-<div class="btnrow">{buttons(b)}</div>
-</div></header>
-{affiche_img(b,'fr')}
-<main class="wrap">
-<section>
+    if slug == "code-promo-1xbet":
+        pays = [(c["name"], (cty_bk_slug(b, c) if (slug, c["slug"]) in KEEP_COUNTRY_BK else cty_hub_slug(c)) + ".html", c["cur"], ", ".join(c["momo"])) for c in COUNTRIES if slug in c["books"]]
+        return page_1xbet.corps(_calc_rows(), social_html(), pays).lstrip("\n")
+    return f"""<section>
 <h2><span class="num">01</span> C'est quoi le code promo {name} ?</h2>
 <p>{bk_intro(b,'fr')}</p>
 <p>Le code promo <b>{code}</b> est un code partenaire officiel : tu le saisis une seule fois à l'inscription pour activer le bonus de bienvenue de {name}.</p>
@@ -3108,8 +3018,45 @@ def _bookmaker_page(b):
 <p style="margin-top:14px">Un souci avec le code ou le bonus ? <a href="code-promo-ne-marche-pas.html">Voir toutes les solutions →</a></p>
 </section>
 {country_block_for_bk(b)}
-<section>
-<h2><span class="num">06</span> Autres bookmakers & codes promo</h2>
+"""
+
+def _bookmaker_page(b):
+    name, code, slug = b["name"], b["code"], b["slug"]
+    _crumb = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Accueil", "item": f"{BASE}/"},
+        {"@type": "ListItem", "position": 2, "name": "Codes promo", "item": f"{BASE}/codes-promo.html"},
+        {"@type": "ListItem", "position": 3, "name": f"Code promo {name}", "item": f"{BASE}/{slug}.html"}]}
+    _art = {"@context": "https://schema.org", "@type": "Article", "headline": f"Code promo {name} 2026 : {code}", "inLanguage": "fr",
+            **({"dateModified": dates_pages.iso(slug + ".html")} if dates_pages.iso(slug + ".html") else {}), "datePublished": "2026-06-01", "mainEntityOfPage": f"{BASE}/{slug}.html",
+            "image": f"{BASE}/affiche-" + AFFICHE_FICHIER.get(slug.replace("code-promo-", ""), slug.replace("code-promo-", "")) + ".jpg",
+            "author": {"@type": "Person", "name": "Cousin Marc", "url": f"{BASE}/a-propos.html"},
+            "publisher": {"@type": "Organization", "name": "Cousin Marc Pronostic", "logo": {"@type": "ImageObject", "url": f"{BASE}/logo-cm-512.png"}}}
+    extra = (f'<script type="application/ld+json">\n{page_1xbet.faq_jsonld() if slug == "code-promo-1xbet" else faq_jsonld(name, code, BK_FAQ_FR.get(slug, ()))}\n</script>'
+             f'<script type="application/ld+json">{json.dumps(_crumb, ensure_ascii=False)}</script>'
+             f'<script type="application/ld+json">{json.dumps(_art, ensure_ascii=False)}</script>')
+    _t, _d = _title_desc(b, "fr",
+        f"Code Promo {name} 2026 : {code} → {bk_bonus(b,'fr')} | Cousin Marc",
+        f"Code promo {name} 2026 : utilise {code} à l'inscription et active ton bonus ({bk_bonus(b,'fr')}). Guide d'inscription pas à pas par Cousin Marc.")
+    return head(_t, _d,
+        f"{BASE}/{slug}.html", extra, nav=nav_fr(en=f"{en_slug(b)}.html", es=f"{es_slug(b)}.html", ar=f"{ar_slug(b)}.html"), alternates=(f"{BASE}/{slug}.html", f"{BASE}/{en_slug(b)}.html", f"{BASE}/{es_slug(b)}.html", f"{BASE}/{ar_slug(b)}.html"), image=f"{BASE}/affiche-" + AFFICHE_FICHIER.get(slug.replace("code-promo-",""), slug.replace("code-promo-","")) + ".jpg") + f"""
+<header class="hero"><div class="wrap">
+<nav class="crumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> › <a href="codes-promo.html">Codes promo</a> › <span>Code promo {name}</span></nav>
+<p class="eyebrow">Cousin Marc Pronostic{dates_pages.phrase("fr", slug + ".html")}</p>
+<h1>Code Promo <span class="hl" translate="no">{name}</span> 2026</h1>
+<p class="sub">Active ton bonus de bienvenue <b>({bk_bonus(b,'fr')})</b> avec le code officiel ci-dessous. {f'Inscription testée par Cousin Marc le {page_1xbet.DEMO}.' if slug == 'code-promo-1xbet' else 'Vérifié et testé par Cousin Marc.'}</p>
+<div class="codebox">{bk_logo(b, "cblogo", 64)}<div class="stamp"><span class="st-txt">Vérifié par CM</span></div>
+<div class="lab">Code promo officiel</div>
+<div class="code">{code}</div>
+<small>À coller dans le champ « Code promo » à l'inscription</small>
+<div><button class="copybtn" aria-label="Copier le code promo {code}" onclick="copyCode(this,'{code}')">📋 Copier le code</button></div>
+{reg_block(b)}
+</div>
+<div class="btnrow">{buttons(b)}</div>
+</div></header>
+{affiche_img(b,'fr')}
+<main class="wrap">
+{_corps_bk(b)}<section>
+<h2>{"" if slug == "code-promo-1xbet" else '<span class="num">06</span> '}Autres bookmakers & codes promo</h2>
 <p>Compare les bonus des autres plateformes partenaires :</p>
 <div class="related">
 {bk_extra(b,'fr')}
