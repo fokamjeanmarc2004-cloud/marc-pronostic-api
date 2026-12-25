@@ -11306,12 +11306,15 @@ pronostic_es: Gana San Antonio Spurs
 pronostic_ar: فوز San Antonio Spurs
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 30-70
 score: 105-112
 analyse_en: Tip-off Friday 25 December: 18:00 in Douala and Lagos, 17:00 in London, Accra and Dakar (12:00 in New York). NBA Christmas Day game. San Antonio has the best record in the league (26-6) with 14 wins in 16 road games, and averages 115.6 points scored against 105.7 conceded. New York is 15-15 at 109.2 scored and 107.3 conceded, with a 7-7 home record and 3 losses in a row. ESPN makes San Antonio the favourite (-4.5). My pick: San Antonio Spurs to win. Bigger odds: San Antonio -4.5 handicap.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: New York Knicks 91-93 San Antonio Spurs. Prediction won ✅: San Antonio Spurs to win.
 analyse: Début du match vendredi 25 décembre : 18 h à Douala et Lagos, 17 h à Londres, Accra et Dakar (12 h à New York). Match de Noël en NBA. San Antonio a le meilleur bilan de la ligue (26 victoires, 6 défaites) avec 14 victoires en 16 matchs à l'extérieur, pour 115,6 points marqués et 105,7 encaissés par match. New York est à 15-15 avec 109,2 points marqués et 107,3 encaissés, 7-7 à domicile et 3 défaites de suite. ESPN donne San Antonio favori (-4,5). Mon choix : victoire de San Antonio Spurs. Option plus grosse cote : San Antonio avec handicap -4,5.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : New York Knicks 91-93 San Antonio Spurs. Pronostic gagné ✅ : Victoire de San Antonio Spurs.
 ---
 date: 2026-12-25 20:30
 competition: NBA
