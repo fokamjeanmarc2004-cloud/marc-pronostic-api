@@ -119,38 +119,20 @@
    "res": "gagne",
    "sc": "2-3",
    "sp": "hockey"
-  }
- ],
- "dernier_passage": "2026-12-25T04:30Z",
- "paris": [
+  },
   {
-   "chemin": null,
    "comp": "KHL",
    "cote": null,
-   "douala": "2026-12-25 10:00",
-   "e1": "Amur Khabarovsk",
-   "e2": "Admiral Vladivostok",
-   "id": "s4928031",
-   "journee": "2026-12-25",
-   "lg": [
-    {
-     "f": "khl-amur-khabarovsk"
-    },
-    {
-     "f": "khl-admiral-vladivostok"
-    }
-   ],
-   "libelle": "Moins de 5,5 buts dans le match (prolongation incluse)",
-   "libelle_en": "Under 5.5 goals (incl. overtime)",
-   "ligne": 5.5,
-   "match": "Amur Khabarovsk – Admiral Vladivostok",
+   "j": "2026-12-25",
+   "m": "Amur Khabarovsk – Admiral Vladivostok",
    "p": 0.657,
+   "par": "moteur",
    "pari": "TOT-",
-   "prepare_a": "2026-12-25 05:30",
-   "slug_ligue": null,
-   "source": "s365",
-   "sport": "hockey",
-   "utc": "2026-12-25T09:00Z"
+   "res": "gagne",
+   "sc": "2-1",
+   "sp": "hockey"
   }
- ]
+ ],
+ "dernier_passage": "2026-12-25T11:31Z",
+ "paris": []
 }
