@@ -11469,6 +11469,7 @@ pronostic_es: Más de 1,5 goles
 pronostic_ar: أكثر من 1.5 هدف
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 39-22-39
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Kick-off Saturday 26 December at 16:00 in Douala and Lagos, 15:00 in Accra and Dakar. Premiership (Écosse).
@@ -11476,6 +11477,7 @@ Dundee: won 9, lost 12, drew 3 of 24 competitive games this season, 1.50 scored 
 St Mirren: won 9, lost 12, drew 3 of 24 competitive games this season, 1.46 scored and 1.96 conceded per game. Last five: L-W-L-W-D.
 Analysis pick: Over 1.5 goals. Estimated probability 86%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Dundee 3-2 St Mirren. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Coup d’envoi samedi 26 décembre à 16 h 00 (heure de Douala). Premiership (Écosse).
 Dundee : 9 victoires, 3 nuls, 12 défaites en 24 matchs officiels cette saison, 1,50 buts marqués et 1,71 encaissés par match en moyenne. À domicile : 6 victoires en 11 matchs. Sur ses 10 derniers matchs : 9 avec 2 buts ou plus, 6 où les deux équipes ont marqué, 3 sans marquer. Cinq derniers : D 0-2 chez Aberdeen (28/11), D 1-3 contre Celtic (02/12), V 1-0 contre Falkirk (05/12), D 1-3 chez Kilmarnock (12/12), D 0-2 chez Motherwell (19/12).
@@ -11488,6 +11490,7 @@ Raisonnement : les deux équipes pèsent ensemble 3,45 buts attendus, et 18 de l
 Principal risque : Un match fermé : 2 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
 Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Dundee 3-2 St Mirren. Pronostic gagné ✅.
 ---
 date: 2026-12-26 16:00
 competition: Premiership (Écosse)
@@ -11499,6 +11502,7 @@ pronostic_es: Más de 1,5 goles
 pronostic_ar: أكثر من 1.5 هدف
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 42-22-36
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Kick-off Saturday 26 December at 16:00 in Douala and Lagos, 15:00 in Accra and Dakar. Premiership (Écosse).
@@ -11506,6 +11510,7 @@ St Johnstone: won 7, lost 8, drew 7 of 22 competitive games this season, 1.59 sc
 Aberdeen: won 10, lost 12, drew 4 of 26 competitive games this season, 1.42 scored and 1.38 conceded per game. Last five: W-L-L-D-L.
 Analysis pick: Over 1.5 goals. Estimated probability 85%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: St Johnstone 2-3 Aberdeen. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Coup d’envoi samedi 26 décembre à 16 h 00 (heure de Douala). Premiership (Écosse).
 St Johnstone : 7 victoires, 7 nuls, 8 défaites en 22 matchs officiels cette saison, 1,59 buts marqués et 1,68 encaissés par match en moyenne. À domicile : 4 victoires en 10 matchs. Sur ses 10 derniers matchs : 10 avec 2 buts ou plus, 9 où les deux équipes ont marqué, 1 sans marquer. Cinq derniers : D 1-2 chez Falkirk (21/11), V 7-2 chez Dundee United (28/11), D 1-4 contre St Mirren (02/12), D 1-5 chez Celtic (05/12), N 2-2 chez Hibernian (19/12).
@@ -11518,6 +11523,7 @@ Raisonnement : les deux équipes pèsent ensemble 3,41 buts attendus, et 17 de l
 Principal risque : Un match fermé : 3 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
 Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : St Johnstone 2-3 Aberdeen. Pronostic gagné ✅.
 ---
 date: 2026-12-26 16:00
 competition: Championship
@@ -11529,6 +11535,7 @@ pronostic_es: Más de 1,5 goles
 pronostic_ar: أكثر من 1.5 هدف
 cote:
 bookmaker: 1xbet
+resultat: perdu
 proba: 47-22-31
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Kick-off Saturday 26 December at 16:00 in Douala and Lagos, 15:00 in Accra and Dakar. Championship.
@@ -11536,6 +11543,7 @@ Cardiff City: won 8, lost 9, drew 7 of 24 competitive games this season, 1.83 sc
 Millwall: won 7, lost 11, drew 7 of 25 competitive games this season, 1.28 scored and 1.52 conceded per game. Last five: L-W-D-D-D.
 Analysis pick: Over 1.5 goals. Estimated probability 85%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Cardiff City 0-1 Millwall. Prediction lost ❌.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Coup d’envoi samedi 26 décembre à 16 h 00 (heure de Douala). Championship.
 Cardiff City : 8 victoires, 7 nuls, 9 défaites en 24 matchs officiels cette saison, 1,83 buts marqués et 1,88 encaissés par match en moyenne. À domicile : 7 victoires en 13 matchs. Sur ses 10 derniers matchs : 10 avec 2 buts ou plus, 7 où les deux équipes ont marqué, 3 sans marquer. Cinq derniers : D 0-3 chez Swansea City (29/11), V 3-2 contre Lincoln City (05/12), N 1-1 chez West Bromwich Albion (08/12), V 4-1 contre Southampton (12/12), V 4-1 chez Bristol City (19/12).
@@ -11548,6 +11556,7 @@ Raisonnement : les deux équipes pèsent ensemble 3,40 buts attendus, et 18 de l
 Principal risque : Un match fermé : 2 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
 Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Cardiff City 0-1 Millwall. Pronostic perdu ❌.
 ---
 date: 2026-12-26 18:30
 competition: LNB Élite (France)
@@ -11622,12 +11631,14 @@ pronostic_es: Menos de 5,5 goles (prórroga incluida)
 pronostic_ar: أقل من 5.5 هدف (شاملاً الوقت الإضافي)
 cote:
 bookmaker: 1xbet
+resultat: gagne
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Saturday 26 December at 14:30 in Douala and Lagos, 13:30 in Accra and Dakar. KHL.
 Lokomotiv Yaroslavl: won 25, lost 12 of 37 competitive games this season, 2.76 scored and 1.73 conceded per game. Last five: L-W-W-W-L.
 Spartak Moscow: won 20, lost 19 of 39 competitive games this season, 2.54 scored and 2.26 conceded per game. Last five: W-W-L-W-L.
 Analysis pick: Under 5.5 goals (incl. overtime). Estimated probability 69%. No odds supplied by the source for this bet.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Lokomotiv Yaroslavl 0-4 Spartak Moscow. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match samedi 26 décembre à 14 h 30 (heure de Douala). KHL.
 Lokomotiv Yaroslavl : 25 victoires et 12 défaites (prolongations comprises) en 37 matchs, 2,76 buts marqués et 1,73 encaissés par match. À domicile : 11 victoires en 17 matchs. Sur ses 10 derniers matchs : 6 victoires, 2 allé(s) en prolongation. Cinq derniers : D 3-5 contre Severstal Cherepovets (04/12), V 4-2 chez Shanghai Dragons (15/12), V 3-1 chez HC Sochi (17/12), V 4-0 chez Torpedo Nizhny Novgorod (19/12), D 2-3 contre CSKA Moscow (24/12).
@@ -11640,6 +11651,7 @@ Raisonnement : le modèle attend 4,58 buts pour une ligne à 5,5, et 70 % des 20
 Principal risque : Un match fermé ou un but dans une cage vide change le total en fin de rencontre.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Lokomotiv Yaroslavl 0-4 Spartak Moscow. Pronostic gagné ✅.
 ---
 date: 2026-12-26 14:00
 competition: KHL
@@ -11652,12 +11664,14 @@ pronostic_es: Menos de 5,5 goles (prórroga incluida)
 pronostic_ar: أقل من 5.5 هدف (شاملاً الوقت الإضافي)
 cote:
 bookmaker: 1xbet
+resultat: gagne
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Saturday 26 December at 14:00 in Douala and Lagos, 13:00 in Accra and Dakar. KHL.
 Lada Togliatti: won 7, lost 31 of 38 competitive games this season, 1.55 scored and 3.29 conceded per game. Last five: L-L-L-L-L.
 Torpedo Nizhny Novgorod: won 23, lost 14 of 37 competitive games this season, 2.68 scored and 2.14 conceded per game. Last five: W-W-W-L-W.
 Analysis pick: Under 5.5 goals (incl. overtime). Estimated probability 66%. No odds supplied by the source for this bet.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Lada Togliatti 3-2 Torpedo Nizhny Novgorod. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match samedi 26 décembre à 14 h 00 (heure de Douala). KHL.
 Lada Togliatti : 7 victoires et 31 défaites (prolongations comprises) en 38 matchs, 1,55 buts marqués et 3,29 encaissés par match. À domicile : 4 victoires en 20 matchs. Sur ses 10 derniers matchs : 1 victoire, 0 allé(s) en prolongation. Cinq derniers : D 2-3 contre CSKA Moscow (06/12), D 1-3 chez Torpedo Nizhny Novgorod (15/12), D 2-4 contre Severstal Cherepovets (18/12), D 2-3 contre Neftekhimik Nizhnekamsk (20/12), D 1-3 contre Avtomobilist Yekaterinburg (24/12).
@@ -11670,3 +11684,4 @@ Raisonnement : le modèle attend 4,76 buts pour une ligne à 5,5, et 70 % des 20
 Principal risque : Un match fermé ou un but dans une cage vide change le total en fin de rencontre.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Lada Togliatti 3-2 Torpedo Nizhny Novgorod. Pronostic gagné ✅.

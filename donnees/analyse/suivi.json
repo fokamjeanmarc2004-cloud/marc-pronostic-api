@@ -131,103 +131,70 @@
    "res": "gagne",
    "sc": "2-1",
    "sp": "hockey"
-  }
- ],
- "dernier_passage": "2026-12-26T14:30Z",
- "paris": [
+  },
   {
-   "chemin": "soccer/all",
    "comp": "Premiership (Écosse)",
    "cote": null,
-   "douala": "2026-12-26 16:00",
-   "e1": "Dundee",
-   "e2": "St Mirren",
-   "id": "401878301",
-   "journee": "2026-12-26",
-   "lg": [
-    {
-     "i": "261",
-     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png"
-    },
-    {
-     "i": "250",
-     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png"
-    }
-   ],
-   "libelle": "Plus de 1,5 but dans le match",
-   "libelle_en": "Over 1.5 goals",
-   "ligne": null,
-   "match": "Dundee – St Mirren",
+   "j": "2026-12-26",
+   "m": "Dundee – St Mirren",
    "p": 0.859,
+   "par": "moteur",
    "pari": "O15",
-   "prepare_a": "2026-12-26 05:31",
-   "slug_ligue": "sco.1",
-   "source": "espn",
-   "sport": "foot",
-   "utc": "2026-12-26T15:00Z"
+   "res": "gagne",
+   "sc": "3-2",
+   "sp": "foot"
   },
   {
-   "chemin": "soccer/all",
    "comp": "Premiership (Écosse)",
    "cote": null,
-   "douala": "2026-12-26 16:00",
-   "e1": "St Johnstone",
-   "e2": "Aberdeen",
-   "id": "401878297",
-   "journee": "2026-12-26",
-   "lg": [
-    {
-     "i": "267",
-     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png"
-    },
-    {
-     "i": "263",
-     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png"
-    }
-   ],
-   "libelle": "Plus de 1,5 but dans le match",
-   "libelle_en": "Over 1.5 goals",
-   "ligne": null,
-   "match": "St Johnstone – Aberdeen",
+   "j": "2026-12-26",
+   "m": "St Johnstone – Aberdeen",
    "p": 0.854,
+   "par": "moteur",
    "pari": "O15",
-   "prepare_a": "2026-12-26 05:31",
-   "slug_ligue": "sco.1",
-   "source": "espn",
-   "sport": "foot",
-   "utc": "2026-12-26T15:00Z"
+   "res": "gagne",
+   "sc": "2-3",
+   "sp": "foot"
   },
   {
-   "chemin": "soccer/all",
    "comp": "Championship",
    "cote": null,
-   "douala": "2026-12-26 16:00",
-   "e1": "Cardiff City",
-   "e2": "Millwall",
-   "id": "401880074",
-   "journee": "2026-12-26",
-   "lg": [
-    {
-     "i": "347",
-     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png"
-    },
-    {
-     "i": "391",
-     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png"
-    }
-   ],
-   "libelle": "Plus de 1,5 but dans le match",
-   "libelle_en": "Over 1.5 goals",
-   "ligne": null,
-   "match": "Cardiff City – Millwall",
+   "j": "2026-12-26",
+   "m": "Cardiff City – Millwall",
    "p": 0.854,
+   "par": "moteur",
    "pari": "O15",
-   "prepare_a": "2026-12-26 05:31",
-   "slug_ligue": "eng.2",
-   "source": "espn",
-   "sport": "foot",
-   "utc": "2026-12-26T15:00Z"
+   "res": "perdu",
+   "sc": "0-1",
+   "sp": "foot"
   },
+  {
+   "comp": "KHL",
+   "cote": null,
+   "j": "2026-12-26",
+   "m": "Lokomotiv Yaroslavl – Spartak Moscow",
+   "p": 0.688,
+   "par": "moteur",
+   "pari": "TOT-",
+   "res": "gagne",
+   "sc": "0-4",
+   "sp": "hockey"
+  },
+  {
+   "comp": "KHL",
+   "cote": null,
+   "j": "2026-12-26",
+   "m": "Lada Togliatti – Torpedo Nizhny Novgorod",
+   "p": 0.659,
+   "par": "moteur",
+   "pari": "TOT-",
+   "res": "gagne",
+   "sc": "3-2",
+   "sp": "hockey"
+  }
+ ],
+ "dernier_passage": "2026-12-26T16:56Z",
+ "paris": [
   {
    "chemin": null,
    "comp": "LNB Élite (France)",
@@ -283,64 +250,6 @@
    "source": "s365",
    "sport": "basket",
    "utc": "2026-12-26T19:00Z"
-  },
-  {
-   "chemin": null,
-   "comp": "KHL",
-   "cote": null,
-   "douala": "2026-12-26 14:30",
-   "e1": "Lokomotiv Yaroslavl",
-   "e2": "Spartak Moscow",
-   "id": "s4929545",
-   "journee": "2026-12-26",
-   "lg": [
-    {
-     "f": "khl-lokomotiv-yaroslavl"
-    },
-    {
-     "f": "khl-spartak-moscow"
-    }
-   ],
-   "libelle": "Moins de 5,5 buts dans le match (prolongation incluse)",
-   "libelle_en": "Under 5.5 goals (incl. overtime)",
-   "ligne": 5.5,
-   "match": "Lokomotiv Yaroslavl – Spartak Moscow",
-   "p": 0.688,
-   "pari": "TOT-",
-   "prepare_a": "2026-12-26 05:31",
-   "slug_ligue": null,
-   "source": "s365",
-   "sport": "hockey",
-   "utc": "2026-12-26T13:30Z"
-  },
-  {
-   "chemin": null,
-   "comp": "KHL",
-   "cote": null,
-   "douala": "2026-12-26 14:00",
-   "e1": "Lada Togliatti",
-   "e2": "Torpedo Nizhny Novgorod",
-   "id": "s4929535",
-   "journee": "2026-12-26",
-   "lg": [
-    {
-     "f": "khl-lada-togliatti"
-    },
-    {
-     "f": "khl-torpedo-nizhny-novgorod"
-    }
-   ],
-   "libelle": "Moins de 5,5 buts dans le match (prolongation incluse)",
-   "libelle_en": "Under 5.5 goals (incl. overtime)",
-   "ligne": 5.5,
-   "match": "Lada Togliatti – Torpedo Nizhny Novgorod",
-   "p": 0.659,
-   "pari": "TOT-",
-   "prepare_a": "2026-12-26 05:31",
-   "slug_ligue": null,
-   "source": "s365",
-   "sport": "hockey",
-   "utc": "2026-12-26T13:00Z"
   }
  ]
 }
