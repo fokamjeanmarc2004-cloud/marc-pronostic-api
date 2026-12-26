@@ -191,37 +191,22 @@
    "res": "gagne",
    "sc": "3-2",
    "sp": "hockey"
-  }
- ],
- "dernier_passage": "2026-12-26T16:56Z",
- "paris": [
+  },
   {
-   "chemin": null,
    "comp": "LNB Élite (France)",
    "cote": null,
-   "douala": "2026-12-26 18:30",
-   "e1": "Paris Basketball",
-   "e2": "Saint Quentin",
-   "id": "s4846995",
-   "journee": "2026-12-26",
-   "lg": [
-    {
-     "f": "el-paris-basketball"
-    },
-    null
-   ],
-   "libelle": "Victoire de Paris Basketball",
-   "libelle_en": "Paris Basketball to win",
-   "ligne": null,
-   "match": "Paris Basketball – Saint Quentin",
+   "j": "2026-12-26",
+   "m": "Paris Basketball – Saint Quentin",
    "p": 0.754,
+   "par": "moteur",
    "pari": "1",
-   "prepare_a": "2026-12-26 05:31",
-   "slug_ligue": null,
-   "source": "s365",
-   "sport": "basket",
-   "utc": "2026-12-26T17:30Z"
-  },
+   "res": "gagne",
+   "sc": "120-92",
+   "sp": "basket"
+  }
+ ],
+ "dernier_passage": "2026-12-26T19:31Z",
+ "paris": [
   {
    "chemin": null,
    "comp": "Lega A (Italie)",

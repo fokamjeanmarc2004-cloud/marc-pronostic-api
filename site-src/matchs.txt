@@ -11569,6 +11569,7 @@ pronostic_es: Gana Paris Basketball
 pronostic_ar: فوز Paris Basketball
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 75-25
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Saturday 26 December at 18:30 in Douala and Lagos, 17:30 in Accra and Dakar. LNB Élite (France).
@@ -11576,6 +11577,7 @@ Paris Basketball: won 22, lost 10 of 32 competitive games this season, 92.59 sco
 Saint Quentin: won 9, lost 21 of 30 competitive games this season, 86.07 scored and 91.50 conceded per game. Last five: L-L-L-W-L.
 Analysis pick: Paris Basketball to win. Estimated probability 75%. No odds supplied by the source for this bet.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Paris Basketball 120-92 Saint Quentin. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match samedi 26 décembre à 18 h 30 (heure de Douala). LNB Élite (France).
 Paris Basketball : 22 victoires et 10 défaites, 92,6 points marqués et 88,1 encaissés par match. À domicile : 10 victoires en 15 matchs. Sur ses 10 derniers matchs : 7 victoires, 90,1 points marqués et 82,8 encaissés en moyenne. Cinq derniers : V 108-89 chez ASVEL Villeurbanne (13/12), D 64-71 contre Olympiacos (15/12), D 83-100 chez Baskonia Vitoria (18/12), V 97-68 contre Dijon (20/12), D 94-103 chez Olimpia Milano (23/12).
@@ -11588,6 +11590,7 @@ Raisonnement : Paris Basketball a un meilleur bilan (22-10 contre 9-21) et un me
 Principal risque : Un relâchement de Paris Basketball, qui a perdu 3 de ses 10 derniers matchs.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Paris Basketball 120-92 Saint Quentin. Pronostic gagné ✅.
 ---
 date: 2026-12-26 20:00
 competition: Lega A (Italie)
