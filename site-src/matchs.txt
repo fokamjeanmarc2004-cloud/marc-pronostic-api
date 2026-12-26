@@ -11402,6 +11402,7 @@ pronostic_en: Brentford or draw
 pronostic_es: Brentford o empate
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 20-27-53
 score: 1-2
 analyse_en: Kick-off Saturday 26 December: 16:00 in Douala and Lagos, 15:00 in London, Accra and Dakar.
@@ -11409,11 +11410,13 @@ Ipswich are 19th with 12 points (3 wins, 10 defeats), 18 goals scored and 35 con
 Adding the draw covers two results out of three for a team that is far ahead in the table.
 My pick: Brentford or draw. Bigger odds: Brentford to win.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Ipswich Town 0-0 Brentford. Prediction won ✅.
 analyse: Début du match samedi 26 décembre : 16 h à Douala et Lagos, 15 h à Londres, Accra et Dakar.
 Ipswich est 19e avec 12 points (3 victoires, 10 défaites), 18 buts marqués et 35 encaissés, forme récente D-D-D-D-N. Brentford est 6e avec 25 points (29 buts marqués, 17 encaissés), forme récente N-V-N-N-V. ESPN donne Brentford favori (-145).
 Ajouter le match nul couvre deux résultats sur trois pour une équipe nettement mieux classée.
 Mon choix : Brentford ou match nul. Option plus grosse cote : victoire de Brentford.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Ipswich Town 0-0 Brentford. Pronostic gagné ✅.
 ---
 date: 2026-12-26 21:00
 competition: Premier League
