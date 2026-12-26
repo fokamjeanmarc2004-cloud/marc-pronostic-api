@@ -203,38 +203,20 @@
    "res": "gagne",
    "sc": "120-92",
    "sp": "basket"
-  }
- ],
- "dernier_passage": "2026-12-26T19:31Z",
- "paris": [
+  },
   {
-   "chemin": null,
    "comp": "Lega A (Italie)",
    "cote": null,
-   "douala": "2026-12-26 20:00",
-   "e1": "Virtus Bologna",
-   "e2": "Derthona Basket Tortona",
-   "id": "s4810656",
-   "journee": "2026-12-26",
-   "lg": [
-    {
-     "f": "el-virtus-bologna"
-    },
-    {
-     "f": "ec-derthona-basket-tortona"
-    }
-   ],
-   "libelle": "Victoire de Virtus Bologna",
-   "libelle_en": "Virtus Bologna to win",
-   "ligne": null,
-   "match": "Virtus Bologna – Derthona Basket Tortona",
+   "j": "2026-12-26",
+   "m": "Virtus Bologna – Derthona Basket Tortona",
    "p": 0.751,
+   "par": "moteur",
    "pari": "1",
-   "prepare_a": "2026-12-26 05:31",
-   "slug_ligue": null,
-   "source": "s365",
-   "sport": "basket",
-   "utc": "2026-12-26T19:00Z"
+   "res": "gagne",
+   "sc": "109-104",
+   "sp": "basket"
   }
- ]
+ ],
+ "dernier_passage": "2026-12-26T22:57Z",
+ "paris": []
 }

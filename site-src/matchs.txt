@@ -11606,6 +11606,7 @@ pronostic_es: Gana Virtus Bologna
 pronostic_ar: فوز Virtus Bologna
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 75-25
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Saturday 26 December at 20:00 in Douala and Lagos, 19:00 in Accra and Dakar. Lega A (Italie).
@@ -11613,6 +11614,7 @@ Virtus Bologna: won 21, lost 11 of 32 competitive games this season, 92.81 score
 Derthona Basket Tortona: won 9, lost 15 of 24 competitive games this season, 84.71 scored and 88.50 conceded per game. Last five: W-L-L-W-L.
 Analysis pick: Virtus Bologna to win. Estimated probability 75%. No odds supplied by the source for this bet.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Virtus Bologna 109-104 Derthona Basket Tortona (after overtime). Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match samedi 26 décembre à 20 h 00 (heure de Douala). Lega A (Italie).
 Virtus Bologna : 21 victoires et 11 défaites, 92,8 points marqués et 88,0 encaissés par match. À domicile : 11 victoires en 16 matchs. Sur ses 10 derniers matchs : 9 victoires, 102,0 points marqués et 89,1 encaissés en moyenne. Cinq derniers : V 90-78 contre Amici Pallacanestro Udinese (13/12), V 96-83 contre ASVEL Villeurbanne (15/12), V 106-97 chez Barcelona (18/12), V 107-78 chez Pallacanestro Reggiana (20/12), V 113-105 contre Real Madrid (22/12).
@@ -11625,6 +11627,7 @@ Raisonnement : Virtus Bologna a un meilleur bilan (21-11 contre 9-15) et un meil
 Principal risque : Un relâchement de Virtus Bologna, qui a perdu 1 de ses 10 derniers matchs.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Virtus Bologna 109-104 Derthona Basket Tortona (après prolongation). Pronostic gagné ✅.
 ---
 date: 2026-12-26 14:30
 competition: KHL
