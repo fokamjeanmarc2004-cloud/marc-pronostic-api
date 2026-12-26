@@ -11327,12 +11327,15 @@ pronostic_es: Gana Boston Celtics
 pronostic_ar: فوز Boston Celtics
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 72-28
 score: 114-106
 analyse_en: Tip-off Friday 25 December: 20:30 in Douala and Lagos, 19:30 in London, Accra and Dakar (14:30 in Boston). NBA Christmas Day game. Boston is 22-8 with 12 wins in 14 home games and a 10-game winning streak, scoring 113.6 and conceding 104.5 per game. Miami is 20-10 (118.5 scored, 116.8 conceded), 7-6 on the road, and comes off a heavy 143-110 loss in Chicago. ESPN makes Boston the favourite (-6.5). My pick: Boston Celtics to win. Bigger odds: Boston -6.5 handicap.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Boston Celtics 131-85 Miami Heat. Prediction won ✅: Boston Celtics to win.
 analyse: Début du match vendredi 25 décembre : 20 h 30 à Douala et Lagos, 19 h 30 à Londres, Accra et Dakar (14 h 30 à Boston). Match de Noël en NBA. Boston est à 22-8 avec 12 victoires en 14 matchs à domicile et 10 victoires de suite, pour 113,6 points marqués et 104,5 encaissés par match. Miami est à 20-10 (118,5 marqués, 116,8 encaissés), 7-6 à l'extérieur, et sort d'une lourde défaite 143-110 à Chicago. ESPN donne Boston favori (-6,5). Mon choix : victoire de Boston Celtics. Option plus grosse cote : Boston avec handicap -6,5.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Boston Celtics 131-85 Miami Heat. Pronostic gagné ✅ : Victoire de Boston Celtics.
 ---
 date: 2026-12-25 10:00
 competition: KHL
@@ -11441,14 +11444,17 @@ pronostic_en: Minnesota Timberwolves to win
 pronostic_es: Gana Minnesota Timberwolves
 cote:
 bookmaker: 1xbet
+resultat: perdu
 proba: 68-32
 score: 115-108
 analyse_en: Tip-off Saturday 26 December: 02:00 in Douala and Lagos (night of Friday to Saturday), 01:00 in London, Accra and Dakar (20:00 in Minneapolis). NBA Christmas Day game. Minnesota is 21-10, scoring 115.5 and conceding 108.5 per game, with an 11-3 road record and 10-7 at home. Oklahoma City is 16-14 (113.2 scored, 110.8 conceded) and 8-9 on the road. ESPN makes Minnesota the favourite (-5.5).
 My pick: Minnesota Timberwolves to win. Bigger odds: Minnesota -5.5 handicap.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Minnesota Timberwolves 107-114 Oklahoma City Thunder. Prediction lost ❌ (Minnesota Timberwolves to win).
 analyse: Début du match dans la nuit du 25 au 26 décembre : 2 h à Douala et Lagos, 1 h à Londres, Accra et Dakar (20 h à Minneapolis). Match de Noël en NBA. Minnesota est à 21-10, avec 115,5 points marqués et 108,5 encaissés par match, 11-3 à l'extérieur et 10-7 à domicile. Oklahoma City est à 16-14 (113,2 marqués, 110,8 encaissés) et 8-9 à l'extérieur. ESPN donne Minnesota favori (-5,5).
 Mon choix : victoire de Minnesota Timberwolves. Option plus grosse cote : Minnesota avec handicap -5,5.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Minnesota Timberwolves 107-114 Oklahoma City Thunder. Pronostic perdu ❌ (Victoire de Minnesota Timberwolves).
 ---
 date: 2026-12-26 16:00
 competition: Premiership (Écosse)
