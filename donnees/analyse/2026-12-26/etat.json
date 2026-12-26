@@ -24,6 +24,10 @@
    "match": "Fulham – Brighton & Hove Albion",
    "sport": "foot"
   },
+  "401878899": {
+   "match": "RAAL La Louvière – Waasland-Beveren",
+   "sport": "foot"
+  },
   "401878903": {
    "match": "KV Kortrijk – Cercle Brugge KSV",
    "sport": "foot"
@@ -120,6 +124,10 @@
    "match": "San Jose Sharks – Vegas Golden Knights",
    "sport": "hockey"
   },
+  "401899478": {
+   "match": "US Avellino – Juve Stabia",
+   "sport": "foot"
+  },
   "401910187": {
    "match": "Washington Wizards – Portland Trail Blazers",
    "sport": "basket"
@@ -204,6 +212,10 @@
    "match": "Bibiani Gold Stars – Berekum Chelsea",
    "sport": "foot"
   },
+  "s4850758": {
+   "match": "Al Shamal – Al Wakrah",
+   "sport": "foot"
+  },
   "s4863445": {
    "match": "Beijing Ducks – Guangdong Southern Tigers",
    "sport": "basket"
@@ -226,6 +238,14 @@
   },
   "s4922881": {
    "match": "Maghreb Tétouan – AS Far Rabat",
+   "sport": "foot"
+  },
+  "s4922882": {
+   "match": "CODM Meknes – Maghreb Fès",
+   "sport": "foot"
+  },
+  "s4923356": {
+   "match": "New Benghazi FC – Khaleej Sirte",
    "sport": "foot"
   },
   "s4928634": {
@@ -268,6 +288,10 @@
    "match": "Us Bougouba – Fc Binga",
    "sport": "foot"
   },
+  "s4931637": {
+   "match": "Derby Académie – Onze Créateurs",
+   "sport": "foot"
+  },
   "s4931638": {
    "match": "Wally Daan – Teungueth",
    "sport": "foot"
@@ -282,6 +306,10 @@
   },
   "s4932252": {
    "match": "Essamaye FC – ASC HLM",
+   "sport": "foot"
+  },
+  "s4932580": {
+   "match": "Hilal Alsahil Sc Port Sudan – Al Shorta",
    "sport": "foot"
   }
  },

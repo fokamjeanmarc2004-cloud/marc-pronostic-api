@@ -1,14 +1,14 @@
-# Analyse automatique — passage du 2026-12-26 12:12 (heure de Douala)
+# Analyse automatique — passage du 2026-12-26 15:30 (heure de Douala)
 
-Journée étudiée : du 2026-12-26 06:00 au 2026-12-27 06:00. Prochaine annonce du bot : 13:00. Durée : 69 s.
+Journée étudiée : du 2026-12-26 06:00 au 2026-12-27 06:00. Prochaine annonce du bot : 16:00. Durée : 64 s.
 
 | Sport | Matchs trouvés | Étudiés | Nouveaux paris | Analyses sans pari | Déjà sur le site | Diagnostic |
 |---|---|---|---|---|---|---|
-| Football | 246 | 40 | 0 | 38 | 3 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
-| Basket | 65 | 15 | 0 | 15 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
-| Hockey sur glace | 26 | 12 | 0 | 12 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
+| Football | 245 | 24 | 0 | 21 | 1 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
+| Basket | 66 | 14 | 0 | 14 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
+| Hockey sur glace | 26 | 11 | 0 | 11 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
 
-Lectures : {'espn': 125, 's365': 60} ; échecs : aucun.
+Lectures : {'espn': 81, 's365': 52} ; échecs : aucun.
 
 ## Nouveaux paris publiés sur le site
 
@@ -17,6 +17,13 @@ Aucun à ce passage.
 ## Résultats validés à ce passage
 
 Aucun.
+
+## Football : matchs reportés ou annulés (écartés)
+
+- Barrow – AFC Fylde (English National League) : reporté
+- Caernarfon – Airbus UK (Cymru Premier (Wales)) : reporté
+- Truro City – Torquay (National League N/S (England)) : reporté
+- Lancaster City – Bamber Bridge (Non League Premier (England)) : reporté
 
 ## Paris en attente de résultat
 
