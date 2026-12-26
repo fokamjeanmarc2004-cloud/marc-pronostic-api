@@ -11449,3 +11449,215 @@ Odds vary from one bookmaker to another, so compare before you bet. You can play
 analyse: Début du match dans la nuit du 25 au 26 décembre : 2 h à Douala et Lagos, 1 h à Londres, Accra et Dakar (20 h à Minneapolis). Match de Noël en NBA. Minnesota est à 21-10, avec 115,5 points marqués et 108,5 encaissés par match, 11-3 à l'extérieur et 10-7 à domicile. Oklahoma City est à 16-14 (113,2 marqués, 110,8 encaissés) et 8-9 à l'extérieur. ESPN donne Minnesota favori (-5,5).
 Mon choix : victoire de Minnesota Timberwolves. Option plus grosse cote : Minnesota avec handicap -5,5.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-26 16:00
+competition: Premiership (Écosse)
+equipe1: Dundee
+equipe2: St Mirren
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+pronostic_ar: أكثر من 1.5 هدف
+cote:
+bookmaker: 1xbet
+proba: 39-22-39
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Kick-off Saturday 26 December at 16:00 in Douala and Lagos, 15:00 in Accra and Dakar. Premiership (Écosse).
+Dundee: won 9, lost 12, drew 3 of 24 competitive games this season, 1.50 scored and 1.71 conceded per game. Last five: L-L-W-L-L.
+St Mirren: won 9, lost 12, drew 3 of 24 competitive games this season, 1.46 scored and 1.96 conceded per game. Last five: L-W-L-W-D.
+Analysis pick: Over 1.5 goals. Estimated probability 86%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Coup d’envoi samedi 26 décembre à 16 h 00 (heure de Douala). Premiership (Écosse).
+Dundee : 9 victoires, 3 nuls, 12 défaites en 24 matchs officiels cette saison, 1,50 buts marqués et 1,71 encaissés par match en moyenne. À domicile : 6 victoires en 11 matchs. Sur ses 10 derniers matchs : 9 avec 2 buts ou plus, 6 où les deux équipes ont marqué, 3 sans marquer. Cinq derniers : D 0-2 chez Aberdeen (28/11), D 1-3 contre Celtic (02/12), V 1-0 contre Falkirk (05/12), D 1-3 chez Kilmarnock (12/12), D 0-2 chez Motherwell (19/12).
+St Mirren : 9 victoires, 3 nuls, 12 défaites en 24 matchs officiels cette saison, 1,46 buts marqués et 1,96 encaissés par match en moyenne. À l'extérieur : 6 victoires en 12 matchs. Sur ses 10 derniers matchs : 9 avec 2 buts ou plus, 6 où les deux équipes ont marqué, 3 sans marquer. Cinq derniers : D 1-4 contre Kilmarnock (28/11), V 4-1 chez St Johnstone (02/12), D 0-5 contre Heart of Midlothian (05/12), V 2-0 chez Dundee United (12/12), N 2-2 contre Falkirk (19/12).
+Buts attendus par le modèle : 1,73 pour Dundee, 1,73 pour St Mirren. Probabilités : 39 % Dundee, 22 % nul, 39 % St Mirren.
+Cotes relevées (DraftKings, via ESPN) : Dundee 2,60, nul 3,35, St Mirren 2,70, plus de 2,5 : 1,77, moins : 2,00.
+Marchés comparés : Plus de 1,5 but dans le match 86 % (constaté sur les 10 derniers matchs : 90 %) ; Les deux équipes marquent 68 % (constaté sur les 10 derniers matchs : 60 %) ; Plus de 2,5 buts dans le match 60 % (constaté sur les 10 derniers matchs : 65 %).
+Choix de l'analyse : Plus de 1,5 but dans le match. Probabilité estimée 86 %, confiance élevée. Cote non fournie par la source pour ce pari. Le pari porte sur le temps réglementaire (90 minutes et arrêts de jeu), sans prolongation ni tirs au but.
+Raisonnement : les deux équipes pèsent ensemble 3,45 buts attendus, et 18 de leurs 20 derniers matchs ont eu au moins 2 buts. Il suffit de 2 buts, peu importe qui marque.
+Principal risque : Un match fermé : 2 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
+Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-26 16:00
+competition: Premiership (Écosse)
+equipe1: St Johnstone
+equipe2: Aberdeen
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+pronostic_ar: أكثر من 1.5 هدف
+cote:
+bookmaker: 1xbet
+proba: 42-22-36
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Kick-off Saturday 26 December at 16:00 in Douala and Lagos, 15:00 in Accra and Dakar. Premiership (Écosse).
+St Johnstone: won 7, lost 8, drew 7 of 22 competitive games this season, 1.59 scored and 1.68 conceded per game. Last five: L-W-L-L-D.
+Aberdeen: won 10, lost 12, drew 4 of 26 competitive games this season, 1.42 scored and 1.38 conceded per game. Last five: W-L-L-D-L.
+Analysis pick: Over 1.5 goals. Estimated probability 85%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Coup d’envoi samedi 26 décembre à 16 h 00 (heure de Douala). Premiership (Écosse).
+St Johnstone : 7 victoires, 7 nuls, 8 défaites en 22 matchs officiels cette saison, 1,59 buts marqués et 1,68 encaissés par match en moyenne. À domicile : 4 victoires en 10 matchs. Sur ses 10 derniers matchs : 10 avec 2 buts ou plus, 9 où les deux équipes ont marqué, 1 sans marquer. Cinq derniers : D 1-2 chez Falkirk (21/11), V 7-2 chez Dundee United (28/11), D 1-4 contre St Mirren (02/12), D 1-5 chez Celtic (05/12), N 2-2 chez Hibernian (19/12).
+Aberdeen : 10 victoires, 4 nuls, 12 défaites en 26 matchs officiels cette saison, 1,42 buts marqués et 1,38 encaissés par match en moyenne. À l'extérieur : 4 victoires en 13 matchs. Sur ses 10 derniers matchs : 7 avec 2 buts ou plus, 4 où les deux équipes ont marqué, 5 sans marquer. Cinq derniers : V 2-0 contre Dundee (28/11), D 1-4 chez Heart of Midlothian (02/12), D 1-2 contre Dundee United (05/12), N 0-0 chez Falkirk (12/12), D 0-3 contre Celtic (20/12).
+Buts attendus par le modèle : 1,78 pour St Johnstone, 1,63 pour Aberdeen. Probabilités : 42 % St Johnstone, 23 % nul, 36 % Aberdeen.
+Cotes relevées (DraftKings, via ESPN) : St Johnstone 2,40, nul 3,50, Aberdeen 2,80, plus de 2,5 : 1,71, moins : 2,05.
+Marchés comparés : Plus de 1,5 but dans le match 85 % (constaté sur les 10 derniers matchs : 85 %) ; Les deux équipes marquent 67 % (constaté sur les 10 derniers matchs : 65 %) ; Plus de 2,5 buts dans le match 60 % (constaté sur les 10 derniers matchs : 75 %).
+Choix de l'analyse : Plus de 1,5 but dans le match. Probabilité estimée 85 %, confiance élevée. Cote non fournie par la source pour ce pari. Le pari porte sur le temps réglementaire (90 minutes et arrêts de jeu), sans prolongation ni tirs au but.
+Raisonnement : les deux équipes pèsent ensemble 3,41 buts attendus, et 17 de leurs 20 derniers matchs ont eu au moins 2 buts. Il suffit de 2 buts, peu importe qui marque.
+Principal risque : Un match fermé : 3 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
+Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-26 16:00
+competition: Championship
+equipe1: Cardiff City
+equipe2: Millwall
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+pronostic_ar: أكثر من 1.5 هدف
+cote:
+bookmaker: 1xbet
+proba: 47-22-31
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Kick-off Saturday 26 December at 16:00 in Douala and Lagos, 15:00 in Accra and Dakar. Championship.
+Cardiff City: won 8, lost 9, drew 7 of 24 competitive games this season, 1.83 scored and 1.88 conceded per game. Last five: L-W-D-W-W.
+Millwall: won 7, lost 11, drew 7 of 25 competitive games this season, 1.28 scored and 1.52 conceded per game. Last five: L-W-D-D-D.
+Analysis pick: Over 1.5 goals. Estimated probability 85%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Coup d’envoi samedi 26 décembre à 16 h 00 (heure de Douala). Championship.
+Cardiff City : 8 victoires, 7 nuls, 9 défaites en 24 matchs officiels cette saison, 1,83 buts marqués et 1,88 encaissés par match en moyenne. À domicile : 7 victoires en 13 matchs. Sur ses 10 derniers matchs : 10 avec 2 buts ou plus, 7 où les deux équipes ont marqué, 3 sans marquer. Cinq derniers : D 0-3 chez Swansea City (29/11), V 3-2 contre Lincoln City (05/12), N 1-1 chez West Bromwich Albion (08/12), V 4-1 contre Southampton (12/12), V 4-1 chez Bristol City (19/12).
+Millwall : 7 victoires, 7 nuls, 11 défaites en 25 matchs officiels cette saison, 1,28 buts marqués et 1,52 encaissés par match en moyenne. À l'extérieur : 4 victoires en 13 matchs. Sur ses 10 derniers matchs : 8 avec 2 buts ou plus, 6 où les deux équipes ont marqué, 4 sans marquer. Cinq derniers : D 0-1 contre Burnley (28/11), V 2-1 chez Watford (05/12), N 2-2 contre Sheffield United (08/12), N 1-1 chez Wolverhampton Wanderers (12/12), N 1-1 contre Charlton Athletic (19/12).
+Buts attendus par le modèle : 1,90 pour Cardiff City, 1,50 pour Millwall. Probabilités : 47 % Cardiff City, 22 % nul, 31 % Millwall.
+Cotes relevées (DraftKings, via ESPN) : Cardiff City 2,05, nul 4,00, Millwall 3,15, plus de 3,5 : 2,00, moins : 1,77.
+Marchés comparés : Plus de 1,5 but dans le match 85 % (constaté sur les 10 derniers matchs : 90 %) ; Les deux équipes marquent 66 % (constaté sur les 10 derniers matchs : 65 %) ; Plus de 2,5 buts dans le match 66 % (constaté sur les 10 derniers matchs : 75 %).
+Choix de l'analyse : Plus de 1,5 but dans le match. Probabilité estimée 85 %, confiance élevée. Cote non fournie par la source pour ce pari. Le pari porte sur le temps réglementaire (90 minutes et arrêts de jeu), sans prolongation ni tirs au but.
+Raisonnement : les deux équipes pèsent ensemble 3,40 buts attendus, et 18 de leurs 20 derniers matchs ont eu au moins 2 buts. Il suffit de 2 buts, peu importe qui marque.
+Principal risque : Un match fermé : 2 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
+Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-26 18:30
+competition: LNB Élite (France)
+sport: basket
+equipe1: Paris Basketball
+equipe2: Saint Quentin
+pronostic: Victoire de Paris Basketball
+pronostic_en: Paris Basketball to win
+pronostic_es: Gana Paris Basketball
+pronostic_ar: فوز Paris Basketball
+cote:
+bookmaker: 1xbet
+proba: 75-25
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Start Saturday 26 December at 18:30 in Douala and Lagos, 17:30 in Accra and Dakar. LNB Élite (France).
+Paris Basketball: won 22, lost 10 of 32 competitive games this season, 92.59 scored and 88.06 conceded per game. Last five: W-L-L-W-L.
+Saint Quentin: won 9, lost 21 of 30 competitive games this season, 86.07 scored and 91.50 conceded per game. Last five: L-L-L-W-L.
+Analysis pick: Paris Basketball to win. Estimated probability 75%. No odds supplied by the source for this bet.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Début du match samedi 26 décembre à 18 h 30 (heure de Douala). LNB Élite (France).
+Paris Basketball : 22 victoires et 10 défaites, 92,6 points marqués et 88,1 encaissés par match. À domicile : 10 victoires en 15 matchs. Sur ses 10 derniers matchs : 7 victoires, 90,1 points marqués et 82,8 encaissés en moyenne. Cinq derniers : V 108-89 chez ASVEL Villeurbanne (13/12), D 64-71 contre Olympiacos (15/12), D 83-100 chez Baskonia Vitoria (18/12), V 97-68 contre Dijon (20/12), D 94-103 chez Olimpia Milano (23/12).
+Saint Quentin : 9 victoires et 21 défaites, 86,1 points marqués et 91,5 encaissés par match. À l'extérieur : 4 victoires en 15 matchs. Sur ses 10 derniers matchs : 2 victoires, 86,1 points marqués et 95,6 encaissés en moyenne. Cinq derniers : D 75-81 contre Cholet (14/11), D 89-104 chez Chalon/Saone (21/11), D 77-113 contre Nanterre (05/12), V 95-94 chez Nancy (12/12), D 94-99 chez Boulazac (19/12).
+Score attendu par le modèle : 94-85 (écart 7,9 points pour Paris Basketball, total 178 points).
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Victoire de Paris Basketball 75 % ; Victoire de Saint Quentin 25 %.
+Choix de l'analyse : Victoire de Paris Basketball. Probabilité estimée 75 %, confiance intermédiaire. Cote non fournie par la source pour ce pari.
+Raisonnement : Paris Basketball a un meilleur bilan (22-10 contre 9-21) et un meilleur écart moyen (4,5 points par match contre -5,4), avec l'avantage du terrain.
+Principal risque : Un relâchement de Paris Basketball, qui a perdu 3 de ses 10 derniers matchs.
+Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-26 20:00
+competition: Lega A (Italie)
+sport: basket
+equipe1: Virtus Bologna
+equipe2: Derthona Basket Tortona
+pronostic: Victoire de Virtus Bologna
+pronostic_en: Virtus Bologna to win
+pronostic_es: Gana Virtus Bologna
+pronostic_ar: فوز Virtus Bologna
+cote:
+bookmaker: 1xbet
+proba: 75-25
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Start Saturday 26 December at 20:00 in Douala and Lagos, 19:00 in Accra and Dakar. Lega A (Italie).
+Virtus Bologna: won 21, lost 11 of 32 competitive games this season, 92.81 scored and 88.03 conceded per game. Last five: W-W-W-W-W.
+Derthona Basket Tortona: won 9, lost 15 of 24 competitive games this season, 84.71 scored and 88.50 conceded per game. Last five: W-L-L-W-L.
+Analysis pick: Virtus Bologna to win. Estimated probability 75%. No odds supplied by the source for this bet.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Début du match samedi 26 décembre à 20 h 00 (heure de Douala). Lega A (Italie).
+Virtus Bologna : 21 victoires et 11 défaites, 92,8 points marqués et 88,0 encaissés par match. À domicile : 11 victoires en 16 matchs. Sur ses 10 derniers matchs : 9 victoires, 102,0 points marqués et 89,1 encaissés en moyenne. Cinq derniers : V 90-78 contre Amici Pallacanestro Udinese (13/12), V 96-83 contre ASVEL Villeurbanne (15/12), V 106-97 chez Barcelona (18/12), V 107-78 chez Pallacanestro Reggiana (20/12), V 113-105 contre Real Madrid (22/12).
+Derthona Basket Tortona : 9 victoires et 15 défaites, 84,7 points marqués et 88,5 encaissés par match. À l'extérieur : 2 victoires en 11 matchs. Sur ses 10 derniers matchs : 4 victoires, 87,0 points marqués et 89,7 encaissés en moyenne. Cinq derniers : V 95-81 chez Le Mans (08/12), D 86-89 chez Dolomiti Energia Trento (12/12), D 86-104 contre Aris Bsa (15/12), V 93-91 contre Scafati (19/12), D 79-81 chez San Pablo Burgos (22/12).
+Score attendu par le modèle : 94-86 (écart 7,1 points pour Virtus Bologna, total 180 points).
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Victoire de Virtus Bologna 75 % ; Victoire de Derthona Basket Tortona 25 %.
+Choix de l'analyse : Victoire de Virtus Bologna. Probabilité estimée 75 %, confiance intermédiaire. Cote non fournie par la source pour ce pari.
+Raisonnement : Virtus Bologna a un meilleur bilan (21-11 contre 9-15) et un meilleur écart moyen (4,8 points par match contre -3,8), avec l'avantage du terrain.
+Principal risque : Un relâchement de Virtus Bologna, qui a perdu 1 de ses 10 derniers matchs.
+Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-26 14:30
+competition: KHL
+sport: hockey
+equipe1: Lokomotiv Yaroslavl
+equipe2: Spartak Moscow
+pronostic: Moins de 5,5 buts dans le match (prolongation incluse)
+pronostic_en: Under 5.5 goals (incl. overtime)
+pronostic_es: Menos de 5,5 goles (prórroga incluida)
+pronostic_ar: أقل من 5.5 هدف (شاملاً الوقت الإضافي)
+cote:
+bookmaker: 1xbet
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Start Saturday 26 December at 14:30 in Douala and Lagos, 13:30 in Accra and Dakar. KHL.
+Lokomotiv Yaroslavl: won 25, lost 12 of 37 competitive games this season, 2.76 scored and 1.73 conceded per game. Last five: L-W-W-W-L.
+Spartak Moscow: won 20, lost 19 of 39 competitive games this season, 2.54 scored and 2.26 conceded per game. Last five: W-W-L-W-L.
+Analysis pick: Under 5.5 goals (incl. overtime). Estimated probability 69%. No odds supplied by the source for this bet.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Début du match samedi 26 décembre à 14 h 30 (heure de Douala). KHL.
+Lokomotiv Yaroslavl : 25 victoires et 12 défaites (prolongations comprises) en 37 matchs, 2,76 buts marqués et 1,73 encaissés par match. À domicile : 11 victoires en 17 matchs. Sur ses 10 derniers matchs : 6 victoires, 2 allé(s) en prolongation. Cinq derniers : D 3-5 contre Severstal Cherepovets (04/12), V 4-2 chez Shanghai Dragons (15/12), V 3-1 chez HC Sochi (17/12), V 4-0 chez Torpedo Nizhny Novgorod (19/12), D 2-3 contre CSKA Moscow (24/12).
+Spartak Moscow : 20 victoires et 19 défaites (prolongations comprises) en 39 matchs, 2,54 buts marqués et 2,26 encaissés par match. À l'extérieur : 14 victoires en 21 matchs. Sur ses 10 derniers matchs : 5 victoires, 0 allé(s) en prolongation. Cinq derniers : V 5-2 chez Barys Astana (06/12), V 2-1 chez Dynamo Moscow (15/12), D 0-3 chez Shanghai Dragons (17/12), V 3-1 chez Shanghai Dragons (19/12), D 1-2 contre Dynamo Moscow (22/12).
+Buts attendus par le modèle : 2,59 pour Lokomotiv Yaroslavl, 1,99 pour Spartak Moscow. Probabilité d'égalité après 60 minutes : 19 %.
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Moins de 5,5 buts dans le match (prolongation incluse) 69 % (constaté sur les 10 derniers matchs : 70 %) ; Victoire de Lokomotiv Yaroslavl (prolongation incluse) 60 % ; Victoire de Spartak Moscow (prolongation incluse) 40 %.
+Choix de l'analyse : Moins de 5,5 buts dans le match (prolongation incluse). Probabilité estimée 69 %, confiance intermédiaire. Cote non fournie par la source pour ce pari.
+Raisonnement : le modèle attend 4,58 buts pour une ligne à 5,5, et 70 % des 20 derniers matchs des deux équipes sont allés dans ce sens.
+Principal risque : Un match fermé ou un but dans une cage vide change le total en fin de rencontre.
+Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-26 14:00
+competition: KHL
+sport: hockey
+equipe1: Lada Togliatti
+equipe2: Torpedo Nizhny Novgorod
+pronostic: Moins de 5,5 buts dans le match (prolongation incluse)
+pronostic_en: Under 5.5 goals (incl. overtime)
+pronostic_es: Menos de 5,5 goles (prórroga incluida)
+pronostic_ar: أقل من 5.5 هدف (شاملاً الوقت الإضافي)
+cote:
+bookmaker: 1xbet
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Start Saturday 26 December at 14:00 in Douala and Lagos, 13:00 in Accra and Dakar. KHL.
+Lada Togliatti: won 7, lost 31 of 38 competitive games this season, 1.55 scored and 3.29 conceded per game. Last five: L-L-L-L-L.
+Torpedo Nizhny Novgorod: won 23, lost 14 of 37 competitive games this season, 2.68 scored and 2.14 conceded per game. Last five: W-W-W-L-W.
+Analysis pick: Under 5.5 goals (incl. overtime). Estimated probability 66%. No odds supplied by the source for this bet.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Début du match samedi 26 décembre à 14 h 00 (heure de Douala). KHL.
+Lada Togliatti : 7 victoires et 31 défaites (prolongations comprises) en 38 matchs, 1,55 buts marqués et 3,29 encaissés par match. À domicile : 4 victoires en 20 matchs. Sur ses 10 derniers matchs : 1 victoire, 0 allé(s) en prolongation. Cinq derniers : D 2-3 contre CSKA Moscow (06/12), D 1-3 chez Torpedo Nizhny Novgorod (15/12), D 2-4 contre Severstal Cherepovets (18/12), D 2-3 contre Neftekhimik Nizhnekamsk (20/12), D 1-3 contre Avtomobilist Yekaterinburg (24/12).
+Torpedo Nizhny Novgorod : 23 victoires et 14 défaites (prolongations comprises) en 37 matchs, 2,68 buts marqués et 2,14 encaissés par match. À l'extérieur : 9 victoires en 15 matchs. Sur ses 10 derniers matchs : 7 victoires, 0 allé(s) en prolongation. Cinq derniers : V 2-1 contre Admiral Vladivostok (04/12), V 3-1 contre Lada Togliatti (15/12), V 3-0 contre CSKA Moscow (17/12), D 0-4 contre Lokomotiv Yaroslavl (19/12), V 6-4 contre SKA St. Petersburg (22/12).
+Buts attendus par le modèle : 1,88 pour Lada Togliatti, 2,88 pour Torpedo Nizhny Novgorod. Probabilité d'égalité après 60 minutes : 17 %.
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Moins de 5,5 buts dans le match (prolongation incluse) 66 % (constaté sur les 10 derniers matchs : 70 %) ; Victoire de Torpedo Nizhny Novgorod (prolongation incluse) 65 % ; Plus de 5,5 buts dans le match (prolongation incluse) 34 % (constaté sur les 10 derniers matchs : 30 %).
+Choix de l'analyse : Moins de 5,5 buts dans le match (prolongation incluse). Probabilité estimée 66 %, confiance spéculative. Cote non fournie par la source pour ce pari.
+Raisonnement : le modèle attend 4,76 buts pour une ligne à 5,5, et 70 % des 20 derniers matchs des deux équipes sont allés dans ce sens.
+Principal risque : Un match fermé ou un but dans une cage vide change le total en fin de rencontre.
+Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.

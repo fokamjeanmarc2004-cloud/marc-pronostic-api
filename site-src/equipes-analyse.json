@@ -7,12 +7,26 @@
    "f": "cba-zhejiang-golden-bulls"
   }
  ],
+ "basket|Paris Basketball|Saint Quentin|2026-12-26": [
+  {
+   "f": "el-paris-basketball"
+  },
+  null
+ ],
  "basket|Shanghai Sharks|Sichuan Blue Whales|2026-12-23": [
   {
    "f": "cba-shanghai-sharks"
   },
   {
    "f": "cba-sichuan-blue-whales"
+  }
+ ],
+ "basket|Virtus Bologna|Derthona Basket Tortona|2026-12-26": [
+  {
+   "f": "el-virtus-bologna"
+  },
+  {
+   "f": "ec-derthona-basket-tortona"
   }
  ],
  "foot|Ajman Club|Al Wasl|2026-12-23": [
@@ -67,12 +81,28 @@
    "f": "khl-hc-sochi"
   }
  ],
+ "hockey|Lada Togliatti|Torpedo Nizhny Novgorod|2026-12-26": [
+  {
+   "f": "khl-lada-togliatti"
+  },
+  {
+   "f": "khl-torpedo-nizhny-novgorod"
+  }
+ ],
  "hockey|Lokomotiv Yaroslavl|CSKA Moscow|2026-12-24": [
   {
    "f": "khl-lokomotiv-yaroslavl"
   },
   {
    "f": "khl-cska-moscow"
+  }
+ ],
+ "hockey|Lokomotiv Yaroslavl|Spartak Moscow|2026-12-26": [
+  {
+   "f": "khl-lokomotiv-yaroslavl"
+  },
+  {
+   "f": "khl-spartak-moscow"
   }
  ]
 }
