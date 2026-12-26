@@ -224,6 +224,10 @@
    "match": "US Touarga – CR Khemis Zemamra",
    "sport": "foot"
   },
+  "s4922881": {
+   "match": "Maghreb Tétouan – AS Far Rabat",
+   "sport": "foot"
+  },
   "s4928634": {
    "match": "Sol – Stella Adjame",
    "sport": "foot"
@@ -270,6 +274,14 @@
   },
   "s4931861": {
    "match": "Gorée – Guédiawaye Fc",
+   "sport": "foot"
+  },
+  "s4932251": {
+   "match": "ASC Diambars – Dakar SC",
+   "sport": "foot"
+  },
+  "s4932252": {
+   "match": "Essamaye FC – ASC HLM",
    "sport": "foot"
   }
  },
