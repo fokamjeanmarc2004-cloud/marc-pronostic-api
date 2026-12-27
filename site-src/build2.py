@@ -7104,9 +7104,7 @@ def _slugify(t):
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
 
 def load_matchs():
-    if not os.path.exists(MATCHS_FILE):
-        open(MATCHS_FILE, "w", encoding="utf-8").write(MATCHS_TEMPLATE)
-        return []
+    if not os.path.exists(MATCHS_FILE): return []   # la garde ci-dessous arrete alors la fabrication
     out = []
     for block in re.split(r"^\s*---\s*$", open(MATCHS_FILE, encoding="utf-8").read(), flags=re.M):
         lines = [l for l in block.splitlines() if l.strip() and not l.lstrip().startswith("#")]
@@ -7133,6 +7131,9 @@ def load_matchs():
     return out
 
 MATCHS = load_matchs()
+# Phase 1 (25/12/2026) : si des matchs ou des resultats ont disparu, la fabrication s'arrete ici (voir garde_donnees.py)
+import garde_donnees
+garde_donnees.verifier(MATCHS)
 try:  # logos des equipes + id ESPN du match (score en direct) : voir team_logos.py
     import team_logos; team_logos.attach(MATCHS)
 except Exception as _e:
@@ -12686,3 +12687,4 @@ _ndates = dates_pages.dater_plan(os.path.join(OUT, "sitemap.xml"), exclues=_chan
 print(f"  plan du site : {_ndates} pages avec leur vraie date de modification")
 if _change: print("  ATTENTION : texte modifie sans nouvelle date (python dates_pages.py --enregistrer AAAA-MM-JJ) : " + ", ".join(_change))
 if _absentes: print("  ATTENTION : pages datees mais absentes du site : " + ", ".join(_absentes))
+garde_donnees.terminer(OUT, MATCHS, len({_f for _f in written if _f.endswith(".html")}))
