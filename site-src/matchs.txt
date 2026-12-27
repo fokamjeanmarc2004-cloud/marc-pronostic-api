@@ -11427,6 +11427,7 @@ pronostic_en: Over 1.5 goals
 pronostic_es: Más de 1,5 goles
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 30-28-42
 score: 1-2
 analyse_en: Kick-off Saturday 26 December: 21:00 in Douala and Lagos, 20:00 in London, Accra and Dakar.
@@ -11434,11 +11435,13 @@ Manchester City are 2nd with 32 goals scored in 16 games (2.0 per game), recent 
 Two goals or more is the most likely scenario.
 My pick: Over 1.5 goals. Bigger odds: Over 2.5 goals.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Newcastle United 1-2 Manchester City. Prediction won ✅.
 analyse: Début du match samedi 26 décembre : 21 h à Douala et Lagos, 20 h à Londres, Accra et Dakar.
 Manchester City est 2e avec 32 buts marqués en 16 matchs (2,0 par match), forme récente V-V-N-D-N. Newcastle a marqué 25 buts et en a encaissé 21, forme récente N-V-D-V-V. ESPN place la ligne de buts à 3,5, signe d'un match ouvert, avec City léger favori (-115).
 Au moins 2 buts est le scénario le plus probable.
 Mon choix : Plus de 1,5 but dans le match. Option plus grosse cote : plus de 2,5 buts.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Newcastle 1-2 Manchester City. Pronostic gagné ✅.
 ---
 date: 2026-12-26 02:00
 competition: NBA
