@@ -1532,6 +1532,7 @@ _I = {"home": _svgi("home"), "codes": _svgi("codes"), "prono": _svgi("prono"), "
       "tpi": _svgi("tpi"), "guide": _svgi("guide"), "res": _svgi("res"), "shop": _svgi("shop"), "vip": _svgi("vip")}
 SHOP_SLUG = {"fr": "livres.html", "en": "shop.html", "es": "tienda.html", "ar": "boutique-ar.html"}
 CODES_SLUG = {"fr": "codes-promo.html", "en": "bookmaker-promo-codes.html", "es": "codigos-promocionales-casas.html", "ar": "codes-promo-ar.html"}
+TPI_MENU = True    # False : la rubrique Total Pair/Impair quitte les menus, les pieds de page et les pages qui y menent ; ses 4 adresses restent en ligne
 NAV_L = {
   "fr": {"title": "Menu", "items": [("accueil", _I["home"], "Accueil", "index.html"), ("codes", _I["codes"], "Codes promo", "codes-promo.html"),
          ("analyses", _I["prono"], "Pronostics", "pronostics.html"), ("comps", _I["comps"], "Compétitions", "competitions.html"), ("cote2", _I["cote2"], "Côte de 2", "cote-de-2.html"),
@@ -1550,6 +1551,9 @@ NAV_L = {
          ("tpi", _I["tpi"], "زوجي/فردي", "total-pair-impair-ar.html"), ("resultats", _I["res"], "النتائج", "resultats-ar.html"),
          ("livres", _I["shop"], "المتجر", "boutique-ar.html"), ("vip", _I["vip"], "VIP", "vip-ar.html")]},
 }
+
+if not TPI_MENU:
+    for _d in NAV_L.values(): _d["items"] = [_x for _x in _d["items"] if _x[0] != "tpi"]
 
 def burger_html():
     return '<button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>'
@@ -3448,7 +3452,7 @@ def apropos_page():
 <h2>Ce que tu trouves sur ce site</h2>
 <ul>
 <li><a href="index.html" style="color:var(--gold);font-weight:700">Les codes promo</a> de {len(BOOKMAKERS)} bookmakers, avec le bonus par pays.</li>
-<li><a href="cote-de-2.html" style="color:var(--gold);font-weight:700">Le coupon Côte de 2</a> du jour et le <a href="total-pair-impair.html" style="color:var(--gold);font-weight:700">Total Pair/Impair</a>.</li>
+<li><a href="cote-de-2.html" style="color:var(--gold);font-weight:700">Le coupon Côte de 2</a> du jour{' et le <a href="total-pair-impair.html" style="color:var(--gold);font-weight:700">Total Pair/Impair</a>' if TPI_MENU else ''}.</li>
 <li><a href="resultats.html" style="color:var(--gold);font-weight:700">Les résultats</a> : preuves de coupons gagnants payés.</li>
 <li><a href="paris-sportifs-cameroun.html" style="color:var(--gold);font-weight:700">Les guides par pays</a> : Cameroun, Côte d'Ivoire, Sénégal, RDC, Bénin, Mali, Togo, Burkina.</li>
 <li><a href="vip.html" style="color:var(--gold);font-weight:700">L'abonnement VIP</a> pour les pronostics premium.</li>
@@ -4875,7 +4879,7 @@ def footer_html_es():
 <div><h4>Navegación</h4>
 <a href="codigos-promocionales.html">Códigos promo</a>
 <a href="cuota-de-2.html">Cuota de 2</a>
-<a href="total-par-impar.html">Total Par/Impar</a>
+{'<a href="total-par-impar.html">Total Par/Impar</a>' if TPI_MENU else ''}
 <a href="pronosticos.html">Pronósticos</a>
 <a href="calendario.html">Calendario de partidos</a>
 <a href="resultados.html">Resultados</a>
@@ -5518,7 +5522,7 @@ def footer_html_ar():
 <div><h4>التنقّل</h4>
 <a href="promo-codes-ar.html">رموز ترويجية</a>
 <a href="cote-2-ar.html">رهان بضعف 2</a>
-<a href="total-pair-impair-ar.html">إجمالي زوجي/فردي</a>
+{'<a href="total-pair-impair-ar.html">إجمالي زوجي/فردي</a>' if TPI_MENU else ''}
 <a href="pronostics-ar.html">توقعات</a>
 <a href="calendar-ar.html">جدول المباريات</a>
 <a href="resultats-ar.html">النتائج</a>
@@ -5818,60 +5822,143 @@ TPI_COUPONS = [
 ]
 
 TPI_L = {
- "fr":{"eyebrow":"⚽ Coupons du jour","h1a":"Total ","h1b":"Pair / Impair",
-   "sub":"Le coupon Total Pair/Impair du jour. Gratuit pour tous les comptes créés avec le code promo FFN.",
-   "meta_desc":"Coupon Total Pair/Impair gratuit, mis à jour chaque matin par Cousin Marc. Crée ton compte 1xBet ou Melbet avec le code promo FFN pour le débloquer.",
-   "cond_title":"Conditions pour télécharger ce coupon","cond_intro":"Ce coupon est 100% gratuit, mais réservé aux membres de la communauté. Pour pouvoir le jouer :",
-   "steps":["Crée un compte avec le code promo <b>FFN</b> sur Melbet ou 1xBet. <a href='https://youtu.be/EnBk9p_Akvc' rel='nofollow' style='color:var(--gold);font-weight:700;white-space:nowrap'>▶️ Voir comment créer un compte</a>","Recharge ton compte d'au moins <b>3 000 FCFA (environ 5 $)</b> pour l'activation.","Copie le code du coupon ci-dessous et joue-le sur ton appli."],
-   "coupons_title":"Coupons du jour","copy":"📋 Copier le code","register":"🌐 S'inscrire","apk":"📲 APK","tuto":"▶️ Voir le tuto",
-   "cote_label":"Cote","code_word":"Code","min_note":"Dépôt minimum d'activation : 3 000 FCFA (environ 5 $).",
-   "disc":"⚠️ 18+. Aucun coupon n'est garanti à 100%. Joue de façon responsable et mise seulement ce que tu peux te permettre de perdre.",
-   "promo_title":"Inscris-toi avec le bon code","promo_p":"Pour télécharger les coupons, ton compte doit être créé avec le code <b>FFN</b> :"},
- "en":{"eyebrow":"⚽ Coupons of the day","h1a":"Total ","h1b":"Odd / Even",
-   "sub":"The Total Odd/Even coupon of the day. Free for all accounts created with promo code FFN.",
-   "meta_desc":"Free Total Odd/Even coupon, updated every morning by Cousin Marc. Create your 1xBet or Melbet account with promo code FFN to unlock it.",
-   "cond_title":"Conditions to download this coupon","cond_intro":"This coupon is 100% free, but reserved for community members. To play it:",
-   "steps":["Create an account with promo code <b>FFN</b> on Melbet or 1xBet. <a href='https://youtu.be/mb_spbpV_0s' rel='nofollow' style='color:var(--gold);font-weight:700;white-space:nowrap'>▶️ See how to create an account</a>","Top up your account with at least <b>3,000 FCFA (about $5)</b> for activation.","Copy the coupon code below and play it in your app."],
-   "coupons_title":"Today's coupons","copy":"📋 Copy code","register":"🌐 Register","apk":"📲 APK","tuto":"▶️ Watch tutorial",
-   "cote_label":"Odds","code_word":"Code","min_note":"Minimum activation deposit: 3,000 FCFA (about $5).",
-   "disc":"⚠️ 18+. No coupon is 100% guaranteed. Play responsibly and only stake what you can afford to lose.",
-   "promo_title":"Register with the right code","promo_p":"To download the coupons, your account must be created with code <b>FFN</b>:"},
- "es":{"eyebrow":"⚽ Cupones del día","h1a":"Total ","h1b":"Par / Impar",
-   "sub":"El cupón Total Par/Impar del día. Gratis para todas las cuentas creadas con el código promocional FFN.",
-   "meta_desc":"Cupón Total Par/Impar gratis, actualizado cada mañana por Cousin Marc. Crea tu cuenta 1xBet o Melbet con el código promocional FFN para desbloquearlo.",
-   "cond_title":"Condiciones para descargar este cupón","cond_intro":"Este cupón es 100% gratis, pero reservado a los miembros de la comunidad. Para jugarlo:",
-   "steps":["Crea una cuenta con el código promocional <b>FFN</b> en Melbet o 1xBet. <a href='https://youtu.be/EnBk9p_Akvc' rel='nofollow' style='color:var(--gold);font-weight:700;white-space:nowrap'>▶️ Ver cómo crear una cuenta</a>","Recarga tu cuenta con al menos <b>3 000 FCFA (unos 5 $)</b> para la activación.","Copia el código del cupón abajo y juégalo en tu app."],
-   "coupons_title":"Cupones del día","copy":"📋 Copiar código","register":"🌐 Registrarse","apk":"📲 APK","tuto":"▶️ Ver tutorial",
-   "cote_label":"Cuota","code_word":"Código","min_note":"Depósito mínimo de activación: 3 000 FCFA (unos 5 $).",
-   "disc":"⚠️ Solo +18. Ningún cupón está garantizado al 100%. Juega con responsabilidad y apuesta solo lo que puedas permitirte perder.",
-   "promo_title":"Regístrate con el código correcto","promo_p":"Para descargar los cupones, tu cuenta debe crearse con el código <b>FFN</b>:"},
- "ar":{"eyebrow":"⚽ قسائم اليوم","h1a":"إجمالي ","h1b":"زوجي / فردي",
-   "sub":"قسيمة إجمالي زوجي/فردي لهذا اليوم. مجانية لكل الحسابات المُنشأة بالرمز الترويجي FFN.",
-   "meta_desc":"قسيمة إجمالي زوجي/فردي مجانية، تُحدَّث كل صباح من طرف Cousin Marc. أنشئ حسابك على 1xBet أو Melbet بالرمز الترويجي FFN لفتحها.",
-   "cond_title":"شروط تحميل هذه القسيمة","cond_intro":"هذه القسيمة مجانية 100%، لكنها مخصّصة لأعضاء المجتمع. لتتمكّن من لعبها:",
-   "steps":["أنشئ حسابًا بالرمز الترويجي <b>FFN</b> على Melbet أو 1xBet. <a href='https://youtu.be/EnBk9p_Akvc' rel='nofollow' style='color:var(--gold);font-weight:700;white-space:nowrap'>▶️ شاهد كيفية إنشاء حساب</a>","اشحن حسابك بما لا يقل عن <b>3000 فرنك (حوالي 5$)</b> للتفعيل.","انسخ رمز القسيمة أدناه والعبها في تطبيقك."],
-   "coupons_title":"قسائم اليوم","copy":"📋 نسخ الرمز","register":"🌐 التسجيل","apk":"📲 APK","tuto":"▶️ شاهد الشرح",
-   "cote_label":"الاحتمال","code_word":"الرمز","min_note":"الحد الأدنى للإيداع للتفعيل: 3000 فرنك (حوالي 5$).",
-   "disc":"⚠️ للبالغين فقط. لا قسيمة مضمونة 100%. العب بمسؤولية وراهن فقط بما يمكنك تحمّل خسارته.",
-   "promo_title":"سجّل بالرمز الصحيح","promo_p":"لتحميل القسائم، يجب إنشاء حسابك بالرمز <b>FFN</b>:"},
+ "fr":{"eyebrow":"⚽ Pari sur les buts",
+   "h1a":"Total ",
+   "h1b":"Pair / Impair",
+   "etat":"Aucun coupon disponible aujourd'hui.",
+   "live":"Le coupon du jour est en ligne, juste après la vidéo.",
+   "titre":"Total Pair/Impair : comment marche ce pari | Cousin Marc",
+   "meta_desc":"Total Pair/Impair : comment marche ce pari sur le nombre de buts, avec un exemple. Un coupon gratuit s'affiche ici seulement le jour de ses matchs.",
+   "wait":"Aucun coupon Total Pair/Impair n'est disponible aujourd'hui.",
+   "next":"Ne joue pas un ancien coupon : ses matchs sont terminés. Quand il y a un coupon, il s'affiche ici le jour de ses matchs.",
+   "ok":"Coupon du {d}. Vérifie la date et l'heure des matchs sur la photo : un match commencé ne se joue plus.",
+   "what_t":"C'est quoi, le Total Pair/Impair ?",
+   "what_p":"Tu paries sur le nombre total de buts du match : pair (0, 2, 4…) ou impair (1, 3, 5…). Le 0-0 compte comme pair. Exemple : 2-1 fait 3 buts, donc « Impair » gagne.",
+   "else_t":"À voir aussi",
+   "liens":[["pronostics.html", "Voir mes analyses"], ["cote-de-2.html", "Côte de 2"]],
+   "guide":["guide-paris-sportifs.html#pair-impair", "Tous les paris expliqués"],
+   "cond_title":"Pour jouer ce coupon",
+   "cond_intro":"Le coupon est gratuit. Voici comment le jouer :",
+   "steps":["Pas encore de compte chez le bookmaker de ce coupon ? Crée-le avec le code promo <b>FFN</b>. <a href='https://youtu.be/EnBk9p_Akvc' rel='nofollow' style='color:var(--gold);font-weight:700;white-space:nowrap'>▶️ Voir comment créer un compte</a> Déjà un compte ? Garde-le : un seul par personne.", "Recopie dans ton appli le code écrit sur la photo du coupon. S'il n'y en a pas, refais les mêmes choix.", "Choisis ta mise : seulement ce que tu peux te permettre de perdre."],
+   "coupons_title":"Coupons du jour",
+   "register":"🌐 S'inscrire",
+   "apk":"📲 APK",
+   "tuto":"▶️ Voir le tuto",
+   "disc":"⚠️ Aucun coupon n'est garanti : tu peux perdre ta mise. Joue de façon responsable et mise seulement ce que tu peux te permettre de perdre.",
+   "promo_title":"Inscris-toi avec le bon code",
+   "promo_p":"Choisis ton bookmaker : le code à écrire à l'inscription est à côté de son nom."},
+ "en":{"eyebrow":"⚽ Goals market",
+   "h1a":"Total ",
+   "h1b":"Odd / Even",
+   "etat":"No coupon available today.",
+   "live":"Today's coupon is up, just below the video.",
+   "titre":"Total Odd/Even: how this bet works | Cousin Marc",
+   "meta_desc":"Total Odd/Even: how this bet on the number of goals works, with an example. A free coupon appears here only on the day of its matches.",
+   "wait":"No Total Odd/Even coupon is available today.",
+   "next":"Don't play an old coupon: its matches are over. When there is a coupon, it appears here on the day of its matches.",
+   "ok":"Coupon for {d}. Check the date and kick-off times on the photo: once a match has started, it is too late.",
+   "what_t":"What is Total Odd/Even?",
+   "what_p":"You bet on the total number of goals in the match: even (0, 2, 4…) or odd (1, 3, 5…). A 0-0 counts as even. Example: 2-1 makes 3 goals, so \"Odd\" wins.",
+   "else_t":"See also",
+   "liens":[["predictions.html", "See my predictions"], ["odds-of-2.html", "Odds of 2"]],
+   "guide":None,
+   "cond_title":"To play this coupon",
+   "cond_intro":"The coupon is free. Here is how to play it:",
+   "steps":["No account yet with this coupon's bookmaker? Create one with promo code <b>FFN</b>. <a href='https://youtu.be/mb_spbpV_0s' rel='nofollow' style='color:var(--gold);font-weight:700;white-space:nowrap'>▶️ See how to create an account</a> Already have one? Keep it: one account per person.", "Type the code written on the coupon photo into your app. If there is none, make the same selections.", "Choose your stake: only what you can afford to lose."],
+   "coupons_title":"Today's coupons",
+   "register":"🌐 Register",
+   "apk":"📲 APK",
+   "tuto":"▶️ Watch tutorial",
+   "disc":"⚠️ No coupon is guaranteed: you can lose your stake. Play responsibly and only stake what you can afford to lose.",
+   "promo_title":"Register with the right code",
+   "promo_p":"Choose your bookmaker: the code to enter when you register is next to its name."},
+ "es":{"eyebrow":"⚽ Apuesta a los goles",
+   "h1a":"Total ",
+   "h1b":"Par / Impar",
+   "etat":"Hoy no hay ningún cupón disponible.",
+   "live":"El cupón de hoy está justo debajo del vídeo.",
+   "titre":"Total Par/Impar: cómo funciona esta apuesta | Cousin Marc",
+   "meta_desc":"Total Par/Impar: cómo funciona esta apuesta al número de goles, con un ejemplo. Un cupón gratis aparece aquí solo el día de sus partidos.",
+   "wait":"Hoy no hay ningún cupón Total Par/Impar disponible.",
+   "next":"No juegues un cupón antiguo: sus partidos ya terminaron. Cuando hay un cupón, aparece aquí el día de sus partidos.",
+   "ok":"Cupón del {d}. Comprueba la fecha y la hora de los partidos en la foto: si ya empezaron, es tarde.",
+   "what_t":"¿Qué es el Total Par/Impar?",
+   "what_p":"Apuestas al número total de goles del partido: par (0, 2, 4…) o impar (1, 3, 5…). El 0-0 cuenta como par. Ejemplo: 2-1 son 3 goles, así que «Impar» gana.",
+   "else_t":"Ver también",
+   "liens":[["pronosticos.html", "Ver mis pronósticos"], ["cuota-de-2.html", "Cuota de 2"]],
+   "guide":None,
+   "cond_title":"Para jugar este cupón",
+   "cond_intro":"El cupón es gratis. Así se juega:",
+   "steps":["¿Aún no tienes cuenta en la casa de este cupón? Créala con el código promocional <b>FFN</b>. <a href='https://youtu.be/EnBk9p_Akvc' rel='nofollow' style='color:var(--gold);font-weight:700;white-space:nowrap'>▶️ Ver cómo crear una cuenta</a> ¿Ya tienes una? Quédate con ella: una sola por persona.", "Escribe en tu app el código que aparece en la foto del cupón. Si no hay ninguno, haz las mismas selecciones.", "Elige cuánto apostar: solo lo que puedas permitirte perder."],
+   "coupons_title":"Cupones del día",
+   "register":"🌐 Registrarse",
+   "apk":"📲 APK",
+   "tuto":"▶️ Ver tutorial",
+   "disc":"⚠️ Solo +18. Ningún cupón está garantizado: puedes perder lo que apuestas. Juega con responsabilidad y apuesta solo lo que puedas permitirte perder.",
+   "promo_title":"Regístrate con el código correcto",
+   "promo_p":"Elige tu casa de apuestas: el código que debes escribir al registrarte está junto a su nombre."},
+ "ar":{"eyebrow":"⚽ رهان على عدد الأهداف",
+   "h1a":"إجمالي ",
+   "h1b":"زوجي / فردي",
+   "etat":"لا توجد قسيمة متاحة اليوم.",
+   "live":"قسيمة اليوم متاحة، بعد الفيديو مباشرة.",
+   "titre":"إجمالي زوجي/فردي: كيف يعمل هذا الرهان | Cousin Marc",
+   "meta_desc":"إجمالي زوجي/فردي: كيف يعمل هذا الرهان على عدد الأهداف، مع مثال. لا تظهر القسيمة المجانية هنا إلا في يوم مبارياتها.",
+   "wait":"لا توجد قسيمة إجمالي زوجي/فردي متاحة اليوم.",
+   "next":"لا تلعب قسيمة قديمة: مبارياتها انتهت. عندما تتوفر قسيمة، تظهر هنا في يوم مبارياتها.",
+   "ok":"قسيمة يوم {d}. تحقّق من تاريخ المباريات وتوقيتها في الصورة: إذا بدأت فقد فات الأوان.",
+   "what_t":"ما هو رهان إجمالي زوجي/فردي؟",
+   "what_p":"تراهن على مجموع أهداف المباراة: زوجي (0، 2، 4…) أو فردي (1، 3، 5…). النتيجة 0-0 تُحسب زوجية. مثال: 2-1 تعني 3 أهداف، إذن يربح رهان «فردي».",
+   "else_t":"شاهد أيضًا",
+   "liens":[["pronostics-ar.html", "شاهد توقعاتي"], ["cote-2-ar.html", "رهان بضعف 2"]],
+   "guide":None,
+   "cond_title":"للعب هذه القسيمة",
+   "cond_intro":"القسيمة مجانية. إليك طريقة لعبها:",
+   "steps":["ليس لديك حساب بعد لدى موقع هذه القسيمة؟ أنشئه بالرمز الترويجي <b>FFN</b>. <a href='https://youtu.be/EnBk9p_Akvc' rel='nofollow' style='color:var(--gold);font-weight:700;white-space:nowrap'>▶️ شاهد كيفية إنشاء حساب</a> لديك حساب؟ احتفظ به: حساب واحد لكل شخص.", "اكتب في تطبيقك الرمز الموجود على صورة القسيمة. إن لم يكن هناك رمز، فاختر التوقعات نفسها.", "اختر مبلغ رهانك: فقط ما يمكنك تحمّل خسارته."],
+   "coupons_title":"قسائم اليوم",
+   "register":"🌐 التسجيل",
+   "apk":"📲 APK",
+   "tuto":"▶️ شاهد الشرح",
+   "disc":"⚠️ للبالغين فقط. لا قسيمة مضمونة: يمكن أن تخسر رهانك. العب بمسؤولية وراهن فقط بما يمكنك تحمّل خسارته.",
+   "promo_title":"سجّل بالرمز الصحيح",
+   "promo_p":"اختر موقع المراهنة: الرمز الذي تكتبه عند التسجيل مكتوب بجانب اسمه."},
 }
 
 GH_BASE = "https://raw.githubusercontent.com/fokamjeanmarc2004-cloud/marc-pronostic-api/main"
 
+# Phase 1 (25/12/2026) : la page est ecrite SANS coupon. C'est son etat normal, valable aussi sans JavaScript, hors ligne ou si GitHub
+# ne repond pas. Le bot date chaque photo « tpi 1xbet » / « tpi melbet » dans promo/coupons-du-jour.json (date et version exacte).
+# Le coupon, ses conditions et ses boutons ne sortent des <template> que si cette date est celle du jour (heure du Cameroun)
+# et si la photo de cette version s'est chargee. A minuit, tout disparait.
+# L'heure vient de la reponse de GitHub (en-tete Expires = son heure + 5 minutes) : un telephone mal regle ne montre pas le coupon d'hier.
+# Sans coupon affiche, la page revérifie toutes les 5 minutes et au retour du reseau ; un coupon affiche n'est plus retire avant minuit.
+# Pendant la verification, puis si GitHub ne repond pas : ne pas affirmer qu'il n'y a pas de coupon
+TPI_ETATS = {
+ "fr": ('Recherche du coupon du jour…', 'Impossible de vérifier le coupon du jour. Vérifie ta connexion, puis recharge la page.'),
+ "en": ("Checking for today's coupon…", "Today's coupon can't be checked. Check your connection, then reload the page."),
+ "es": ('Buscando el cupón de hoy…', 'No se puede comprobar el cupón de hoy. Revisa tu conexión y recarga la página.'),
+ "ar": ('جارٍ البحث عن قسيمة اليوم…', 'تعذّر التحقق من قسيمة اليوم. تحقّق من اتصالك ثم أعد تحميل الصفحة.'),
+}
+TPI_JS = r"""(function(){var x=document.querySelector('.tpibox');if(!x)return;var dec=0,OK=x.getAttribute('data-ok'),z=x.querySelector('.tpi-zone'),at=x.querySelector('.c2-attente'),et=document.querySelector('.tpi-etat'),non=et.textContent,gen=0,vu=0,jr='';function dire(k){var s=k?et.getAttribute('data-'+k):non;if(et.textContent!==s)et.textContent=s;at.hidden=!!k}if(!window.fetch||!('content' in document.createElement('template')))return dire('err');function jour(){return new Date(Date.now()+dec+3600000).toISOString().slice(0,10)}function verifier(){var g=++gen,mis=false,n=0;if(!vu||!z.hidden)dire('chk');vu=Date.now();jr=jour();z.textContent='';z.hidden=true;fetch(x.getAttribute('data-src')+'?t='+vu,{cache:'no-store'}).then(function(r){if(g!==gen)return;var m=Date.now(),s=Date.parse(r.headers.get('expires')||'')-300000-m;if(Math.abs(s)<3e10&&m-vu<60000)dec=Math.abs(s)>120000?s:0;jr=jour();return r.ok?r.json():r.status===404?{}:Promise.reject()}).then(function(d){if(g!==gen)return;[].forEach.call(x.querySelectorAll('template[data-f]'),function(t){var f=t.getAttribute('data-f'),c=(d[f]||{})[jr];if(!/^[0-9a-f]{40}$/.test(c||''))return;n++;var place=document.createElement('div'),carte=document.importNode(t.content,true),im=carte.querySelector('img');z.appendChild(place);im.onload=function(){if(g!==gen||!im.naturalWidth||jr!==jour())return;if(!mis){mis=true;z.hidden=false;dire('oui');z.insertBefore(document.importNode(x.querySelector('template[data-cond]').content,true),z.firstChild)}carte.querySelector('.c2-date').textContent=OK.replace('{d}',jr.split('-').reverse().join('/'));place.appendChild(carte)};im.onerror=function(){if(g===gen&&!--n&&!mis)dire('err')};im.src=x.getAttribute('data-raw')+'/'+c+'/'+f});if(!n)dire('')}).catch(function(){if(g===gen)dire('err')})}function garde(){if(document.visibilityState!=='hidden'&&(jr!==jour()||z.hidden&&Date.now()-vu>300000))verifier()}setInterval(garde,5000);window.addEventListener('online',function(){if(z.hidden)verifier()});document.addEventListener('visibilitychange',garde);window.addEventListener('pageshow',function(e){if(e.persisted)garde()});verifier()})();"""
+
 def _tpi_coupon_cards(L, lang):
-    imgmap={"1xbet":f"{GH_BASE}/tpi-1xbet.jpg","melbet":f"{GH_BASE}/tpi-melbet.jpg"}
-    out=""
+    steps="".join(f"<li>{x}</li>" for x in L["steps"])
+    out=f"""<template style="display:none" data-cond><div style="background:rgba(242,181,68,.12);border:1.5px solid #F2B544;border-radius:16px;padding:22px;margin-top:18px">
+<h3 style="margin:0 0 4px">{L["cond_title"]}</h3>
+<p style="margin-top:8px">{L["cond_intro"]}</p>
+<ol class="steps">{steps}</ol>
+</div></template>"""
     for c in TPI_COUPONS:
         color=BRAND.get("code-promo-"+c["brand"],"#f2851f")
-        img=imgmap.get(c["brand"]) or c["img"]
         btns=f'<a class="cta" href="{c["site"]}" rel="sponsored nofollow">{L["register"]}</a>'
         if c["apk"]: btns+=f'<a class="cta alt" href="{c["apk"]}" rel="sponsored nofollow">{L["apk"]}</a>'
         if c["tuto"]: btns+=f'<a class="cta alt" href="{c["tuto"]}" rel="nofollow">{L["tuto"]}</a>'
-        out+=f'''<div style="margin-top:22px;border:1.5px solid {color};border-radius:16px;padding:16px;background:var(--pitch)">
+        out+=f"""<template style="display:none" data-f="tpi-{c["brand"]}.jpg"><div style="margin-top:22px;border:1.5px solid {color};border-radius:16px;padding:16px;background:var(--pitch)">
 <div translate="no" style="color:{color};font-size:18px;font-weight:800;text-align:center;margin-bottom:12px">{c["book"]}</div>
-<img src="{img}" data-gh="{img}" alt="{c["book"]} {L["coupons_title"]}" class="couponimg" style="border-radius:10px">
+<p class="c2-date" style="text-align:center"></p>
+<img alt="{c["book"]} {L["coupons_title"]}" class="couponimg" style="border-radius:10px">
 <div class="btnrow" style="margin-top:14px">{btns}</div>
-</div>'''
+</div></template>"""
     return out
 
 def tpi_page(lang):
@@ -5884,27 +5971,29 @@ def tpi_page(lang):
     footmap={"fr":footer_html(),"en":footer_html_en(),"es":footer_html_es(),"ar":footer_html_ar()}
     relmap={"fr":related_block(""),"en":related_block_en(""),"es":related_block_es(""),"ar":related_block_ar("")}
     alternates=(f"{BASE}/{TPI_SLUG['fr']}",f"{BASE}/{TPI_SLUG['en']}",f"{BASE}/{TPI_SLUG['es']}",f"{BASE}/{TPI_SLUG['ar']}")
-    steps="".join(f"<li>{x}</li>" for x in L["steps"])
-    return head(
-        f'Coupon {L["h1a"]}{L["h1b"]} Gratuit 2026 (Code promo FFN) | Cousin Marc' if lang=="fr" else f'{L["h1a"]}{L["h1b"]} Free Coupon 2026 (Promo Code FFN) | Cousin Marc' if lang=="en" else f'Cupón {L["h1a"]}{L["h1b"]} Gratis 2026 (Código FFN) | Cousin Marc' if lang=="es" else f'قسيمة {L["h1a"]}{L["h1b"]} مجانية 2026 (كود FFN) | Cousin Marc',
-        L["meta_desc"], canonical, nav=navmap[lang], lang=lang, alternates=alternates) + f"""
+    liens="".join(f'<a class="cta{" alt" if k else ""}" href="{u}">{t}</a>' for k,(u,t) in enumerate(L["liens"]))
+    guide=f'<p><a href="{L["guide"][0]}" style="color:var(--gold);font-weight:700">→ {L["guide"][1]}</a></p>' if L["guide"] else ""
+    return head(L["titre"], L["meta_desc"], canonical, nav=navmap[lang], lang=lang, alternates=alternates) + f"""
 <header class="hero" style="padding:30px 0 20px"><div class="wrap">
 <p class="eyebrow">{L["eyebrow"]}</p>
 <h1>{L["h1a"]}<span class="hl">{L["h1b"]}</span></h1>
-<p class="sub">{L["sub"]}</p>
+<p class="sub tpi-etat" role="status" data-chk="{html.escape(TPI_ETATS[lang][0], quote=True)}" data-err="{html.escape(TPI_ETATS[lang][1], quote=True)}" data-oui="{html.escape(L["live"], quote=True)}">{L["etat"]}</p>
 </div></header>
 <main class="wrap">
-<section style="border-bottom:none;padding-top:24px">
-<div style="background:rgba(242,181,68,.12);border:1.5px solid #F2B544;border-radius:16px;padding:22px">
-<h2 style="margin-bottom:4px"><span class="num">✅</span> {L["cond_title"]}</h2>
-<p style="margin-top:8px">{L["cond_intro"]}</p>
-<ol class="steps">{steps}</ol>
-<p style="margin-top:10px;color:var(--gold);font-weight:700">{L["min_note"]}</p>
-</div>
-</section>
-<section style="padding-top:10px">
-<h2><span class="num">🎟️</span> {L["coupons_title"]}</h2>
+<section style="padding-top:24px">
+<div class="tpibox" data-src="{GH_BASE}/promo/coupons-du-jour.json" data-raw="{GH_BASE.rsplit('/', 1)[0]}" data-ok="{html.escape(L["ok"], quote=True)}">
+<p class="c2-attente"><b>{L["wait"]}</b>{L["next"]}</p>
+<div class="tpi-zone" hidden></div>
 {_tpi_coupon_cards(L, lang)}
+</div><script>{TPI_JS}</script>
+</section>
+<section>
+<h2><span class="num">●</span> {L["what_t"]}</h2>
+<p>{L["what_p"]}</p>
+{guide}</section>
+<section>
+<h2><span class="num">●</span> {L["else_t"]}</h2>
+<div class="btnrow" style="justify-content:flex-start">{liens}</div>
 </section>
 <section>
 <h2><span class="num">●</span> {L["promo_title"]}</h2>
@@ -6744,7 +6833,7 @@ def country_hub_page(c):
 <p>Je publie chaque jour un coupon gratuit et mes analyses sur Telegram et WhatsApp.</p>
 <div class="btnrow" style="justify-content:flex-start">
 <a class="cta" href="cote-de-2.html">⚽ Coupon Côte de 2</a>
-<a class="cta alt" href="total-pair-impair.html">🎟️ Total Pair/Impair</a>
+{'<a class="cta alt" href="total-pair-impair.html">🎟️ Total Pair/Impair</a>' if TPI_MENU else ''}
 </div>
 </section>
 <section>
@@ -9430,8 +9519,8 @@ def _guide_cards(items):
         if ex: out += f'<div class="gex"><b>Exemple :</b> {ex}</div>'
         if win or lose:
             out += '<ul class="gwl">' + (f'<li>✅ <b>Gagné si</b> {win}</li>' if win else "") + (f'<li>❌ <b>Perdu si</b> {lose}</li>' if lose else "") + '</ul>'
-        if link and (link in written or link in _GUIDE_CORE):
-            lab = {"cote-de-2.html": "Voir mon coupon du jour →", "codes-promo.html": "Voir tous les codes promo →"}.get(link, "Voir mes pronostics de ce type →")
+        if link and (link in written or link in _GUIDE_CORE) and (TPI_MENU or link != TPI_SLUG["fr"]):
+            lab = {"cote-de-2.html": "Voir mon coupon du jour →", "codes-promo.html": "Voir tous les codes promo →", "total-pair-impair.html": "Voir la page Total Pair/Impair →"}.get(link, "Voir mes pronostics de ce type →")
             out += f'<a class="gmore" href="{link}">{lab}</a>'
         out += '</article>'
     return out
@@ -11260,7 +11349,7 @@ MANIFEST = {
     {"src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png"}
   ]
 }
-SW_JS = ("importScripts('https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js');\n" if ONESIGNAL_APP_ID else "") + """const V='cm-v2';
+SW_JS = ("importScripts('https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.sw.js');\n" if ONESIGNAL_APP_ID else "") + """const V='cm-v3';
 self.addEventListener('install',e=>{self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{const r=e.request;const u=new URL(r.url);if(r.method!=='GET'||u.origin!==location.origin)return;
