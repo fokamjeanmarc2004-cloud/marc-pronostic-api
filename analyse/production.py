@@ -51,6 +51,9 @@ def ecrire_json(p, d, indent=1):
 
 
 # ------------------------------------------------------------------ le site (matchs.txt)
+MATCHS_MIN = 400      # en dessous, le fichier est abime (438 matchs le 25/12/2026) ; le compte exact est fait par site-src/garde_donnees.py
+
+
 class Site:
     """Lecture et modification prudente de site-src/matchs.txt : ajout de blocs a la fin, ajout d'un resultat dans un bloc."""
     def __init__(self, depot):
@@ -151,7 +154,21 @@ class Site:
 
     def texte(self): return "\n---\n".join(self.blocs)
     def change(self): return self.texte() != self.avant
-    def enregistrer(self): ecrire(self.chemin, self.texte(), self.nl)
+    @staticmethod
+    def _totaux(t): return len(re.findall(r"^date:[ \t]*\d{4}-\d\d-\d\d \d\d:\d\d", t, re.M)), len(re.findall(r"^resultat:[ \t]*\S", t, re.M))
+    def controler(self):
+        """Garde (phase 1, 25/12/2026) : un fichier deja abime est refuse des la lecture, avant d'ecrire quoi que ce soit (paris suivis, analyses, bilan)."""
+        n, fiche = self._totaux(self.avant)[0], lire(os.path.join(os.path.dirname(self.chemin), "site", "temoin.json")) or {}
+        mini = max(MATCHS_MIN, int(.97 * (fiche.get("matchs") or 0)))      # 3 % de marge : un retrait voulu ne bloque pas le moteur
+        if n < mini: raise SystemExit(f"PROTECTION : matchs.txt est abime, {n} matchs lus, il en faut au moins {mini}. Rien n'est ecrit.\nVoir ce qui manque : python scripts/restaurer_matchs.py .\nLe remettre : python scripts/restaurer_matchs.py . --ecrire")
+    def enregistrer(self):
+        """Le moteur ajoute, il ne retire jamais. Toutes les lignes d'avant doivent encore etre la, dans le meme ordre
+        (sauf l'heure d'un match reporte et un resultat corrige). Sinon rien n'est ecrit et l'atelier s'arrete en erreur."""
+        n = self._totaux; fixes = lambda t: [l.rstrip() for l in t.split("\n") if l.strip() and not l.startswith(("date:", "resultat:"))]
+        (m0, r0), (m1, r1), suite = n(self.avant), n(self.texte()), iter(fixes(self.texte()))
+        if m1 < m0 or r1 < r0 or not all(l in suite for l in fixes(self.avant)):
+            raise SystemExit(f"PROTECTION : des lignes disparaitraient (matchs {m0} -> {m1}, resultats {r0} -> {r1}). Rien n'est ecrit.")
+        ecrire(self.chemin, self.texte(), self.nl)
 
 
 # ------------------------------------------------------------------ scores finaux
@@ -347,7 +364,7 @@ def main():
             print(f"Passage déjà fait il y a {ecart:.0f} min : rien à refaire."); return 0
     os.environ.setdefault("CM_LIGUES", os.path.join(os.path.dirname(os.path.abspath(__file__)), "ligues-espn.json"))
     net = A.Net(a.cache, a.panne, a.hors_ligne)
-    site = Site(a.depot)
+    site = Site(a.depot); site.controler()
     journal = {"resultats": [], "a_la_main": [], "clos": []}
 
     # 1. resultats des paris termines
