@@ -1,14 +1,14 @@
-# Analyse automatique — passage du 2026-12-27 15:30 (heure de Douala)
+# Analyse automatique — passage du 2026-12-27 18:28 (heure de Douala)
 
-Journée étudiée : du 2026-12-27 06:00 au 2026-12-28 06:00. Prochaine annonce du bot : 16:00. Durée : 47 s.
+Journée étudiée : du 2026-12-27 06:00 au 2026-12-28 06:00. Prochaine annonce du bot : 21:00. Durée : 17 s.
 
 | Sport | Matchs trouvés | Étudiés | Nouveaux paris | Analyses sans pari | Déjà sur le site | Diagnostic |
 |---|---|---|---|---|---|---|
-| Football | 100 | 22 | 0 | 20 | 1 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
-| Basket | 161 | 22 | 0 | 22 | 3 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
-| Hockey sur glace | 14 | 6 | 0 | 6 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
+| Football | 99 | 0 | 0 | 0 | 0 | AUCUNE RENCONTRE À ÉTUDIER : matchs déjà commencés, reportés ou hors périmètre. |
+| Basket | 162 | 8 | 0 | 8 | 3 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
+| Hockey sur glace | 14 | 5 | 0 | 5 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
 
-Lectures : {'espn': 65, 's365': 68} ; échecs : aucun.
+Lectures : {'espn': 46, 's365': 9} ; échecs : aucun.
 
 ## Nouveaux paris publiés sur le site
 
@@ -16,9 +16,10 @@ Aucun à ce passage.
 
 ## Résultats validés à ce passage
 
-- ⚽ Anderlecht – Sint-Truidense 2-2 : Plus de 1,5 but dans le match → gagne
-- 🏀 Olympiacos – Mykonos 82-63 : Victoire de Olympiacos → gagne
-- 🏒 Avangard Omsk – Dynamo Moscow 2-1 : Moins de 5,5 buts dans le match (prolongation incluse) → gagne (après prolongation)
+- ⚽ Coventry City – Chelsea 1-3 : Plus de 1,5 but dans le match → gagne
+- ⚽ Al Gharafa – Al-Ahli Doha 1-3 : Plus de 1,5 but dans le match → gagne
+- 🏀 Zhejiang Golden Bulls – Ningbo Rockets 98-79 : Victoire de Zhejiang Golden Bulls → gagne
+- 🏀 Iraklis – Vikos 85-88 : Victoire de Iraklis → perdu
 
 ## Football : matchs reportés ou annulés (écartés)
 
@@ -26,12 +27,8 @@ Aucun à ce passage.
 
 ## Paris en attente de résultat
 
-- 2026-12-27 15:00 · Coventry City – Chelsea : Plus de 1,5 but dans le match
 - 2026-12-27 17:30 · Manchester United – Nottingham Forest : Plus de 1,5 but dans le match
 - 2026-12-28 00:00 · Orlando Magic – Milwaukee Bucks : Victoire de Orlando Magic
 - 2026-12-28 01:00 · New Jersey Devils – Boston Bruins : Victoire de New Jersey Devils (prolongation incluse)
-- 2026-12-27 14:00 · Al Gharafa – Al-Ahli Doha : Plus de 1,5 but dans le match
-- 2026-12-27 13:35 · Zhejiang Golden Bulls – Ningbo Rockets : Victoire de Zhejiang Golden Bulls
-- 2026-12-27 16:00 · Iraklis – Vikos : Victoire de Iraklis
 
-Bilan des paris automatiques validés depuis la mise en service : 19 gagné(s), 2 perdu(s) sur 21.
+Bilan des paris automatiques validés depuis la mise en service : 22 gagné(s), 3 perdu(s) sur 25.
