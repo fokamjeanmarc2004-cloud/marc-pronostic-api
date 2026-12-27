@@ -11774,6 +11774,7 @@ pronostic_es: Más de 1,5 goles
 pronostic_ar: أكثر من 1.5 هدف
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 39-23-38
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Kick-off Sunday 27 December at 17:30 in Douala and Lagos, 16:30 in Accra and Dakar. Premier League.
@@ -11781,6 +11782,7 @@ Manchester United: won 4, lost 12, drew 7 of 23 competitive games this season, 1
 Nottingham Forest: won 4, lost 7, drew 6 of 17 competitive games this season, 1.00 scored and 1.35 conceded per game. Last five: W-D-D-D-W.
 Analysis pick: Over 1.5 goals. Estimated probability 83%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Manchester United 2-0 Nottingham Forest. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Coup d’envoi dimanche 27 décembre à 17 h 30 (heure de Douala). Premier League.
 Manchester United : 4 victoires, 7 nuls, 12 défaites en 23 matchs officiels cette saison, 1,48 buts marqués et 2,13 encaissés par match en moyenne. À domicile : 4 victoires en 11 matchs. Sur ses 10 derniers matchs : 10 avec 2 buts ou plus, 8 où les deux équipes ont marqué, 2 sans marquer. Cinq derniers : D 1-2 chez Newcastle United (02/12), V 3-1 contre Coventry City (05/12), N 1-1 contre RB Leipzig (08/12), D 1-2 chez Crystal Palace (13/12), D 2-3 chez Arsenal (20/12).
@@ -11793,6 +11795,7 @@ Raisonnement : les deux équipes pèsent ensemble 3,25 buts attendus, et 18 de l
 Principal risque : Un match fermé : 2 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
 Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Manchester United 2-0 Nottingham Forest. Pronostic gagné ✅.
 ---
 date: 2026-12-28 00:00
 competition: NBA

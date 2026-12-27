@@ -299,41 +299,22 @@
    "res": "perdu",
    "sc": "85-88",
    "sp": "basket"
-  }
- ],
- "dernier_passage": "2026-12-27T17:28Z",
- "paris": [
+  },
   {
-   "chemin": "soccer/all",
    "comp": "Premier League",
    "cote": null,
-   "douala": "2026-12-27 17:30",
-   "e1": "Manchester United",
-   "e2": "Nottingham Forest",
-   "id": "401879195",
-   "journee": "2026-12-27",
-   "lg": [
-    {
-     "i": "360",
-     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
-    },
-    {
-     "i": "393",
-     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
-    }
-   ],
-   "libelle": "Plus de 1,5 but dans le match",
-   "libelle_en": "Over 1.5 goals",
-   "ligne": null,
-   "match": "Manchester United – Nottingham Forest",
+   "j": "2026-12-27",
+   "m": "Manchester United – Nottingham Forest",
    "p": 0.835,
+   "par": "moteur",
    "pari": "O15",
-   "prepare_a": "2026-12-27 05:30",
-   "slug_ligue": "eng.1",
-   "source": "espn",
-   "sport": "foot",
-   "utc": "2026-12-27T16:30Z"
-  },
+   "res": "gagne",
+   "sc": "2-0",
+   "sp": "foot"
+  }
+ ],
+ "dernier_passage": "2026-12-27T19:30Z",
+ "paris": [
   {
    "chemin": "basketball/nba",
    "comp": "NBA",
