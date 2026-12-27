@@ -215,9 +215,45 @@
    "res": "gagne",
    "sc": "109-104",
    "sp": "basket"
+  },
+  {
+   "comp": "Pro League (Belgique)",
+   "cote": null,
+   "j": "2026-12-27",
+   "m": "Anderlecht – Sint-Truidense",
+   "p": 0.839,
+   "par": "moteur",
+   "pari": "O15",
+   "res": "gagne",
+   "sc": "2-2",
+   "sp": "foot"
+  },
+  {
+   "comp": "Basket League (Grèce)",
+   "cote": null,
+   "j": "2026-12-27",
+   "m": "Olympiacos – Mykonos",
+   "p": 0.749,
+   "par": "moteur",
+   "pari": "1",
+   "res": "gagne",
+   "sc": "82-63",
+   "sp": "basket"
+  },
+  {
+   "comp": "KHL",
+   "cote": null,
+   "j": "2026-12-27",
+   "m": "Avangard Omsk – Dynamo Moscow",
+   "p": 0.654,
+   "par": "moteur",
+   "pari": "TOT-",
+   "res": "gagne",
+   "sc": "2-1",
+   "sp": "hockey"
   }
  ],
- "dernier_passage": "2026-12-27T11:22Z",
+ "dernier_passage": "2026-12-27T14:30Z",
  "paris": [
   {
    "chemin": "soccer/all",
@@ -249,37 +285,6 @@
    "source": "espn",
    "sport": "foot",
    "utc": "2026-12-27T14:00Z"
-  },
-  {
-   "chemin": "soccer/all",
-   "comp": "Pro League (Belgique)",
-   "cote": null,
-   "douala": "2026-12-27 13:30",
-   "e1": "Anderlecht",
-   "e2": "Sint-Truidense",
-   "id": "401878901",
-   "journee": "2026-12-27",
-   "lg": [
-    {
-     "i": "441",
-     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/441.png"
-    },
-    {
-     "i": "936",
-     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/936.png"
-    }
-   ],
-   "libelle": "Plus de 1,5 but dans le match",
-   "libelle_en": "Over 1.5 goals",
-   "ligne": null,
-   "match": "Anderlecht – Sint-Truidense",
-   "p": 0.839,
-   "pari": "O15",
-   "prepare_a": "2026-12-27 05:30",
-   "slug_ligue": "bel.1",
-   "source": "espn",
-   "sport": "foot",
-   "utc": "2026-12-27T12:30Z"
   },
   {
    "chemin": "soccer/all",
@@ -342,62 +347,6 @@
    "source": "espn",
    "sport": "basket",
    "utc": "2026-12-27T23:00Z"
-  },
-  {
-   "chemin": null,
-   "comp": "Basket League (Grèce)",
-   "cote": null,
-   "douala": "2026-12-27 12:00",
-   "e1": "Olympiacos",
-   "e2": "Mykonos",
-   "id": "s4861555",
-   "journee": "2026-12-27",
-   "lg": [
-    {
-     "f": "el-olympiacos"
-    },
-    null
-   ],
-   "libelle": "Victoire de Olympiacos",
-   "libelle_en": "Olympiacos to win",
-   "ligne": null,
-   "match": "Olympiacos – Mykonos",
-   "p": 0.749,
-   "pari": "1",
-   "prepare_a": "2026-12-27 05:30",
-   "slug_ligue": null,
-   "source": "s365",
-   "sport": "basket",
-   "utc": "2026-12-27T11:00Z"
-  },
-  {
-   "chemin": null,
-   "comp": "KHL",
-   "cote": null,
-   "douala": "2026-12-27 12:00",
-   "e1": "Avangard Omsk",
-   "e2": "Dynamo Moscow",
-   "id": "s4931557",
-   "journee": "2026-12-27",
-   "lg": [
-    {
-     "f": "khl-avangard-omsk"
-    },
-    {
-     "f": "khl-dynamo-moscow"
-    }
-   ],
-   "libelle": "Moins de 5,5 buts dans le match (prolongation incluse)",
-   "libelle_en": "Under 5.5 goals (incl. overtime)",
-   "ligne": 5.5,
-   "match": "Avangard Omsk – Dynamo Moscow",
-   "p": 0.654,
-   "pari": "TOT-",
-   "prepare_a": "2026-12-27 05:30",
-   "slug_ligue": null,
-   "source": "s365",
-   "sport": "hockey",
-   "utc": "2026-12-27T11:00Z"
   },
   {
    "chemin": "hockey/nhl",

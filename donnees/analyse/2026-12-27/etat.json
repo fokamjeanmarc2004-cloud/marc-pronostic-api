@@ -44,6 +44,14 @@
    "match": "Anaheim Ducks – Colorado Avalanche",
    "sport": "hockey"
   },
+  "401899472": {
+   "match": "Sampdoria – Hellas Verona",
+   "sport": "foot"
+  },
+  "401899476": {
+   "match": "Cesena – Pisa",
+   "sport": "foot"
+  },
   "401910195": {
    "match": "Houston Rockets – Oklahoma City Thunder",
    "sport": "basket"
@@ -124,8 +132,20 @@
    "match": "Olimpia Milano – Maxima Roma",
    "sport": "basket"
   },
+  "s4810660": {
+   "match": "Pallacanestro Trieste – Dolomiti Energia Trento",
+   "sport": "basket"
+  },
   "s4810661": {
    "match": "Amici Pallacanestro Udinese – Napoli Basket",
+   "sport": "basket"
+  },
+  "s4810662": {
+   "match": "Pallacanestro Varese – Treviso Basket",
+   "sport": "basket"
+  },
+  "s4814666": {
+   "match": "Scafati – Pallacanestro Reggiana",
    "sport": "basket"
   },
   "s4816874": {
@@ -144,6 +164,26 @@
    "match": "San Pablo Burgos – Casademont Zaragoza",
    "sport": "basket"
   },
+  "s4819997": {
+   "match": "MoraBanc Andorra – Forca Lleida",
+   "sport": "basket"
+  },
+  "s4819998": {
+   "match": "Basquet Girona – Valencia Basket",
+   "sport": "basket"
+  },
+  "s4820725": {
+   "match": "Leyma Coruña – Unicaja Málaga",
+   "sport": "basket"
+  },
+  "s4820726": {
+   "match": "Monbus Obradoiro – UCAM Murcia",
+   "sport": "basket"
+  },
+  "s4846361": {
+   "match": "Kk Spartak Subotica – KK Mega Vizura",
+   "sport": "basket"
+  },
   "s4846364": {
    "match": "BC Vienna – Ilirija",
    "sport": "basket"
@@ -152,8 +192,16 @@
    "match": "Boulazac – Nanterre",
    "sport": "basket"
   },
+  "s4846992": {
+   "match": "JL Bourg – Limoges",
+   "sport": "basket"
+  },
   "s4846993": {
    "match": "Gravelines – Pau-orthez",
+   "sport": "basket"
+  },
+  "s4846994": {
+   "match": "Le Mans – Cholet",
    "sport": "basket"
   },
   "s4848646": {
@@ -168,12 +216,32 @@
    "match": "Karela – Heart of Lions",
    "sport": "foot"
   },
+  "s4850754": {
+   "match": "Al Sailiya – Muaither",
+   "sport": "foot"
+  },
+  "s4850755": {
+   "match": "Qatar SC – Umm Salal",
+   "sport": "foot"
+  },
+  "s4851766": {
+   "match": "KK Cedevita Olimpija – HNK Siroki",
+   "sport": "basket"
+  },
   "s4861556": {
    "match": "Peristeri – Aris Bsa",
    "sport": "basket"
   },
   "s4861557": {
    "match": "Maroussi Honda – Kolossos Rhodes",
+   "sport": "basket"
+  },
+  "s4861558": {
+   "match": "PAOK – Panathinaikos",
+   "sport": "basket"
+  },
+  "s4861559": {
+   "match": "ASP Promitheas Patras – AEK",
    "sport": "basket"
   },
   "s4863448": {

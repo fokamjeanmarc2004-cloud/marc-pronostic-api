@@ -11738,6 +11738,7 @@ pronostic_es: Más de 1,5 goles
 pronostic_ar: أكثر من 1.5 هدف
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 47-23-30
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Kick-off Sunday 27 December at 13:30 in Douala and Lagos, 12:30 in Accra and Dakar. Pro League (Belgique).
@@ -11745,6 +11746,7 @@ Anderlecht: won 18, lost 6, drew 3 of 27 competitive games this season, 1.67 sco
 Sint-Truidense: won 9, lost 8, drew 6 of 23 competitive games this season, 1.96 scored and 1.61 conceded per game. Last five: D-W-D-L-W.
 Analysis pick: Over 1.5 goals. Estimated probability 84%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Anderlecht 2-2 Sint-Truidense. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Coup d’envoi dimanche 27 décembre à 13 h 30 (heure de Douala). Pro League (Belgique).
 Anderlecht : 18 victoires, 3 nuls, 6 défaites en 27 matchs officiels cette saison, 1,67 buts marqués et 0,89 encaissés par match en moyenne. À domicile : 10 victoires en 13 matchs. Sur ses 10 derniers matchs : 8 avec 2 buts ou plus, 4 où les deux équipes ont marqué, 1 sans marquer. Cinq derniers : V 3-1 chez OFI Crete (26/11), V 1-0 chez Antwerp (29/11), D 1-4 contre TSG Hoffenheim (10/12), V 3-0 contre Royal Charleroi SC (13/12), V 2-0 chez Standard Liege (20/12).
@@ -11757,6 +11759,7 @@ Raisonnement : les deux équipes pèsent ensemble 3,28 buts attendus, et 18 de l
 Principal risque : Un match fermé : 2 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
 Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Anderlecht 2-2 Sint-Truidense. Pronostic gagné ✅.
 ---
 date: 2026-12-27 17:30
 competition: Premier League
@@ -11830,6 +11833,7 @@ pronostic_es: Gana Olympiacos
 pronostic_ar: فوز Olympiacos
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 75-25
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Sunday 27 December at 12:00 in Douala and Lagos, 11:00 in Accra and Dakar. Basket League (Grèce).
@@ -11837,6 +11841,7 @@ Olympiacos: won 28, lost 6 of 34 competitive games this season, 87.41 scored and
 Mykonos: won 11, lost 10 of 21 competitive games this season, 78.90 scored and 80.43 conceded per game. Last five: W-W-L-W-W.
 Analysis pick: Olympiacos to win. Estimated probability 75%. No odds supplied by the source for this bet.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Olympiacos 82-63 Mykonos. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match dimanche 27 décembre à 12 h 00 (heure de Douala). Basket League (Grèce).
 Olympiacos : 28 victoires et 6 défaites, 87,4 points marqués et 77,8 encaissés par match. À domicile : 14 victoires en 17 matchs. Sur ses 10 derniers matchs : 9 victoires, 84,2 points marqués et 72,1 encaissés en moyenne. Cinq derniers : V 76-61 contre PAOK (13/12), V 71-64 chez Paris Basketball (15/12), V 80-71 contre KK Partizan (18/12), V 75-67 chez AEK (20/12), V 94-71 chez Bayern Munich (22/12).
@@ -11849,6 +11854,7 @@ Raisonnement : Olympiacos a un meilleur bilan (28-6 contre 11-10) et un meilleur
 Principal risque : Un relâchement de Olympiacos, qui a perdu 1 de ses 10 derniers matchs.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Olympiacos 82-63 Mykonos. Pronostic gagné ✅.
 ---
 date: 2026-12-27 12:00
 competition: KHL
@@ -11861,12 +11867,14 @@ pronostic_es: Menos de 5,5 goles (prórroga incluida)
 pronostic_ar: أقل من 5.5 هدف (شاملاً الوقت الإضافي)
 cote:
 bookmaker: 1xbet
+resultat: gagne
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Sunday 27 December at 12:00 in Douala and Lagos, 11:00 in Accra and Dakar. KHL.
 Avangard Omsk: won 22, lost 15 of 37 competitive games this season, 2.51 scored and 2.35 conceded per game. Last five: W-L-L-L-W.
 Dynamo Moscow: won 22, lost 17 of 39 competitive games this season, 2.33 scored and 2.21 conceded per game. Last five: W-L-W-W-W.
 Analysis pick: Under 5.5 goals (incl. overtime). Estimated probability 65%. No odds supplied by the source for this bet.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Avangard Omsk 2-1 Dynamo Moscow (after overtime). Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match dimanche 27 décembre à 12 h 00 (heure de Douala). KHL.
 Avangard Omsk : 22 victoires et 15 défaites (prolongations comprises) en 37 matchs, 2,51 buts marqués et 2,35 encaissés par match. À domicile : 13 victoires en 19 matchs. Sur ses 10 derniers matchs : 6 victoires, 5 allé(s) en prolongation. Cinq derniers : V 6-3 contre Barys Astana (15/12), D 3-4 contre SKA St. Petersburg (17/12), D 2-3 contre Traktor Chelyabinsk (19/12), D 1-2 chez Severstal Cherepovets (23/12), V 4-1 chez Metallurg Magnitogorsk (25/12).
@@ -11879,6 +11887,7 @@ Raisonnement : le modèle attend 4,78 buts pour une ligne à 5,5, et 70 % des 20
 Principal risque : Un match fermé ou un but dans une cage vide change le total en fin de rencontre.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Avangard Omsk 2-1 Dynamo Moscow (après prolongation). Pronostic gagné ✅.
 ---
 date: 2026-12-28 01:00
 competition: NHL
