@@ -12001,3 +12001,66 @@ Raisonnement : Iraklis a un meilleur bilan (10-11 contre 8-13) et un meilleur é
 Principal risque : Un relâchement de Iraklis, qui a perdu 5 de ses 10 derniers matchs.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-27 20:00
+competition: Premier League
+equipe1: Crystal Palace
+equipe2: Arsenal
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+pronostic_ar: أكثر من 1.5 هدف
+cote:
+bookmaker: 1xbet
+proba: 13-22-65
+score: 1-2
+analyse_en: Kick-off Sunday 27 December: 20:00 in Douala and Lagos, 19:00 in London, Accra and Dakar. Arsenal lead the Premier League with 37 points (11 wins, 4 draws, 1 loss) and have scored 28 goals in 16 games. Crystal Palace are 19th with 12 points and have conceded 38 goals in 16 games, about 2.4 per game. Bookmakers make Arsenal clear favourites (ESPN: ARS -255) with a 2.5 goals line. My pick: Over 1.5 goals, because a leaky Palace defence meets the league leaders. Bigger odds: Arsenal to win and over 1.5 goals. Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi dimanche 27 décembre : 20 h 00 à Douala et Lagos, 19 h 00 à Londres, Accra et Dakar. Arsenal est en tête de la Premier League avec 37 points (11 victoires, 4 nuls, 1 défaite) et 28 buts marqués en 16 matchs. Crystal Palace est 19e avec 12 points et a encaissé 38 buts en 16 matchs, soit environ 2,4 par match. Les bookmakers voient Arsenal grand favori (ESPN : ARS -255) avec une ligne à 2,5 buts. Mon choix : plus de 1,5 but dans le match, car une défense fragile affronte le leader. Option plus grosse cote : Arsenal gagne et plus de 1,5 but. La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-27 21:30
+competition: NBA
+sport: basket
+equipe1: Houston Rockets
+equipe2: Oklahoma City Thunder
+pronostic: Victoire de Houston Rockets
+pronostic_en: Houston Rockets to win
+pronostic_es: Gana Houston Rockets
+pronostic_ar: فوز Houston Rockets
+cote:
+bookmaker: 1xbet
+proba: 78-22
+score: 120-108
+analyse_en: Tip-off Sunday 27 December: 21:30 in Douala and Lagos, 20:30 in Accra and Dakar (3:30 PM in New York). Houston are 22-8 with 14-2 at home and an average of 118.2 points scored against 109.0 conceded (+7.0 per game). Oklahoma City are 17-14 with a 9-9 away record (+1.5 per game). ESPN lists Houston as the favourite (HOU -16.5). My pick: Houston Rockets to win. Bigger odds: Houston to win by 8 points or more. Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Début du match dimanche 27 décembre : 21 h 30 à Douala et Lagos, 20 h 30 à Accra et Dakar (15 h 30 à New York). Houston a un bilan de 22 victoires et 8 défaites, dont 14-2 à domicile, avec 118,2 points marqués et 109,0 encaissés en moyenne (+7,0 par match). Oklahoma City est à 17-14, avec 9-9 à l'extérieur (+1,5 par match). ESPN donne Houston favori (HOU -16,5). Mon choix : victoire de Houston Rockets. Option plus grosse cote : Houston gagne avec 8 points d'écart ou plus. La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-28 00:00
+competition: NBA
+sport: basket
+equipe1: Miami Heat
+equipe2: Charlotte Hornets
+pronostic: Victoire de Miami Heat
+pronostic_en: Miami Heat to win
+pronostic_es: Gana Miami Heat
+pronostic_ar: فوز Miami Heat
+cote:
+bookmaker: 1xbet
+proba: 75-25
+score: 120-110
+analyse_en: Tip-off Monday 28 December: 00:00 in Douala and Lagos, 23:00 on Sunday in Accra and Dakar (6:00 PM in Miami). Miami are 20-11 with 13-4 at home and +4.5 points per game. Charlotte are 12-18 with a 4-9 away record and 105.0 points scored per game. ESPN lists Miami as the favourite (MIA -9.5). My pick: Miami Heat to win. Bigger odds: Miami -5.5 handicap. Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Début du match lundi 28 décembre : 0 h 00 à Douala et Lagos, 23 h 00 dimanche à Accra et Dakar (18 h 00 à Miami). Miami a un bilan de 20-11, dont 13-4 à domicile, et un écart de +4,5 points par match. Charlotte est à 12-18, avec 4-9 à l'extérieur et 105,0 points marqués par match. ESPN donne Miami favori (MIA -9,5). Mon choix : victoire de Miami Heat. Option plus grosse cote : Miami avec handicap -5,5. La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-28 01:00
+competition: NBA
+sport: basket
+equipe1: San Antonio Spurs
+equipe2: Atlanta Hawks
+pronostic: Victoire de San Antonio Spurs
+pronostic_en: San Antonio Spurs to win
+pronostic_es: Gana San Antonio Spurs
+pronostic_ar: فوز San Antonio Spurs
+cote:
+bookmaker: 1xbet
+proba: 77-23
+score: 118-108
+analyse_en: Tip-off Monday 28 December: 01:00 in Douala and Lagos, 00:00 in Accra and Dakar (7:00 PM in New York). San Antonio have the best record in the league at 27-6, with 12-4 at home and +10.5 points per game (114.9 scored, 105.2 conceded). Atlanta are 18-12 with +3.0 per game and a 10-5 away record. ESPN lists San Antonio as the favourite (SA -5.5). My pick: San Antonio Spurs to win. Bigger odds: San Antonio -3.5 handicap. Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Début du match lundi 28 décembre : 1 h 00 à Douala et Lagos, 0 h 00 à Accra et Dakar (19 h 00 à New York). San Antonio a le meilleur bilan de la ligue avec 27 victoires pour 6 défaites, dont 12-4 à domicile, et un écart de +10,5 points par match (114,9 marqués, 105,2 encaissés). Atlanta est à 18-12 avec +3,0 par match et 10-5 à l'extérieur. ESPN donne San Antonio favori (SA -5,5). Mon choix : victoire de San Antonio Spurs. Option plus grosse cote : San Antonio avec handicap -3,5. La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
