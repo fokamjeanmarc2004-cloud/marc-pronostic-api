@@ -1,24 +1,20 @@
-# Analyse automatique — passage du 2026-12-27 05:30 (heure de Douala)
+# Analyse automatique — passage du 2026-12-27 12:22 (heure de Douala)
 
-Journée étudiée : du 2026-12-27 06:00 au 2026-12-28 06:00. Prochaine annonce du bot : 06:00. Durée : 79 s.
+Journée étudiée : du 2026-12-27 06:00 au 2026-12-28 06:00. Prochaine annonce du bot : 13:00. Durée : 65 s.
 
 | Sport | Matchs trouvés | Étudiés | Nouveaux paris | Analyses sans pari | Déjà sur le site | Diagnostic |
 |---|---|---|---|---|---|---|
-| Football | 99 | 40 | 3 | 37 | 0 | SÉLECTION : 3 pari(s) conseillé(s). |
+| Football | 99 | 40 | 1 | 38 | 0 | SÉLECTION : 1 pari(s) conseillé(s). |
 | Basket | 162 | 22 | 2 | 20 | 0 | SÉLECTION : 2 pari(s) conseillé(s). |
-| Hockey sur glace | 14 | 10 | 2 | 8 | 0 | SÉLECTION : 2 pari(s) conseillé(s). |
+| Hockey sur glace | 14 | 7 | 0 | 7 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
 
-Lectures : {'espn': 90, 's365': 96} ; échecs : aucun.
+Lectures : {'espn': 72, 's365': 100} ; échecs : aucun.
 
 ## Nouveaux paris publiés sur le site
 
-- 2026-12-27 15:00 · Coventry City – Chelsea (Premier League) : Plus de 1,5 but dans le match — 87 %, cote non fournie par la source
-- 2026-12-27 13:30 · Anderlecht – Sint-Truidense (Pro League (Belgique)) : Plus de 1,5 but dans le match — 84 %, cote non fournie par la source
-- 2026-12-27 17:30 · Manchester United – Nottingham Forest (Premier League) : Plus de 1,5 but dans le match — 84 %, cote non fournie par la source
-- 2026-12-28 00:00 · Orlando Magic – Milwaukee Bucks (NBA) : Victoire de Orlando Magic — 74 %, cote 1.32
-- 2026-12-27 12:00 · Olympiacos – Mykonos (Basket League (Grèce)) : Victoire de Olympiacos — 75 %, cote non fournie par la source
-- 2026-12-27 12:00 · Avangard Omsk – Dynamo Moscow (KHL) : Moins de 5,5 buts dans le match (prolongation incluse) — 65 %, cote non fournie par la source
-- 2026-12-28 01:00 · New Jersey Devils – Boston Bruins (NHL) : Victoire de New Jersey Devils (prolongation incluse) — 64 %, cote 1.49
+- 2026-12-27 14:00 · Al Gharafa – Al-Ahli Doha (QSL Cup (Qatar)) : Plus de 1,5 but dans le match — 84 %, cote non fournie par la source
+- 2026-12-27 13:35 · Zhejiang Golden Bulls – Ningbo Rockets (CBA (Chine)) : Victoire de Zhejiang Golden Bulls — 87 %, cote non fournie par la source
+- 2026-12-27 16:00 · Iraklis – Vikos (Basket League (Grèce)) : Victoire de Iraklis — 75 %, cote non fournie par la source
 
 ## Résultats validés à ce passage
 
@@ -37,5 +33,8 @@ Aucun.
 - 2026-12-27 12:00 · Olympiacos – Mykonos : Victoire de Olympiacos
 - 2026-12-27 12:00 · Avangard Omsk – Dynamo Moscow : Moins de 5,5 buts dans le match (prolongation incluse)
 - 2026-12-28 01:00 · New Jersey Devils – Boston Bruins : Victoire de New Jersey Devils (prolongation incluse)
+- 2026-12-27 14:00 · Al Gharafa – Al-Ahli Doha : Plus de 1,5 but dans le match
+- 2026-12-27 13:35 · Zhejiang Golden Bulls – Ningbo Rockets : Victoire de Zhejiang Golden Bulls
+- 2026-12-27 16:00 · Iraklis – Vikos : Victoire de Iraklis
 
 Bilan des paris automatiques validés depuis la mise en service : 16 gagné(s), 2 perdu(s) sur 18.

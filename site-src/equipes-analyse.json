@@ -1,4 +1,10 @@
 {
+ "basket|Iraklis|Vikos|2026-12-27": [
+  {
+   "f": "fec-iraklis"
+  },
+  null
+ ],
  "basket|Ningbo Rockets|Zhejiang Golden Bulls|2026-12-23": [
   {
    "f": "cba-ningbo-rockets"
@@ -33,6 +39,14 @@
   },
   {
    "f": "ec-derthona-basket-tortona"
+  }
+ ],
+ "basket|Zhejiang Golden Bulls|Ningbo Rockets|2026-12-27": [
+  {
+   "f": "cba-zhejiang-golden-bulls"
+  },
+  {
+   "f": "cba-ningbo-rockets"
   }
  ],
  "foot|Ajman Club|Al Wasl|2026-12-23": [

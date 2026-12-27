@@ -120,8 +120,16 @@
    "match": "Roma Basketball – Pallacanestro Cantù",
    "sport": "basket"
   },
+  "s4810659": {
+   "match": "Olimpia Milano – Maxima Roma",
+   "sport": "basket"
+  },
   "s4810661": {
    "match": "Amici Pallacanestro Udinese – Napoli Basket",
+   "sport": "basket"
+  },
+  "s4816874": {
+   "match": "UNICS Kazan – CSKA Moscow",
    "sport": "basket"
   },
   "s4819993": {
@@ -130,6 +138,22 @@
   },
   "s4819994": {
    "match": "Baskonia Vitoria – Breogán",
+   "sport": "basket"
+  },
+  "s4819996": {
+   "match": "San Pablo Burgos – Casademont Zaragoza",
+   "sport": "basket"
+  },
+  "s4846364": {
+   "match": "BC Vienna – Ilirija",
+   "sport": "basket"
+  },
+  "s4846991": {
+   "match": "Boulazac – Nanterre",
+   "sport": "basket"
+  },
+  "s4846993": {
+   "match": "Gravelines – Pau-orthez",
    "sport": "basket"
   },
   "s4848646": {
@@ -148,6 +172,10 @@
    "match": "Peristeri – Aris Bsa",
    "sport": "basket"
   },
+  "s4861557": {
+   "match": "Maroussi Honda – Kolossos Rhodes",
+   "sport": "basket"
+  },
   "s4863448": {
    "match": "Shanghai Sharks – Xinjiang Flying Tigers",
    "sport": "basket"
@@ -158,6 +186,10 @@
   },
   "s4863450": {
    "match": "Shenzhen Leopards – Nanjing Monkey King",
+   "sport": "basket"
+  },
+  "s4866163": {
+   "match": "As Karditsas – Lefkadas",
    "sport": "basket"
   },
   "s4876928": {
@@ -171,6 +203,10 @@
   "s4876930": {
    "match": "Dynamo Douala – Canon Yaounde",
    "sport": "foot"
+  },
+  "s4877557": {
+   "match": "BC Slovan Bratislava – Crvena Zvezda",
+   "sport": "basket"
   },
   "s4891802": {
    "match": "Hearts of Oak – Ashanti Gold",
@@ -190,6 +226,10 @@
   },
   "s4922886": {
    "match": "Wydad AC – Hassania Agadir",
+   "sport": "foot"
+  },
+  "s4922887": {
+   "match": "El Jadida – RSB Berkane",
    "sport": "foot"
   },
   "s4922968": {
@@ -214,6 +254,10 @@
   },
   "s4928638": {
    "match": "Tchologo – Bouaké Fc",
+   "sport": "foot"
+  },
+  "s4928639": {
+   "match": "Yamoussoukro FC – CO Korhogo",
    "sport": "foot"
   },
   "s4929441": {
@@ -407,6 +451,29 @@
    "sport": "basket",
    "utc": "2026-12-27T23:00Z"
   },
+  "s4850757": {
+   "chemin": null,
+   "comp": "QSL Cup (Qatar)",
+   "cote": null,
+   "douala": "2026-12-27 14:00",
+   "e1": "Al Gharafa",
+   "e2": "Al-Ahli Doha",
+   "lg": [
+    null,
+    null
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Al Gharafa – Al-Ahli Doha",
+   "p": 0.843,
+   "pari": "O15",
+   "prepare_a": "2026-12-27 12:22",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "foot",
+   "utc": "2026-12-27T13:00Z"
+  },
   "s4861555": {
    "chemin": null,
    "comp": "Basket League (Grèce)",
@@ -431,6 +498,58 @@
    "source": "s365",
    "sport": "basket",
    "utc": "2026-12-27T11:00Z"
+  },
+  "s4863451": {
+   "chemin": null,
+   "comp": "CBA (Chine)",
+   "cote": null,
+   "douala": "2026-12-27 13:35",
+   "e1": "Zhejiang Golden Bulls",
+   "e2": "Ningbo Rockets",
+   "lg": [
+    {
+     "f": "cba-zhejiang-golden-bulls"
+    },
+    {
+     "f": "cba-ningbo-rockets"
+    }
+   ],
+   "libelle": "Victoire de Zhejiang Golden Bulls",
+   "libelle_en": "Zhejiang Golden Bulls to win",
+   "ligne": null,
+   "match": "Zhejiang Golden Bulls – Ningbo Rockets",
+   "p": 0.872,
+   "pari": "1",
+   "prepare_a": "2026-12-27 12:22",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "basket",
+   "utc": "2026-12-27T12:35Z"
+  },
+  "s4866162": {
+   "chemin": null,
+   "comp": "Basket League (Grèce)",
+   "cote": null,
+   "douala": "2026-12-27 16:00",
+   "e1": "Iraklis",
+   "e2": "Vikos",
+   "lg": [
+    {
+     "f": "fec-iraklis"
+    },
+    null
+   ],
+   "libelle": "Victoire de Iraklis",
+   "libelle_en": "Iraklis to win",
+   "ligne": null,
+   "match": "Iraklis – Vikos",
+   "p": 0.749,
+   "pari": "1",
+   "prepare_a": "2026-12-27 12:22",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "basket",
+   "utc": "2026-12-27T15:00Z"
   },
   "s4931557": {
    "chemin": null,

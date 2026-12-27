@@ -11909,3 +11909,95 @@ Raisonnement : New Jersey Devils a un meilleur bilan (27-12 contre 20-18) et un 
 Principal risque : Au hockey, le gardien titulaire n'est connu qu'au dernier moment et un favori perd souvent : le pari reste incertain ; 3 joueurs annoncés absents côté New Jersey Devils (liste ESPN du jour).
 Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-27 14:00
+competition: QSL Cup (Qatar)
+equipe1: Al Gharafa
+equipe2: Al-Ahli Doha
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+pronostic_ar: أكثر من 1.5 هدف
+cote:
+bookmaker: 1xbet
+proba: 36-23-41
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Kick-off Sunday 27 December at 14:00 in Douala and Lagos, 13:00 in Accra and Dakar. QSL Cup (Qatar).
+Al Gharafa: won 5, lost 14, drew 3 of 22 competitive games this season, 1.41 scored and 2.18 conceded per game. Last five: W-L-L-L-L.
+Al-Ahli Doha: won 3, lost 6, drew 6 of 15 competitive games this season, 1.40 scored and 1.67 conceded per game. Last five: D-D-L-D-L.
+Analysis pick: Over 1.5 goals. Estimated probability 84%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Coup d’envoi dimanche 27 décembre à 14 h 00 (heure de Douala). QSL Cup (Qatar).
+Al Gharafa : 5 victoires, 3 nuls, 14 défaites en 22 matchs officiels cette saison, 1,41 buts marqués et 2,18 encaissés par match en moyenne. À domicile : 4 victoires en 12 matchs. Sur ses 10 derniers matchs : 10 avec 2 buts ou plus, 7 où les deux équipes ont marqué, 1 sans marquer. Cinq derniers : V 2-0 chez Al Sailiya (27/11), D 2-3 chez Shahaniya SC (04/12), D 1-3 contre Al Nassr FC Riyadh (08/12), D 1-2 chez Jazira Abu Dhabi (20/12), D 2-6 chez Lusail Sports Club (21/12).
+Al-Ahli Doha : 3 victoires, 6 nuls, 6 défaites en 15 matchs officiels cette saison, 1,40 buts marqués et 1,67 encaissés par match en moyenne. À l'extérieur : 1 victoire en 6 matchs. Sur ses 10 derniers matchs : 9 avec 2 buts ou plus, 7 où les deux équipes ont marqué, 2 sans marquer. Cinq derniers : N 2-2 chez Al Arabi Doha (06/11), N 1-1 contre Al Shamal (19/11), D 1-2 contre Al Duhail (28/11), N 2-2 contre Al Sadd (03/12), D 0-1 contre Al Waab (20/12).
+Buts attendus par le modèle : 1,59 pour Al Gharafa, 1,72 pour Al-Ahli Doha. Probabilités : 36 % Al Gharafa, 23 % nul, 41 % Al-Ahli Doha.
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Plus de 1,5 but dans le match 84 % (constaté sur les 10 derniers matchs : 95 %) ; Les deux équipes marquent 65 % (constaté sur les 10 derniers matchs : 70 %) ; Plus de 2,5 buts dans le match 64 % (constaté sur les 10 derniers matchs : 75 %).
+Choix de l'analyse : Plus de 1,5 but dans le match. Probabilité estimée 84 %, confiance élevée. Cote non fournie par la source pour ce pari. Le pari porte sur le temps réglementaire (90 minutes et arrêts de jeu), sans prolongation ni tirs au but.
+Raisonnement : les deux équipes pèsent ensemble 3,31 buts attendus, et 19 de leurs 20 derniers matchs ont eu au moins 2 buts. Il suffit de 2 buts, peu importe qui marque.
+Principal risque : Un match fermé : 1 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
+Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-27 13:35
+competition: CBA (Chine)
+sport: basket
+equipe1: Zhejiang Golden Bulls
+equipe2: Ningbo Rockets
+pronostic: Victoire de Zhejiang Golden Bulls
+pronostic_en: Zhejiang Golden Bulls to win
+pronostic_es: Gana Zhejiang Golden Bulls
+pronostic_ar: فوز Zhejiang Golden Bulls
+cote:
+bookmaker: 1xbet
+proba: 87-13
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Start Sunday 27 December at 13:35 in Douala and Lagos, 12:35 in Accra and Dakar. CBA (Chine).
+Zhejiang Golden Bulls: won 15, lost 3 of 18 competitive games this season, 86.83 scored and 76.78 conceded per game. Last five: W-W-W-W-W.
+Ningbo Rockets: won 2, lost 16 of 18 competitive games this season, 80.17 scored and 94.61 conceded per game. Last five: L-W-L-L-W.
+Analysis pick: Zhejiang Golden Bulls to win. Estimated probability 87%. No odds supplied by the source for this bet.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Début du match dimanche 27 décembre à 13 h 35 (heure de Douala). CBA (Chine).
+Zhejiang Golden Bulls : 15 victoires et 3 défaites, 86,8 points marqués et 76,8 encaissés par match. À domicile : 7 victoires en 8 matchs. Sur ses 10 derniers matchs : 10 victoires, 89,4 points marqués et 77,0 encaissés en moyenne. Cinq derniers : V 79-55 chez Guangdong Southern Tigers (17/12), V 89-83 chez Fujian Sturgeons (19/12), V 103-91 contre Shanxi Brave Dragons (21/12), V 75-66 chez Ningbo Rockets (23/12), V 83-66 chez Nanjing Monkey King (25/12).
+Ningbo Rockets : 2 victoires et 16 défaites, 80,2 points marqués et 94,6 encaissés par match. À l'extérieur : 1 victoire en 9 matchs. Sur ses 10 derniers matchs : 2 victoires, 81,0 points marqués et 91,7 encaissés en moyenne. Cinq derniers : D 76-82 chez Shanghai Sharks (16/12), V 85-79 chez Xinjiang Flying Tigers (18/12), D 76-107 chez Qingdao Eagles (20/12), D 66-75 contre Zhejiang Golden Bulls (23/12), V 104-98 contre Jiangsu Dragons (25/12).
+Score attendu par le modèle : 92-77 (écart 11,9 points pour Zhejiang Golden Bulls, total 169 points).
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Victoire de Zhejiang Golden Bulls 87 % ; Victoire de Ningbo Rockets 13 %.
+Choix de l'analyse : Victoire de Zhejiang Golden Bulls. Probabilité estimée 87 %, confiance élevée. Cote non fournie par la source pour ce pari.
+Raisonnement : Zhejiang Golden Bulls a un meilleur bilan (15-3 contre 2-16) et un meilleur écart moyen (10,1 points par match contre -14,4), avec l'avantage du terrain.
+Principal risque : Un relâchement de Zhejiang Golden Bulls, qui a perdu 0 de ses 10 derniers matchs.
+Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-27 16:00
+competition: Basket League (Grèce)
+sport: basket
+equipe1: Iraklis
+equipe2: Vikos
+pronostic: Victoire de Iraklis
+pronostic_en: Iraklis to win
+pronostic_es: Gana Iraklis
+pronostic_ar: فوز Iraklis
+cote:
+bookmaker: 1xbet
+proba: 75-25
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Start Sunday 27 December at 16:00 in Douala and Lagos, 15:00 in Accra and Dakar. Basket League (Grèce).
+Iraklis: won 10, lost 11 of 21 competitive games this season, 84.33 scored and 78.71 conceded per game. Last five: L-L-W-L-L.
+Vikos: won 8, lost 13 of 21 competitive games this season, 79.62 scored and 84.10 conceded per game. Last five: L-L-L-W-L.
+Analysis pick: Iraklis to win. Estimated probability 75%. No odds supplied by the source for this bet.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Début du match dimanche 27 décembre à 16 h 00 (heure de Douala). Basket League (Grèce).
+Iraklis : 10 victoires et 11 défaites, 84,3 points marqués et 78,7 encaissés par match. À domicile : 6 victoires en 11 matchs. Sur ses 10 derniers matchs : 5 victoires, 88,9 points marqués et 82,7 encaissés en moyenne. Cinq derniers : D 82-90 chez Dziki Warszawa (09/12), D 93-100 chez Panathinaikos (13/12), V 98-68 contre Tartu Ülikool (16/12), D 87-92 contre Kolossos Rhodes (19/12), D 71-74 chez Aek Larnaca (23/12).
+Vikos : 8 victoires et 13 défaites, 79,6 points marqués et 84,1 encaissés par match. À l'extérieur : 2 victoires en 9 matchs. Sur ses 10 derniers matchs : 2 victoires, 79,4 points marqués et 88,3 encaissés en moyenne. Cinq derniers : D 93-104 contre Maroussi Honda (15/11), D 83-96 chez Mykonos (22/11), D 71-88 chez Aris Bsa (05/12), V 89-83 contre Lefkadas (13/12), D 84-91 contre Peristeri (19/12).
+Score attendu par le modèle : 87-79 (écart 7,3 points pour Iraklis, total 166 points).
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Victoire de Iraklis 75 % ; Victoire de Vikos 25 %.
+Choix de l'analyse : Victoire de Iraklis. Probabilité estimée 75 %, confiance intermédiaire. Cote non fournie par la source pour ce pari.
+Raisonnement : Iraklis a un meilleur bilan (10-11 contre 8-13) et un meilleur écart moyen (5,6 points par match contre -4,5), avec l'avantage du terrain.
+Principal risque : Un relâchement de Iraklis, qui a perdu 5 de ses 10 derniers matchs.
+Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.

@@ -217,7 +217,7 @@
    "sp": "basket"
   }
  ],
- "dernier_passage": "2026-12-27T04:30Z",
+ "dernier_passage": "2026-12-27T11:22Z",
  "paris": [
   {
    "chemin": "soccer/all",
@@ -429,6 +429,87 @@
    "source": "espn",
    "sport": "hockey",
    "utc": "2026-12-28T00:00Z"
+  },
+  {
+   "chemin": null,
+   "comp": "QSL Cup (Qatar)",
+   "cote": null,
+   "douala": "2026-12-27 14:00",
+   "e1": "Al Gharafa",
+   "e2": "Al-Ahli Doha",
+   "id": "s4850757",
+   "journee": "2026-12-27",
+   "lg": [
+    null,
+    null
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Al Gharafa – Al-Ahli Doha",
+   "p": 0.843,
+   "pari": "O15",
+   "prepare_a": "2026-12-27 12:22",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "foot",
+   "utc": "2026-12-27T13:00Z"
+  },
+  {
+   "chemin": null,
+   "comp": "CBA (Chine)",
+   "cote": null,
+   "douala": "2026-12-27 13:35",
+   "e1": "Zhejiang Golden Bulls",
+   "e2": "Ningbo Rockets",
+   "id": "s4863451",
+   "journee": "2026-12-27",
+   "lg": [
+    {
+     "f": "cba-zhejiang-golden-bulls"
+    },
+    {
+     "f": "cba-ningbo-rockets"
+    }
+   ],
+   "libelle": "Victoire de Zhejiang Golden Bulls",
+   "libelle_en": "Zhejiang Golden Bulls to win",
+   "ligne": null,
+   "match": "Zhejiang Golden Bulls – Ningbo Rockets",
+   "p": 0.872,
+   "pari": "1",
+   "prepare_a": "2026-12-27 12:22",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "basket",
+   "utc": "2026-12-27T12:35Z"
+  },
+  {
+   "chemin": null,
+   "comp": "Basket League (Grèce)",
+   "cote": null,
+   "douala": "2026-12-27 16:00",
+   "e1": "Iraklis",
+   "e2": "Vikos",
+   "id": "s4866162",
+   "journee": "2026-12-27",
+   "lg": [
+    {
+     "f": "fec-iraklis"
+    },
+    null
+   ],
+   "libelle": "Victoire de Iraklis",
+   "libelle_en": "Iraklis to win",
+   "ligne": null,
+   "match": "Iraklis – Vikos",
+   "p": 0.749,
+   "pari": "1",
+   "prepare_a": "2026-12-27 12:22",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "basket",
+   "utc": "2026-12-27T15:00Z"
   }
  ]
 }
