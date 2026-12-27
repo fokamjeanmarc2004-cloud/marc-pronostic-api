@@ -11694,3 +11694,215 @@ Principal risque : Un match fermé ou un but dans une cage vide change le total 
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
 Score final : Lada Togliatti 3-2 Torpedo Nizhny Novgorod. Pronostic gagné ✅.
+---
+date: 2026-12-27 15:00
+competition: Premier League
+equipe1: Coventry City
+equipe2: Chelsea
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+pronostic_ar: أكثر من 1.5 هدف
+cote:
+bookmaker: 1xbet
+proba: 32-22-46
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Kick-off Sunday 27 December at 15:00 in Douala and Lagos, 14:00 in Accra and Dakar. Premier League.
+Coventry City: won 6, lost 11, drew 1 of 18 competitive games this season, 1.22 scored and 2.17 conceded per game. Last five: L-W-L-L-D.
+Chelsea: won 9, lost 7, drew 3 of 19 competitive games this season, 2.05 scored and 1.74 conceded per game. Last five: L-W-W-D-L.
+Analysis pick: Over 1.5 goals. Estimated probability 87%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Coup d’envoi dimanche 27 décembre à 15 h 00 (heure de Douala). Premier League.
+Coventry City : 6 victoires, 1 nul, 11 défaites en 18 matchs officiels cette saison, 1,22 buts marqués et 2,17 encaissés par match en moyenne. À domicile : 4 victoires en 9 matchs. Sur ses 10 derniers matchs : 9 avec 2 buts ou plus, 6 où les deux équipes ont marqué, 3 sans marquer. Cinq derniers : D 0-3 chez Leeds United (28/11), V 2-0 contre Ipswich Town (01/12), D 1-3 chez Manchester United (05/12), D 0-6 contre Aston Villa (13/12), N 1-1 chez AFC Bournemouth (19/12).
+Chelsea : 9 victoires, 3 nuls, 7 défaites en 19 matchs officiels cette saison, 2,05 buts marqués et 1,74 encaissés par match en moyenne. À l'extérieur : 2 victoires en 8 matchs. Sur ses 10 derniers matchs : 9 avec 2 buts ou plus, 5 où les deux équipes ont marqué, 3 sans marquer. Cinq derniers : D 2-3 chez Nottingham Forest (27/11), V 2-1 contre Crystal Palace (02/12), V 3-0 contre Liverpool (05/12), N 3-3 chez Manchester City (12/12), D 0-2 contre Aston Villa (21/12).
+Buts attendus par le modèle : 1,62 pour Coventry City, 1,96 pour Chelsea. Probabilités : 32 % Coventry City, 22 % nul, 46 % Chelsea.
+Cotes relevées (DraftKings, via ESPN) : Coventry City 4,70, nul 4,30, Chelsea 1,65, plus de 2,5 : 1,59, moins : 2,35.
+Marchés comparés : Plus de 1,5 but dans le match 87 % (constaté sur les 10 derniers matchs : 90 %) ; Les deux équipes marquent 69 % (constaté sur les 10 derniers matchs : 55 %) ; Plus de 2,5 buts dans le match 64 % (constaté sur les 10 derniers matchs : 60 %).
+Choix de l'analyse : Plus de 1,5 but dans le match. Probabilité estimée 87 %, confiance élevée. Cote non fournie par la source pour ce pari. Le pari porte sur le temps réglementaire (90 minutes et arrêts de jeu), sans prolongation ni tirs au but.
+Raisonnement : les deux équipes pèsent ensemble 3,58 buts attendus, et 18 de leurs 20 derniers matchs ont eu au moins 2 buts. Il suffit de 2 buts, peu importe qui marque.
+Principal risque : Un match fermé : 2 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
+Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-27 13:30
+competition: Pro League (Belgique)
+equipe1: Anderlecht
+equipe2: Sint-Truidense
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+pronostic_ar: أكثر من 1.5 هدف
+cote:
+bookmaker: 1xbet
+proba: 47-23-30
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Kick-off Sunday 27 December at 13:30 in Douala and Lagos, 12:30 in Accra and Dakar. Pro League (Belgique).
+Anderlecht: won 18, lost 6, drew 3 of 27 competitive games this season, 1.67 scored and 0.89 conceded per game. Last five: W-W-L-W-W.
+Sint-Truidense: won 9, lost 8, drew 6 of 23 competitive games this season, 1.96 scored and 1.61 conceded per game. Last five: D-W-D-L-W.
+Analysis pick: Over 1.5 goals. Estimated probability 84%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Coup d’envoi dimanche 27 décembre à 13 h 30 (heure de Douala). Pro League (Belgique).
+Anderlecht : 18 victoires, 3 nuls, 6 défaites en 27 matchs officiels cette saison, 1,67 buts marqués et 0,89 encaissés par match en moyenne. À domicile : 10 victoires en 13 matchs. Sur ses 10 derniers matchs : 8 avec 2 buts ou plus, 4 où les deux équipes ont marqué, 1 sans marquer. Cinq derniers : V 3-1 chez OFI Crete (26/11), V 1-0 chez Antwerp (29/11), D 1-4 contre TSG Hoffenheim (10/12), V 3-0 contre Royal Charleroi SC (13/12), V 2-0 chez Standard Liege (20/12).
+Sint-Truidense : 9 victoires, 6 nuls, 8 défaites en 23 matchs officiels cette saison, 1,96 buts marqués et 1,61 encaissés par match en moyenne. À l'extérieur : 3 victoires en 11 matchs. Sur ses 10 derniers matchs : 10 avec 2 buts ou plus, 7 où les deux équipes ont marqué, 1 sans marquer. Cinq derniers : N 3-3 contre Racing Genk (29/11), V 2-0 contre Ajax Amsterdam (10/12), N 2-2 chez KAA Gent (13/12), D 0-2 chez FC Lugano (17/12), V 5-1 contre KV Kortrijk (20/12).
+Buts attendus par le modèle : 1,85 pour Anderlecht, 1,44 pour Sint-Truidense. Probabilités : 47 % Anderlecht, 23 % nul, 30 % Sint-Truidense.
+Cotes relevées (DraftKings, via ESPN) : Anderlecht 1,80, nul 4,00, Sint-Truidense 3,95, plus de 3,5 : 2,30, moins : 1,59.
+Marchés comparés : Plus de 1,5 but dans le match 84 % (constaté sur les 10 derniers matchs : 90 %) ; Les deux équipes marquent 64 % (constaté sur les 10 derniers matchs : 55 %) ; Anderlecht ou match nul 73 %.
+Choix de l'analyse : Plus de 1,5 but dans le match. Probabilité estimée 84 %, confiance élevée. Cote non fournie par la source pour ce pari. Le pari porte sur le temps réglementaire (90 minutes et arrêts de jeu), sans prolongation ni tirs au but.
+Raisonnement : les deux équipes pèsent ensemble 3,28 buts attendus, et 18 de leurs 20 derniers matchs ont eu au moins 2 buts. Il suffit de 2 buts, peu importe qui marque.
+Principal risque : Un match fermé : 2 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
+Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-27 17:30
+competition: Premier League
+equipe1: Manchester United
+equipe2: Nottingham Forest
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+pronostic_ar: أكثر من 1.5 هدف
+cote:
+bookmaker: 1xbet
+proba: 39-23-38
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Kick-off Sunday 27 December at 17:30 in Douala and Lagos, 16:30 in Accra and Dakar. Premier League.
+Manchester United: won 4, lost 12, drew 7 of 23 competitive games this season, 1.48 scored and 2.13 conceded per game. Last five: L-W-D-L-L.
+Nottingham Forest: won 4, lost 7, drew 6 of 17 competitive games this season, 1.00 scored and 1.35 conceded per game. Last five: W-D-D-D-W.
+Analysis pick: Over 1.5 goals. Estimated probability 83%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Coup d’envoi dimanche 27 décembre à 17 h 30 (heure de Douala). Premier League.
+Manchester United : 4 victoires, 7 nuls, 12 défaites en 23 matchs officiels cette saison, 1,48 buts marqués et 2,13 encaissés par match en moyenne. À domicile : 4 victoires en 11 matchs. Sur ses 10 derniers matchs : 10 avec 2 buts ou plus, 8 où les deux équipes ont marqué, 2 sans marquer. Cinq derniers : D 1-2 chez Newcastle United (02/12), V 3-1 contre Coventry City (05/12), N 1-1 contre RB Leipzig (08/12), D 1-2 chez Crystal Palace (13/12), D 2-3 chez Arsenal (20/12).
+Nottingham Forest : 4 victoires, 6 nuls, 7 défaites en 17 matchs officiels cette saison, 1,00 buts marqués et 1,35 encaissés par match en moyenne. À l'extérieur : 1 victoire en 8 matchs. Sur ses 10 derniers matchs : 8 avec 2 buts ou plus, 6 où les deux équipes ont marqué, 4 sans marquer. Cinq derniers : V 3-2 contre Chelsea (27/11), N 1-1 chez Hull City (02/12), N 0-0 contre Brighton & Hove Albion (05/12), N 2-2 chez Sunderland (13/12), V 2-1 contre Everton (20/12).
+Buts attendus par le modèle : 1,64 pour Manchester United, 1,60 pour Nottingham Forest. Probabilités : 39 % Manchester United, 23 % nul, 38 % Nottingham Forest.
+Cotes relevées (DraftKings, via ESPN) : Manchester United 2,10, nul 3,70, Nottingham Forest 3,35, plus de 2,5 : 1,59, moins : 2,35.
+Marchés comparés : Plus de 1,5 but dans le match 83 % (constaté sur les 10 derniers matchs : 90 %) ; Les deux équipes marquent 64 % (constaté sur les 10 derniers matchs : 70 %) ; Plus de 2,5 buts dans le match 61 % (constaté sur les 10 derniers matchs : 65 %).
+Choix de l'analyse : Plus de 1,5 but dans le match. Probabilité estimée 83 %, confiance élevée. Cote non fournie par la source pour ce pari. Le pari porte sur le temps réglementaire (90 minutes et arrêts de jeu), sans prolongation ni tirs au but.
+Raisonnement : les deux équipes pèsent ensemble 3,25 buts attendus, et 18 de leurs 20 derniers matchs ont eu au moins 2 buts. Il suffit de 2 buts, peu importe qui marque.
+Principal risque : Un match fermé : 2 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
+Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-28 00:00
+competition: NBA
+sport: basket
+equipe1: Orlando Magic
+equipe2: Milwaukee Bucks
+pronostic: Victoire de Orlando Magic
+pronostic_en: Orlando Magic to win
+pronostic_es: Gana Orlando Magic
+pronostic_ar: فوز Orlando Magic
+cote: 1.32
+bookmaker: 1xbet
+proba: 74-26
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Start Monday 28 December at 00:00 in Douala and Lagos, 23:00 in Accra and Dakar. NBA.
+Orlando Magic: won 16, lost 14 of 30 competitive games this season, 109.07 scored and 108.40 conceded per game. Last five: W-L-W-L-W.
+Milwaukee Bucks: won 5, lost 27 of 32 competitive games this season, 109.19 scored and 119.88 conceded per game. Last five: L-L-L-L-L.
+Analysis pick: Orlando Magic to win. Estimated probability 73%. Recorded odds: 1.32 (DraftKings via ESPN).
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Début du match lundi 28 décembre à 0 h 00 (heure de Douala), nuit du 27 au 28. NBA.
+Orlando Magic : 16 victoires et 14 défaites, 109,1 points marqués et 108,4 encaissés par match. À domicile : 4 victoires en 13 matchs. Sur ses 10 derniers matchs : 6 victoires, 111,8 points marqués et 105,4 encaissés en moyenne. Cinq derniers : V 101-97 chez Brooklyn Nets (19/12), D 91-99 chez Atlanta Hawks (20/12), V 136-103 contre Sacramento Kings (22/12), D 114-129 contre Charlotte Hornets (24/12), V 94-84 contre Toronto Raptors (27/12).
+Milwaukee Bucks : 5 victoires et 27 défaites, 109,2 points marqués et 119,9 encaissés par match. À l'extérieur : 1 victoire en 15 matchs. Sur ses 10 derniers matchs : 1 victoire, 107,3 points marqués et 120,3 encaissés en moyenne. Cinq derniers : D 111-122 chez Houston Rockets (17/12), D 113-119 contre Phoenix Suns (19/12), D 101-116 contre Golden State Warriors (21/12), D 103-118 chez San Antonio Spurs (22/12), D 96-104 contre Minnesota Timberwolves (24/12).
+Score attendu par le modèle : 115-107 (écart 7,4 points pour Orlando Magic, total 221 points).
+Cotes relevées (DraftKings, via ESPN) : Orlando Magic 1,32, Milwaukee Bucks 3,50, plus de 220,5 : 1,89, moins : 1,93.
+Marchés comparés : Victoire de Orlando Magic 73 % ; Plus de 220,5 points dans le match 51 % (constaté sur les 10 derniers matchs : 60 %) ; Moins de 220,5 points dans le match 49 % (constaté sur les 10 derniers matchs : 40 %).
+Choix de l'analyse : Victoire de Orlando Magic. Probabilité estimée 73 %, confiance intermédiaire. Cote relevée : 1,32.
+Raisonnement : Orlando Magic a un meilleur bilan (16-14 contre 5-27) et un meilleur écart moyen (0,7 points par match contre -10,7), avec l'avantage du terrain.
+Principal risque : Un relâchement de Orlando Magic, qui a perdu 4 de ses 10 derniers matchs ; Orlando Magic a joué la veille ; 5 joueurs annoncés absents côté Orlando Magic (liste ESPN du jour).
+Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-27 12:00
+competition: Basket League (Grèce)
+sport: basket
+equipe1: Olympiacos
+equipe2: Mykonos
+pronostic: Victoire de Olympiacos
+pronostic_en: Olympiacos to win
+pronostic_es: Gana Olympiacos
+pronostic_ar: فوز Olympiacos
+cote:
+bookmaker: 1xbet
+proba: 75-25
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Start Sunday 27 December at 12:00 in Douala and Lagos, 11:00 in Accra and Dakar. Basket League (Grèce).
+Olympiacos: won 28, lost 6 of 34 competitive games this season, 87.41 scored and 77.82 conceded per game. Last five: W-W-W-W-W.
+Mykonos: won 11, lost 10 of 21 competitive games this season, 78.90 scored and 80.43 conceded per game. Last five: W-W-L-W-W.
+Analysis pick: Olympiacos to win. Estimated probability 75%. No odds supplied by the source for this bet.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Début du match dimanche 27 décembre à 12 h 00 (heure de Douala). Basket League (Grèce).
+Olympiacos : 28 victoires et 6 défaites, 87,4 points marqués et 77,8 encaissés par match. À domicile : 14 victoires en 17 matchs. Sur ses 10 derniers matchs : 9 victoires, 84,2 points marqués et 72,1 encaissés en moyenne. Cinq derniers : V 76-61 contre PAOK (13/12), V 71-64 chez Paris Basketball (15/12), V 80-71 contre KK Partizan (18/12), V 75-67 chez AEK (20/12), V 94-71 chez Bayern Munich (22/12).
+Mykonos : 11 victoires et 10 défaites, 78,9 points marqués et 80,4 encaissés par match. À l'extérieur : 6 victoires en 10 matchs. Sur ses 10 derniers matchs : 5 victoires, 79,2 points marqués et 80,8 encaissés en moyenne. Cinq derniers : V 83-75 chez Lokomotiv Plovdiv (09/12), V 84-72 chez ASP Promitheas Patras (12/12), D 87-111 contre VEF Riga (15/12), V 85-75 contre As Karditsas (19/12), V 72-64 chez CSM Oradea (23/12).
+Score attendu par le modèle : 85-76 (écart 7,3 points pour Olympiacos, total 161 points).
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Victoire de Olympiacos 75 % ; Victoire de Mykonos 25 %.
+Choix de l'analyse : Victoire de Olympiacos. Probabilité estimée 75 %, confiance intermédiaire. Cote non fournie par la source pour ce pari.
+Raisonnement : Olympiacos a un meilleur bilan (28-6 contre 11-10) et un meilleur écart moyen (9,6 points par match contre -1,5), avec l'avantage du terrain.
+Principal risque : Un relâchement de Olympiacos, qui a perdu 1 de ses 10 derniers matchs.
+Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-27 12:00
+competition: KHL
+sport: hockey
+equipe1: Avangard Omsk
+equipe2: Dynamo Moscow
+pronostic: Moins de 5,5 buts dans le match (prolongation incluse)
+pronostic_en: Under 5.5 goals (incl. overtime)
+pronostic_es: Menos de 5,5 goles (prórroga incluida)
+pronostic_ar: أقل من 5.5 هدف (شاملاً الوقت الإضافي)
+cote:
+bookmaker: 1xbet
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Start Sunday 27 December at 12:00 in Douala and Lagos, 11:00 in Accra and Dakar. KHL.
+Avangard Omsk: won 22, lost 15 of 37 competitive games this season, 2.51 scored and 2.35 conceded per game. Last five: W-L-L-L-W.
+Dynamo Moscow: won 22, lost 17 of 39 competitive games this season, 2.33 scored and 2.21 conceded per game. Last five: W-L-W-W-W.
+Analysis pick: Under 5.5 goals (incl. overtime). Estimated probability 65%. No odds supplied by the source for this bet.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Début du match dimanche 27 décembre à 12 h 00 (heure de Douala). KHL.
+Avangard Omsk : 22 victoires et 15 défaites (prolongations comprises) en 37 matchs, 2,51 buts marqués et 2,35 encaissés par match. À domicile : 13 victoires en 19 matchs. Sur ses 10 derniers matchs : 6 victoires, 5 allé(s) en prolongation. Cinq derniers : V 6-3 contre Barys Astana (15/12), D 3-4 contre SKA St. Petersburg (17/12), D 2-3 contre Traktor Chelyabinsk (19/12), D 1-2 chez Severstal Cherepovets (23/12), V 4-1 chez Metallurg Magnitogorsk (25/12).
+Dynamo Moscow : 22 victoires et 17 défaites (prolongations comprises) en 39 matchs, 2,33 buts marqués et 2,21 encaissés par match. À l'extérieur : 13 victoires en 21 matchs. Sur ses 10 derniers matchs : 9 victoires, 2 allé(s) en prolongation. Cinq derniers : V 1-0 chez AK Bars (06/12), D 1-2 contre Spartak Moscow (15/12), V 3-2 contre Metallurg Magnitogorsk (17/12), V 2-1 chez Spartak Moscow (22/12), V 4-3 chez Shanghai Dragons (24/12).
+Buts attendus par le modèle : 2,45 pour Avangard Omsk, 2,34 pour Dynamo Moscow. Probabilité d'égalité après 60 minutes : 19 %.
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Moins de 5,5 buts dans le match (prolongation incluse) 65 % (constaté sur les 10 derniers matchs : 70 %) ; Victoire de Avangard Omsk (prolongation incluse) 52 % ; Victoire de Dynamo Moscow (prolongation incluse) 48 %.
+Choix de l'analyse : Moins de 5,5 buts dans le match (prolongation incluse). Probabilité estimée 65 %, confiance spéculative. Cote non fournie par la source pour ce pari.
+Raisonnement : le modèle attend 4,78 buts pour une ligne à 5,5, et 70 % des 20 derniers matchs des deux équipes sont allés dans ce sens.
+Principal risque : Un match fermé ou un but dans une cage vide change le total en fin de rencontre.
+Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-28 01:00
+competition: NHL
+sport: hockey
+equipe1: New Jersey Devils
+equipe2: Boston Bruins
+pronostic: Victoire de New Jersey Devils (prolongation incluse)
+pronostic_en: New Jersey Devils to win (incl. overtime)
+pronostic_es: Gana New Jersey Devils (prórroga incluida)
+pronostic_ar: فوز New Jersey Devils (شاملاً الوقت الإضافي)
+cote: 1.49
+bookmaker: 1xbet
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Start Monday 28 December at 01:00 in Douala and Lagos, 00:00 in Accra and Dakar. NHL.
+New Jersey Devils: won 27, lost 12 of 39 competitive games this season, 3.92 scored and 2.85 conceded per game. Last five: W-W-L-L-L.
+Boston Bruins: won 20, lost 18 of 38 competitive games this season, 3.37 scored and 3.18 conceded per game. Last five: L-L-L-L-W.
+Analysis pick: New Jersey Devils to win (incl. overtime). Estimated probability 64%. Recorded odds: 1.49 (DraftKings via ESPN).
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Début du match lundi 28 décembre à 1 h 00 (heure de Douala), nuit du 27 au 28. NHL.
+New Jersey Devils : 27 victoires et 12 défaites (prolongations comprises) en 39 matchs, 3,92 buts marqués et 2,85 encaissés par match. À domicile : 16 victoires en 21 matchs. Sur ses 10 derniers matchs : 6 victoires, 0 allé(s) en prolongation. Cinq derniers : V 2-1 contre Toronto Maple Leafs (18/12), V 5-2 contre Boston Bruins (19/12), D 2-3 contre Nashville Predators (21/12), D 2-3 chez New York Rangers (23/12), D 1-5 chez Buffalo Sabres (27/12).
+Boston Bruins : 20 victoires et 18 défaites (prolongations comprises) en 38 matchs, 3,37 buts marqués et 3,18 encaissés par match. À l'extérieur : 7 victoires en 15 matchs. Sur ses 10 derniers matchs : 3 victoires, 1 allé(s) en prolongation. Cinq derniers : D 3-5 contre St. Louis Blues (18/12), D 2-5 chez New Jersey Devils (19/12), D 1-4 contre Philadelphia Flyers (20/12), D 2-5 chez New York Islanders (23/12), V 5-2 contre New York Islanders (27/12).
+Buts attendus par le modèle : 3,78 pour New Jersey Devils, 2,75 pour Boston Bruins. Probabilité d'égalité après 60 minutes : 15 %.
+Cotes relevées (DraftKings, via ESPN) : New Jersey Devils 1,49, Boston Bruins 2,70, plus de 6,5 : 1,82, moins : 2,02.
+Marchés comparés : Victoire de New Jersey Devils (prolongation incluse) 64 % ; Plus de 6,5 buts dans le match (prolongation incluse) 50 % (constaté sur les 10 derniers matchs : 60 %) ; Moins de 6,5 buts dans le match (prolongation incluse) 50 % (constaté sur les 10 derniers matchs : 40 %).
+Choix de l'analyse : Victoire de New Jersey Devils (prolongation incluse). Probabilité estimée 64 %, confiance spéculative. Cote relevée : 1,49.
+Raisonnement : New Jersey Devils a un meilleur bilan (27-12 contre 20-18) et un meilleur écart moyen (1,08 buts par match contre 0,18), avec l'avantage du terrain.
+Principal risque : Au hockey, le gardien titulaire n'est connu qu'au dernier moment et un favori perd souvent : le pari reste incertain ; 3 joueurs annoncés absents côté New Jersey Devils (liste ESPN du jour).
+Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.

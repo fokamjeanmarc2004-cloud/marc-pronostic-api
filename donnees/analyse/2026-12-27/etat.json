@@ -1,0 +1,463 @@
+{
+ "analyses": {
+  "401878299": {
+   "match": "Heart of Midlothian – Hibernian",
+   "sport": "foot"
+  },
+  "401878735": {
+   "match": "Crystal Palace – Arsenal",
+   "sport": "foot"
+  },
+  "401878904": {
+   "match": "KAA Gent – Antwerp",
+   "sport": "foot"
+  },
+  "401878905": {
+   "match": "Racing Genk – Lommel SK",
+   "sport": "foot"
+  },
+  "401885351": {
+   "match": "Santa Clara – Estrela",
+   "sport": "foot"
+  },
+  "401893005": {
+   "match": "Chicago Blackhawks – Philadelphia Flyers",
+   "sport": "hockey"
+  },
+  "401893006": {
+   "match": "Columbus Blue Jackets – Edmonton Oilers",
+   "sport": "hockey"
+  },
+  "401893007": {
+   "match": "St. Louis Blues – New York Rangers",
+   "sport": "hockey"
+  },
+  "401893008": {
+   "match": "Montreal Canadiens – Dallas Stars",
+   "sport": "hockey"
+  },
+  "401893010": {
+   "match": "New York Islanders – Ottawa Senators",
+   "sport": "hockey"
+  },
+  "401893011": {
+   "match": "Anaheim Ducks – Colorado Avalanche",
+   "sport": "hockey"
+  },
+  "401910195": {
+   "match": "Houston Rockets – Oklahoma City Thunder",
+   "sport": "basket"
+  },
+  "401910196": {
+   "match": "Cleveland Cavaliers – Washington Wizards",
+   "sport": "basket"
+  },
+  "401910197": {
+   "match": "Miami Heat – Charlotte Hornets",
+   "sport": "basket"
+  },
+  "401910198": {
+   "match": "New York Knicks – Brooklyn Nets",
+   "sport": "basket"
+  },
+  "401910200": {
+   "match": "Sacramento Kings – Utah Jazz",
+   "sport": "basket"
+  },
+  "401910201": {
+   "match": "Detroit Pistons – Portland Trail Blazers",
+   "sport": "basket"
+  },
+  "401910202": {
+   "match": "San Antonio Spurs – Atlanta Hawks",
+   "sport": "basket"
+  },
+  "401910203": {
+   "match": "Denver Nuggets – Indiana Pacers",
+   "sport": "basket"
+  },
+  "401910204": {
+   "match": "Golden State Warriors – Minnesota Timberwolves",
+   "sport": "basket"
+  },
+  "401910205": {
+   "match": "LA Clippers – Philadelphia 76ers",
+   "sport": "basket"
+  },
+  "401910206": {
+   "match": "Los Angeles Lakers – Memphis Grizzlies",
+   "sport": "basket"
+  },
+  "s4761809": {
+   "match": "Brisbane Bullets – Cairns Taipans",
+   "sport": "basket"
+  },
+  "s4800269": {
+   "match": "Club Africain Tunis – CS Hammam-Lif",
+   "sport": "foot"
+  },
+  "s4800270": {
+   "match": "US Monastir – Olympique Béja",
+   "sport": "foot"
+  },
+  "s4800271": {
+   "match": "CS Sfaxien – ES Metlaoui",
+   "sport": "foot"
+  },
+  "s4800274": {
+   "match": "Esperance Zarzis – Étoile du Sahel",
+   "sport": "foot"
+  },
+  "s4804928": {
+   "match": "Pyramids – Zamalek SC",
+   "sport": "foot"
+  },
+  "s4804932": {
+   "match": "ENPPI – National Bank Of Egypt",
+   "sport": "foot"
+  },
+  "s4810657": {
+   "match": "Roma Basketball – Pallacanestro Cantù",
+   "sport": "basket"
+  },
+  "s4810661": {
+   "match": "Amici Pallacanestro Udinese – Napoli Basket",
+   "sport": "basket"
+  },
+  "s4819993": {
+   "match": "Joventut de Badalona – Baxi Manresa",
+   "sport": "basket"
+  },
+  "s4819994": {
+   "match": "Baskonia Vitoria – Breogán",
+   "sport": "basket"
+  },
+  "s4848646": {
+   "match": "Dream Fc – Young Apostles",
+   "sport": "foot"
+  },
+  "s4848650": {
+   "match": "Basake Holy Stars – Aduana Stars",
+   "sport": "foot"
+  },
+  "s4848651": {
+   "match": "Karela – Heart of Lions",
+   "sport": "foot"
+  },
+  "s4861556": {
+   "match": "Peristeri – Aris Bsa",
+   "sport": "basket"
+  },
+  "s4863448": {
+   "match": "Shanghai Sharks – Xinjiang Flying Tigers",
+   "sport": "basket"
+  },
+  "s4863449": {
+   "match": "Jiangsu Dragons – Guangzhou Loong Lions",
+   "sport": "basket"
+  },
+  "s4863450": {
+   "match": "Shenzhen Leopards – Nanjing Monkey King",
+   "sport": "basket"
+  },
+  "s4876928": {
+   "match": "Aigle Royal – Unisport Bafang",
+   "sport": "foot"
+  },
+  "s4876929": {
+   "match": "Colombe – Panthere",
+   "sport": "foot"
+  },
+  "s4876930": {
+   "match": "Dynamo Douala – Canon Yaounde",
+   "sport": "foot"
+  },
+  "s4891802": {
+   "match": "Hearts of Oak – Ashanti Gold",
+   "sport": "foot"
+  },
+  "s4891803": {
+   "match": "Debibi – Samartex",
+   "sport": "foot"
+  },
+  "s4922883": {
+   "match": "Amal Tiznit – Raja Casablanca",
+   "sport": "foot"
+  },
+  "s4922884": {
+   "match": "Wydad Temara – Ittihad Tanger",
+   "sport": "foot"
+  },
+  "s4922886": {
+   "match": "Wydad AC – Hassania Agadir",
+   "sport": "foot"
+  },
+  "s4922968": {
+   "match": "Bechem United – Medeama",
+   "sport": "foot"
+  },
+  "s4928138": {
+   "match": "Union Sportive d'Abong – Coton Sport Garoua",
+   "sport": "foot"
+  },
+  "s4928139": {
+   "match": "Apejes Academy – Gazelle",
+   "sport": "foot"
+  },
+  "s4928636": {
+   "match": "ISCA – Stade D'abidjan",
+   "sport": "foot"
+  },
+  "s4928637": {
+   "match": "ASEC Mimosas – Agboville",
+   "sport": "foot"
+  },
+  "s4928638": {
+   "match": "Tchologo – Bouaké Fc",
+   "sport": "foot"
+  },
+  "s4929441": {
+   "match": "Wydad Fes – Ittihad Khemisset",
+   "sport": "foot"
+  },
+  "s4929443": {
+   "match": "Olympique Dcheira – Stade Marocain",
+   "sport": "foot"
+  },
+  "s4929444": {
+   "match": "Chabab Ben Guerir – Olympique Khouribga",
+   "sport": "foot"
+  },
+  "s4929445": {
+   "match": "JSM Laayoune – SCC Mohammédia",
+   "sport": "foot"
+  },
+  "s4931558": {
+   "match": "Traktor Chelyabinsk – Neftekhimik Nizhnekamsk",
+   "sport": "hockey"
+  },
+  "s4931559": {
+   "match": "SKA St. Petersburg – Shanghai Dragons",
+   "sport": "hockey"
+  },
+  "s4931639": {
+   "match": "AS Real Bamako – Diarra",
+   "sport": "foot"
+  },
+  "s4931640": {
+   "match": "Jaraaf – Génération Foot",
+   "sport": "foot"
+  },
+  "s4931858": {
+   "match": "Ajel – AS Pikine",
+   "sport": "foot"
+  },
+  "s4932253": {
+   "match": "Stade Mbour – Casa Sport",
+   "sport": "foot"
+  },
+  "s4932254": {
+   "match": "Us Ouakam – ASC Linguère",
+   "sport": "foot"
+  }
+ },
+ "paris": {
+  "401878736": {
+   "chemin": "soccer/all",
+   "comp": "Premier League",
+   "cote": null,
+   "douala": "2026-12-27 15:00",
+   "e1": "Coventry City",
+   "e2": "Chelsea",
+   "lg": [
+    {
+     "i": "388",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
+    },
+    {
+     "i": "363",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Coventry City – Chelsea",
+   "p": 0.872,
+   "pari": "O15",
+   "prepare_a": "2026-12-27 05:30",
+   "slug_ligue": "eng.1",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2026-12-27T14:00Z"
+  },
+  "401878901": {
+   "chemin": "soccer/all",
+   "comp": "Pro League (Belgique)",
+   "cote": null,
+   "douala": "2026-12-27 13:30",
+   "e1": "Anderlecht",
+   "e2": "Sint-Truidense",
+   "lg": [
+    {
+     "i": "441",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/441.png"
+    },
+    {
+     "i": "936",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/936.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Anderlecht – Sint-Truidense",
+   "p": 0.839,
+   "pari": "O15",
+   "prepare_a": "2026-12-27 05:30",
+   "slug_ligue": "bel.1",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2026-12-27T12:30Z"
+  },
+  "401879195": {
+   "chemin": "soccer/all",
+   "comp": "Premier League",
+   "cote": null,
+   "douala": "2026-12-27 17:30",
+   "e1": "Manchester United",
+   "e2": "Nottingham Forest",
+   "lg": [
+    {
+     "i": "360",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
+    },
+    {
+     "i": "393",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Manchester United – Nottingham Forest",
+   "p": 0.835,
+   "pari": "O15",
+   "prepare_a": "2026-12-27 05:30",
+   "slug_ligue": "eng.1",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2026-12-27T16:30Z"
+  },
+  "401893009": {
+   "chemin": "hockey/nhl",
+   "comp": "NHL",
+   "cote": 1.49,
+   "douala": "2026-12-28 01:00",
+   "e1": "New Jersey Devils",
+   "e2": "Boston Bruins",
+   "lg": [
+    {
+     "i": "11",
+     "u": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
+    },
+    {
+     "i": "1",
+     "u": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+    }
+   ],
+   "libelle": "Victoire de New Jersey Devils (prolongation incluse)",
+   "libelle_en": "New Jersey Devils to win (incl. overtime)",
+   "ligne": 6.5,
+   "match": "New Jersey Devils – Boston Bruins",
+   "p": 0.643,
+   "pari": "1",
+   "prepare_a": "2026-12-27 05:30",
+   "slug_ligue": "nhl",
+   "source": "espn",
+   "sport": "hockey",
+   "utc": "2026-12-28T00:00Z"
+  },
+  "401910199": {
+   "chemin": "basketball/nba",
+   "comp": "NBA",
+   "cote": 1.32,
+   "douala": "2026-12-28 00:00",
+   "e1": "Orlando Magic",
+   "e2": "Milwaukee Bucks",
+   "lg": [
+    {
+     "i": "19",
+     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+    },
+    {
+     "i": "15",
+     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+    }
+   ],
+   "libelle": "Victoire de Orlando Magic",
+   "libelle_en": "Orlando Magic to win",
+   "ligne": 220.5,
+   "match": "Orlando Magic – Milwaukee Bucks",
+   "p": 0.735,
+   "pari": "1",
+   "prepare_a": "2026-12-27 05:30",
+   "slug_ligue": "nba",
+   "source": "espn",
+   "sport": "basket",
+   "utc": "2026-12-27T23:00Z"
+  },
+  "s4861555": {
+   "chemin": null,
+   "comp": "Basket League (Grèce)",
+   "cote": null,
+   "douala": "2026-12-27 12:00",
+   "e1": "Olympiacos",
+   "e2": "Mykonos",
+   "lg": [
+    {
+     "f": "el-olympiacos"
+    },
+    null
+   ],
+   "libelle": "Victoire de Olympiacos",
+   "libelle_en": "Olympiacos to win",
+   "ligne": null,
+   "match": "Olympiacos – Mykonos",
+   "p": 0.749,
+   "pari": "1",
+   "prepare_a": "2026-12-27 05:30",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "basket",
+   "utc": "2026-12-27T11:00Z"
+  },
+  "s4931557": {
+   "chemin": null,
+   "comp": "KHL",
+   "cote": null,
+   "douala": "2026-12-27 12:00",
+   "e1": "Avangard Omsk",
+   "e2": "Dynamo Moscow",
+   "lg": [
+    {
+     "f": "khl-avangard-omsk"
+    },
+    {
+     "f": "khl-dynamo-moscow"
+    }
+   ],
+   "libelle": "Moins de 5,5 buts dans le match (prolongation incluse)",
+   "libelle_en": "Under 5.5 goals (incl. overtime)",
+   "ligne": 5.5,
+   "match": "Avangard Omsk – Dynamo Moscow",
+   "p": 0.654,
+   "pari": "TOT-",
+   "prepare_a": "2026-12-27 05:30",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "hockey",
+   "utc": "2026-12-27T11:00Z"
+  }
+ }
+}

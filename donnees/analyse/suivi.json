@@ -217,6 +217,218 @@
    "sp": "basket"
   }
  ],
- "dernier_passage": "2026-12-26T22:57Z",
- "paris": []
+ "dernier_passage": "2026-12-27T04:30Z",
+ "paris": [
+  {
+   "chemin": "soccer/all",
+   "comp": "Premier League",
+   "cote": null,
+   "douala": "2026-12-27 15:00",
+   "e1": "Coventry City",
+   "e2": "Chelsea",
+   "id": "401878736",
+   "journee": "2026-12-27",
+   "lg": [
+    {
+     "i": "388",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
+    },
+    {
+     "i": "363",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Coventry City – Chelsea",
+   "p": 0.872,
+   "pari": "O15",
+   "prepare_a": "2026-12-27 05:30",
+   "slug_ligue": "eng.1",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2026-12-27T14:00Z"
+  },
+  {
+   "chemin": "soccer/all",
+   "comp": "Pro League (Belgique)",
+   "cote": null,
+   "douala": "2026-12-27 13:30",
+   "e1": "Anderlecht",
+   "e2": "Sint-Truidense",
+   "id": "401878901",
+   "journee": "2026-12-27",
+   "lg": [
+    {
+     "i": "441",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/441.png"
+    },
+    {
+     "i": "936",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/936.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Anderlecht – Sint-Truidense",
+   "p": 0.839,
+   "pari": "O15",
+   "prepare_a": "2026-12-27 05:30",
+   "slug_ligue": "bel.1",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2026-12-27T12:30Z"
+  },
+  {
+   "chemin": "soccer/all",
+   "comp": "Premier League",
+   "cote": null,
+   "douala": "2026-12-27 17:30",
+   "e1": "Manchester United",
+   "e2": "Nottingham Forest",
+   "id": "401879195",
+   "journee": "2026-12-27",
+   "lg": [
+    {
+     "i": "360",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
+    },
+    {
+     "i": "393",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Manchester United – Nottingham Forest",
+   "p": 0.835,
+   "pari": "O15",
+   "prepare_a": "2026-12-27 05:30",
+   "slug_ligue": "eng.1",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2026-12-27T16:30Z"
+  },
+  {
+   "chemin": "basketball/nba",
+   "comp": "NBA",
+   "cote": 1.32,
+   "douala": "2026-12-28 00:00",
+   "e1": "Orlando Magic",
+   "e2": "Milwaukee Bucks",
+   "id": "401910199",
+   "journee": "2026-12-27",
+   "lg": [
+    {
+     "i": "19",
+     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+    },
+    {
+     "i": "15",
+     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+    }
+   ],
+   "libelle": "Victoire de Orlando Magic",
+   "libelle_en": "Orlando Magic to win",
+   "ligne": 220.5,
+   "match": "Orlando Magic – Milwaukee Bucks",
+   "p": 0.735,
+   "pari": "1",
+   "prepare_a": "2026-12-27 05:30",
+   "slug_ligue": "nba",
+   "source": "espn",
+   "sport": "basket",
+   "utc": "2026-12-27T23:00Z"
+  },
+  {
+   "chemin": null,
+   "comp": "Basket League (Grèce)",
+   "cote": null,
+   "douala": "2026-12-27 12:00",
+   "e1": "Olympiacos",
+   "e2": "Mykonos",
+   "id": "s4861555",
+   "journee": "2026-12-27",
+   "lg": [
+    {
+     "f": "el-olympiacos"
+    },
+    null
+   ],
+   "libelle": "Victoire de Olympiacos",
+   "libelle_en": "Olympiacos to win",
+   "ligne": null,
+   "match": "Olympiacos – Mykonos",
+   "p": 0.749,
+   "pari": "1",
+   "prepare_a": "2026-12-27 05:30",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "basket",
+   "utc": "2026-12-27T11:00Z"
+  },
+  {
+   "chemin": null,
+   "comp": "KHL",
+   "cote": null,
+   "douala": "2026-12-27 12:00",
+   "e1": "Avangard Omsk",
+   "e2": "Dynamo Moscow",
+   "id": "s4931557",
+   "journee": "2026-12-27",
+   "lg": [
+    {
+     "f": "khl-avangard-omsk"
+    },
+    {
+     "f": "khl-dynamo-moscow"
+    }
+   ],
+   "libelle": "Moins de 5,5 buts dans le match (prolongation incluse)",
+   "libelle_en": "Under 5.5 goals (incl. overtime)",
+   "ligne": 5.5,
+   "match": "Avangard Omsk – Dynamo Moscow",
+   "p": 0.654,
+   "pari": "TOT-",
+   "prepare_a": "2026-12-27 05:30",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "hockey",
+   "utc": "2026-12-27T11:00Z"
+  },
+  {
+   "chemin": "hockey/nhl",
+   "comp": "NHL",
+   "cote": 1.49,
+   "douala": "2026-12-28 01:00",
+   "e1": "New Jersey Devils",
+   "e2": "Boston Bruins",
+   "id": "401893009",
+   "journee": "2026-12-27",
+   "lg": [
+    {
+     "i": "11",
+     "u": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
+    },
+    {
+     "i": "1",
+     "u": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
+    }
+   ],
+   "libelle": "Victoire de New Jersey Devils (prolongation incluse)",
+   "libelle_en": "New Jersey Devils to win (incl. overtime)",
+   "ligne": 6.5,
+   "match": "New Jersey Devils – Boston Bruins",
+   "p": 0.643,
+   "pari": "1",
+   "prepare_a": "2026-12-27 05:30",
+   "slug_ligue": "nhl",
+   "source": "espn",
+   "sport": "hockey",
+   "utc": "2026-12-28T00:00Z"
+  }
+ ]
 }

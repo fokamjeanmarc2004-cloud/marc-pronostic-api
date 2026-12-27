@@ -7,6 +7,12 @@
    "f": "cba-zhejiang-golden-bulls"
   }
  ],
+ "basket|Olympiacos|Mykonos|2026-12-27": [
+  {
+   "f": "el-olympiacos"
+  },
+  null
+ ],
  "basket|Paris Basketball|Saint Quentin|2026-12-26": [
   {
    "f": "el-paris-basketball"
@@ -71,6 +77,14 @@
   },
   {
    "f": "khl-admiral-vladivostok"
+  }
+ ],
+ "hockey|Avangard Omsk|Dynamo Moscow|2026-12-27": [
+  {
+   "f": "khl-avangard-omsk"
+  },
+  {
+   "f": "khl-dynamo-moscow"
   }
  ],
  "hockey|Dinamo Minsk|HC Sochi|2026-12-23": [
