@@ -313,7 +313,7 @@
    "sp": "foot"
   }
  ],
- "dernier_passage": "2026-12-27T19:30Z",
+ "dernier_passage": "2026-12-27T23:08Z",
  "paris": [
   {
    "chemin": "basketball/nba",
@@ -376,6 +376,333 @@
    "source": "espn",
    "sport": "hockey",
    "utc": "2026-12-28T00:00Z"
+  },
+  {
+   "chemin": "soccer/all",
+   "comp": "English National League",
+   "cote": null,
+   "douala": "2026-12-28 16:00",
+   "e1": "Woking",
+   "e2": "Yeovil Town",
+   "id": "401889115",
+   "journee": "2026-12-28",
+   "lg": [
+    {
+     "i": "290",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/290.png"
+    },
+    {
+     "i": "284",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/284.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Woking – Yeovil Town",
+   "p": 0.887,
+   "pari": "O15",
+   "prepare_a": "2026-12-28 00:08",
+   "slug_ligue": "eng.5",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2026-12-28T15:00Z"
+  },
+  {
+   "chemin": "soccer/all",
+   "comp": "English National League",
+   "cote": null,
+   "douala": "2026-12-28 16:00",
+   "e1": "Carlisle United",
+   "e2": "Hartlepool United",
+   "id": "401889121",
+   "journee": "2026-12-28",
+   "lg": [
+    {
+     "i": "322",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/322.png"
+    },
+    {
+     "i": "323",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/323.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Carlisle United – Hartlepool United",
+   "p": 0.856,
+   "pari": "O15",
+   "prepare_a": "2026-12-28 00:08",
+   "slug_ligue": "eng.5",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2026-12-28T15:00Z"
+  },
+  {
+   "chemin": "soccer/all",
+   "comp": "English National League",
+   "cote": null,
+   "douala": "2026-12-28 16:00",
+   "e1": "FC Halifax Town",
+   "e2": "Scunthorpe United",
+   "id": "401889120",
+   "journee": "2026-12-28",
+   "lg": [
+    {
+     "i": "312",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/312.png"
+    },
+    {
+     "i": "313",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/313.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "FC Halifax Town – Scunthorpe United",
+   "p": 0.856,
+   "pari": "O15",
+   "prepare_a": "2026-12-28 00:08",
+   "slug_ligue": "eng.5",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2026-12-28T15:00Z"
+  },
+  {
+   "chemin": null,
+   "comp": "Premiere Division (Mali)",
+   "cote": null,
+   "douala": "2026-12-28 17:00",
+   "e1": "Stade Malien",
+   "e2": "AS Kayes",
+   "id": "s4931641",
+   "journee": "2026-12-28",
+   "lg": [
+    null,
+    null
+   ],
+   "libelle": "Stade Malien ou match nul",
+   "libelle_en": "Stade Malien or draw",
+   "ligne": null,
+   "match": "Stade Malien – AS Kayes",
+   "p": 0.873,
+   "pari": "1X",
+   "prepare_a": "2026-12-28 00:08",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "foot",
+   "utc": "2026-12-28T16:00Z"
+  },
+  {
+   "chemin": "soccer/all",
+   "comp": "English National League",
+   "cote": null,
+   "douala": "2026-12-28 16:00",
+   "e1": "AFC Fylde",
+   "e2": "Gateshead",
+   "id": "401889124",
+   "journee": "2026-12-28",
+   "lg": [
+    {
+     "i": "13884",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/13884.png"
+    },
+    {
+     "i": "3138",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/3138.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "AFC Fylde – Gateshead",
+   "p": 0.846,
+   "pari": "O15",
+   "prepare_a": "2026-12-28 00:08",
+   "slug_ligue": "eng.5",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2026-12-28T15:00Z"
+  },
+  {
+   "chemin": null,
+   "comp": "CBA (Chine)",
+   "cote": null,
+   "douala": "2026-12-28 12:35",
+   "e1": "Sichuan Blue Whales",
+   "e2": "Beijing Ducks",
+   "id": "s4863454",
+   "journee": "2026-12-28",
+   "lg": [
+    {
+     "f": "cba-sichuan-blue-whales"
+    },
+    {
+     "f": "cba-beijing-ducks"
+    }
+   ],
+   "libelle": "Victoire de Beijing Ducks",
+   "libelle_en": "Beijing Ducks to win",
+   "ligne": null,
+   "match": "Sichuan Blue Whales – Beijing Ducks",
+   "p": 0.759,
+   "pari": "2",
+   "prepare_a": "2026-12-28 00:08",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "basket",
+   "utc": "2026-12-28T11:35Z"
+  },
+  {
+   "chemin": "basketball/nba",
+   "comp": "NBA",
+   "cote": null,
+   "douala": "2026-12-29 02:00",
+   "e1": "Boston Celtics",
+   "e2": "Cleveland Cavaliers",
+   "id": "401910208",
+   "journee": "2026-12-28",
+   "lg": [
+    {
+     "i": "2",
+     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+    },
+    {
+     "i": "5",
+     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+    }
+   ],
+   "libelle": "Victoire de Boston Celtics",
+   "libelle_en": "Boston Celtics to win",
+   "ligne": null,
+   "match": "Boston Celtics – Cleveland Cavaliers",
+   "p": 0.751,
+   "pari": "1",
+   "prepare_a": "2026-12-28 00:08",
+   "slug_ligue": "nba",
+   "source": "espn",
+   "sport": "basket",
+   "utc": "2026-12-29T01:00Z"
+  },
+  {
+   "chemin": null,
+   "comp": "LNB Élite (France)",
+   "cote": null,
+   "douala": "2026-12-28 18:30",
+   "e1": "Chalon/Saone",
+   "e2": "ASVEL Villeurbanne",
+   "id": "s4846983",
+   "journee": "2026-12-28",
+   "lg": [
+    {
+     "f": "fec-chalon-saone"
+    },
+    {
+     "f": "el-asvel-villeurbanne"
+    }
+   ],
+   "libelle": "Victoire de Chalon/Saone",
+   "libelle_en": "Chalon/Saone to win",
+   "ligne": null,
+   "match": "Chalon/Saone – ASVEL Villeurbanne",
+   "p": 0.734,
+   "pari": "1",
+   "prepare_a": "2026-12-28 00:08",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "basket",
+   "utc": "2026-12-28T17:30Z"
+  },
+  {
+   "chemin": null,
+   "comp": "KHL",
+   "cote": null,
+   "douala": "2026-12-28 10:00",
+   "e1": "Amur Khabarovsk",
+   "e2": "Sibir Novosibirsk",
+   "id": "s4932167",
+   "journee": "2026-12-28",
+   "lg": [
+    {
+     "f": "khl-amur-khabarovsk"
+    },
+    {
+     "f": "khl-sibir-novosibirsk"
+    }
+   ],
+   "libelle": "Moins de 5,5 buts dans le match (prolongation incluse)",
+   "libelle_en": "Under 5.5 goals (incl. overtime)",
+   "ligne": 5.5,
+   "match": "Amur Khabarovsk – Sibir Novosibirsk",
+   "p": 0.707,
+   "pari": "TOT-",
+   "prepare_a": "2026-12-28 00:08",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "hockey",
+   "utc": "2026-12-28T09:00Z"
+  },
+  {
+   "chemin": null,
+   "comp": "KHL",
+   "cote": null,
+   "douala": "2026-12-28 17:00",
+   "e1": "Lokomotiv Yaroslavl",
+   "e2": "Lada Togliatti",
+   "id": "s4932166",
+   "journee": "2026-12-28",
+   "lg": [
+    {
+     "f": "khl-lokomotiv-yaroslavl"
+    },
+    {
+     "f": "khl-lada-togliatti"
+    }
+   ],
+   "libelle": "Victoire de Lokomotiv Yaroslavl (prolongation incluse)",
+   "libelle_en": "Lokomotiv Yaroslavl to win (incl. overtime)",
+   "ligne": 5.5,
+   "match": "Lokomotiv Yaroslavl – Lada Togliatti",
+   "p": 0.711,
+   "pari": "1",
+   "prepare_a": "2026-12-28 00:08",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "hockey",
+   "utc": "2026-12-28T16:00Z"
+  },
+  {
+   "chemin": "hockey/nhl",
+   "comp": "NHL",
+   "cote": 1.52,
+   "douala": "2026-12-29 01:00",
+   "e1": "Carolina Hurricanes",
+   "e2": "Tampa Bay Lightning",
+   "id": "401893016",
+   "journee": "2026-12-28",
+   "lg": [
+    {
+     "i": "7",
+     "u": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+    },
+    {
+     "i": "20",
+     "u": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
+    }
+   ],
+   "libelle": "Victoire de Carolina Hurricanes (prolongation incluse)",
+   "libelle_en": "Carolina Hurricanes to win (incl. overtime)",
+   "ligne": 6.5,
+   "match": "Carolina Hurricanes – Tampa Bay Lightning",
+   "p": 0.659,
+   "pari": "1",
+   "prepare_a": "2026-12-28 00:08",
+   "slug_ligue": "nhl",
+   "source": "espn",
+   "sport": "hockey",
+   "utc": "2026-12-29T00:00Z"
   }
  ]
 }

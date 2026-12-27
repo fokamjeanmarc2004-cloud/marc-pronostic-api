@@ -1,0 +1,527 @@
+{
+ "analyses": {
+  "401885352": {
+   "match": "Porto – C.D. Nacional",
+   "sport": "foot"
+  },
+  "401885354": {
+   "match": "Maritimo – Braga",
+   "sport": "foot"
+  },
+  "401885355": {
+   "match": "Gil Vicente – Arouca",
+   "sport": "foot"
+  },
+  "401889117": {
+   "match": "Tamworth – Kidderminster Harriers",
+   "sport": "foot"
+  },
+  "401889118": {
+   "match": "Sutton United – Southend United",
+   "sport": "foot"
+  },
+  "401889123": {
+   "match": "Altrincham – Barrow",
+   "sport": "foot"
+  },
+  "401889410": {
+   "match": "AFC Hornchurch – Boreham Wood",
+   "sport": "foot"
+  },
+  "401892113": {
+   "match": "Sydney FC – Macarthur FC",
+   "sport": "foot"
+  },
+  "401893012": {
+   "match": "Minnesota Wild – Vegas Golden Knights",
+   "sport": "hockey"
+  },
+  "401893013": {
+   "match": "Buffalo Sabres – Detroit Red Wings",
+   "sport": "hockey"
+  },
+  "401893014": {
+   "match": "Florida Panthers – Nashville Predators",
+   "sport": "hockey"
+  },
+  "401893015": {
+   "match": "Washington Capitals – Edmonton Oilers",
+   "sport": "hockey"
+  },
+  "401893017": {
+   "match": "Winnipeg Jets – San Jose Sharks",
+   "sport": "hockey"
+  },
+  "401893018": {
+   "match": "Vancouver Canucks – Los Angeles Kings",
+   "sport": "hockey"
+  },
+  "401910207": {
+   "match": "Toronto Raptors – New Orleans Pelicans",
+   "sport": "basket"
+  },
+  "401910209": {
+   "match": "Phoenix Suns – Golden State Warriors",
+   "sport": "basket"
+  },
+  "401910210": {
+   "match": "Denver Nuggets – Minnesota Timberwolves",
+   "sport": "basket"
+  },
+  "s4804924": {
+   "match": "Al Ahly SC – Al Ittehad",
+   "sport": "foot"
+  },
+  "s4804926": {
+   "match": "El Qanah FC – Petrojet",
+   "sport": "foot"
+  },
+  "s4804930": {
+   "match": "Al Mokawloon Al Arab – Abo Qir Semad",
+   "sport": "foot"
+  },
+  "s4804933": {
+   "match": "El Gounah – Ghazl El-Mehalla",
+   "sport": "foot"
+  },
+  "s4846365": {
+   "match": "Studentski Centar – Zadar",
+   "sport": "basket"
+  },
+  "s4850752": {
+   "match": "Shahaniya SC – Mesaimeer SC",
+   "sport": "foot"
+  },
+  "s4850753": {
+   "match": "Al Kharitiyat – Al-Bidda",
+   "sport": "foot"
+  },
+  "s4850756": {
+   "match": "Al Arabi Doha – Lusail Sports Club",
+   "sport": "foot"
+  },
+  "s4863103": {
+   "match": "Inter Lagos FC – Niger Tornadoes",
+   "sport": "foot"
+  },
+  "s4863104": {
+   "match": "Enyimba – Kwara United",
+   "sport": "foot"
+  },
+  "s4863105": {
+   "match": "Kano Pillars – Rivers United FC",
+   "sport": "foot"
+  },
+  "s4863106": {
+   "match": "Plateau United – Enugu Rangers",
+   "sport": "foot"
+  },
+  "s4863107": {
+   "match": "Katsina United – Bendel Insurance FC",
+   "sport": "foot"
+  },
+  "s4863108": {
+   "match": "Warri Wolves – Barau",
+   "sport": "foot"
+  },
+  "s4863109": {
+   "match": "Nasarawa United – Abia Warriors",
+   "sport": "foot"
+  },
+  "s4863110": {
+   "match": "Kun Khalifat FC – Ikorodu United",
+   "sport": "foot"
+  },
+  "s4863111": {
+   "match": "Ranchers Bees – Sporting Lagos",
+   "sport": "foot"
+  },
+  "s4863452": {
+   "match": "Beijing Royal Fighters – Guangdong Southern Tigers",
+   "sport": "basket"
+  },
+  "s4863453": {
+   "match": "Shandong Golden Stars – Liaoning Flying Leopards",
+   "sport": "basket"
+  },
+  "s4863455": {
+   "match": "Shanxi Brave Dragons – Fujian Sturgeons",
+   "sport": "basket"
+  },
+  "s4863456": {
+   "match": "Tianjin Gold Lions – Jilin Northeast Tigers",
+   "sport": "basket"
+  },
+  "s4863457": {
+   "match": "Zhejiang Lions – Qingdao Eagles",
+   "sport": "basket"
+  },
+  "s4902825": {
+   "match": "Al Merghani – Al Gash SC Kassala",
+   "sport": "foot"
+  },
+  "s4902826": {
+   "match": "Dabarosa SC New Halfa – El Merreikh SC Khashm El Girba",
+   "sport": "foot"
+  },
+  "s4902827": {
+   "match": "Al Tagadum Port Sudan FC – El Merreikh SC Port Sudan",
+   "sport": "foot"
+  },
+  "s4903869": {
+   "match": "NEC FC – Vipers SC",
+   "sport": "foot"
+  },
+  "s4908315": {
+   "match": "Ethiopian Insurance – Halaba Ketema",
+   "sport": "foot"
+  },
+  "s4923364": {
+   "match": "Olympic Zawiya – Al Madina",
+   "sport": "foot"
+  },
+  "s4928640": {
+   "match": "AFAD-Plateau – Mouna",
+   "sport": "foot"
+  },
+  "s4928641": {
+   "match": "SOA – Zoman",
+   "sport": "foot"
+  },
+  "s4929479": {
+   "match": "Djoliba Ac – Bakaridjan",
+   "sport": "foot"
+  },
+  "s4931642": {
+   "match": "CS Bamako – Afrique Football Elite",
+   "sport": "foot"
+  },
+  "s4931880": {
+   "match": "Doma United – Shooting Stars SC",
+   "sport": "foot"
+  },
+  "s4932164": {
+   "match": "Dinamo Minsk – Severstal Cherepovets",
+   "sport": "hockey"
+  },
+  "s4932165": {
+   "match": "Admiral Vladivostok – HC Sochi",
+   "sport": "hockey"
+  },
+  "s4932168": {
+   "match": "Salavat Yulayev Ufa – Metallurg Magnitogorsk",
+   "sport": "hockey"
+  },
+  "s4932169": {
+   "match": "Torpedo Nizhny Novgorod – AK Bars",
+   "sport": "hockey"
+  }
+ },
+ "paris": {
+  "401889115": {
+   "chemin": "soccer/all",
+   "comp": "English National League",
+   "cote": null,
+   "douala": "2026-12-28 16:00",
+   "e1": "Woking",
+   "e2": "Yeovil Town",
+   "lg": [
+    {
+     "i": "290",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/290.png"
+    },
+    {
+     "i": "284",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/284.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Woking – Yeovil Town",
+   "p": 0.887,
+   "pari": "O15",
+   "prepare_a": "2026-12-28 00:08",
+   "slug_ligue": "eng.5",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2026-12-28T15:00Z"
+  },
+  "401889120": {
+   "chemin": "soccer/all",
+   "comp": "English National League",
+   "cote": null,
+   "douala": "2026-12-28 16:00",
+   "e1": "FC Halifax Town",
+   "e2": "Scunthorpe United",
+   "lg": [
+    {
+     "i": "312",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/312.png"
+    },
+    {
+     "i": "313",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/313.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "FC Halifax Town – Scunthorpe United",
+   "p": 0.856,
+   "pari": "O15",
+   "prepare_a": "2026-12-28 00:08",
+   "slug_ligue": "eng.5",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2026-12-28T15:00Z"
+  },
+  "401889121": {
+   "chemin": "soccer/all",
+   "comp": "English National League",
+   "cote": null,
+   "douala": "2026-12-28 16:00",
+   "e1": "Carlisle United",
+   "e2": "Hartlepool United",
+   "lg": [
+    {
+     "i": "322",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/322.png"
+    },
+    {
+     "i": "323",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/323.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Carlisle United – Hartlepool United",
+   "p": 0.856,
+   "pari": "O15",
+   "prepare_a": "2026-12-28 00:08",
+   "slug_ligue": "eng.5",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2026-12-28T15:00Z"
+  },
+  "401889124": {
+   "chemin": "soccer/all",
+   "comp": "English National League",
+   "cote": null,
+   "douala": "2026-12-28 16:00",
+   "e1": "AFC Fylde",
+   "e2": "Gateshead",
+   "lg": [
+    {
+     "i": "13884",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/13884.png"
+    },
+    {
+     "i": "3138",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/3138.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "AFC Fylde – Gateshead",
+   "p": 0.846,
+   "pari": "O15",
+   "prepare_a": "2026-12-28 00:08",
+   "slug_ligue": "eng.5",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2026-12-28T15:00Z"
+  },
+  "401893016": {
+   "chemin": "hockey/nhl",
+   "comp": "NHL",
+   "cote": 1.52,
+   "douala": "2026-12-29 01:00",
+   "e1": "Carolina Hurricanes",
+   "e2": "Tampa Bay Lightning",
+   "lg": [
+    {
+     "i": "7",
+     "u": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+    },
+    {
+     "i": "20",
+     "u": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
+    }
+   ],
+   "libelle": "Victoire de Carolina Hurricanes (prolongation incluse)",
+   "libelle_en": "Carolina Hurricanes to win (incl. overtime)",
+   "ligne": 6.5,
+   "match": "Carolina Hurricanes – Tampa Bay Lightning",
+   "p": 0.659,
+   "pari": "1",
+   "prepare_a": "2026-12-28 00:08",
+   "slug_ligue": "nhl",
+   "source": "espn",
+   "sport": "hockey",
+   "utc": "2026-12-29T00:00Z"
+  },
+  "401910208": {
+   "chemin": "basketball/nba",
+   "comp": "NBA",
+   "cote": null,
+   "douala": "2026-12-29 02:00",
+   "e1": "Boston Celtics",
+   "e2": "Cleveland Cavaliers",
+   "lg": [
+    {
+     "i": "2",
+     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+    },
+    {
+     "i": "5",
+     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+    }
+   ],
+   "libelle": "Victoire de Boston Celtics",
+   "libelle_en": "Boston Celtics to win",
+   "ligne": null,
+   "match": "Boston Celtics – Cleveland Cavaliers",
+   "p": 0.751,
+   "pari": "1",
+   "prepare_a": "2026-12-28 00:08",
+   "slug_ligue": "nba",
+   "source": "espn",
+   "sport": "basket",
+   "utc": "2026-12-29T01:00Z"
+  },
+  "s4846983": {
+   "chemin": null,
+   "comp": "LNB Élite (France)",
+   "cote": null,
+   "douala": "2026-12-28 18:30",
+   "e1": "Chalon/Saone",
+   "e2": "ASVEL Villeurbanne",
+   "lg": [
+    {
+     "f": "fec-chalon-saone"
+    },
+    {
+     "f": "el-asvel-villeurbanne"
+    }
+   ],
+   "libelle": "Victoire de Chalon/Saone",
+   "libelle_en": "Chalon/Saone to win",
+   "ligne": null,
+   "match": "Chalon/Saone – ASVEL Villeurbanne",
+   "p": 0.734,
+   "pari": "1",
+   "prepare_a": "2026-12-28 00:08",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "basket",
+   "utc": "2026-12-28T17:30Z"
+  },
+  "s4863454": {
+   "chemin": null,
+   "comp": "CBA (Chine)",
+   "cote": null,
+   "douala": "2026-12-28 12:35",
+   "e1": "Sichuan Blue Whales",
+   "e2": "Beijing Ducks",
+   "lg": [
+    {
+     "f": "cba-sichuan-blue-whales"
+    },
+    {
+     "f": "cba-beijing-ducks"
+    }
+   ],
+   "libelle": "Victoire de Beijing Ducks",
+   "libelle_en": "Beijing Ducks to win",
+   "ligne": null,
+   "match": "Sichuan Blue Whales – Beijing Ducks",
+   "p": 0.759,
+   "pari": "2",
+   "prepare_a": "2026-12-28 00:08",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "basket",
+   "utc": "2026-12-28T11:35Z"
+  },
+  "s4931641": {
+   "chemin": null,
+   "comp": "Premiere Division (Mali)",
+   "cote": null,
+   "douala": "2026-12-28 17:00",
+   "e1": "Stade Malien",
+   "e2": "AS Kayes",
+   "lg": [
+    null,
+    null
+   ],
+   "libelle": "Stade Malien ou match nul",
+   "libelle_en": "Stade Malien or draw",
+   "ligne": null,
+   "match": "Stade Malien – AS Kayes",
+   "p": 0.873,
+   "pari": "1X",
+   "prepare_a": "2026-12-28 00:08",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "foot",
+   "utc": "2026-12-28T16:00Z"
+  },
+  "s4932166": {
+   "chemin": null,
+   "comp": "KHL",
+   "cote": null,
+   "douala": "2026-12-28 17:00",
+   "e1": "Lokomotiv Yaroslavl",
+   "e2": "Lada Togliatti",
+   "lg": [
+    {
+     "f": "khl-lokomotiv-yaroslavl"
+    },
+    {
+     "f": "khl-lada-togliatti"
+    }
+   ],
+   "libelle": "Victoire de Lokomotiv Yaroslavl (prolongation incluse)",
+   "libelle_en": "Lokomotiv Yaroslavl to win (incl. overtime)",
+   "ligne": 5.5,
+   "match": "Lokomotiv Yaroslavl – Lada Togliatti",
+   "p": 0.711,
+   "pari": "1",
+   "prepare_a": "2026-12-28 00:08",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "hockey",
+   "utc": "2026-12-28T16:00Z"
+  },
+  "s4932167": {
+   "chemin": null,
+   "comp": "KHL",
+   "cote": null,
+   "douala": "2026-12-28 10:00",
+   "e1": "Amur Khabarovsk",
+   "e2": "Sibir Novosibirsk",
+   "lg": [
+    {
+     "f": "khl-amur-khabarovsk"
+    },
+    {
+     "f": "khl-sibir-novosibirsk"
+    }
+   ],
+   "libelle": "Moins de 5,5 buts dans le match (prolongation incluse)",
+   "libelle_en": "Under 5.5 goals (incl. overtime)",
+   "ligne": 5.5,
+   "match": "Amur Khabarovsk – Sibir Novosibirsk",
+   "p": 0.707,
+   "pari": "TOT-",
+   "prepare_a": "2026-12-28 00:08",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "hockey",
+   "utc": "2026-12-28T09:00Z"
+  }
+ }
+}

@@ -1,4 +1,12 @@
 {
+ "basket|Chalon/Saone|ASVEL Villeurbanne|2026-12-28": [
+  {
+   "f": "fec-chalon-saone"
+  },
+  {
+   "f": "el-asvel-villeurbanne"
+  }
+ ],
  "basket|Iraklis|Vikos|2026-12-27": [
   {
    "f": "fec-iraklis"
@@ -31,6 +39,14 @@
   },
   {
    "f": "cba-sichuan-blue-whales"
+  }
+ ],
+ "basket|Sichuan Blue Whales|Beijing Ducks|2026-12-28": [
+  {
+   "f": "cba-sichuan-blue-whales"
+  },
+  {
+   "f": "cba-beijing-ducks"
   }
  ],
  "basket|Virtus Bologna|Derthona Basket Tortona|2026-12-26": [
@@ -93,6 +109,14 @@
    "f": "khl-admiral-vladivostok"
   }
  ],
+ "hockey|Amur Khabarovsk|Sibir Novosibirsk|2026-12-28": [
+  {
+   "f": "khl-amur-khabarovsk"
+  },
+  {
+   "f": "khl-sibir-novosibirsk"
+  }
+ ],
  "hockey|Avangard Omsk|Dynamo Moscow|2026-12-27": [
   {
    "f": "khl-avangard-omsk"
@@ -123,6 +147,14 @@
   },
   {
    "f": "khl-cska-moscow"
+  }
+ ],
+ "hockey|Lokomotiv Yaroslavl|Lada Togliatti|2026-12-28": [
+  {
+   "f": "khl-lokomotiv-yaroslavl"
+  },
+  {
+   "f": "khl-lada-togliatti"
   }
  ],
  "hockey|Lokomotiv Yaroslavl|Spartak Moscow|2026-12-26": [
