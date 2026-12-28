@@ -347,9 +347,21 @@
    "res": "gagne",
    "sc": "0-3",
    "sp": "hockey"
+  },
+  {
+   "comp": "CBA (Chine)",
+   "cote": null,
+   "j": "2026-12-28",
+   "m": "Sichuan Blue Whales – Beijing Ducks",
+   "p": 0.759,
+   "par": "moteur",
+   "pari": "2",
+   "res": "gagne",
+   "sc": "76-109",
+   "sp": "basket"
   }
  ],
- "dernier_passage": "2026-12-28T11:30Z",
+ "dernier_passage": "2026-12-28T13:35Z",
  "paris": [
   {
    "chemin": "soccer/all",
@@ -499,35 +511,6 @@
    "source": "espn",
    "sport": "foot",
    "utc": "2026-12-28T15:00Z"
-  },
-  {
-   "chemin": null,
-   "comp": "CBA (Chine)",
-   "cote": null,
-   "douala": "2026-12-28 12:35",
-   "e1": "Sichuan Blue Whales",
-   "e2": "Beijing Ducks",
-   "id": "s4863454",
-   "journee": "2026-12-28",
-   "lg": [
-    {
-     "f": "cba-sichuan-blue-whales"
-    },
-    {
-     "f": "cba-beijing-ducks"
-    }
-   ],
-   "libelle": "Victoire de Beijing Ducks",
-   "libelle_en": "Beijing Ducks to win",
-   "ligne": null,
-   "match": "Sichuan Blue Whales – Beijing Ducks",
-   "p": 0.759,
-   "pari": "2",
-   "prepare_a": "2026-12-28 00:08",
-   "slug_ligue": null,
-   "source": "s365",
-   "sport": "basket",
-   "utc": "2026-12-28T11:35Z"
   },
   {
    "chemin": "basketball/nba",

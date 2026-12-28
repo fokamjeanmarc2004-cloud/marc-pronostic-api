@@ -12268,6 +12268,7 @@ pronostic_es: Gana Beijing Ducks
 pronostic_ar: فوز Beijing Ducks
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 24-76
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Monday 28 December at 12:35 in Douala and Lagos, 11:35 in Accra and Dakar. CBA (Chine).
@@ -12275,6 +12276,7 @@ Sichuan Blue Whales: won 3, lost 15 of 18 competitive games this season, 78.56 s
 Beijing Ducks: won 17, lost 1 of 18 competitive games this season, 101.89 scored and 85.00 conceded per game. Last five: W-W-W-W-W.
 Analysis pick: Beijing Ducks to win. Estimated probability 76%. No odds supplied by the source for this bet.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Sichuan Blue Whales 76-109 Beijing Ducks. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match lundi 28 décembre à 12 h 35 (heure de Douala). CBA (Chine).
 Sichuan Blue Whales : 3 victoires et 15 défaites, 78,6 points marqués et 93,9 encaissés par match. À domicile : 2 victoires en 8 matchs. Sur ses 10 derniers matchs : 1 victoire, 77,6 points marqués et 94,0 encaissés en moyenne. Cinq derniers : D 85-91 chez Guangzhou Loong Lions (16/12), D 79-101 chez Zhejiang Lions (19/12), D 70-86 contre Guangdong Southern Tigers (21/12), D 91-120 chez Shanghai Sharks (23/12), V 97-82 contre Guangzhou Loong Lions (25/12).
@@ -12287,6 +12289,7 @@ Raisonnement : Beijing Ducks a un meilleur bilan (17-1 contre 3-15) et un meille
 Principal risque : Un relâchement de Beijing Ducks, qui a perdu 1 de ses 10 derniers matchs.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Sichuan Blue Whales 76-109 Beijing Ducks. Pronostic gagné ✅.
 ---
 date: 2026-12-29 02:00
 competition: NBA
