@@ -89,7 +89,7 @@ async function tg(env, method, params) {
     method: "POST",
     headers: { "content-type": "application/json" },
     body: JSON.stringify(params),
-  });
+  }).catch((e) => { throw new Error(e.message.replace(/https?:\/\/\S+/g, "…")); });
   const out = await r.json();
   if (!out.ok) throw new Error(`${method}: ${out.description || r.status}`);
   return out.result;
@@ -97,7 +97,8 @@ async function tg(env, method, params) {
 
 async function reply(env, chatId, text) {
   try {
-    await tg(env, "sendMessage", { chat_id: chatId, text, disable_web_page_preview: true });
+    // jamais d'adresse technique dans un message : celle de Telegram contient la clé du bot
+    await tg(env, "sendMessage", { chat_id: chatId, text: text.replace(/https?:\/\/api\.\S+/g, "…"), disable_web_page_preview: true });
   } catch (e) {
     console.log("reponse impossible", e.message);
   }
@@ -115,11 +116,13 @@ export function parseCaption(caption) {
   let first = norm(lines[0] || "");
   const comment = lines.slice(1).join("\n").trim();
   let toChannel = true, toSite = true;
+  const jour = (first.match(/^(?:tpi|pair) ?.* (\d{1,2}[/.-]\d{1,2}(?:[/.-](?:20)?\d\d)?)(?= site$| canal$|$)/) || [])[1];   // jour des matchs du coupon Total Pair/Impair
+  if (jour) first = first.replace(" " + jour, "");
   if (first === "canal") return { label: "Canal", file: null, text: "", comment, toChannel: true, toSite: false };
   if (first.endsWith(" site")) { first = first.slice(0, -5).trim(); toChannel = false; }
   else if (first.endsWith(" canal")) { first = first.slice(0, -6).trim(); toSite = false; }
   for (const t of TARGETS) {
-    if (new RegExp(t.pattern).test(first)) return { label: t.label, file: t.file, text: t.text, comment, toChannel, toSite };
+    if (new RegExp(t.pattern).test(first)) return { label: t.label, file: t.file, text: t.text, comment, toChannel, toSite, jour };
   }
   return { label: null, file: null, text: null, comment, toChannel, toSite };
 }
@@ -148,6 +151,63 @@ async function gh(env, path, init = {}) {
       ...(init.headers || {}),
     },
   });
+}
+
+// ---- Lecture et ecriture protegees (phase 1, 25/12/2026)
+// De 1 a 100 Mo, la reponse habituelle de GitHub a un contenu VIDE (statut 200, encoding « none ») : le prendre pour un fichier vide
+// effacait tous les pronostics. On demande donc le fichier brut (possible jusqu'a 100 Mo), et on calcule l'empreinte Git de ce qui a
+// vraiment ete recu : elle part avec l'ecriture, et GitHub la refuse (409) si ce n'est pas exactement le fichier en place.
+export async function ghLire(env, path) {
+  const r = await gh(env, `contents/${path}?ref=main`, { headers: { "Accept": "application/vnd.github.raw+json" } });
+  if (!r.ok) throw new Error(`GitHub ${r.status} (${path})`);
+  const octets = new Uint8Array(await r.arrayBuffer()), tete = new TextEncoder().encode(`blob ${octets.length}\0`), tout = new Uint8Array(tete.length + octets.length);
+  tout.set(tete); tout.set(octets, tete.length);
+  const sha = [...new Uint8Array(await crypto.subtle.digest("SHA-1", tout))].map((o) => o.toString(16).padStart(2, "0")).join("");
+  const annonce = /^(?:W\/)?"([0-9a-f]{40})"$/.exec(r.headers.get("etag") || "");   // GitHub annonce ici l'empreinte du fichier (constate le 25/12/2026)
+  if (annonce && annonce[1] !== sha && (await (await gh(env, `contents/${path}?ref=main`)).json()).sha !== sha) throw new Error(`protection : ${path} mal lu (${octets.length} octets reçus). Rien n'est écrit`);   // deuxieme avis avant de refuser
+  try { return { sha, text: new TextDecoder("utf-8", { fatal: true, ignoreBOM: true }).decode(octets) }; }
+  catch (e) { throw new Error(`protection : ${path} contient un caractère illisible. Rien n'est écrit. Ouvre Claude et copie ce message`); }
+}
+
+// Pronostics (matchs.txt) : le bot ajoute, il ne retire jamais. Sinon rien n'est ecrit et Marc est prevenu.
+const MATCHS = "site-src/matchs.txt", MATCHS_MIN = 400; // en dessous, le fichier est abime (438 matchs le 25/12/2026)
+export const compter = (t) => ({ matchs: (t.match(/^date:[ \t]*\d{4}-\d\d-\d\d \d\d:\d\d/gm) || []).length, resultats: (t.match(/^resultat:[ \t]*\S/gm) || []).length });
+// Toutes les lignes d'avant doivent encore etre la, dans le meme ordre. Seuls le resultat et le score final d'un match peuvent etre corriges.
+const fixes = (t) => t.split("\n").map((l) => l.trimEnd()).filter((l) => l && !/^(resultat:|Score final :)/.test(l));
+export const rienPerdu = (avant, apres) => { const b = fixes(apres); let i = 0; return fixes(avant).every((l) => { while (i < b.length && b[i] !== l) i++; return i++ < b.length; }); };
+export async function lireMatchs(env) {
+  const cur = await ghLire(env, MATCHS);
+  cur.n = compter(cur.text);
+  if (cur.text.includes("\r")) throw new Error("protection : le fichier des matchs a des fins de ligne Windows. Rien n'est écrit. Ouvre Claude et copie ce message");   // sinon aucun resultat ne serait pose, sans un mot
+  if (cur.n.matchs < MATCHS_MIN) throw new Error(`protection : ${cur.n.matchs} matchs lus, il en faut au moins ${MATCHS_MIN}. Rien n'est écrit. Ouvre Claude et écris : « matchs.txt est abîmé »`);
+  return cur;
+}
+export async function ecrireMatchs(env, cur, out, message) {
+  const n = compter(out);
+  if (n.matchs < cur.n.matchs || n.resultats < cur.n.resultats || !rienPerdu(cur.text, out)) throw new Error(`protection : des lignes disparaîtraient (matchs ${cur.n.matchs} → ${n.matchs}, résultats ${cur.n.resultats} → ${n.resultats}). Rien n'est écrit. Ouvre Claude et copie ce message`);
+  const put = await gh(env, `contents/${MATCHS}`, {
+    method: "PUT", headers: { "content-type": "application/json" },
+    // la version d'avant reste dans l'historique GitHub : son numero est note pour la retrouver tout de suite
+    body: JSON.stringify({ message: `${message}\n\n${n.matchs} matchs, ${n.resultats} resultats. Version d'avant : ${cur.sha}`, content: toBase64(new TextEncoder().encode(out)), branch: "main", sha: cur.sha,
+      committer: { name: "cousinmarc-bot", email: "cousinmarc-bot@users.noreply.github.com" } }),
+  });
+  if (!put.ok) throw new Error(`GitHub ${put.status}: ${(await put.text()).slice(0, 150)}`);
+}
+
+// Chaque fabrication reussie du site ecrit temoin.json : son jour, son nombre de matchs et de resultats. Si le site n'est pas du jour (la reconstruction
+// est demandee a 6h) ou ne montre pas les memes nombres que le fichier, il est bloque sur une ancienne version : Marc est prevenu en prive (par « safe »).
+export async function siteAJour(when, env = null) {
+  const n = env && await lireMatchs(env).then((x) => x.n, () => null);   // fichier illisible : l'etape suivante le dit deja a Marc
+  let d;
+  try {
+    const r = await fetch("https://cousinmarc-pronostic.com/temoin.json?t=" + when.getTime(), { headers: { "User-Agent": "cousinmarc-bot" }, signal: AbortSignal.timeout(8000) });   // un site muet ne bloque pas les resultats
+    if (!r.ok) throw new Error("statut " + r.status);
+    d = await r.json();
+  } catch (e) { console.log("temoin.json", e.message); throw new Error("le site n'a pas bien répondu. Si ce message revient au prochain passage, ouvre Claude et écris : « le site ne répond pas »"); }
+  const jour = new Date(when.getTime() + 3600000).toISOString().slice(0, 10), suite = "Ouvre Claude et écris : « le site ne se met plus à jour »";
+  if (d.jour !== jour) throw new Error(`le site est daté du ${String(d.jour || "?").split("-").reverse().slice(0, 2).join("/")}. ${suite}`);
+  if (n && (d.matchs !== n.matchs || d.resultats !== n.resultats)) throw new Error(`le site montre ${d.matchs} matchs et ${d.resultats} résultats, le fichier ${n.matchs} et ${n.resultats}. Si rien n'a été ajouté depuis 30 minutes, ouvre Claude et écris : « le site ne se met plus à jour »`);
+  return `site à jour : ${d.matchs} matchs, ${d.resultats} résultats, ${d.pages} pages`;
 }
 
 // ---- Donnees ESPN du jour pour la tache cloud « Pronostics du jour » (le cloud de Claude ne peut pas joindre ESPN).
@@ -192,9 +252,11 @@ export async function espnSnapshot(env, when) {
   return `${n} matchs enregistrés`;
 }
 
-async function saveToGithub(env, file, bytes, label) {
-  const current = await gh(env, `contents/${file}?ref=main`);
-  const sha = current.ok ? (await current.json()).sha : undefined;
+// GitHub refuse (409 ou 422) si le fichier a change entre la lecture et l'ecriture : on relit et on recommence
+const reessayer = async (f) => { for (let i = 1; ; i++) { try { return await f(); } catch (e) { if (i > 4 || !/^GitHub (409|422)/.test(e.message)) throw e; await new Promise((x) => setTimeout(x, 1000 * i)); } } };
+async function saveToGithub(env, file, bytes, label, lu) {   // lu : empreinte de la version qui vient d'etre lue (null = fichier absent)
+  const current = lu === undefined && await gh(env, `contents/${file}?ref=main`);
+  const sha = current ? (current.ok ? (await current.json()).sha : undefined) : lu;
   const r = await gh(env, `contents/${file}`, {
     method: "PUT",
     headers: { "content-type": "application/json" },
@@ -207,7 +269,47 @@ async function saveToGithub(env, file, bytes, label) {
     }),
   });
   if (!r.ok) throw new Error(`GitHub ${r.status}: ${(await r.text()).slice(0, 200)}`);
+  const { commit, content } = await r.json(); return { commit: (commit || {}).sha, meme: !!sha && (content || {}).sha === sha };   // meme : exactement le fichier deja en place
 }
+
+// Cote de 2 (pas de fiche des dates) : le numero du message de Marc est note dans l'envoi. Une photo plus ancienne, retardee par un refus de GitHub, ne
+// repasse jamais apres une plus recente. Apres dix minutes, toute photo est acceptee (les numeros repartent de zero si Marc change de compte ou de bot).
+const poserCote2 = (env, c, bytes, n) => { let vu = null; return reessayer(async () => {
+  const cur = await gh(env, `contents/${c.file}?ref=main`), sha = cur.ok ? (await cur.json()).sha : null;
+  const der = await gh(env, `commits?path=${c.file}&per_page=1`, { signal: AbortSignal.timeout(4000) }).then(async (r) => (r.ok && (await r.json())[0]) || {}).catch(() => ({}));   // simple verification : sa panne n'empeche rien
+  const k = der.commit || {}, m = Date.now() - Date.parse((k.committer || {}).date) < 600000 && /message (\d+)\)/.exec(k.message);
+  const retard = sha && vu && vu.sha !== sha && vu.id === der.sha; if (sha) vu = { sha, id: der.sha };
+  if (retard) throw new Error("GitHub 409");   // la photo a change, mais la liste des envois ne le montre pas encore : on attend un tour
+  return m && +m[1] > n ? { vieux: true } : saveToGithub(env, c.file, bytes, `${c.label}, message ${n}`, sha);
+}); };
+
+// Total Pair/Impair (phase 1, 25/12/2026) : la page n'affiche une photo que le jour ecrit dans la legende (« tpi 1xbet 25/12 »).
+// promo/coupons-du-jour.json : { "tpi-1xbet.jpg": { "2026-12-25": "<version exacte de la photo>" } }
+const COUPONS_DATES = ["tpi-1xbet.jpg", "tpi-melbet.jpg"];
+const jourCameroun = (n = 0) => new Date(Date.now() + 3600000 + n * 86400000).toISOString().slice(0, 10);
+export function jourCoupon(jm) { // « 25/12 » ou « 25/12/2026 » -> « 2026-12-25 » si c'est aujourd'hui ou demain au Cameroun, sinon rien
+  const [j, m, a] = (jm || "").split(/[/.-]/).map(Number);
+  return [jourCameroun(), jourCameroun(1)].find((d) => +d.slice(8) === j && +d.slice(5, 7) === m && (!a || a % 100 === +d.slice(2, 4)));
+}
+const aideDate = (t) => { const mot = (/ (site|canal)\s*$/i.exec((t || "").trim().split("\n")[0]) || [""])[0].toLowerCase(), j = jourCameroun(/demain/i.test((t || "").trim().split("\n")[0]) ? 1 : 0);   // garder « site » ou « canal » dans l'exemple
+  return `❓ Rien n'a été publié. Renvoie la photo (changer la légende de l'ancienne ne suffit pas) avec le jour des matchs, aujourd'hui ou demain :\n${/melbet/i.test(t) ? "tpi melbet" : "tpi 1xbet"} ${j.slice(8)}/${j.slice(5, 7)}${mot}`; };
+// Sans jour : le coupon est retire du site. Rend les jours encore programmes, ou null si un message plus recent de Marc (n) est deja passe
+const daterCoupon = (env, file, jour, commit, n = 0) => reessayer(async () => {
+  const path = "promo/coupons-du-jour.json";
+  let d = {}, lu = null, refaite = false;
+  try { const cur = await ghLire(env, path); lu = cur.sha; d = { ...JSON.parse(cur.text.replace(/^\uFEFF/, "")) }; }
+  catch (e) { if (/illisible/.test(e.message)) lu = undefined; else if (!(e instanceof SyntaxError || e.message.startsWith("GitHub 404"))) throw e; refaite = !e.message.startsWith("GitHub 404"); }   // 404 = premier envoi ; fichier abime = on repart de zero, et la reponse le dit
+  const cles = (jour ? [jour] : [jourCameroun(), jourCameroun(1)]).map((k) => file + " " + k), ordre = d.ordre || {};
+  if (cles.some((k) => ordre[k] > n && ordre[k] - n < 1000)) return null;
+  d.ordre = { ...Object.fromEntries(Object.entries(ordre).filter(([k]) => k.slice(-10) >= jourCameroun())), ...Object.fromEntries(cles.map((k) => [k, n])) };
+  d[file] = jour ? Object.fromEntries(Object.entries({ ...d[file], [jour]: commit }).filter(([k]) => k >= jourCameroun())) : {};
+  await saveToGithub(env, path, new TextEncoder().encode(JSON.stringify(d, null, 1)), "date du coupon " + file, lu);
+  return Object.assign(Object.keys(d[file]).sort().map((k) => k.slice(8) + "/" + k.slice(5, 7)), { refaite });
+});
+const aRenvoyer = (jours) => (jours && jours.refaite ? "\n⚠️ La liste des coupons était abîmée, je l'ai refaite. Si un autre coupon Total Pair/Impair était en ligne, renvoie-le." : "");
+
+// Cause lisible d'une panne, sans jamais recopier une adresse (elle peut contenir une cle)
+const cause = (e) => { const m = /^(GitHub \d{3}|protection : .*|photo .*)/.exec(e.message); return !m ? "réseau ou service en panne" : /^GitHub 40[13]/.test(m[0]) ? m[0] + ", vérifie la clé GITHUB_TOKEN dans Cloudflare" : m[0]; };
 
 
 // ---------------------------------------------------------------- Preuves VIP (legende « vip »)
@@ -342,6 +444,7 @@ export function applyScores(text, lines, now = new Date()) {
       if (d > bestDate) { bestDate = d; best = i; }
     });
     if (best < 0) { missing.push(L.teams.join(" ")); continue; }
+    const avant = (blocks[best].match(/^resultat:\s*(\S+)/m) || [])[1], fin = blocks[best].match(/\s*$/)[0];
     let b = blocks[best].replace(/^resultat:.*\n?/m, "");
     b = b.replace(/^(bookmaker:.*)$/m, `$1\nresultat: ${L.res}`);
     if (!/^resultat:/m.test(b)) b = b.replace(/^(cote:.*)$/m, `$1\nresultat: ${L.res}`);
@@ -349,10 +452,10 @@ export function applyScores(text, lines, now = new Date()) {
     if (L.score) {
       b = b.replace(/\nScore final : .*$/m, "");
       const [a, c] = L.score.split("-");
-      b = b.replace(/\s*$/, "") + `\nScore final : ${e1} ${a}-${c} ${e2}.`;
+      b = b.replace(/\s*$/, "") + `\nScore final : ${e1} ${a}-${c} ${e2}.` + fin;
     }
     blocks[best] = b;
-    done.push(`${e1} – ${e2}${L.score ? " " + L.score : ""} : ${L.res === "gagne" ? "✅ gagné" : L.res === "perdu" ? "❌ perdu" : "↩️ remboursé"}`);
+    done.push(`${bestDate.slice(8, 10)}/${bestDate.slice(5, 7)} ${e1} – ${e2}${L.score ? " " + L.score : ""}${avant && avant !== L.res ? ` (attention, ce match était noté « ${avant.replace(/e$/, "é")} »)` : ""} : ${L.res === "gagne" ? "✅ gagné" : L.res === "perdu" ? "❌ perdu" : "↩️ remboursé"}`);
   }
   return { text: blocks.join("\n---\n"), done, missing };
 }
@@ -363,30 +466,18 @@ async function handleScores(env, chatId, msgText) {
     await reply(env, chatId, "✍️ Pour mettre un résultat, écris une ligne par match :\nscore Roma Real 2-1 gagné\nscore Betis Barcelone 1-3 perdu\n\n(gagné, perdu ou remboursé à la fin ; le score est facultatif)");
     return;
   }
-  const path = "site-src/matchs.txt";
   try {
-    const cur = await gh(env, `contents/${path}?ref=main`);
-    if (!cur.ok) throw new Error(`GitHub ${cur.status}`);
-    const meta = await cur.json();
-    const bin = atob(meta.content.replace(/\n/g, ""));
-    const text = new TextDecoder().decode(Uint8Array.from(bin, (ch) => ch.charCodeAt(0)));
-    const r = applyScores(text, lines);
-    if (r.done.length) {
-      const body = new TextEncoder().encode(r.text);
-      const put = await gh(env, `contents/${path}`, {
-        method: "PUT",
-        headers: { "content-type": "application/json" },
-        body: JSON.stringify({ message: "Resultats depuis Telegram", content: toBase64(body), branch: "main", sha: meta.sha,
-          committer: { name: "cousinmarc-bot", email: "cousinmarc-bot@users.noreply.github.com" } }),
-      });
-      if (!put.ok) throw new Error(`GitHub ${put.status}: ${(await put.text()).slice(0, 150)}`);
-    }
+    const r = await reessayer(async () => {
+      const cur = await lireMatchs(env), x = applyScores(cur.text, lines);
+      if (x.done.length) await ecrireMatchs(env, cur, x.text, "Resultats depuis Telegram");
+      return x;
+    });
     let msg = r.done.length ? "✅ Résultats mis sur le site (visibles dans 2 à 3 minutes) :\n" + r.done.join("\n") : "";
     if (r.missing.length) msg += (msg ? "\n\n" : "") + "❓ Match introuvable (déjà joué ?) : " + r.missing.join(", ") + "\nÉcris les noms comme sur le site, ex : score Real Madrid Seville 2-0 gagné";
     await reply(env, chatId, msg);
   } catch (e) {
     console.log("score", e.message);
-    await reply(env, chatId, "⚠️ Impossible de mettre le résultat sur le site (vérifie la clé GITHUB_TOKEN dans Cloudflare).");
+    await reply(env, chatId, `🛑 Le résultat n'est pas mis sur le site (${cause(e)}).` + (/^(protection(?!.* mal lu)|GitHub 40[13])/.test(e.message) ? "" : " Réessaie dans 5 minutes."));
   }
 }
 
@@ -464,7 +555,7 @@ export async function nbaResults(env, now = new Date(), dryText = null, dry = fa
   let last = "";
   for (let essai = 0; essai < 4; essai++) {
     try { return await nbaResultsOnce(env, now, dryText, dry); }
-    catch (e) { last = e.message; console.log("nba essai", essai + 1, last); if (dryText !== null || !/409|422/.test(last)) break; await new Promise((r) => setTimeout(r, 4000)); }
+    catch (e) { last = e.message; console.log("nba essai", essai + 1, last); if (dryText !== null || !/^GitHub (409|422)/.test(last)) break; await new Promise((r) => setTimeout(r, 4000)); }
   }
   throw new Error(last);
 }
@@ -474,16 +565,8 @@ let FOOT_FORCE = false; // tests seulement
 export function setFootForce(v) { FOOT_FORCE = v; }
 async function nbaResultsOnce(env, now, dryText, dry) {
   NBA_DBG = [];
-  const path = "site-src/matchs.txt";
-  let text = dryText, sha = null;
-  if (text === null) {
-    const cur = await gh(env, `contents/${path}?ref=main`);
-    if (!cur.ok) throw new Error(`GitHub ${cur.status}`);
-    const meta = await cur.json();
-    sha = meta.sha;
-    const bin = atob(meta.content.replace(/\n/g, ""));
-    text = new TextDecoder().decode(Uint8Array.from(bin, (ch) => ch.charCodeAt(0)));
-  }
+  let text = dryText, cur = null;
+  if (text === null) { cur = await lireMatchs(env); text = cur.text; }
   const pending = nbaPending(text, now);
   const games = {};
   for (const key of [...new Set(pending.map((x) => `${x.lg}|${x.et}`))]) {
@@ -528,13 +611,7 @@ async function nbaResultsOnce(env, now, dryText, dry) {
   const out = blocks.join("\n---\n");
   if (dryText !== null) return { text: out, done };
   if (dry) return "TEST (rien écrit) :\n" + done.join("\n");
-  const put = await gh(env, `contents/${path}`, {
-    method: "PUT",
-    headers: { "content-type": "application/json" },
-    body: JSON.stringify({ message: "Resultats NBA automatiques (ESPN)", content: toBase64(new TextEncoder().encode(out)), branch: "main", sha,
-      committer: { name: "cousinmarc-bot", email: "cousinmarc-bot@users.noreply.github.com" } }),
-  });
-  if (!put.ok) throw new Error(`GitHub ${put.status}: ${(await put.text()).slice(0, 150)}`);
+  await ecrireMatchs(env, cur, out, "Resultats NBA automatiques (ESPN)");
   return "NBA : résultats mis sur le site\n" + done.join("\n");
 }
 
@@ -760,14 +837,6 @@ function secNbaBloc(c, snap) {
     `pronostic: Victoire des ${F}`, `pronostic_en: ${F} to win`, `pronostic_es: Gana ${F}`, "cote:", "bookmaker: 1xbet", `analyse_en: ${en}`, `analyse: ${fr}`].join("\n") };
 }
 
-async function ghText(env, path) {
-  const r = await gh(env, `contents/${path}?ref=main`);
-  if (!r.ok) throw new Error(`GitHub ${r.status} (${path})`);
-  const meta = await r.json();
-  const bin = atob(meta.content.replace(/\n/g, ""));
-  return { sha: meta.sha, text: new TextDecoder().decode(Uint8Array.from(bin, (ch) => ch.charCodeAt(0))) };
-}
-
 // Reveille l'atelier GitHub « Analyse quotidienne » (analyse/production.py). Aucune ecriture dans le depot, aucun message.
 export async function lancerAnalyse(env, when = new Date()) {
   const r = await gh(env, "dispatches", { method: "POST", body: JSON.stringify({ event_type: "analyse-quotidienne", client_payload: { heure: when.toISOString() } }) });
@@ -788,22 +857,17 @@ export function pronosAVenir(text, now = new Date()) {
 }
 
 export async function secours(env, now = new Date(), dry = false) {
-  const cur = await ghText(env, "site-src/matchs.txt");
+  const cur = await lireMatchs(env);
   const avenir = pronosAVenir(cur.text, now);
   if (avenir && !dry) return `secours inutile : ${avenir} pronostic(s) à venir déjà sur le site`;
-  const snap = JSON.parse((await ghText(env, "donnees/espn-du-jour.json")).text);
+  const snap = JSON.parse((await ghLire(env, "donnees/espn-du-jour.json")).text);
   if (now.getTime() - Date.parse(snap.cree) > 8 * 3600000) throw new Error("données ESPN du jour trop vieilles : pas de pronostic de secours");
   const picks = secoursPicks(snap, cur.text, now);
   if (!picks.length) return "secours : aucun match assez sûr dans les cotes du jour";
   if (dry) return "TEST (rien écrit) :\n" + picks.map((p) => p.bloc).join("\n---\n");
   const out = cur.text.replace(/\s*$/, "") + "\n---\n" + picks.map((p) => p.bloc).join("\n---\n") + "\n";
-  const put = await gh(env, "contents/site-src/matchs.txt", {
-    method: "PUT", headers: { "content-type": "application/json" },
-    body: JSON.stringify({ message: `Pronostics de secours (bot) : ${picks.length} match(s)`, content: toBase64(new TextEncoder().encode(out)), branch: "main", sha: cur.sha,
-      committer: { name: "cousinmarc-bot", email: "cousinmarc-bot@users.noreply.github.com" } }),
-  });
-  if (!put.ok) throw new Error(`GitHub ${put.status}: ${(await put.text()).slice(0, 150)}`);
-  return `pronostics de secours publiés (${picks.length})\n` + picks.map((p) => p.ligne).join("\n");
+  await ecrireMatchs(env, cur, out, `Pronostics de secours (bot) : ${picks.length} match(s)`);
+  return `pronostics de secours publiés (${picks.length})\n` + picks.map((p) => p.ligne).join("\n") + `\nLe fichier passe de ${cur.n.matchs} à ${compter(out).matchs} matchs.`;
 }
 
 // ---------------------------------------------------------------- Resultats TENNIS automatiques (ATP, scores ESPN)
@@ -915,6 +979,13 @@ async function handleUpdate(update, env) {
   if (msg.text && /^\s*(score|scores)\b/i.test(msg.text)) { await handleScores(env, chatId, msg.text); return; }
   if (msg.text && /^\s*codes?\s+\S/i.test(msg.text)) { await handleCodes(env, chatId, msg.text); return; }
 
+  const ef = (msg.text || msg.caption || "").trim().match(/^(?:tpi|pair)[ /]*(?:impair )?\s*(1\s*x\s*bet|melbet)(?:\s+\d{1,2}[/.-]\d{1,2}\S*)?\s+(?:[eé]ffacer|supprimer|retirer|enlever)(?:\s+\d{1,2}[/.-]\d{1,2}\S*)?\s*\.?$/i);
+  if (ef) {
+    try { const r = await daterCoupon(env, COUPONS_DATES[/melbet/i.test(ef[1]) ? 1 : 0], null, null, msg.message_id); const bk = /melbet/i.test(ef[1]) ? "Melbet" : "1xBet"; await reply(env, chatId, r ? `✅ Coupon ${bk} retiré du site, aujourd'hui et demain. Une page déjà ouverte, ou ouverte dans les cinq minutes, peut encore le montrer jusqu'à minuit. S'il est dans le canal, supprime-le aussi là-bas.` + aRenvoyer(r) : `ℹ️ Rien n'a été retiré : tu as envoyé une photo ${bk} après ce message. Pour tout retirer, écris de nouveau : tpi ${bk.toLowerCase()} effacer`); }
+    catch (e) { console.log("effacer", e.message); await reply(env, chatId, `⚠️ Le coupon n'est pas retiré du site (${cause(e)}).` + (/ouvre claude|GitHub 40[13]/i.test(e.message) ? "" : " Réessaie dans 5 minutes.")); }
+    return;
+  }
+
   let fileId = null, asPhoto = true;
   if (msg.photo && msg.photo.length) fileId = msg.photo[msg.photo.length - 1].file_id;
   else if (msg.document && String(msg.document.mime_type || "").startsWith("image/")) { fileId = msg.document.file_id; asPhoto = false; }
@@ -945,9 +1016,14 @@ async function handleUpdate(update, env) {
   }
 
   const c = parseCaption(msg.caption);
-  if (!c.label) { await reply(env, chatId, "❓ Légende non reconnue.\n\n" + HELP); return; }
-  const post = channelText(c.text, c.comment, c.file ? EN.targets[c.file] : null);
-  let status;
+  if (!c.label) { await reply(env, chatId, /^(tpi|pair)/.test(norm((msg.caption || "").split("\n")[0])) ? aideDate(msg.caption) : "❓ Légende non reconnue.\n\n" + HELP); return; }
+  const date = COUPONS_DATES.includes(c.file) && jourCoupon(c.jour), jm = date && date.slice(8) + "/" + date.slice(5, 7);
+  if (COUPONS_DATES.includes(c.file) && !date) {
+    await reply(env, chatId, aideDate(msg.caption)); return;
+  }
+  const dater = (t) => (jm && t ? t.replaceAll("{jour}", jm) : t);
+  const post = channelText(dater(c.text), c.comment, dater(c.file ? EN.targets[c.file] : null));
+  let status, rate = false, publie = false, depasse = false;
 
   if (c.toSite && c.file) {
     try {
@@ -959,9 +1035,13 @@ async function handleUpdate(update, env) {
       }
       const info = await tg(env, "getFile", { file_id: siteId });
       const img = await fetch(`https://api.telegram.org/file/bot${env.TELEGRAM_BOT_TOKEN}/${info.file_path}`);
-      const bytes = await img.arrayBuffer();
-      await saveToGithub(env, c.file, bytes, c.label);
-      status = `✅ Reçu ! ${c.label} (${c.file}, ${Math.round(bytes.byteLength / 1024)} Ko).\nSur le site dans quelques minutes.`;
+      const bytes = await img.arrayBuffer(), o = new Uint8Array(bytes);
+      // JPEG, PNG ou WebP ? Sinon c'est un message d'erreur qui serait enregistre a la place de la photo
+      if (!img.ok || !((o[0] === 0xff && o[1] === 0xd8) || (o[0] === 0x89 && o[1] === 0x50) || (o[0] === 0x52 && o[8] === 0x57))) throw new Error(`photo illisible (Telegram ${img.status}, ${o.length} octets)`);
+      const { commit, meme, vieux } = await (c.file === "cote2.jpg" ? poserCote2(env, c, bytes, msg.message_id) : reessayer(() => saveToGithub(env, c.file, bytes, c.label)));
+      const jours = vieux ? null : date ? await daterCoupon(env, c.file, date, commit, msg.message_id) : [];
+      depasse = !jours;
+      status = depasse ? `ℹ️ Photo reçue, mais tu as envoyé un message plus récent pour ${c.label} : c'est lui qui compte. Cette photo n'est ni sur le site ni dans le canal.` : `✅ Reçu ! ${c.label} (${c.file}, ${Math.round(bytes.byteLength / 1024)} Ko).` + (date && meme ? "\n⚠️ C'est exactement la même photo que la dernière fois : est-ce bien le coupon du jour ?" : "") + (date ? `\nSur le site, il s'affiche seulement le ${jm}, de minuit à minuit (heure du Cameroun).${date === jourCameroun() ? " Il peut mettre dix minutes à apparaître : ne renvoie pas la photo." : ""} Vérifie que ses matchs sont bien ceux du ${jm} et que ses paris sont bien pair ou impair.` + (jours.length > 1 ? `\nJours programmés : ${jours.join(" et ")}.` : "") + aRenvoyer(jours) + `\nErreur ? Pour le retirer du site, écris : ${c.file === "tpi-melbet.jpg" ? "tpi melbet" : "tpi 1xbet"} effacer` : "\nSur le site dans quelques minutes.");
       if (c.file === "result-photo.jpg") {
         // « resultat » : la photo s'ajoute aussi au mur des tickets de la page Résultats (elle s'y accumule)
         const pv = parseVip("vip\n" + (c.comment || ""));
@@ -971,22 +1051,24 @@ async function handleUpdate(update, env) {
       }
     } catch (e) {
       console.log("site", e.message);
-      status = "⚠️ Impossible de mettre le coupon sur le site (vérifie la clé GITHUB_TOKEN dans Cloudflare).";
+      status = `⚠️ Le coupon n'est pas à jour sur le site (${cause(e)}).`; rate = !/ouvre claude/i.test(e.message);
     }
   } else {
     status = "✅ Reçu ! Publication dans le canal seulement (le site ne change pas).";
   }
 
+  if (depasse) { await reply(env, chatId, status); return; }
   if (c.toChannel) {
     try {
       const key = asPhoto ? "photo" : "document";
       await tg(env, asPhoto ? "sendPhoto" : "sendDocument", { chat_id: channelOf(env), caption: post, [key]: fileId });
-      status += `\n📢 Publié dans le canal ${channelOf(env)}.`;
+      status += `\n📢 Publié dans le canal ${channelOf(env)}.`; publie = true;
     } catch (e) {
       console.log("canal", e.message);
       status += "\n⚠️ Impossible de publier dans le canal : vérifie que le bot est administrateur du canal.";
     }
   }
+  if (rate) status += "\nDans 5 minutes, renvoie la photo " + (asPhoto ? "" : "(comme photo, pas comme fichier) ") + (publie ? "avec le mot « site » à la fin de la première ligne de la légende : sans ce mot, elle partirait deux fois dans le canal." : "avec la même légende.");
   await reply(env, chatId, status);
   await reply(env, chatId, "📋 Texte pour ta chaîne WhatsApp (appui long → Copier) :\n\n" + post);
 }
@@ -1286,7 +1368,7 @@ export default {
     // en cas d'erreur, le bot previent Cousin Marc en prive
     const safe = (label, fn) => fn().then((r) => { console.log(label, r); return r; }).catch(async (e) => {
       console.log(label, "ERREUR", e.message);
-      if (admin) { try { await reply(env, admin, `⚠️ Bot : « ${label} » n'a pas marché (${e.message.slice(0, 150)})`); } catch (x) { /* rien */ } }
+      if (admin) { try { await reply(env, admin, `⚠️ Bot : « ${label} » n'a pas marché (${e.message.replace(/^(GitHub \d{3}): [\s\S]*/, "$1").replace(/: [{<][\s\S]*/, "").slice(0, 250)})` + (/ouvre claude/i.test(e.message) ? "" : "\nSi ce message revient demain, ouvre Claude et copie-le.")); } catch (x) { /* rien */ } }
       return "";
     });
     const wait = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -1300,12 +1382,12 @@ export default {
     }
     if (when.getUTCMinutes() > 30) {
       // 13h40 : la tache cloud publie vers 13h25 ; ses pronostics du jour meme sont annonces ici, avant les matchs
-      if (h === 12) ctx.waitUntil(safe("nouvelles analyses 13h40", () => sendAnalyses(env, when, "nouveaux")));
+      if (h === 12) { ctx.waitUntil(safe("nouvelles analyses 13h40", () => sendAnalyses(env, when, "nouveaux"))); ctx.waitUntil(safe("site à jour", () => siteAJour(when))); }
       return;
     }
     if (h === 5) {
       // 6h : resultats (NBA + foot), puis reconstruction du jour, et les pronostics du jour
-      ctx.waitUntil(safe("résultats 6h", () => nbaResults(env, when)).then(() => safe("reconstruction du jour", () => saveToGithub(env, "site-src/jour.txt", new TextEncoder().encode(when.toISOString().slice(0, 10) + "\n"), "reconstruction du jour"))));
+      ctx.waitUntil(safe("résultats 6h", () => nbaResults(env, when)).then(() => safe("reconstruction du jour", () => reessayer(() => saveToGithub(env, "site-src/jour.txt", new TextEncoder().encode(when.toISOString().slice(0, 10) + "\n"), "reconstruction du jour")))));
       ctx.waitUntil(safe("pronostics du jour", () => sendAnalyses(env, when, "jour")));
     } else if (h === 12) {
       // 13h : la seule promo du jour (rien pendant la trêve)
@@ -1316,7 +1398,7 @@ export default {
       ctx.waitUntil(safe("nouvelles analyses 13h", () => sendAnalyses(env, when, "nouveaux")));
     } else if (h === 15) {
       // 16h : secours. Si la tache cloud Claude n'a rien publie aujourd'hui, le bot publie quelques pronostics simples
-      ctx.waitUntil(safe("résultats 16h", () => nbaResults(env, when)).then(() => safe("pronostics de secours", () => secours(env, when))).then(async (r) => {
+      ctx.waitUntil(safe("site à jour", () => siteAJour(when, env)).then(() => safe("résultats 16h", () => nbaResults(env, when))).then(() => safe("pronostics de secours", () => reessayer(() => secours(env, when)))).then(async (r) => {
         if (admin && String(r).startsWith("pronostics de secours")) { try { await reply(env, admin, "ℹ️ Aucun pronostic à venir sur le site : " + r); } catch (x) { /* rien */ } }
         if (String(r).startsWith("pronostics de secours")) { await wait(170000); await safe("nouvelles analyses 16h", () => sendAnalyses(env, new Date(when.getTime() + 180000), "nouveaux")); } // le temps que le site se reconstruise
         else await safe("nouvelles analyses 16h", () => sendAnalyses(env, when, "nouveaux"));
@@ -1324,6 +1406,7 @@ export default {
     } else if (h === 20) {
       // 21h : resultats, puis « Résultats validés », puis les pronostics de la nuit (NBA)
       ctx.waitUntil((async () => {
+        await safe("site à jour", () => siteAJour(when, env));
         const r = await safe("résultats 21h", () => nbaResults(env, when));
         if (String(r).includes("mis sur le site")) await wait(170000); // le temps que le site se reconstruise
         await safe("résultats validés", () => sendBilan(env, when, 26));

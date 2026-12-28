@@ -2,7 +2,7 @@
 // Pour modifier un texte : change-le ici, entre les guillemets.
 export const RESP = "\n\n🔞 18+ · Joue de façon responsable.";
 export const FOOTER = "\n\n🔞 18+ · Joue de façon responsable.";
-export const HELP = "📸 Envoie la photo du coupon avec une légende :\n• cote2 → Côte de 2 (+ accueil)\n• tpi 1xbet → Pair/Impair 1xBet\n• tpi melbet → Pair/Impair Melbet\n• resultat → page Résultats\n• vip → galerie VIP du site (2e ligne : match · cote · gain)\n• vip canal → galerie VIP + publication dans le canal\n\n⚽ Résultat d'un match (message texte, sans photo) :\nscore Roma Real 2-1 gagné\n(gagné, perdu ou remboursé ; une ligne par match)\n\n🎟️ Code de réservation du jour (message texte) :\ncode 1xbet ABC123\n(une ligne par bookmaker : code melbet XYZ789 ; « code effacer » pour l'enlever)\nIl s'affiche sur le site sous la Côte de 2, seulement aujourd'hui.\n\nTu peux écrire ton commentaire sur les lignes suivantes : il sera ajouté au message du canal.\nAjoute « site » après le mot-clé (ex : cote2 site) pour publier seulement sur le site.\nAjoute « canal » après le mot-clé (ex : cote2 canal) pour publier seulement dans le canal.\nLégende « canal » seule : n'importe quelle photo, dans le canal seulement.\n\nLe site et le canal sont mis à jour en 5 à 15 minutes.";
+export const HELP = "📸 Envoie la photo du coupon avec une légende :\n• cote2 → Côte de 2 (+ accueil)\n• tpi 1xbet 25/12 → Pair/Impair 1xBet (25/12 = jour des matchs)\n• tpi melbet 25/12 → Pair/Impair Melbet\n• tpi 1xbet effacer → retire ce coupon du site (pareil pour melbet)\n• resultat → page Résultats\n• vip → galerie VIP du site (2e ligne : match · cote · gain)\n• vip canal → galerie VIP + publication dans le canal\n\n⚽ Résultat d'un match (message texte, sans photo) :\nscore Roma Real 2-1 gagné\n(gagné, perdu ou remboursé ; une ligne par match)\n\n🎟️ Code de réservation du jour (message texte) :\ncode 1xbet ABC123\n(une ligne par bookmaker : code melbet XYZ789 ; « code effacer » pour l'enlever)\nIl s'affiche sur le site sous la Côte de 2, seulement aujourd'hui.\n\nTu peux écrire ton commentaire sur les lignes suivantes : il sera ajouté au message du canal.\nAjoute « site » après le mot-clé (ex : cote2 site) pour publier seulement sur le site.\nAjoute « canal » après le mot-clé (ex : cote2 canal) pour publier seulement dans le canal.\nLégende « canal » seule : n'importe quelle photo, dans le canal seulement.\n\nLe site et le canal sont mis à jour en 5 à 15 minutes.";
 export const COUPON_DU_JOUR = "https://raw.githubusercontent.com/fokamjeanmarc2004-cloud/marc-pronostic-api/main/cote2.jpg";
 export const TARGETS = [
  {
@@ -15,13 +15,13 @@ export const TARGETS = [
   "pattern": "^tpi\\s*1\\s*x\\s*bet$|^tpi\\s*1xbet$|^pair\\s*impair\\s*1xbet$",
   "file": "tpi-1xbet.jpg",
   "label": "Total Pair/Impair · 1xBet",
-  "text": "━━━━━━━━━━━━━━━━━━━━━━━━━━\n🎲 TOTAL PAIR / IMPAIR DU JOUR\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n👉 Détails : https://cousinmarc-pronostic.com/total-pair-impair.html\n\n🎯 1XBET — Code promo : FFN\n\n🌐 https://tinyurl.com/3vptk7a4\n📲 https://tinyurl.com/7vucc2fu\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n🎁 CODE PROMO OBLIGATOIRE À L'INSCRIPTION :\n🔥 FFN 🔥\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n📺 Tuto création de compte :\n\nhttps://youtu.be/Z-vnaLR3jYM\n━━━━━━━━━━━━━━━━━━━━━━━━━━"
+  "text": "━━━━━━━━━━━━━━━━━━━━━━━━━━\n🎲 TOTAL PAIR / IMPAIR DU {jour}\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n👉 Le pari expliqué : https://cousinmarc-pronostic.com/total-pair-impair.html\n\n🎯 1XBET — Code promo : FFN\n\n🌐 https://tinyurl.com/3vptk7a4\n📲 https://tinyurl.com/7vucc2fu\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n🎁 CODE PROMO OBLIGATOIRE À L'INSCRIPTION :\n🔥 FFN 🔥\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n📺 Tuto création de compte :\n\nhttps://youtu.be/Z-vnaLR3jYM\n━━━━━━━━━━━━━━━━━━━━━━━━━━"
  },
  {
   "pattern": "^tpi\\s*melbet$|^pair\\s*impair\\s*melbet$",
   "file": "tpi-melbet.jpg",
   "label": "Total Pair/Impair · Melbet",
-  "text": "━━━━━━━━━━━━━━━━━━━━━━━━━━\n🎲 TOTAL PAIR / IMPAIR DU JOUR\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n👉 Détails : https://cousinmarc-pronostic.com/total-pair-impair.html\n\n🎯 MELBET — Code promo : FFN\n\n🌐 https://tinyurl.com/48f3ukrb\n📲 https://tinyurl.com/4nsmfukc\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n🎁 CODE PROMO OBLIGATOIRE À L'INSCRIPTION :\n🔥 FFN 🔥\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n📺 Tuto création de compte :\n\nhttps://youtu.be/Z-vnaLR3jYM\n━━━━━━━━━━━━━━━━━━━━━━━━━━"
+  "text": "━━━━━━━━━━━━━━━━━━━━━━━━━━\n🎲 TOTAL PAIR / IMPAIR DU {jour}\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n👉 Le pari expliqué : https://cousinmarc-pronostic.com/total-pair-impair.html\n\n🎯 MELBET — Code promo : FFN\n\n🌐 https://tinyurl.com/48f3ukrb\n📲 https://tinyurl.com/4nsmfukc\n\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n🎁 CODE PROMO OBLIGATOIRE À L'INSCRIPTION :\n🔥 FFN 🔥\n━━━━━━━━━━━━━━━━━━━━━━━━━━\n📺 Tuto création de compte :\n\nhttps://youtu.be/Z-vnaLR3jYM\n━━━━━━━━━━━━━━━━━━━━━━━━━━"
  },
  {
   "pattern": "^(resultat|résultat|resultats|résultats)$",
@@ -157,8 +157,8 @@ export const EN_RESP = "🔞 18+ · Joue de façon responsable / Play responsibl
 export const EN = {
  targets: {
   "cote2.jpg": `⚽ Today's odds-of-2 coupon\n👉 ${S}/odds-of-2.html\n🎁 Promo code FFN when you register (1xBet).`,
-  "tpi-1xbet.jpg": `🎲 Today's total odd/even\n👉 ${S}/total-odd-even.html\n🎁 Promo code FFN when you register (1xBet).`,
-  "tpi-melbet.jpg": `🎲 Today's total odd/even\n👉 ${S}/total-odd-even.html\n🎁 Promo code FFN when you register (Melbet).`,
+  "tpi-1xbet.jpg": `🎲 Total odd/even for {jour}\n👉 How this bet works: ${S}/total-odd-even.html\n🎁 Promo code FFN when you register (1xBet).`,
+  "tpi-melbet.jpg": `🎲 Total odd/even for {jour}\n👉 How this bet works: ${S}/total-odd-even.html\n🎁 Promo code FFN when you register (Melbet).`,
   "result-photo.jpg": `🏆 Another winning coupon! Well done to everyone who followed.\n📊 All results: ${S}/results.html`,
  },
  promos: [
