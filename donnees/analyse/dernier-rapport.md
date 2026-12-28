@@ -1,6 +1,6 @@
-# Analyse automatique — passage du 2026-12-28 14:35 (heure de Douala)
+# Analyse automatique — passage du 2026-12-28 15:30 (heure de Douala)
 
-Journée étudiée : du 2026-12-28 06:00 au 2026-12-29 06:00. Prochaine annonce du bot : 16:00. Durée : 15 s.
+Journée étudiée : du 2026-12-28 06:00 au 2026-12-29 06:00. Prochaine annonce du bot : 16:00. Durée : 14 s.
 
 | Sport | Matchs trouvés | Étudiés | Nouveaux paris | Analyses sans pari | Déjà sur le site | Diagnostic |
 |---|---|---|---|---|---|---|
@@ -8,7 +8,7 @@ Journée étudiée : du 2026-12-28 06:00 au 2026-12-29 06:00. Prochaine annonce 
 | Basket | 113 | 4 | 0 | 4 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
 | Hockey sur glace | 24 | 8 | 0 | 8 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
 
-Lectures : {'s365': 29, 'espn': 42} ; échecs : aucun.
+Lectures : {'espn': 42, 's365': 28} ; échecs : aucun.
 
 ## Nouveaux paris publiés sur le site
 
@@ -16,7 +16,7 @@ Aucun à ce passage.
 
 ## Résultats validés à ce passage
 
-- 🏀 Sichuan Blue Whales – Beijing Ducks 76-109 : Victoire de Beijing Ducks → gagne
+Aucun.
 
 ## Football : matchs reportés ou annulés (écartés)
 
