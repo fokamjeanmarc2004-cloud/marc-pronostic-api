@@ -1,0 +1,485 @@
+{
+ "analyses": {
+  "401879186": {
+   "match": "Tottenham Hotspur – Brighton & Hove Albion",
+   "sport": "foot"
+  },
+  "401879190": {
+   "match": "Hull City – Leeds United",
+   "sport": "foot"
+  },
+  "401879666": {
+   "match": "Wrexham – Blackburn Rovers",
+   "sport": "foot"
+  },
+  "401879667": {
+   "match": "West Bromwich Albion – Preston North End",
+   "sport": "foot"
+  },
+  "401879668": {
+   "match": "Watford – Wolverhampton Wanderers",
+   "sport": "foot"
+  },
+  "401879669": {
+   "match": "Swansea City – Queens Park Rangers",
+   "sport": "foot"
+  },
+  "401879670": {
+   "match": "Southampton – West Ham United",
+   "sport": "foot"
+  },
+  "401879671": {
+   "match": "Norwich City – Charlton Athletic",
+   "sport": "foot"
+  },
+  "401879672": {
+   "match": "Millwall – Portsmouth",
+   "sport": "foot"
+  },
+  "401879673": {
+   "match": "Middlesbrough – Bolton Wanderers",
+   "sport": "foot"
+  },
+  "401879674": {
+   "match": "Derby County – Sheffield United",
+   "sport": "foot"
+  },
+  "401879675": {
+   "match": "Burnley – Lincoln City",
+   "sport": "foot"
+  },
+  "401879676": {
+   "match": "Bristol City – Stoke City",
+   "sport": "foot"
+  },
+  "401880029": {
+   "match": "Stockport County – Huddersfield Town",
+   "sport": "foot"
+  },
+  "401880030": {
+   "match": "Sheffield Wednesday – Mansfield Town",
+   "sport": "foot"
+  },
+  "401880031": {
+   "match": "Plymouth Argyle – Milton Keynes Dons",
+   "sport": "foot"
+  },
+  "401880032": {
+   "match": "Leyton Orient – Leicester City",
+   "sport": "foot"
+  },
+  "401880033": {
+   "match": "Cambridge United – Doncaster Rovers",
+   "sport": "foot"
+  },
+  "401880034": {
+   "match": "Bromley – Oxford United",
+   "sport": "foot"
+  },
+  "401880035": {
+   "match": "Blackpool – Bradford City",
+   "sport": "foot"
+  },
+  "401880037": {
+   "match": "AFC Wimbledon – Luton Town",
+   "sport": "foot"
+  },
+  "401885357": {
+   "match": "Casa Pia – FC Famalicao",
+   "sport": "foot"
+  },
+  "401892112": {
+   "match": "Melbourne Victory – Wellington Phoenix",
+   "sport": "foot"
+  },
+  "401893019": {
+   "match": "Montreal Canadiens – Columbus Blue Jackets",
+   "sport": "hockey"
+  },
+  "401893020": {
+   "match": "Ottawa Senators – Dallas Stars",
+   "sport": "hockey"
+  },
+  "401893021": {
+   "match": "Tampa Bay Lightning – Nashville Predators",
+   "sport": "hockey"
+  },
+  "401893022": {
+   "match": "New York Rangers – Detroit Red Wings",
+   "sport": "hockey"
+  },
+  "401893023": {
+   "match": "Pittsburgh Penguins – Carolina Hurricanes",
+   "sport": "hockey"
+  },
+  "401893024": {
+   "match": "Chicago Blackhawks – Vegas Golden Knights",
+   "sport": "hockey"
+  },
+  "401893025": {
+   "match": "Calgary Flames – San Jose Sharks",
+   "sport": "hockey"
+  },
+  "401893026": {
+   "match": "Colorado Avalanche – St. Louis Blues",
+   "sport": "hockey"
+  },
+  "401893027": {
+   "match": "Utah Mammoth – New Jersey Devils",
+   "sport": "hockey"
+  },
+  "401893028": {
+   "match": "Seattle Kraken – Philadelphia Flyers",
+   "sport": "hockey"
+  },
+  "401893029": {
+   "match": "Anaheim Ducks – Toronto Maple Leafs",
+   "sport": "hockey"
+  },
+  "401910211": {
+   "match": "Atlanta Hawks – Chicago Bulls",
+   "sport": "basket"
+  },
+  "401910212": {
+   "match": "Charlotte Hornets – Orlando Magic",
+   "sport": "basket"
+  },
+  "401910214": {
+   "match": "Dallas Mavericks – Miami Heat",
+   "sport": "basket"
+  },
+  "401910217": {
+   "match": "Portland Trail Blazers – Brooklyn Nets",
+   "sport": "basket"
+  },
+  "401910218": {
+   "match": "Sacramento Kings – Philadelphia 76ers",
+   "sport": "basket"
+  },
+  "401910219": {
+   "match": "Los Angeles Lakers – Houston Rockets",
+   "sport": "basket"
+  },
+  "s4761810": {
+   "match": "Sydney Kings – Melbourne United",
+   "sport": "basket"
+  },
+  "s4770099": {
+   "match": "Turk Telekom – London Lions",
+   "sport": "basket"
+  },
+  "s4770100": {
+   "match": "KK Budućnost – Dolomiti Energia Trento",
+   "sport": "basket"
+  },
+  "s4770101": {
+   "match": "JL Bourg – Bv Chemnitz 99",
+   "sport": "basket"
+  },
+  "s4771505": {
+   "match": "Rostock Seawolves – Derthona Basket Tortona",
+   "sport": "basket"
+  },
+  "s4771506": {
+   "match": "Reyer Venezia – La Laguna Tenerife",
+   "sport": "basket"
+  },
+  "s4771510": {
+   "match": "PAOK – Bahçeşehir Koleji",
+   "sport": "basket"
+  },
+  "s4771511": {
+   "match": "Baxi Manresa – BC Balkan Botevgrad",
+   "sport": "basket"
+  },
+  "s4776631": {
+   "match": "Maxima Roma – Siauliai",
+   "sport": "basket"
+  },
+  "s4782248": {
+   "match": "Dodoma Jiji – Tabora United",
+   "sport": "foot"
+  },
+  "s4782249": {
+   "match": "Kagera Sugar – Pamba Jiji FC",
+   "sport": "foot"
+  },
+  "s4798533": {
+   "match": "Fenerbahçe – Panathinaikos",
+   "sport": "basket"
+  },
+  "s4798534": {
+   "match": "Hapoel Tel Aviv – Maccabi Tel Aviv",
+   "sport": "basket"
+  },
+  "s4798535": {
+   "match": "Baskonia Vitoria – Valencia Basket",
+   "sport": "basket"
+  },
+  "s4798536": {
+   "match": "KK Partizan – Zalgiris Kaunas",
+   "sport": "basket"
+  },
+  "s4804925": {
+   "match": "El Geish – Ceramica Cleopatra",
+   "sport": "foot"
+  },
+  "s4804927": {
+   "match": "Wadi Degla – Petrol Asyut",
+   "sport": "foot"
+  },
+  "s4804929": {
+   "match": "Zed FC – Smouha",
+   "sport": "foot"
+  },
+  "s4804931": {
+   "match": "Modern Sport FC – Al Masry",
+   "sport": "foot"
+  },
+  "s4863458": {
+   "match": "Jiangsu Dragons – Xinjiang Flying Tigers",
+   "sport": "basket"
+  },
+  "s4863459": {
+   "match": "Shenzhen Leopards – Ningbo Rockets",
+   "sport": "basket"
+  },
+  "s4866916": {
+   "match": "Sharjah SC – Al Nasr Dubai",
+   "sport": "foot"
+  },
+  "s4866921": {
+   "match": "Dubai United – Khor Fakkan",
+   "sport": "foot"
+  },
+  "s4902828": {
+   "match": "Al Shorta – Hilal Alsahil Sc Port Sudan",
+   "sport": "foot"
+  },
+  "s4905006": {
+   "match": "KCCA FC – Kitara FC",
+   "sport": "foot"
+  },
+  "s4908464": {
+   "match": "Cr Temouchent – USM Alger",
+   "sport": "foot"
+  },
+  "s4908465": {
+   "match": "MC Alger – JS Saoura",
+   "sport": "foot"
+  },
+  "s4932573": {
+   "match": "SKA St. Petersburg – Shanghai Dragons",
+   "sport": "hockey"
+  },
+  "s4932574": {
+   "match": "Avangard Omsk – Neftekhimik Nizhnekamsk",
+   "sport": "hockey"
+  },
+  "s4932575": {
+   "match": "Barys Astana – Dynamo Moscow",
+   "sport": "hockey"
+  }
+ },
+ "paris": {
+  "401879677": {
+   "chemin": "soccer/all",
+   "comp": "Championship",
+   "cote": null,
+   "douala": "2026-12-29 21:00",
+   "e1": "Birmingham City",
+   "e2": "Cardiff City",
+   "lg": [
+    {
+     "i": "392",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/392.png"
+    },
+    {
+     "i": "347",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Birmingham City – Cardiff City",
+   "p": 0.855,
+   "pari": "O15",
+   "prepare_a": "2026-12-29 00:55",
+   "slug_ligue": "eng.2",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2026-12-29T20:00Z"
+  },
+  "401880036": {
+   "chemin": "soccer/all",
+   "comp": "English League One",
+   "cote": null,
+   "douala": "2026-12-29 20:45",
+   "e1": "Barnsley",
+   "e2": "Burton Albion",
+   "lg": [
+    {
+     "i": "397",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/397.png"
+    },
+    {
+     "i": "2567",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/2567.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Barnsley – Burton Albion",
+   "p": 0.855,
+   "pari": "O15",
+   "prepare_a": "2026-12-29 00:55",
+   "slug_ligue": "eng.3",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2026-12-29T19:45Z"
+  },
+  "401885350": {
+   "chemin": "soccer/all",
+   "comp": "Liga Portugal",
+   "cote": null,
+   "douala": "2026-12-29 21:45",
+   "e1": "Benfica",
+   "e2": "Sporting Portugal",
+   "lg": [
+    {
+     "i": "1929",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png"
+    },
+    {
+     "i": "2250",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Benfica – Sporting Portugal",
+   "p": 0.888,
+   "pari": "O15",
+   "prepare_a": "2026-12-29 00:55",
+   "slug_ligue": "por.1",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2026-12-29T20:45Z"
+  },
+  "401889119": {
+   "chemin": "soccer/all",
+   "comp": "English National League",
+   "cote": null,
+   "douala": "2026-12-29 20:00",
+   "e1": "Forest Green Rovers",
+   "e2": "Solihull Moors",
+   "lg": [
+    {
+     "i": "282",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/282.png"
+    },
+    {
+     "i": "13061",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/13061.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Forest Green Rovers – Solihull Moors",
+   "p": 0.862,
+   "pari": "O15",
+   "prepare_a": "2026-12-29 00:55",
+   "slug_ligue": "eng.5",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2026-12-29T19:00Z"
+  },
+  "401910213": {
+   "chemin": "basketball/nba",
+   "comp": "NBA",
+   "cote": null,
+   "douala": "2026-12-30 01:00",
+   "e1": "Indiana Pacers",
+   "e2": "LA Clippers",
+   "lg": [
+    {
+     "i": "11",
+     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+    },
+    {
+     "i": "12",
+     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+    }
+   ],
+   "libelle": "Victoire de Indiana Pacers",
+   "libelle_en": "Indiana Pacers to win",
+   "ligne": null,
+   "match": "Indiana Pacers – LA Clippers",
+   "p": 0.754,
+   "pari": "1",
+   "prepare_a": "2026-12-29 00:55",
+   "slug_ligue": "nba",
+   "source": "espn",
+   "sport": "basket",
+   "utc": "2026-12-30T00:00Z"
+  },
+  "s4866922": {
+   "chemin": null,
+   "comp": "UAE Pro League (Émirats arabes unis)",
+   "cote": null,
+   "douala": "2026-12-29 16:45",
+   "e1": "Al Ain",
+   "e2": "Ajman Club",
+   "lg": [
+    {
+     "f": "uae-al-ain"
+    },
+    {
+     "f": "uae-ajman-club"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Al Ain – Ajman Club",
+   "p": 0.846,
+   "pari": "O15",
+   "prepare_a": "2026-12-29 00:55",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "foot",
+   "utc": "2026-12-29T15:45Z"
+  },
+  "s4932576": {
+   "chemin": null,
+   "comp": "KHL",
+   "cote": null,
+   "douala": "2026-12-29 17:30",
+   "e1": "CSKA Moscow",
+   "e2": "Spartak Moscow",
+   "lg": [
+    {
+     "f": "khl-cska-moscow"
+    },
+    {
+     "f": "khl-spartak-moscow"
+    }
+   ],
+   "libelle": "Moins de 5,5 buts dans le match (prolongation incluse)",
+   "libelle_en": "Under 5.5 goals (incl. overtime)",
+   "ligne": 5.5,
+   "match": "CSKA Moscow – Spartak Moscow",
+   "p": 0.69,
+   "pari": "TOT-",
+   "prepare_a": "2026-12-29 00:55",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "hockey",
+   "utc": "2026-12-29T16:30Z"
+  }
+ }
+}

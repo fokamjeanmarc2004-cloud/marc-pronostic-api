@@ -83,6 +83,14 @@
    "u": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png"
   }
  ],
+ "foot|Al Ain|Ajman Club|2026-12-29": [
+  {
+   "f": "uae-al-ain"
+  },
+  {
+   "f": "uae-ajman-club"
+  }
+ ],
  "foot|Al Nasr Dubai|Khor Fakkan|2026-12-24": [
   {
    "f": "uae-al-nasr-dubai"
@@ -123,6 +131,14 @@
   },
   {
    "f": "khl-dynamo-moscow"
+  }
+ ],
+ "hockey|CSKA Moscow|Spartak Moscow|2026-12-29": [
+  {
+   "f": "khl-cska-moscow"
+  },
+  {
+   "f": "khl-spartak-moscow"
   }
  ],
  "hockey|Dinamo Minsk|HC Sochi|2026-12-23": [

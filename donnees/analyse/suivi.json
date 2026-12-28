@@ -443,9 +443,21 @@
    "res": "gagne",
    "sc": "0-2",
    "sp": "foot"
+  },
+  {
+   "comp": "LNB Élite (France)",
+   "cote": null,
+   "j": "2026-12-28",
+   "m": "Chalon/Saone – ASVEL Villeurbanne",
+   "p": 0.734,
+   "par": "moteur",
+   "pari": "1",
+   "res": "gagne",
+   "sc": "87-80",
+   "sp": "basket"
   }
  ],
- "dernier_passage": "2026-12-28T19:30Z",
+ "dernier_passage": "2026-12-28T23:55Z",
  "paris": [
   {
    "chemin": "basketball/nba",
@@ -479,36 +491,6 @@
    "utc": "2026-12-29T01:00Z"
   },
   {
-   "chemin": null,
-   "comp": "LNB Élite (France)",
-   "cote": null,
-   "douala": "2026-12-28 18:30",
-   "e1": "Chalon/Saone",
-   "e2": "ASVEL Villeurbanne",
-   "id": "s4846983",
-   "journee": "2026-12-28",
-   "lg": [
-    {
-     "f": "fec-chalon-saone"
-    },
-    {
-     "f": "el-asvel-villeurbanne"
-    }
-   ],
-   "libelle": "Victoire de Chalon/Saone",
-   "libelle_en": "Chalon/Saone to win",
-   "ligne": null,
-   "match": "Chalon/Saone – ASVEL Villeurbanne",
-   "note": "match pas encore terminé selon la source",
-   "p": 0.734,
-   "pari": "1",
-   "prepare_a": "2026-12-28 00:08",
-   "slug_ligue": null,
-   "source": "s365",
-   "sport": "basket",
-   "utc": "2026-12-28T17:30Z"
-  },
-  {
    "chemin": "hockey/nhl",
    "comp": "NHL",
    "cote": 1.52,
@@ -538,6 +520,219 @@
    "source": "espn",
    "sport": "hockey",
    "utc": "2026-12-29T00:00Z"
+  },
+  {
+   "chemin": "soccer/all",
+   "comp": "Liga Portugal",
+   "cote": null,
+   "douala": "2026-12-29 21:45",
+   "e1": "Benfica",
+   "e2": "Sporting Portugal",
+   "id": "401885350",
+   "journee": "2026-12-29",
+   "lg": [
+    {
+     "i": "1929",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png"
+    },
+    {
+     "i": "2250",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Benfica – Sporting Portugal",
+   "p": 0.888,
+   "pari": "O15",
+   "prepare_a": "2026-12-29 00:55",
+   "slug_ligue": "por.1",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2026-12-29T20:45Z"
+  },
+  {
+   "chemin": "soccer/all",
+   "comp": "English National League",
+   "cote": null,
+   "douala": "2026-12-29 20:00",
+   "e1": "Forest Green Rovers",
+   "e2": "Solihull Moors",
+   "id": "401889119",
+   "journee": "2026-12-29",
+   "lg": [
+    {
+     "i": "282",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/282.png"
+    },
+    {
+     "i": "13061",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/13061.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Forest Green Rovers – Solihull Moors",
+   "p": 0.862,
+   "pari": "O15",
+   "prepare_a": "2026-12-29 00:55",
+   "slug_ligue": "eng.5",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2026-12-29T19:00Z"
+  },
+  {
+   "chemin": "soccer/all",
+   "comp": "English League One",
+   "cote": null,
+   "douala": "2026-12-29 20:45",
+   "e1": "Barnsley",
+   "e2": "Burton Albion",
+   "id": "401880036",
+   "journee": "2026-12-29",
+   "lg": [
+    {
+     "i": "397",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/397.png"
+    },
+    {
+     "i": "2567",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/2567.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Barnsley – Burton Albion",
+   "p": 0.855,
+   "pari": "O15",
+   "prepare_a": "2026-12-29 00:55",
+   "slug_ligue": "eng.3",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2026-12-29T19:45Z"
+  },
+  {
+   "chemin": "soccer/all",
+   "comp": "Championship",
+   "cote": null,
+   "douala": "2026-12-29 21:00",
+   "e1": "Birmingham City",
+   "e2": "Cardiff City",
+   "id": "401879677",
+   "journee": "2026-12-29",
+   "lg": [
+    {
+     "i": "392",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/392.png"
+    },
+    {
+     "i": "347",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Birmingham City – Cardiff City",
+   "p": 0.855,
+   "pari": "O15",
+   "prepare_a": "2026-12-29 00:55",
+   "slug_ligue": "eng.2",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2026-12-29T20:00Z"
+  },
+  {
+   "chemin": null,
+   "comp": "UAE Pro League (Émirats arabes unis)",
+   "cote": null,
+   "douala": "2026-12-29 16:45",
+   "e1": "Al Ain",
+   "e2": "Ajman Club",
+   "id": "s4866922",
+   "journee": "2026-12-29",
+   "lg": [
+    {
+     "f": "uae-al-ain"
+    },
+    {
+     "f": "uae-ajman-club"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Al Ain – Ajman Club",
+   "p": 0.846,
+   "pari": "O15",
+   "prepare_a": "2026-12-29 00:55",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "foot",
+   "utc": "2026-12-29T15:45Z"
+  },
+  {
+   "chemin": "basketball/nba",
+   "comp": "NBA",
+   "cote": null,
+   "douala": "2026-12-30 01:00",
+   "e1": "Indiana Pacers",
+   "e2": "LA Clippers",
+   "id": "401910213",
+   "journee": "2026-12-29",
+   "lg": [
+    {
+     "i": "11",
+     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+    },
+    {
+     "i": "12",
+     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+    }
+   ],
+   "libelle": "Victoire de Indiana Pacers",
+   "libelle_en": "Indiana Pacers to win",
+   "ligne": null,
+   "match": "Indiana Pacers – LA Clippers",
+   "p": 0.754,
+   "pari": "1",
+   "prepare_a": "2026-12-29 00:55",
+   "slug_ligue": "nba",
+   "source": "espn",
+   "sport": "basket",
+   "utc": "2026-12-30T00:00Z"
+  },
+  {
+   "chemin": null,
+   "comp": "KHL",
+   "cote": null,
+   "douala": "2026-12-29 17:30",
+   "e1": "CSKA Moscow",
+   "e2": "Spartak Moscow",
+   "id": "s4932576",
+   "journee": "2026-12-29",
+   "lg": [
+    {
+     "f": "khl-cska-moscow"
+    },
+    {
+     "f": "khl-spartak-moscow"
+    }
+   ],
+   "libelle": "Moins de 5,5 buts dans le match (prolongation incluse)",
+   "libelle_en": "Under 5.5 goals (incl. overtime)",
+   "ligne": 5.5,
+   "match": "CSKA Moscow – Spartak Moscow",
+   "p": 0.69,
+   "pari": "TOT-",
+   "prepare_a": "2026-12-29 00:55",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "hockey",
+   "utc": "2026-12-29T16:30Z"
   }
  ]
 }

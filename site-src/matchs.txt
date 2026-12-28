@@ -12348,6 +12348,7 @@ pronostic_es: Gana Chalon/Saone
 pronostic_ar: فوز Chalon/Saone
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 73-27
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Monday 28 December at 18:30 in Douala and Lagos, 17:30 in Accra and Dakar. LNB Élite (France).
@@ -12355,6 +12356,7 @@ Chalon/Saone: won 14, lost 10 of 24 competitive games this season, 90.71 scored 
 ASVEL Villeurbanne: won 13, lost 20 of 33 competitive games this season, 87.73 scored and 93.61 conceded per game. Last five: L-L-W-L-L.
 Analysis pick: Chalon/Saone to win. Estimated probability 73%. No odds supplied by the source for this bet.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Chalon/Saone 87-80 ASVEL Villeurbanne (after overtime). Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match lundi 28 décembre à 18 h 30 (heure de Douala). LNB Élite (France).
 Chalon/Saone : 14 victoires et 10 défaites, 90,7 points marqués et 82,9 encaissés par match. À domicile : 9 victoires en 11 matchs. Sur ses 10 derniers matchs : 5 victoires, 91,9 points marqués et 88,4 encaissés en moyenne. Cinq derniers : D 100-107 contre Le Mans (12/12), V 98-86 contre Kb Bashkimi (15/12), D 85-105 chez Pau-orthez (19/12), V 94-72 chez BC Kalev/Cramo (23/12), D 85-89 chez Chorale de Roanne (26/12).
@@ -12367,6 +12369,7 @@ Raisonnement : Chalon/Saone a un meilleur bilan (14-10 contre 13-20) et un meill
 Principal risque : Un relâchement de Chalon/Saone, qui a perdu 5 de ses 10 derniers matchs ; Chalon/Saone a joué la veille.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Chalon/Saone 87-80 ASVEL Villeurbanne (après prolongation). Pronostic gagné ✅.
 ---
 date: 2026-12-28 10:00
 competition: KHL
@@ -12540,3 +12543,214 @@ proba: 25-75
 score: 106-116
 analyse_en: Tip-off Tuesday 29 December: 02:00 in Douala and Lagos on the night of 29 to 30 December, 01:00 in Accra and Dakar (8:00 PM in New York). San Antonio are 28-6 with 15-2 away, 115.4 points scored against 104.9 conceded (+11.0 per game), on a 5-game winning streak. Memphis are 22-12 with 9-8 at home, 115.2 scored against 108.5 conceded (+5.0 per game), and lost their last game. My pick: San Antonio Spurs to win. Bigger odds: San Antonio to win by 4 points or more. Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
 analyse: Début du match mardi 29 décembre : 2 h 00 à Douala et Lagos dans la nuit du 29 au 30 décembre, 1 h 00 à Accra et Dakar (20 h 00 à New York). San Antonio a un bilan de 28 victoires et 6 défaites, dont 15-2 à l'extérieur, avec 115,4 points marqués et 104,9 encaissés en moyenne (+11,0 par match), sur une série de 5 victoires. Memphis est à 22-12, dont 9-8 à domicile, avec 115,2 points marqués et 108,5 encaissés (+5,0 par match), et vient de perdre son dernier match. Mon choix : victoire de San Antonio Spurs. Option plus grosse cote : San Antonio gagne avec 4 points d'écart ou plus. La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-29 21:45
+competition: Liga Portugal
+equipe1: Benfica
+equipe2: Sporting Portugal
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+pronostic_ar: أكثر من 1.5 هدف
+cote:
+bookmaker: 1xbet
+proba: 51-21-28
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Kick-off Tuesday 29 December at 21:45 in Douala and Lagos, 20:45 in Accra and Dakar. Liga Portugal.
+Benfica: won 24, lost 3, drew 2 of 29 competitive games this season, 3.10 scored and 1.03 conceded per game. Last five: W-W-W-W-W.
+Sporting Portugal: won 15, lost 3, drew 5 of 23 competitive games this season, 2.39 scored and 1.00 conceded per game. Last five: W-D-W-W-W.
+Analysis pick: Over 1.5 goals. Estimated probability 89%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Coup d’envoi mardi 29 décembre à 21 h 45 (heure de Douala). Liga Portugal.
+Benfica : 24 victoires, 2 nuls, 3 défaites en 29 matchs officiels cette saison, 3,10 buts marqués et 1,03 encaissés par match en moyenne. À domicile : 13 victoires en 14 matchs. Sur ses 10 derniers matchs : 10 avec 2 buts ou plus, 7 où les deux équipes ont marqué, 1 sans marquer. Cinq derniers : V 4-0 chez C.D. Nacional (05/12), V 6-1 contre OFI Crete (10/12), V 3-2 contre Braga (14/12), V 3-1 contre Tondela (17/12), V 5-2 chez Rio Ave (21/12).
+Sporting Portugal : 15 victoires, 5 nuls, 3 défaites en 23 matchs officiels cette saison, 2,39 buts marqués et 1,00 encaissés par match en moyenne. À l'extérieur : 6 victoires en 10 matchs. Sur ses 10 derniers matchs : 7 avec 2 buts ou plus, 4 où les deux équipes ont marqué, 2 sans marquer. Cinq derniers : V 3-2 contre Maritimo (04/12), N 0-0 chez AS Roma (08/12), V 4-0 chez Gil Vicente (12/12), V 7-1 contre Atlético CP (16/12), V 3-1 contre Estoril (22/12).
+Buts attendus par le modèle : 2,17 pour Benfica, 1,58 pour Sporting Portugal. Probabilités : 51 % Benfica, 21 % nul, 28 % Sporting Portugal.
+Cotes relevées (DraftKings, via ESPN) : Benfica 1,61, nul 4,30, Sporting Portugal 5,00, plus de 3,5 : 2,20, moins : 1,62.
+Marchés comparés : Plus de 1,5 but dans le match 89 % (constaté sur les 10 derniers matchs : 85 %) ; Les deux équipes marquent 70 % (constaté sur les 10 derniers matchs : 55 %) ; Plus de 2,5 buts dans le match 72 % (constaté sur les 10 derniers matchs : 80 %).
+Choix de l'analyse : Plus de 1,5 but dans le match. Probabilité estimée 89 %, confiance élevée. Cote non fournie par la source pour ce pari. Le pari porte sur le temps réglementaire (90 minutes et arrêts de jeu), sans prolongation ni tirs au but.
+Raisonnement : les deux équipes pèsent ensemble 3,75 buts attendus, et 17 de leurs 20 derniers matchs ont eu au moins 2 buts. Il suffit de 2 buts, peu importe qui marque.
+Principal risque : Un match fermé : 3 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
+Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-29 20:00
+competition: English National League
+equipe1: Forest Green Rovers
+equipe2: Solihull Moors
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+pronostic_ar: أكثر من 1.5 هدف
+cote:
+bookmaker: 1xbet
+proba: 52-21-27
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Kick-off Tuesday 29 December at 20:00 in Douala and Lagos, 19:00 in Accra and Dakar. English National League.
+Forest Green Rovers: won 9, lost 8, drew 7 of 24 competitive games this season, 1.83 scored and 1.50 conceded per game. Last five: W-W-D-D-W.
+Solihull Moors: won 9, lost 15, drew 1 of 25 competitive games this season, 1.36 scored and 2.08 conceded per game. Last five: L-W-W-L-W.
+Analysis pick: Over 1.5 goals. Estimated probability 86%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Coup d’envoi mardi 29 décembre à 20 h 00 (heure de Douala). English National League.
+Forest Green Rovers : 9 victoires, 7 nuls, 8 défaites en 24 matchs officiels cette saison, 1,83 buts marqués et 1,50 encaissés par match en moyenne. À domicile : 5 victoires en 13 matchs. Sur ses 10 derniers matchs : 10 avec 2 buts ou plus, 6 où les deux équipes ont marqué, 2 sans marquer. Cinq derniers : V 3-1 contre Tamworth (28/11), V 5-2 chez Aldershot Town (05/12), N 1-1 chez Hartlepool United (08/12), N 1-1 contre Scunthorpe United (19/12), V 4-0 chez Kidderminster Harriers (26/12).
+Solihull Moors : 9 victoires, 1 nul, 15 défaites en 25 matchs officiels cette saison, 1,36 buts marqués et 2,08 encaissés par match en moyenne. À l'extérieur : 3 victoires en 12 matchs. Sur ses 10 derniers matchs : 9 avec 2 buts ou plus, 7 où les deux équipes ont marqué, 2 sans marquer. Cinq derniers : D 0-1 chez AFC Hornchurch (28/11), V 2-1 contre Eastleigh (05/12), V 4-2 contre Worthing (08/12), D 1-2 chez FC Halifax Town (20/12), V 3-1 contre Tamworth (26/12).
+Buts attendus par le modèle : 2,04 pour Forest Green Rovers, 1,44 pour Solihull Moors. Probabilités : 51 % Forest Green Rovers, 21 % nul, 27 % Solihull Moors.
+Cotes relevées (DraftKings, via ESPN) : Forest Green Rovers 1,65, nul 4,30, Solihull Moors 3,85, plus de 3,5 : 2,10, moins : 1,65.
+Marchés comparés : Plus de 1,5 but dans le match 86 % (constaté sur les 10 derniers matchs : 95 %) ; Les deux équipes marquent 66 % (constaté sur les 10 derniers matchs : 65 %) ; Plus de 2,5 buts dans le match 68 % (constaté sur les 10 derniers matchs : 60 %).
+Choix de l'analyse : Plus de 1,5 but dans le match. Probabilité estimée 86 %, confiance élevée. Cote non fournie par la source pour ce pari. Le pari porte sur le temps réglementaire (90 minutes et arrêts de jeu), sans prolongation ni tirs au but.
+Raisonnement : les deux équipes pèsent ensemble 3,48 buts attendus, et 19 de leurs 20 derniers matchs ont eu au moins 2 buts. Il suffit de 2 buts, peu importe qui marque.
+Principal risque : Un match fermé : 1 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
+Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-29 20:45
+competition: English League One
+equipe1: Barnsley
+equipe2: Burton Albion
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+pronostic_ar: أكثر من 1.5 هدف
+cote:
+bookmaker: 1xbet
+proba: 42-22-36
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Kick-off Tuesday 29 December at 20:45 in Douala and Lagos, 19:45 in Accra and Dakar. English League One.
+Barnsley: won 6, lost 15, drew 8 of 29 competitive games this season, 1.62 scored and 2.03 conceded per game. Last five: L-D-D-L-W.
+Burton Albion: won 7, lost 11, drew 9 of 27 competitive games this season, 1.37 scored and 1.67 conceded per game. Last five: D-L-L-W-D.
+Analysis pick: Over 1.5 goals. Estimated probability 86%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Coup d’envoi mardi 29 décembre à 20 h 45 (heure de Douala). English League One.
+Barnsley : 6 victoires, 8 nuls, 15 défaites en 29 matchs officiels cette saison, 1,62 buts marqués et 2,03 encaissés par match en moyenne. À domicile : 4 victoires en 15 matchs. Sur ses 10 derniers matchs : 9 avec 2 buts ou plus, 7 où les deux équipes ont marqué, 3 sans marquer. Cinq derniers : D 1-2 chez Wigan Athletic (05/12), N 0-0 chez Peterborough United (12/12), N 1-1 contre Milton Keynes Dons (15/12), D 3-4 contre Huddersfield Town (19/12), V 3-1 chez Mansfield Town (26/12).
+Burton Albion : 7 victoires, 9 nuls, 11 défaites en 27 matchs officiels cette saison, 1,37 buts marqués et 1,67 encaissés par match en moyenne. À l'extérieur : 4 victoires en 12 matchs. Sur ses 10 derniers matchs : 9 avec 2 buts ou plus, 6 où les deux équipes ont marqué, 1 sans marquer. Cinq derniers : N 1-1 contre Wigan Athletic (01/12), D 2-3 chez Shrewsbury Town (05/12), D 2-5 contre Reading (12/12), V 1-0 chez Blackpool (19/12), N 1-1 contre Sheffield Wednesday (26/12).
+Buts attendus par le modèle : 1,79 pour Barnsley, 1,63 pour Burton Albion. Probabilités : 42 % Barnsley, 23 % nul, 36 % Burton Albion.
+Cotes relevées (DraftKings, via ESPN) : Barnsley 1,74, nul 4,20, Burton Albion 4,10, plus de 3,5 : 2,25, moins : 1,59.
+Marchés comparés : Plus de 1,5 but dans le match 86 % (constaté sur les 10 derniers matchs : 90 %) ; Les deux équipes marquent 67 % (constaté sur les 10 derniers matchs : 65 %) ; Plus de 2,5 buts dans le match 66 % (constaté sur les 10 derniers matchs : 70 %).
+Choix de l'analyse : Plus de 1,5 but dans le match. Probabilité estimée 86 %, confiance élevée. Cote non fournie par la source pour ce pari. Le pari porte sur le temps réglementaire (90 minutes et arrêts de jeu), sans prolongation ni tirs au but.
+Raisonnement : les deux équipes pèsent ensemble 3,42 buts attendus, et 18 de leurs 20 derniers matchs ont eu au moins 2 buts. Il suffit de 2 buts, peu importe qui marque.
+Principal risque : Un match fermé : 2 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
+Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-29 21:00
+competition: Championship
+equipe1: Birmingham City
+equipe2: Cardiff City
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+pronostic_ar: أكثر من 1.5 هدف
+cote:
+bookmaker: 1xbet
+proba: 42-23-35
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Kick-off Tuesday 29 December at 21:00 in Douala and Lagos, 20:00 in Accra and Dakar. Championship.
+Birmingham City: won 12, lost 7, drew 6 of 25 competitive games this season, 1.64 scored and 1.28 conceded per game. Last five: L-D-W-L-W.
+Cardiff City: won 8, lost 10, drew 7 of 25 competitive games this season, 1.76 scored and 1.84 conceded per game. Last five: W-D-W-W-L.
+Analysis pick: Over 1.5 goals. Estimated probability 85%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Coup d’envoi mardi 29 décembre à 21 h 00 (heure de Douala). Championship.
+Birmingham City : 12 victoires, 6 nuls, 7 défaites en 25 matchs officiels cette saison, 1,64 buts marqués et 1,28 encaissés par match en moyenne. À domicile : 4 victoires en 12 matchs. Sur ses 10 derniers matchs : 8 avec 2 buts ou plus, 4 où les deux équipes ont marqué, 2 sans marquer. Cinq derniers : D 1-2 chez Charlton Athletic (05/12), N 3-3 contre Watford (08/12), V 1-0 chez Portsmouth (12/12), D 0-2 contre West Ham United (19/12), V 2-0 chez Blackburn Rovers (26/12).
+Cardiff City : 8 victoires, 7 nuls, 10 défaites en 25 matchs officiels cette saison, 1,76 buts marqués et 1,84 encaissés par match en moyenne. À l'extérieur : 1 victoire en 11 matchs. Sur ses 10 derniers matchs : 9 avec 2 buts ou plus, 7 où les deux équipes ont marqué, 3 sans marquer. Cinq derniers : V 3-2 contre Lincoln City (05/12), N 1-1 chez West Bromwich Albion (08/12), V 4-1 contre Southampton (12/12), V 4-1 chez Bristol City (19/12), D 0-1 contre Millwall (26/12).
+Buts attendus par le modèle : 1,79 pour Birmingham City, 1,62 pour Cardiff City. Probabilités : 42 % Birmingham City, 23 % nul, 35 % Cardiff City.
+Cotes relevées (DraftKings, via ESPN) : Birmingham City 1,87, nul 4,20, Cardiff City 3,65, plus de 3,5 : 1,95, moins : 1,83.
+Marchés comparés : Plus de 1,5 but dans le match 85 % (constaté sur les 10 derniers matchs : 85 %) ; Les deux équipes marquent 67 % (constaté sur les 10 derniers matchs : 55 %) ; Plus de 2,5 buts dans le match 66 % (constaté sur les 10 derniers matchs : 65 %).
+Choix de l'analyse : Plus de 1,5 but dans le match. Probabilité estimée 85 %, confiance élevée. Cote non fournie par la source pour ce pari. Le pari porte sur le temps réglementaire (90 minutes et arrêts de jeu), sans prolongation ni tirs au but.
+Raisonnement : les deux équipes pèsent ensemble 3,41 buts attendus, et 17 de leurs 20 derniers matchs ont eu au moins 2 buts. Il suffit de 2 buts, peu importe qui marque.
+Principal risque : Un match fermé : 3 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
+Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-29 16:45
+competition: UAE Pro League (Émirats arabes unis)
+equipe1: Al Ain
+equipe2: Ajman Club
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+pronostic_ar: أكثر من 1.5 هدف
+cote:
+bookmaker: 1xbet
+proba: 49-22-29
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Kick-off Tuesday 29 December at 16:45 in Douala and Lagos, 15:45 in Accra and Dakar. UAE Pro League (Émirats arabes unis).
+Al Ain: won 13, lost 6, drew 5 of 24 competitive games this season, 2.00 scored and 1.21 conceded per game. Last five: L-L-W-D-W.
+Ajman Club: won 10, lost 8, drew 3 of 21 competitive games this season, 1.86 scored and 1.95 conceded per game. Last five: L-D-W-W-D.
+Analysis pick: Over 1.5 goals. Estimated probability 85%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Coup d’envoi mardi 29 décembre à 16 h 45 (heure de Douala). UAE Pro League (Émirats arabes unis).
+Al Ain : 13 victoires, 5 nuls, 6 défaites en 24 matchs officiels cette saison, 2,00 buts marqués et 1,21 encaissés par match en moyenne. À domicile : 7 victoires en 12 matchs. Sur ses 10 derniers matchs : 7 avec 2 buts ou plus, 6 où les deux équipes ont marqué, 2 sans marquer. Cinq derniers : D 1-2 chez Jazira Abu Dhabi (03/12), D 0-1 chez Al Hilal Riyadh (07/12), V 4-0 contre Hatta Club (12/12), N 1-1 contre Al Sadd (18/12), V 2-1 chez Sharjah SC (24/12).
+Ajman Club : 10 victoires, 3 nuls, 8 défaites en 21 matchs officiels cette saison, 1,86 buts marqués et 1,95 encaissés par match en moyenne. À l'extérieur : 6 victoires en 11 matchs. Sur ses 10 derniers matchs : 9 avec 2 buts ou plus, 7 où les deux équipes ont marqué, 2 sans marquer. Cinq derniers : D 1-2 contre Al Ettifaq (24/11), N 1-1 contre Dubai United (04/12), V 2-0 chez Erbil FC (08/12), V 5-4 chez Khor Fakkan (13/12), N 2-2 contre Al Wasl (23/12).
+Buts attendus par le modèle : 1,92 pour Al Ain, 1,42 pour Ajman Club. Probabilités : 49 % Al Ain, 22 % nul, 28 % Ajman Club.
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Plus de 1,5 but dans le match 85 % (constaté sur les 10 derniers matchs : 80 %) ; Les deux équipes marquent 65 % (constaté sur les 10 derniers matchs : 65 %) ; Plus de 2,5 buts dans le match 65 % (constaté sur les 10 derniers matchs : 50 %).
+Choix de l'analyse : Plus de 1,5 but dans le match. Probabilité estimée 85 %, confiance élevée. Cote non fournie par la source pour ce pari. Le pari porte sur le temps réglementaire (90 minutes et arrêts de jeu), sans prolongation ni tirs au but.
+Raisonnement : les deux équipes pèsent ensemble 3,34 buts attendus, et 16 de leurs 20 derniers matchs ont eu au moins 2 buts. Il suffit de 2 buts, peu importe qui marque.
+Principal risque : Un match fermé : 4 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
+Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-30 01:00
+competition: NBA
+sport: basket
+equipe1: Indiana Pacers
+equipe2: LA Clippers
+pronostic: Victoire de Indiana Pacers
+pronostic_en: Indiana Pacers to win
+pronostic_es: Gana Indiana Pacers
+pronostic_ar: فوز Indiana Pacers
+cote:
+bookmaker: 1xbet
+proba: 75-25
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Start Wednesday 30 December at 01:00 in Douala and Lagos, 00:00 in Accra and Dakar. NBA.
+Indiana Pacers: won 14, lost 18 of 32 competitive games this season, 113.53 scored and 113.12 conceded per game. Last five: W-L-W-W-L.
+LA Clippers: won 6, lost 25 of 31 competitive games this season, 108.35 scored and 116.13 conceded per game. Last five: L-L-W-L-L.
+Analysis pick: Indiana Pacers to win. Estimated probability 75%. No odds supplied by the source for this bet.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Début du match mercredi 30 décembre à 1 h 00 (heure de Douala), nuit du 29 au 30. NBA.
+Indiana Pacers : 14 victoires et 18 défaites, 113,5 points marqués et 113,1 encaissés par match. À domicile : 6 victoires en 14 matchs. Sur ses 10 derniers matchs : 6 victoires, 116,5 points marqués et 109,2 encaissés en moyenne. Cinq derniers : V 132-124 chez LA Clippers (21/12), D 108-109 chez Los Angeles Lakers (22/12), V 111-82 chez Phoenix Suns (24/12), V 118-114 chez Utah Jazz (26/12), D 102-125 chez Denver Nuggets (28/12).
+LA Clippers : 6 victoires et 25 défaites, 108,4 points marqués et 116,1 encaissés par match. À l'extérieur : 1 victoire en 15 matchs. Sur ses 10 derniers matchs : 1 victoire, 105,8 points marqués et 117,7 encaissés en moyenne. Cinq derniers : D 124-132 contre Indiana Pacers (21/12), D 88-126 contre Denver Nuggets (22/12), V 114-109 contre Golden State Warriors (24/12), D 100-122 contre Memphis Grizzlies (27/12), D 117-119 contre Philadelphia 76ers (28/12).
+Score attendu par le modèle : 116-107 (écart 7,9 points pour Indiana Pacers, total 222 points).
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Victoire de Indiana Pacers 75 % ; Victoire de LA Clippers 25 %.
+Choix de l'analyse : Victoire de Indiana Pacers. Probabilité estimée 75 %, confiance intermédiaire. Cote non fournie par la source pour ce pari.
+Raisonnement : Indiana Pacers a un meilleur bilan (14-18 contre 6-25) et un meilleur écart moyen (0,4 points par match contre -7,8), avec l'avantage du terrain.
+Principal risque : Un relâchement de Indiana Pacers, qui a perdu 4 de ses 10 derniers matchs ; Indiana Pacers a joué la veille ; 3 joueurs annoncés absents côté Indiana Pacers (liste ESPN du jour).
+Sources : ESPN (calendrier, résultats de la saison). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-29 17:30
+competition: KHL
+sport: hockey
+equipe1: CSKA Moscow
+equipe2: Spartak Moscow
+pronostic: Moins de 5,5 buts dans le match (prolongation incluse)
+pronostic_en: Under 5.5 goals (incl. overtime)
+pronostic_es: Menos de 5,5 goles (prórroga incluida)
+pronostic_ar: أقل من 5.5 هدف (شاملاً الوقت الإضافي)
+cote:
+bookmaker: 1xbet
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Start Tuesday 29 December at 17:30 in Douala and Lagos, 16:30 in Accra and Dakar. KHL.
+CSKA Moscow: won 27, lost 12 of 39 competitive games this season, 3.00 scored and 1.87 conceded per game. Last five: L-L-W-W-L.
+Spartak Moscow: won 21, lost 19 of 40 competitive games this season, 2.58 scored and 2.20 conceded per game. Last five: W-L-W-L-W.
+Analysis pick: Under 5.5 goals (incl. overtime). Estimated probability 69%. No odds supplied by the source for this bet.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Début du match mardi 29 décembre à 17 h 30 (heure de Douala). KHL.
+CSKA Moscow : 27 victoires et 12 défaites (prolongations comprises) en 39 matchs, 3,00 buts marqués et 1,87 encaissés par match. À domicile : 12 victoires en 17 matchs. Sur ses 10 derniers matchs : 6 victoires, 3 allé(s) en prolongation. Cinq derniers : D 0-3 chez Torpedo Nizhny Novgorod (17/12), D 1-2 chez Dinamo Minsk (19/12), V 1-0 contre Avtomobilist Yekaterinburg (22/12), V 3-2 chez Lokomotiv Yaroslavl (24/12), D 2-3 chez Severstal Cherepovets (26/12).
+Spartak Moscow : 21 victoires et 19 défaites (prolongations comprises) en 40 matchs, 2,58 buts marqués et 2,20 encaissés par match. À l'extérieur : 15 victoires en 22 matchs. Sur ses 10 derniers matchs : 6 victoires, 0 allé(s) en prolongation. Cinq derniers : V 2-1 chez Dynamo Moscow (15/12), D 0-3 chez Shanghai Dragons (17/12), V 3-1 chez Shanghai Dragons (19/12), D 1-2 contre Dynamo Moscow (22/12), V 4-0 chez Lokomotiv Yaroslavl (26/12).
+Buts attendus par le modèle : 2,49 pour CSKA Moscow, 2,08 pour Spartak Moscow. Probabilité d'égalité après 60 minutes : 19 %.
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Moins de 5,5 buts dans le match (prolongation incluse) 69 % (constaté sur les 10 derniers matchs : 75 %) ; Victoire de CSKA Moscow (prolongation incluse) 57 % ; Victoire de Spartak Moscow (prolongation incluse) 43 %.
+Choix de l'analyse : Moins de 5,5 buts dans le match (prolongation incluse). Probabilité estimée 69 %, confiance intermédiaire. Cote non fournie par la source pour ce pari.
+Raisonnement : le modèle attend 4,57 buts pour une ligne à 5,5, et 75 % des 20 derniers matchs des deux équipes sont allés dans ce sens.
+Principal risque : Un match fermé ou un but dans une cage vide change le total en fin de rencontre.
+Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
