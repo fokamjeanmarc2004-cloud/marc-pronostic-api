@@ -311,72 +311,34 @@
    "res": "gagne",
    "sc": "2-0",
    "sp": "foot"
-  }
- ],
- "dernier_passage": "2026-12-27T23:08Z",
- "paris": [
+  },
   {
-   "chemin": "basketball/nba",
    "comp": "NBA",
    "cote": 1.32,
-   "douala": "2026-12-28 00:00",
-   "e1": "Orlando Magic",
-   "e2": "Milwaukee Bucks",
-   "id": "401910199",
-   "journee": "2026-12-27",
-   "lg": [
-    {
-     "i": "19",
-     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
-    },
-    {
-     "i": "15",
-     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
-    }
-   ],
-   "libelle": "Victoire de Orlando Magic",
-   "libelle_en": "Orlando Magic to win",
-   "ligne": 220.5,
-   "match": "Orlando Magic – Milwaukee Bucks",
+   "j": "2026-12-28",
+   "m": "Orlando Magic – Milwaukee Bucks",
    "p": 0.735,
+   "par": "moteur",
    "pari": "1",
-   "prepare_a": "2026-12-27 05:30",
-   "slug_ligue": "nba",
-   "source": "espn",
-   "sport": "basket",
-   "utc": "2026-12-27T23:00Z"
+   "res": "gagne",
+   "sc": "113-92",
+   "sp": "basket"
   },
   {
-   "chemin": "hockey/nhl",
    "comp": "NHL",
    "cote": 1.49,
-   "douala": "2026-12-28 01:00",
-   "e1": "New Jersey Devils",
-   "e2": "Boston Bruins",
-   "id": "401893009",
-   "journee": "2026-12-27",
-   "lg": [
-    {
-     "i": "11",
-     "u": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nj.png"
-    },
-    {
-     "i": "1",
-     "u": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png"
-    }
-   ],
-   "libelle": "Victoire de New Jersey Devils (prolongation incluse)",
-   "libelle_en": "New Jersey Devils to win (incl. overtime)",
-   "ligne": 6.5,
-   "match": "New Jersey Devils – Boston Bruins",
+   "j": "2026-12-28",
+   "m": "New Jersey Devils – Boston Bruins",
    "p": 0.643,
+   "par": "moteur",
    "pari": "1",
-   "prepare_a": "2026-12-27 05:30",
-   "slug_ligue": "nhl",
-   "source": "espn",
-   "sport": "hockey",
-   "utc": "2026-12-28T00:00Z"
-  },
+   "res": "perdu",
+   "sc": "1-4",
+   "sp": "hockey"
+  }
+ ],
+ "dernier_passage": "2026-12-28T04:30Z",
+ "paris": [
   {
    "chemin": "soccer/all",
    "comp": "English National League",
@@ -703,6 +665,31 @@
    "source": "espn",
    "sport": "hockey",
    "utc": "2026-12-29T00:00Z"
+  },
+  {
+   "chemin": null,
+   "comp": "Premier League (Libye)",
+   "cote": null,
+   "douala": "2026-12-28 16:00",
+   "e1": "Al-Athad Misrata",
+   "e2": "Al Ahli Tripoli",
+   "id": "s4923365",
+   "journee": "2026-12-28",
+   "lg": [
+    null,
+    null
+   ],
+   "libelle": "Al Ahli Tripoli ou match nul",
+   "libelle_en": "Al Ahli Tripoli or draw",
+   "ligne": null,
+   "match": "Al-Athad Misrata – Al Ahli Tripoli",
+   "p": 0.86,
+   "pari": "X2",
+   "prepare_a": "2026-12-28 05:30",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "foot",
+   "utc": "2026-12-28T15:00Z"
   }
  ]
 }

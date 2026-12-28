@@ -11808,6 +11808,7 @@ pronostic_es: Gana Orlando Magic
 pronostic_ar: فوز Orlando Magic
 cote: 1.32
 bookmaker: 1xbet
+resultat: gagne
 proba: 74-26
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Monday 28 December at 00:00 in Douala and Lagos, 23:00 in Accra and Dakar. NBA.
@@ -11815,6 +11816,7 @@ Orlando Magic: won 16, lost 14 of 30 competitive games this season, 109.07 score
 Milwaukee Bucks: won 5, lost 27 of 32 competitive games this season, 109.19 scored and 119.88 conceded per game. Last five: L-L-L-L-L.
 Analysis pick: Orlando Magic to win. Estimated probability 73%. Recorded odds: 1.32 (DraftKings via ESPN).
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Orlando Magic 113-92 Milwaukee Bucks. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match lundi 28 décembre à 0 h 00 (heure de Douala), nuit du 27 au 28. NBA.
 Orlando Magic : 16 victoires et 14 défaites, 109,1 points marqués et 108,4 encaissés par match. À domicile : 4 victoires en 13 matchs. Sur ses 10 derniers matchs : 6 victoires, 111,8 points marqués et 105,4 encaissés en moyenne. Cinq derniers : V 101-97 chez Brooklyn Nets (19/12), D 91-99 chez Atlanta Hawks (20/12), V 136-103 contre Sacramento Kings (22/12), D 114-129 contre Charlotte Hornets (24/12), V 94-84 contre Toronto Raptors (27/12).
@@ -11827,6 +11829,7 @@ Raisonnement : Orlando Magic a un meilleur bilan (16-14 contre 5-27) et un meill
 Principal risque : Un relâchement de Orlando Magic, qui a perdu 4 de ses 10 derniers matchs ; Orlando Magic a joué la veille ; 5 joueurs annoncés absents côté Orlando Magic (liste ESPN du jour).
 Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Orlando Magic 113-92 Milwaukee Bucks. Pronostic gagné ✅.
 ---
 date: 2026-12-27 12:00
 competition: Basket League (Grèce)
@@ -11906,12 +11909,14 @@ pronostic_es: Gana New Jersey Devils (prórroga incluida)
 pronostic_ar: فوز New Jersey Devils (شاملاً الوقت الإضافي)
 cote: 1.49
 bookmaker: 1xbet
+resultat: perdu
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Monday 28 December at 01:00 in Douala and Lagos, 00:00 in Accra and Dakar. NHL.
 New Jersey Devils: won 27, lost 12 of 39 competitive games this season, 3.92 scored and 2.85 conceded per game. Last five: W-W-L-L-L.
 Boston Bruins: won 20, lost 18 of 38 competitive games this season, 3.37 scored and 3.18 conceded per game. Last five: L-L-L-L-W.
 Analysis pick: New Jersey Devils to win (incl. overtime). Estimated probability 64%. Recorded odds: 1.49 (DraftKings via ESPN).
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: New Jersey Devils 1-4 Boston Bruins. Prediction lost ❌.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match lundi 28 décembre à 1 h 00 (heure de Douala), nuit du 27 au 28. NHL.
 New Jersey Devils : 27 victoires et 12 défaites (prolongations comprises) en 39 matchs, 3,92 buts marqués et 2,85 encaissés par match. À domicile : 16 victoires en 21 matchs. Sur ses 10 derniers matchs : 6 victoires, 0 allé(s) en prolongation. Cinq derniers : V 2-1 contre Toronto Maple Leafs (18/12), V 5-2 contre Boston Bruins (19/12), D 2-3 contre Nashville Predators (21/12), D 2-3 chez New York Rangers (23/12), D 1-5 chez Buffalo Sabres (27/12).
@@ -11924,6 +11929,7 @@ Raisonnement : New Jersey Devils a un meilleur bilan (27-12 contre 20-18) et un 
 Principal risque : Au hockey, le gardien titulaire n'est connu qu'au dernier moment et un favori perd souvent : le pari reste incertain ; 3 joueurs annoncés absents côté New Jersey Devils (liste ESPN du jour).
 Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : New Jersey Devils 1-4 Boston Bruins. Pronostic perdu ❌.
 ---
 date: 2026-12-27 14:00
 competition: QSL Cup (Qatar)
@@ -12420,4 +12426,34 @@ Choix de l'analyse : Victoire de Carolina Hurricanes (prolongation incluse). Pro
 Raisonnement : Carolina Hurricanes a un meilleur bilan (28-9 contre 20-18) et un meilleur écart moyen (1,95 buts par match contre 0,03), avec l'avantage du terrain.
 Principal risque : Au hockey, le gardien titulaire n'est connu qu'au dernier moment et un favori perd souvent : le pari reste incertain.
 Sources : ESPN (calendrier, résultats de la saison, cotes Draft Kings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-28 16:00
+competition: Premier League (Libye)
+equipe1: Al-Athad Misrata
+equipe2: Al Ahli Tripoli
+pronostic: Al Ahli Tripoli ou match nul
+pronostic_en: Al Ahli Tripoli or draw
+pronostic_es: Al Ahli Tripoli o empate
+pronostic_ar: Al Ahli Tripoli أو تعادل
+cote:
+bookmaker: 1xbet
+proba: 14-21-65
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Kick-off Monday 28 December at 16:00 in Douala and Lagos, 15:00 in Accra and Dakar. Premier League (Libye).
+Al-Athad Misrata: won 9, lost 8, drew 10 of 27 competitive games this season, 1.04 scored and 0.89 conceded per game. Last five: L-W-D-W-W.
+Al Ahli Tripoli: won 14, lost 0, drew 0 of 14 competitive games this season, 3.43 scored and 0.21 conceded per game. Last five: W-W-W-W-W.
+Analysis pick: Al Ahli Tripoli or draw. Estimated probability 86%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Coup d’envoi lundi 28 décembre à 16 h 00 (heure de Douala). Premier League (Libye).
+Al-Athad Misrata : 9 victoires, 10 nuls, 8 défaites en 27 matchs officiels cette saison, 1,04 buts marqués et 0,89 encaissés par match en moyenne. À domicile : 6 victoires en 13 matchs. Sur ses 10 derniers matchs : 7 avec 2 buts ou plus, 4 où les deux équipes ont marqué, 3 sans marquer. Cinq derniers : D 0-3 contre Al Swehly SC (23/11), V 3-0 chez Al-Khmes (28/11), N 1-1 contre Al Bashaer (02/12), V 1-0 chez Assabah Club (13/12), V 1-0 contre Al Watan (18/12).
+Al Ahli Tripoli : 14 victoires, 0 nul, 0 défaite en 14 matchs officiels cette saison, 3,43 buts marqués et 0,21 encaissés par match en moyenne. À l'extérieur : 7 victoires en 7 matchs. Sur ses 10 derniers matchs : 10 avec 2 buts ou plus, 2 où les deux équipes ont marqué, 0 sans marquer. Cinq derniers : V 2-0 contre AS Far Rabat (05/12), V 2-1 chez Assabah Club (09/12), V 4-0 chez Al Watan (13/12), V 5-0 chez Durban City (19/12), V 2-0 contre Al Madina (24/12).
+Buts attendus par le modèle : 0,76 pour Al-Athad Misrata, 1,92 pour Al Ahli Tripoli. Probabilités : 14 % Al-Athad Misrata, 21 % nul, 65 % Al Ahli Tripoli.
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Al Ahli Tripoli ou match nul 86 % ; Victoire de Al Ahli Tripoli 65 % ; Plus de 1,5 but dans le match 75 % (constaté sur les 10 derniers matchs : 85 %).
+Choix de l'analyse : Al Ahli Tripoli ou match nul. Probabilité estimée 86 %, confiance élevée. Cote non fournie par la source pour ce pari. Le pari porte sur le temps réglementaire (90 minutes et arrêts de jeu), sans prolongation ni tirs au but.
+Raisonnement : Al Ahli Tripoli marque 3,43 buts par match et en encaisse 0,21, et le modèle comme les cotes le placent devant à l'extérieur ; le nul en plus couvre deux résultats sur trois.
+Principal risque : Une victoire de Al-Athad Misrata, estimée à 14 %.
+Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
