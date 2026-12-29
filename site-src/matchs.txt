@@ -12590,6 +12590,7 @@ pronostic_es: Más de 1,5 goles
 pronostic_ar: أكثر من 1.5 هدف
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 52-21-27
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Kick-off Tuesday 29 December at 20:00 in Douala and Lagos, 19:00 in Accra and Dakar. English National League.
@@ -12597,6 +12598,7 @@ Forest Green Rovers: won 9, lost 8, drew 7 of 24 competitive games this season, 
 Solihull Moors: won 9, lost 15, drew 1 of 25 competitive games this season, 1.36 scored and 2.08 conceded per game. Last five: L-W-W-L-W.
 Analysis pick: Over 1.5 goals. Estimated probability 86%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Forest Green Rovers 6-0 Solihull Moors. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Coup d’envoi mardi 29 décembre à 20 h 00 (heure de Douala). English National League.
 Forest Green Rovers : 9 victoires, 7 nuls, 8 défaites en 24 matchs officiels cette saison, 1,83 buts marqués et 1,50 encaissés par match en moyenne. À domicile : 5 victoires en 13 matchs. Sur ses 10 derniers matchs : 10 avec 2 buts ou plus, 6 où les deux équipes ont marqué, 2 sans marquer. Cinq derniers : V 3-1 contre Tamworth (28/11), V 5-2 chez Aldershot Town (05/12), N 1-1 chez Hartlepool United (08/12), N 1-1 contre Scunthorpe United (19/12), V 4-0 chez Kidderminster Harriers (26/12).
@@ -12609,6 +12611,7 @@ Raisonnement : les deux équipes pèsent ensemble 3,48 buts attendus, et 19 de l
 Principal risque : Un match fermé : 1 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
 Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Forest Green Rovers 6-0 Solihull Moors. Pronostic gagné ✅.
 ---
 date: 2026-12-29 20:45
 competition: English League One
