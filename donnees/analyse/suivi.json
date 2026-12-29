@@ -481,7 +481,7 @@
    "sp": "hockey"
   }
  ],
- "dernier_passage": "2026-12-29T04:30Z",
+ "dernier_passage": "2026-12-29T11:30Z",
  "paris": [
   {
    "chemin": "soccer/all",
@@ -695,6 +695,37 @@
    "source": "s365",
    "sport": "hockey",
    "utc": "2026-12-29T16:30Z"
+  },
+  {
+   "chemin": "hockey/nhl",
+   "comp": "NHL",
+   "cote": 1.46,
+   "douala": "2026-12-30 01:00",
+   "e1": "Pittsburgh Penguins",
+   "e2": "Carolina Hurricanes",
+   "id": "401893023",
+   "journee": "2026-12-29",
+   "lg": [
+    {
+     "i": "16",
+     "u": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png"
+    },
+    {
+     "i": "7",
+     "u": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+    }
+   ],
+   "libelle": "Victoire de Carolina Hurricanes (prolongation incluse)",
+   "libelle_en": "Carolina Hurricanes to win (incl. overtime)",
+   "ligne": 6.5,
+   "match": "Pittsburgh Penguins – Carolina Hurricanes",
+   "p": 0.643,
+   "pari": "2",
+   "prepare_a": "2026-12-29 12:30",
+   "slug_ligue": "nhl",
+   "source": "espn",
+   "sport": "hockey",
+   "utc": "2026-12-30T00:00Z"
   }
  ]
 }

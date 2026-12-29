@@ -1,23 +1,22 @@
-# Analyse automatique — passage du 2026-12-29 05:30 (heure de Douala)
+# Analyse automatique — passage du 2026-12-29 12:30 (heure de Douala)
 
-Journée étudiée : du 2026-12-29 06:00 au 2026-12-30 06:00. Prochaine annonce du bot : 06:00. Durée : 96 s.
+Journée étudiée : du 2026-12-29 06:00 au 2026-12-30 06:00. Prochaine annonce du bot : 13:00. Durée : 55 s.
 
 | Sport | Matchs trouvés | Étudiés | Nouveaux paris | Analyses sans pari | Déjà sur le site | Diagnostic |
 |---|---|---|---|---|---|---|
-| Football | 98 | 40 | 0 | 40 | 1 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
-| Basket | 196 | 22 | 0 | 22 | 2 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
-| Hockey sur glace | 23 | 14 | 0 | 14 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
+| Football | 99 | 40 | 0 | 40 | 1 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
+| Basket | 196 | 20 | 0 | 20 | 2 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
+| Hockey sur glace | 23 | 14 | 1 | 13 | 0 | SÉLECTION : 1 pari(s) conseillé(s). |
 
-Lectures : {'espn': 147, 's365': 66} ; échecs : aucun.
+Lectures : {'espn': 145, 's365': 62} ; échecs : aucun.
 
 ## Nouveaux paris publiés sur le site
 
-Aucun à ce passage.
+- 2026-12-30 01:00 · Pittsburgh Penguins – Carolina Hurricanes (NHL) : Victoire de Carolina Hurricanes (prolongation incluse) — 64 %, cote 1.46
 
 ## Résultats validés à ce passage
 
-- 🏀 Boston Celtics – Cleveland Cavaliers 134-120 : Victoire de Boston Celtics → gagne
-- 🏒 Carolina Hurricanes – Tampa Bay Lightning 6-2 : Victoire de Carolina Hurricanes (prolongation incluse) → gagne
+Aucun.
 
 ## Football : matchs reportés ou annulés (écartés)
 
@@ -33,5 +32,6 @@ Aucun à ce passage.
 - 2026-12-29 16:45 · Al Ain – Ajman Club : Plus de 1,5 but dans le match
 - 2026-12-30 01:00 · Indiana Pacers – LA Clippers : Victoire de Indiana Pacers
 - 2026-12-29 17:30 · CSKA Moscow – Spartak Moscow : Moins de 5,5 buts dans le match (prolongation incluse)
+- 2026-12-30 01:00 · Pittsburgh Penguins – Carolina Hurricanes : Victoire de Carolina Hurricanes (prolongation incluse)
 
 Bilan des paris automatiques validés depuis la mise en service : 35 gagné(s), 5 perdu(s) sur 40.

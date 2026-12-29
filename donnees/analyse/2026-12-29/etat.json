@@ -92,6 +92,10 @@
    "match": "AFC Wimbledon – Luton Town",
    "sport": "foot"
   },
+  "401880684": {
+   "match": "Grimsby Town – Oldham Athletic",
+   "sport": "foot"
+  },
   "401880685": {
    "match": "Gillingham – Barnet",
    "sport": "foot"
@@ -130,10 +134,6 @@
   },
   "401893022": {
    "match": "New York Rangers – Detroit Red Wings",
-   "sport": "hockey"
-  },
-  "401893023": {
-   "match": "Pittsburgh Penguins – Carolina Hurricanes",
    "sport": "hockey"
   },
   "401893024": {
@@ -425,6 +425,35 @@
    "source": "espn",
    "sport": "foot",
    "utc": "2026-12-29T19:00Z"
+  },
+  "401893023": {
+   "chemin": "hockey/nhl",
+   "comp": "NHL",
+   "cote": 1.46,
+   "douala": "2026-12-30 01:00",
+   "e1": "Pittsburgh Penguins",
+   "e2": "Carolina Hurricanes",
+   "lg": [
+    {
+     "i": "16",
+     "u": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png"
+    },
+    {
+     "i": "7",
+     "u": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+    }
+   ],
+   "libelle": "Victoire de Carolina Hurricanes (prolongation incluse)",
+   "libelle_en": "Carolina Hurricanes to win (incl. overtime)",
+   "ligne": 6.5,
+   "match": "Pittsburgh Penguins – Carolina Hurricanes",
+   "p": 0.643,
+   "pari": "2",
+   "prepare_a": "2026-12-29 12:30",
+   "slug_ligue": "nhl",
+   "source": "espn",
+   "sport": "hockey",
+   "utc": "2026-12-30T00:00Z"
   },
   "401910213": {
    "chemin": "basketball/nba",

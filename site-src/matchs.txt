@@ -12760,3 +12760,33 @@ Raisonnement : le modèle attend 4,57 buts pour une ligne à 5,5, et 75 % des 20
 Principal risque : Un match fermé ou un but dans une cage vide change le total en fin de rencontre.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-30 01:00
+competition: NHL
+sport: hockey
+equipe1: Pittsburgh Penguins
+equipe2: Carolina Hurricanes
+pronostic: Victoire de Carolina Hurricanes (prolongation incluse)
+pronostic_en: Carolina Hurricanes to win (incl. overtime)
+pronostic_es: Gana Carolina Hurricanes (prórroga incluida)
+pronostic_ar: فوز Carolina Hurricanes (شاملاً الوقت الإضافي)
+cote: 1.46
+bookmaker: 1xbet
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Start Wednesday 30 December at 01:00 in Douala and Lagos, 00:00 in Accra and Dakar. NHL.
+Pittsburgh Penguins: won 15, lost 23 of 38 competitive games this season, 3.08 scored and 3.55 conceded per game. Last five: W-L-W-L-L.
+Carolina Hurricanes: won 29, lost 9 of 38 competitive games this season, 4.13 scored and 2.13 conceded per game. Last five: L-W-L-W-W.
+Analysis pick: Carolina Hurricanes to win (incl. overtime). Estimated probability 64%. Recorded odds: 1.46 (DraftKings via ESPN).
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Début du match mercredi 30 décembre à 1 h 00 (heure de Douala), nuit du 29 au 30. NHL.
+Pittsburgh Penguins : 15 victoires et 23 défaites (prolongations comprises) en 38 matchs, 3,08 buts marqués et 3,55 encaissés par match. À domicile : 9 victoires en 20 matchs. Sur ses 10 derniers matchs : 5 victoires, 4 allé(s) en prolongation. Cinq derniers : V 6-2 contre Tampa Bay Lightning (16/12), D 2-3 contre Los Angeles Kings (18/12), V 5-4 contre Seattle Kraken (19/12), D 3-4 contre Buffalo Sabres (23/12), D 2-8 chez Carolina Hurricanes (27/12).
+Carolina Hurricanes : 29 victoires et 9 défaites (prolongations comprises) en 38 matchs, 4,13 buts marqués et 2,13 encaissés par match. À l'extérieur : 14 victoires en 19 matchs. Sur ses 10 derniers matchs : 8 victoires, 3 allé(s) en prolongation. Cinq derniers : D 0-1 chez Utah Mammoth (18/12), V 4-3 chez Colorado Avalanche (19/12), D 1-4 chez Vegas Golden Knights (22/12), V 8-2 contre Pittsburgh Penguins (27/12), V 6-2 contre Tampa Bay Lightning (29/12).
+Buts attendus par le modèle : 2,71 pour Pittsburgh Penguins, 3,68 pour Carolina Hurricanes. Probabilité d'égalité après 60 minutes : 15 %.
+Cotes relevées (DraftKings, via ESPN) : Pittsburgh Penguins 2,80, Carolina Hurricanes 1,46, plus de 6,5 : 1,93, moins : 1,89.
+Marchés comparés : Victoire de Carolina Hurricanes (prolongation incluse) 64 % ; Moins de 6,5 buts dans le match (prolongation incluse) 52 % (constaté sur les 10 derniers matchs : 45 %) ; Plus de 6,5 buts dans le match (prolongation incluse) 48 % (constaté sur les 10 derniers matchs : 55 %).
+Choix de l'analyse : Victoire de Carolina Hurricanes (prolongation incluse). Probabilité estimée 64 %, confiance spéculative. Cote relevée : 1,46.
+Raisonnement : Carolina Hurricanes a un meilleur bilan (29-9 contre 15-23) et un meilleur écart moyen (2,00 buts par match contre -0,47), même à l'extérieur.
+Principal risque : Au hockey, le gardien titulaire n'est connu qu'au dernier moment et un favori perd souvent : le pari reste incertain.
+Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
