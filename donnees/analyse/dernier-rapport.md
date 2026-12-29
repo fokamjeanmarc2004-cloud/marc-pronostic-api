@@ -1,18 +1,18 @@
-# Analyse automatique — passage du 2026-12-29 12:30 (heure de Douala)
+# Analyse automatique — passage du 2026-12-29 13:56 (heure de Douala)
 
-Journée étudiée : du 2026-12-29 06:00 au 2026-12-30 06:00. Prochaine annonce du bot : 13:00. Durée : 55 s.
+Journée étudiée : du 2026-12-29 06:00 au 2026-12-30 06:00. Prochaine annonce du bot : 16:00. Durée : 91 s.
 
 | Sport | Matchs trouvés | Étudiés | Nouveaux paris | Analyses sans pari | Déjà sur le site | Diagnostic |
 |---|---|---|---|---|---|---|
 | Football | 99 | 40 | 0 | 40 | 1 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
-| Basket | 196 | 20 | 0 | 20 | 2 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
-| Hockey sur glace | 23 | 14 | 1 | 13 | 0 | SÉLECTION : 1 pari(s) conseillé(s). |
+| Basket | 196 | 18 | 0 | 18 | 3 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
+| Hockey sur glace | 23 | 11 | 0 | 11 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
 
-Lectures : {'espn': 145, 's365': 62} ; échecs : aucun.
+Lectures : {'espn': 159, 's365': 42} ; échecs : aucun.
 
 ## Nouveaux paris publiés sur le site
 
-- 2026-12-30 01:00 · Pittsburgh Penguins – Carolina Hurricanes (NHL) : Victoire de Carolina Hurricanes (prolongation incluse) — 64 %, cote 1.46
+Aucun à ce passage.
 
 ## Résultats validés à ce passage
 
