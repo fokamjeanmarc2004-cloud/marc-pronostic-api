@@ -455,72 +455,34 @@
    "res": "gagne",
    "sc": "87-80",
    "sp": "basket"
-  }
- ],
- "dernier_passage": "2026-12-28T23:55Z",
- "paris": [
+  },
   {
-   "chemin": "basketball/nba",
    "comp": "NBA",
    "cote": null,
-   "douala": "2026-12-29 02:00",
-   "e1": "Boston Celtics",
-   "e2": "Cleveland Cavaliers",
-   "id": "401910208",
-   "journee": "2026-12-28",
-   "lg": [
-    {
-     "i": "2",
-     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
-    },
-    {
-     "i": "5",
-     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
-    }
-   ],
-   "libelle": "Victoire de Boston Celtics",
-   "libelle_en": "Boston Celtics to win",
-   "ligne": null,
-   "match": "Boston Celtics – Cleveland Cavaliers",
+   "j": "2026-12-29",
+   "m": "Boston Celtics – Cleveland Cavaliers",
    "p": 0.751,
+   "par": "moteur",
    "pari": "1",
-   "prepare_a": "2026-12-28 00:08",
-   "slug_ligue": "nba",
-   "source": "espn",
-   "sport": "basket",
-   "utc": "2026-12-29T01:00Z"
+   "res": "gagne",
+   "sc": "134-120",
+   "sp": "basket"
   },
   {
-   "chemin": "hockey/nhl",
    "comp": "NHL",
    "cote": 1.52,
-   "douala": "2026-12-29 01:00",
-   "e1": "Carolina Hurricanes",
-   "e2": "Tampa Bay Lightning",
-   "id": "401893016",
-   "journee": "2026-12-28",
-   "lg": [
-    {
-     "i": "7",
-     "u": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
-    },
-    {
-     "i": "20",
-     "u": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/tb.png"
-    }
-   ],
-   "libelle": "Victoire de Carolina Hurricanes (prolongation incluse)",
-   "libelle_en": "Carolina Hurricanes to win (incl. overtime)",
-   "ligne": 6.5,
-   "match": "Carolina Hurricanes – Tampa Bay Lightning",
+   "j": "2026-12-29",
+   "m": "Carolina Hurricanes – Tampa Bay Lightning",
    "p": 0.659,
+   "par": "moteur",
    "pari": "1",
-   "prepare_a": "2026-12-28 00:08",
-   "slug_ligue": "nhl",
-   "source": "espn",
-   "sport": "hockey",
-   "utc": "2026-12-29T00:00Z"
-  },
+   "res": "gagne",
+   "sc": "6-2",
+   "sp": "hockey"
+  }
+ ],
+ "dernier_passage": "2026-12-29T04:30Z",
+ "paris": [
   {
    "chemin": "soccer/all",
    "comp": "Liga Portugal",

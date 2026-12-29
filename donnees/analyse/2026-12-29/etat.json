@@ -52,6 +52,14 @@
    "match": "Bristol City – Stoke City",
    "sport": "foot"
   },
+  "401880027": {
+   "match": "Wycombe Wanderers – Stevenage",
+   "sport": "foot"
+  },
+  "401880028": {
+   "match": "Wigan Athletic – Notts County",
+   "sport": "foot"
+  },
   "401880029": {
    "match": "Stockport County – Huddersfield Town",
    "sport": "foot"
@@ -82,6 +90,22 @@
   },
   "401880037": {
    "match": "AFC Wimbledon – Luton Town",
+   "sport": "foot"
+  },
+  "401880685": {
+   "match": "Gillingham – Barnet",
+   "sport": "foot"
+  },
+  "401880686": {
+   "match": "Crewe Alexandra – Tranmere Rovers",
+   "sport": "foot"
+  },
+  "401880687": {
+   "match": "Colchester United – Crawley Town",
+   "sport": "foot"
+  },
+  "401880688": {
+   "match": "Accrington Stanley – Rotherham United",
    "sport": "foot"
   },
   "401885357": {
@@ -218,6 +242,10 @@
   },
   "s4798536": {
    "match": "KK Partizan – Zalgiris Kaunas",
+   "sport": "basket"
+  },
+  "s4798537": {
+   "match": "Real Madrid – BC Dubai",
    "sport": "basket"
   },
   "s4804925": {

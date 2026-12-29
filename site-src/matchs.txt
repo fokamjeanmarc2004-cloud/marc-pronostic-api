@@ -12317,6 +12317,7 @@ pronostic_es: Gana Boston Celtics
 pronostic_ar: فوز Boston Celtics
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 75-25
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Tuesday 29 December at 02:00 in Douala and Lagos, 01:00 in Accra and Dakar. NBA.
@@ -12324,6 +12325,7 @@ Boston Celtics: won 24, lost 8 of 32 competitive games this season, 113.53 score
 Cleveland Cavaliers: won 14, lost 17 of 31 competitive games this season, 115.32 scored and 116.84 conceded per game. Last five: W-L-W-W-W.
 Analysis pick: Boston Celtics to win. Estimated probability 75%. No odds supplied by the source for this bet.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Boston Celtics 134-120 Cleveland Cavaliers. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match mardi 29 décembre à 2 h 00 (heure de Douala), nuit du 28 au 29. NBA.
 Boston Celtics : 24 victoires et 8 défaites, 113,5 points marqués et 103,2 encaissés par match. À domicile : 14 victoires en 16 matchs. Sur ses 10 derniers matchs : 10 victoires, 119,0 points marqués et 103,9 encaissés en moyenne. Cinq derniers : V 119-114 contre Washington Wizards (17/12), V 144-129 contre Utah Jazz (19/12), V 118-115 contre Detroit Pistons (21/12), V 107-104 contre Portland Trail Blazers (24/12), V 131-85 contre Miami Heat (25/12).
@@ -12336,6 +12338,7 @@ Raisonnement : Boston Celtics a un meilleur bilan (24-8 contre 14-17) et un meil
 Principal risque : Un relâchement de Boston Celtics, qui a perdu 0 de ses 10 derniers matchs.
 Sources : ESPN (calendrier, résultats de la saison), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Boston Celtics 134-120 Cleveland Cavaliers. Pronostic gagné ✅.
 ---
 date: 2026-12-28 18:30
 competition: LNB Élite (France)
@@ -12448,12 +12451,14 @@ pronostic_es: Gana Carolina Hurricanes (prórroga incluida)
 pronostic_ar: فوز Carolina Hurricanes (شاملاً الوقت الإضافي)
 cote: 1.52
 bookmaker: 1xbet
+resultat: gagne
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Tuesday 29 December at 01:00 in Douala and Lagos, 00:00 in Accra and Dakar. NHL.
 Carolina Hurricanes: won 28, lost 9 of 37 competitive games this season, 4.08 scored and 2.14 conceded per game. Last five: W-L-W-L-W.
 Tampa Bay Lightning: won 20, lost 18 of 38 competitive games this season, 3.05 scored and 3.03 conceded per game. Last five: W-W-L-L-L.
 Analysis pick: Carolina Hurricanes to win (incl. overtime). Estimated probability 66%. Recorded odds: 1.52 (Draft Kings via ESPN).
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Carolina Hurricanes 6-2 Tampa Bay Lightning. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match mardi 29 décembre à 1 h 00 (heure de Douala), nuit du 28 au 29. NHL.
 Carolina Hurricanes : 28 victoires et 9 défaites (prolongations comprises) en 37 matchs, 4,08 buts marqués et 2,14 encaissés par match. À domicile : 14 victoires en 18 matchs. Sur ses 10 derniers matchs : 7 victoires, 3 allé(s) en prolongation. Cinq derniers : V 8-2 chez Columbus Blue Jackets (16/12), D 0-1 chez Utah Mammoth (18/12), V 4-3 chez Colorado Avalanche (19/12), D 1-4 chez Vegas Golden Knights (22/12), V 8-2 contre Pittsburgh Penguins (27/12).
@@ -12466,6 +12471,7 @@ Raisonnement : Carolina Hurricanes a un meilleur bilan (28-9 contre 20-18) et un
 Principal risque : Au hockey, le gardien titulaire n'est connu qu'au dernier moment et un favori perd souvent : le pari reste incertain.
 Sources : ESPN (calendrier, résultats de la saison, cotes Draft Kings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Carolina Hurricanes 6-2 Tampa Bay Lightning. Pronostic gagné ✅.
 ---
 date: 2026-12-28 16:00
 competition: Premier League (Libye)
