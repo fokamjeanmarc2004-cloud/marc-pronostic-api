@@ -12790,3 +12790,106 @@ Raisonnement : Carolina Hurricanes a un meilleur bilan (29-9 contre 15-23) et un
 Principal risque : Au hockey, le gardien titulaire n'est connu qu'au dernier moment et un favori perd souvent : le pari reste incertain.
 Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-30 20:30
+competition: Premier League
+equipe1: Manchester United
+equipe2: Sunderland
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+cote:
+bookmaker: 1xbet
+proba: 52-26-22
+score: 2-1
+analyse_en: Kick-off Wednesday 30 December: 20:30 in Douala and Lagos, 19:30 in London, Accra and Dakar.
+Manchester United are 17th (3-5-9) with 23 goals scored and 35 conceded in 17 games, recent form W-L-L-D-W. Sunderland are 15th (4-5-8) with 16 scored and 25 conceded, recent form W-D-L-D-L.
+United's games average 3.4 goals (58 goals in 17 games) and Sunderland's 2.4, and the bookmakers set the total at 2.5: at least 2 goals is the safest angle.
+My pick: Over 1.5 goals. Bigger odds: Manchester United to win and over 1.5 goals.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi mercredi 30 décembre : 20h30 à Douala, 19h30 à Londres, Abidjan et Dakar.
+Manchester United est 17e (3-5-9) avec 23 buts marqués et 35 encaissés en 17 matchs, forme récente V-D-D-N-V. Sunderland est 15e (4-5-8) avec 16 buts marqués et 25 encaissés, forme récente V-N-D-N-D.
+Les matchs de United ont en moyenne 3,4 buts (58 buts en 17 matchs) et ceux de Sunderland 2,4, et les bookmakers fixent le total à 2,5 buts : au moins 2 buts est l'option la plus solide.
+Mon choix : Plus de 1,5 but dans le match. Option plus grosse cote : Manchester United gagne et plus de 1,5 but.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-30 21:15
+competition: Premier League
+equipe1: Aston Villa
+equipe2: Liverpool
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+cote:
+bookmaker: 1xbet
+proba: 38-28-34
+score: 2-1
+analyse_en: Kick-off Wednesday 30 December: 21:15 in Douala and Lagos, 20:15 in London, Accra and Dakar.
+Aston Villa are 5th (7-7-3) with 31 goals scored and 23 conceded in 17 games, recent form W-W-W-D-D. Liverpool are 4th (8-6-3) with 24 scored and 17 conceded, recent form D-W-W-D-L.
+Villa's games average 3.2 goals (54 in 17 games) and Liverpool's 2.4, and the bookmakers set the total at 3.5 goals: at least 2 goals is very likely.
+My pick: Over 1.5 goals. Bigger odds: Over 2.5 goals.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi mercredi 30 décembre : 21h15 à Douala, 20h15 à Londres, Abidjan et Dakar.
+Aston Villa est 5e (7-7-3) avec 31 buts marqués et 23 encaissés en 17 matchs, forme récente V-V-V-N-N. Liverpool est 4e (8-6-3) avec 24 buts marqués et 17 encaissés, forme récente N-V-V-N-D.
+Les matchs de Villa ont en moyenne 3,2 buts (54 en 17 matchs) et ceux de Liverpool 2,4, et les bookmakers fixent le total à 3,5 buts : au moins 2 buts est très probable.
+Mon choix : Plus de 1,5 but dans le match. Option plus grosse cote : Plus de 2,5 buts.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-30 21:15
+competition: Premier League
+equipe1: Ipswich Town
+equipe2: Chelsea
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+cote:
+bookmaker: 1xbet
+proba: 22-22-56
+score: 1-2
+analyse_en: Kick-off Wednesday 30 December: 21:15 in Douala and Lagos, 20:15 in London, Accra and Dakar.
+Ipswich Town are 20th (3-4-10) with 18 goals scored and 35 conceded in 17 games, recent form D-L-L-L-L. Chelsea are 8th (8-2-7) with 33 scored and 30 conceded, recent form W-L-D-W-W.
+Chelsea's games average 3.7 goals (63 in 17 games) and Ipswich's 3.1 (53 in 17 games): Ipswich concede 2 goals per game on average, and Chelsea are the favourites.
+My pick: Over 1.5 goals. Bigger odds: Chelsea to win and over 1.5 goals.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi mercredi 30 décembre : 21h15 à Douala, 20h15 à Londres, Abidjan et Dakar.
+Ipswich Town est 20e (3-4-10) avec 18 buts marqués et 35 encaissés en 17 matchs, forme récente N-D-D-D-D. Chelsea est 8e (8-2-7) avec 33 buts marqués et 30 encaissés, forme récente V-D-N-V-V.
+Les matchs de Chelsea ont en moyenne 3,7 buts (63 en 17 matchs) et ceux d'Ipswich 3,1 (53 en 17 matchs) : Ipswich encaisse 2 buts par match en moyenne, et Chelsea est favori.
+Mon choix : Plus de 1,5 but dans le match. Option plus grosse cote : Chelsea gagne et plus de 1,5 but.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-30 20:30
+competition: Premier League
+equipe1: Fulham
+equipe2: Arsenal
+pronostic: Arsenal ou match nul
+pronostic_en: Arsenal or draw
+pronostic_es: Arsenal o empate
+cote:
+bookmaker: 1xbet
+proba: 15-22-63
+score: 1-2
+analyse_en: Kick-off Wednesday 30 December: 20:30 in Douala and Lagos, 19:30 in London, Accra and Dakar.
+Arsenal lead the table (11-5-1, 38 points) with 29 goals scored and 15 conceded in 17 games, recent form D-W-W-L-D, and have lost only once. Fulham are 18th (2-7-8) with 15 scored and 27 conceded, recent form D-L-L-D-D.
+Arsenal are the clear favourites at Fulham, and a draw is also a winning result for this pick.
+My pick: Arsenal or draw. Bigger odds: Arsenal to win.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi mercredi 30 décembre : 20h30 à Douala, 19h30 à Londres, Abidjan et Dakar.
+Arsenal est leader (11-5-1, 38 points) avec 29 buts marqués et 15 encaissés en 17 matchs, forme récente N-V-V-D-N, et n'a perdu qu'une seule fois. Fulham est 18e (2-7-8) avec 15 buts marqués et 27 encaissés, forme récente N-D-D-N-N.
+Arsenal est nettement favori à Fulham, et le match nul est aussi une issue gagnante pour ce pari.
+Mon choix : Arsenal ou match nul. Option plus grosse cote : Arsenal gagne.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-30 04:00
+competition: NBA
+sport: basket
+equipe1: Sacramento Kings
+equipe2: Philadelphia 76ers
+pronostic: Victoire de Philadelphia 76ers
+pronostic_en: Philadelphia 76ers to win
+pronostic_es: Gana Philadelphia 76ers
+cote:
+bookmaker: 1xbet
+proba: 20-80
+score: 105-116
+analyse_en: Tip-off Wednesday 30 December: 04:00 in Douala and Lagos on the night of 29 to 30 December, 03:00 in Accra and Dakar (10:00 PM in New York). Philadelphia are 21-11 with 10-5 away and an average of 111.0 points scored against 112.3 conceded. Sacramento are 4-26 with 2-15 at home, 107.1 scored against 118.8 conceded (-11.7 per game), on a 4-game losing streak. The bookmakers make Philadelphia 8.5-point favourites. My pick: Philadelphia 76ers to win. Bigger odds: Philadelphia to win by 8 points or more. Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Début du match mercredi 30 décembre : 4 h 00 à Douala et Lagos dans la nuit du 29 au 30 décembre, 3 h 00 à Accra et Dakar (22 h 00 à New York). Philadelphie a un bilan de 21 victoires et 11 défaites, dont 10-5 à l'extérieur, avec 111,0 points marqués et 112,3 encaissés en moyenne. Sacramento est à 4-26, avec 2-15 à domicile, 107,1 points marqués et 118,8 encaissés (-11,7 par match), sur une série de 4 défaites. Les bookmakers font de Philadelphie le favori avec 8,5 points d'écart. Mon choix : victoire de Philadelphia 76ers. Option plus grosse cote : Philadelphia gagne avec 8 points d'écart ou plus. La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
