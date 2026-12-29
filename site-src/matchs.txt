@@ -12680,6 +12680,7 @@ pronostic_es: Más de 1,5 goles
 pronostic_ar: أكثر من 1.5 هدف
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 49-22-29
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Kick-off Tuesday 29 December at 16:45 in Douala and Lagos, 15:45 in Accra and Dakar. UAE Pro League (Émirats arabes unis).
@@ -12687,6 +12688,7 @@ Al Ain: won 13, lost 6, drew 5 of 24 competitive games this season, 2.00 scored 
 Ajman Club: won 10, lost 8, drew 3 of 21 competitive games this season, 1.86 scored and 1.95 conceded per game. Last five: L-D-W-W-D.
 Analysis pick: Over 1.5 goals. Estimated probability 85%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Al Ain 3-0 Ajman Club. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Coup d’envoi mardi 29 décembre à 16 h 45 (heure de Douala). UAE Pro League (Émirats arabes unis).
 Al Ain : 13 victoires, 5 nuls, 6 défaites en 24 matchs officiels cette saison, 2,00 buts marqués et 1,21 encaissés par match en moyenne. À domicile : 7 victoires en 12 matchs. Sur ses 10 derniers matchs : 7 avec 2 buts ou plus, 6 où les deux équipes ont marqué, 2 sans marquer. Cinq derniers : D 1-2 chez Jazira Abu Dhabi (03/12), D 0-1 chez Al Hilal Riyadh (07/12), V 4-0 contre Hatta Club (12/12), N 1-1 contre Al Sadd (18/12), V 2-1 chez Sharjah SC (24/12).
@@ -12699,6 +12701,7 @@ Raisonnement : les deux équipes pèsent ensemble 3,34 buts attendus, et 16 de l
 Principal risque : Un match fermé : 4 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Al Ain 3-0 Ajman Club. Pronostic gagné ✅.
 ---
 date: 2026-12-30 01:00
 competition: NBA
@@ -12742,12 +12745,14 @@ pronostic_es: Menos de 5,5 goles (prórroga incluida)
 pronostic_ar: أقل من 5.5 هدف (شاملاً الوقت الإضافي)
 cote:
 bookmaker: 1xbet
+resultat: gagne
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Tuesday 29 December at 17:30 in Douala and Lagos, 16:30 in Accra and Dakar. KHL.
 CSKA Moscow: won 27, lost 12 of 39 competitive games this season, 3.00 scored and 1.87 conceded per game. Last five: L-L-W-W-L.
 Spartak Moscow: won 21, lost 19 of 40 competitive games this season, 2.58 scored and 2.20 conceded per game. Last five: W-L-W-L-W.
 Analysis pick: Under 5.5 goals (incl. overtime). Estimated probability 69%. No odds supplied by the source for this bet.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: CSKA Moscow 1-2 Spartak Moscow (after overtime). Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match mardi 29 décembre à 17 h 30 (heure de Douala). KHL.
 CSKA Moscow : 27 victoires et 12 défaites (prolongations comprises) en 39 matchs, 3,00 buts marqués et 1,87 encaissés par match. À domicile : 12 victoires en 17 matchs. Sur ses 10 derniers matchs : 6 victoires, 3 allé(s) en prolongation. Cinq derniers : D 0-3 chez Torpedo Nizhny Novgorod (17/12), D 1-2 chez Dinamo Minsk (19/12), V 1-0 contre Avtomobilist Yekaterinburg (22/12), V 3-2 chez Lokomotiv Yaroslavl (24/12), D 2-3 chez Severstal Cherepovets (26/12).
@@ -12760,6 +12765,7 @@ Raisonnement : le modèle attend 4,57 buts pour une ligne à 5,5, et 75 % des 20
 Principal risque : Un match fermé ou un but dans une cage vide change le total en fin de rencontre.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : CSKA Moscow 1-2 Spartak Moscow (après prolongation). Pronostic gagné ✅.
 ---
 date: 2026-12-30 01:00
 competition: NHL

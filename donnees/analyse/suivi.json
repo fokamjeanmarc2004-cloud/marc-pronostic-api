@@ -479,9 +479,33 @@
    "res": "gagne",
    "sc": "6-2",
    "sp": "hockey"
+  },
+  {
+   "comp": "UAE Pro League (Émirats arabes unis)",
+   "cote": null,
+   "j": "2026-12-29",
+   "m": "Al Ain – Ajman Club",
+   "p": 0.846,
+   "par": "moteur",
+   "pari": "O15",
+   "res": "gagne",
+   "sc": "3-0",
+   "sp": "foot"
+  },
+  {
+   "comp": "KHL",
+   "cote": null,
+   "j": "2026-12-29",
+   "m": "CSKA Moscow – Spartak Moscow",
+   "p": 0.69,
+   "par": "moteur",
+   "pari": "TOT-",
+   "res": "gagne",
+   "sc": "1-2",
+   "sp": "hockey"
   }
  ],
- "dernier_passage": "2026-12-29T14:31Z",
+ "dernier_passage": "2026-12-29T19:31Z",
  "paris": [
   {
    "chemin": "soccer/all",
@@ -608,35 +632,6 @@
    "utc": "2026-12-29T20:00Z"
   },
   {
-   "chemin": null,
-   "comp": "UAE Pro League (Émirats arabes unis)",
-   "cote": null,
-   "douala": "2026-12-29 16:45",
-   "e1": "Al Ain",
-   "e2": "Ajman Club",
-   "id": "s4866922",
-   "journee": "2026-12-29",
-   "lg": [
-    {
-     "f": "uae-al-ain"
-    },
-    {
-     "f": "uae-ajman-club"
-    }
-   ],
-   "libelle": "Plus de 1,5 but dans le match",
-   "libelle_en": "Over 1.5 goals",
-   "ligne": null,
-   "match": "Al Ain – Ajman Club",
-   "p": 0.846,
-   "pari": "O15",
-   "prepare_a": "2026-12-29 00:55",
-   "slug_ligue": null,
-   "source": "s365",
-   "sport": "foot",
-   "utc": "2026-12-29T15:45Z"
-  },
-  {
    "chemin": "basketball/nba",
    "comp": "NBA",
    "cote": null,
@@ -666,35 +661,6 @@
    "source": "espn",
    "sport": "basket",
    "utc": "2026-12-30T00:00Z"
-  },
-  {
-   "chemin": null,
-   "comp": "KHL",
-   "cote": null,
-   "douala": "2026-12-29 17:30",
-   "e1": "CSKA Moscow",
-   "e2": "Spartak Moscow",
-   "id": "s4932576",
-   "journee": "2026-12-29",
-   "lg": [
-    {
-     "f": "khl-cska-moscow"
-    },
-    {
-     "f": "khl-spartak-moscow"
-    }
-   ],
-   "libelle": "Moins de 5,5 buts dans le match (prolongation incluse)",
-   "libelle_en": "Under 5.5 goals (incl. overtime)",
-   "ligne": 5.5,
-   "match": "CSKA Moscow – Spartak Moscow",
-   "p": 0.69,
-   "pari": "TOT-",
-   "prepare_a": "2026-12-29 00:55",
-   "slug_ligue": null,
-   "source": "s365",
-   "sport": "hockey",
-   "utc": "2026-12-29T16:30Z"
   },
   {
    "chemin": "hockey/nhl",
