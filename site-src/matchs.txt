@@ -13090,12 +13090,14 @@ pronostic_es: Menos de 5,5 goles (prórroga incluida)
 pronostic_ar: أقل من 5.5 هدف (شاملاً الوقت الإضافي)
 cote:
 bookmaker: 1xbet
+resultat: perdu
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Wednesday 30 December at 10:00 in Douala and Lagos, 09:00 in Accra and Dakar. KHL.
 Amur Khabarovsk: won 19, lost 19 of 38 competitive games this season, 2.03 scored and 1.89 conceded per game. Last five: W-W-L-W-L.
 HC Sochi: won 11, lost 29 of 40 competitive games this season, 1.70 scored and 3.40 conceded per game. Last five: L-L-W-L-L.
 Analysis pick: Under 5.5 goals (incl. overtime). Estimated probability 70%. No odds supplied by the source for this bet.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Amur Khabarovsk 4-3 HC Sochi. Prediction lost ❌.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match mercredi 30 décembre à 10 h 00 (heure de Douala). KHL.
 Amur Khabarovsk : 19 victoires et 19 défaites (prolongations comprises) en 38 matchs, 2,03 buts marqués et 1,89 encaissés par match. À domicile : 8 victoires en 16 matchs. Sur ses 10 derniers matchs : 3 victoires, 2 allé(s) en prolongation. Cinq derniers : V 2-0 chez Admiral Vladivostok (15/12), V 2-0 chez Sibir Novosibirsk (17/12), D 1-3 chez Barys Astana (19/12), V 2-1 contre Admiral Vladivostok (25/12), D 0-3 contre Sibir Novosibirsk (28/12).
@@ -13106,5 +13108,37 @@ Marchés comparés : Moins de 5,5 buts dans le match (prolongation incluse) 70 %
 Choix de l'analyse : Moins de 5,5 buts dans le match (prolongation incluse). Probabilité estimée 70 %, confiance intermédiaire. Cote non fournie par la source pour ce pari.
 Raisonnement : le modèle attend 4,51 buts pour une ligne à 5,5, et 70 % des 20 derniers matchs des deux équipes sont allés dans ce sens.
 Principal risque : Un match fermé ou un but dans une cage vide change le total en fin de rencontre.
+Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Amur Khabarovsk 4-3 HC Sochi. Pronostic perdu ❌.
+---
+date: 2026-12-30 21:00
+competition: ACB (Espagne)
+sport: basket
+equipe1: Unicaja Málaga
+equipe2: Monbus Obradoiro
+pronostic: Victoire de Unicaja Málaga
+pronostic_en: Unicaja Málaga to win
+pronostic_es: Gana Unicaja Málaga
+pronostic_ar: فوز Unicaja Málaga
+cote:
+bookmaker: 1xbet
+proba: 73-27
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Start Wednesday 30 December at 21:00 in Douala and Lagos, 20:00 in Accra and Dakar. ACB (Espagne).
+Unicaja Málaga: won 13, lost 7 of 20 competitive games this season, 89.45 scored and 82.45 conceded per game. Last five: L-W-W-W-W.
+Monbus Obradoiro: won 7, lost 7 of 14 competitive games this season, 88.36 scored and 92.86 conceded per game. Last five: L-L-W-W-W.
+Analysis pick: Unicaja Málaga to win. Estimated probability 73%. No odds supplied by the source for this bet.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Début du match mercredi 30 décembre à 21 h 00 (heure de Douala). ACB (Espagne).
+Unicaja Málaga : 13 victoires et 7 défaites, 89,5 points marqués et 82,5 encaissés par match. À domicile : 6 victoires en 9 matchs. Sur ses 10 derniers matchs : 7 victoires, 88,5 points marqués et 82,0 encaissés en moyenne. Cinq derniers : D 84-90 chez Forca Lleida (13/12), V 74-73 chez Pallacanestro Reggiana (15/12), V 115-98 contre Joventut de Badalona (19/12), V 89-88 contre Juventus (23/12), V 89-78 chez Leyma Coruña (27/12).
+Monbus Obradoiro : 7 victoires et 7 défaites, 88,4 points marqués et 92,9 encaissés par match. À l'extérieur : 3 victoires en 7 matchs. Sur ses 10 derniers matchs : 4 victoires, 87,0 points marqués et 94,0 encaissés en moyenne. Cinq derniers : D 102-116 contre Bilbao Basket (05/12), D 77-86 chez Baskonia Vitoria (08/12), V 77-74 chez Joventut de Badalona (13/12), V 91-79 contre Leyma Coruña (20/12), V 84-80 contre UCAM Murcia (27/12).
+Score attendu par le modèle : 92-84 (écart 6,8 points pour Unicaja Málaga, total 176 points).
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Victoire de Unicaja Málaga 73 % ; Victoire de Monbus Obradoiro 27 %.
+Choix de l'analyse : Victoire de Unicaja Málaga. Probabilité estimée 73 %, confiance intermédiaire. Cote non fournie par la source pour ce pari.
+Raisonnement : Unicaja Málaga a un meilleur bilan (13-7 contre 7-7) et un meilleur écart moyen (7,0 points par match contre -4,5), avec l'avantage du terrain.
+Principal risque : Un relâchement de Unicaja Málaga, qui a perdu 3 de ses 10 derniers matchs.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.

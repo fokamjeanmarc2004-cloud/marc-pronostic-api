@@ -575,9 +575,21 @@
    "res": "gagne",
    "sc": "4-7",
    "sp": "hockey"
+  },
+  {
+   "comp": "KHL",
+   "cote": null,
+   "j": "2026-12-30",
+   "m": "Amur Khabarovsk – HC Sochi",
+   "p": 0.702,
+   "par": "moteur",
+   "pari": "TOT-",
+   "res": "perdu",
+   "sc": "4-3",
+   "sp": "hockey"
   }
  ],
- "dernier_passage": "2026-12-30T04:30Z",
+ "dernier_passage": "2026-12-30T11:31Z",
  "paris": [
   {
    "chemin": "soccer/all",
@@ -730,32 +742,30 @@
   },
   {
    "chemin": null,
-   "comp": "KHL",
+   "comp": "ACB (Espagne)",
    "cote": null,
-   "douala": "2026-12-30 10:00",
-   "e1": "Amur Khabarovsk",
-   "e2": "HC Sochi",
-   "id": "s4932735",
+   "douala": "2026-12-30 21:00",
+   "e1": "Unicaja Málaga",
+   "e2": "Monbus Obradoiro",
+   "id": "s4820727",
    "journee": "2026-12-30",
    "lg": [
     {
-     "f": "khl-amur-khabarovsk"
+     "f": "bcl-unicaja-malaga"
     },
-    {
-     "f": "khl-hc-sochi"
-    }
+    null
    ],
-   "libelle": "Moins de 5,5 buts dans le match (prolongation incluse)",
-   "libelle_en": "Under 5.5 goals (incl. overtime)",
-   "ligne": 5.5,
-   "match": "Amur Khabarovsk – HC Sochi",
-   "p": 0.702,
-   "pari": "TOT-",
-   "prepare_a": "2026-12-30 05:30",
+   "libelle": "Victoire de Unicaja Málaga",
+   "libelle_en": "Unicaja Málaga to win",
+   "ligne": null,
+   "match": "Unicaja Málaga – Monbus Obradoiro",
+   "p": 0.735,
+   "pari": "1",
+   "prepare_a": "2026-12-30 12:31",
    "slug_ligue": null,
    "source": "s365",
-   "sport": "hockey",
-   "utc": "2026-12-30T09:00Z"
+   "sport": "basket",
+   "utc": "2026-12-30T20:00Z"
   }
  ]
 }

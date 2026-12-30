@@ -92,12 +92,20 @@
    "match": "Rīgas Zelli – San Pablo Burgos",
    "sport": "basket"
   },
+  "s4771504": {
+   "match": "Hapoel Jerusalem – Le Mans",
+   "sport": "basket"
+  },
   "s4771507": {
    "match": "Cluj Napoca – Skyliners Frankfurt",
    "sport": "basket"
   },
   "s4771508": {
    "match": "Tofas – Slask Wroclaw",
+   "sport": "basket"
+  },
+  "s4771509": {
+   "match": "Napoli Basket – Neptūnas",
    "sport": "basket"
   },
   "s4782246": {
@@ -112,9 +120,29 @@
    "match": "Anadolu Efes – Barcelona",
    "sport": "basket"
   },
+  "s4798539": {
+   "match": "ASVEL Villeurbanne – Olympiacos",
+   "sport": "basket"
+  },
+  "s4798540": {
+   "match": "Bayern Munich – Besiktas",
+   "sport": "basket"
+  },
+  "s4798541": {
+   "match": "Virtus Bologna – Olimpia Milano",
+   "sport": "basket"
+  },
+  "s4798542": {
+   "match": "Paris Basketball – Crvena Zvezda",
+   "sport": "basket"
+  },
   "s4803182": {
    "match": "CR Belouizdad – CS Constantine",
    "sport": "foot"
+  },
+  "s4820006": {
+   "match": "UCAM Murcia – Joventut de Badalona",
+   "sport": "basket"
   },
   "s4820007": {
    "match": "Basquet Girona – MoraBanc Andorra",
@@ -187,6 +215,10 @@
   "s4928177": {
    "match": "PWD Bamenda – Victoria United Fc",
    "sport": "foot"
+  },
+  "s4929468": {
+   "match": "KK Bosna – Roma Basketball",
+   "sport": "basket"
   },
   "s4931521": {
    "match": "Hilal Al Fashir – Merreikh Al Sudan",
@@ -337,6 +369,31 @@
    "source": "s365",
    "sport": "basket",
    "utc": "2026-12-30T17:00Z"
+  },
+  "s4820727": {
+   "chemin": null,
+   "comp": "ACB (Espagne)",
+   "cote": null,
+   "douala": "2026-12-30 21:00",
+   "e1": "Unicaja Málaga",
+   "e2": "Monbus Obradoiro",
+   "lg": [
+    {
+     "f": "bcl-unicaja-malaga"
+    },
+    null
+   ],
+   "libelle": "Victoire de Unicaja Málaga",
+   "libelle_en": "Unicaja Málaga to win",
+   "ligne": null,
+   "match": "Unicaja Málaga – Monbus Obradoiro",
+   "p": 0.735,
+   "pari": "1",
+   "prepare_a": "2026-12-30 12:31",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "basket",
+   "utc": "2026-12-30T20:00Z"
   },
   "s4932735": {
    "chemin": null,
