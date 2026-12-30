@@ -13030,6 +13030,7 @@ pronostic_es: Gana Bilbao Basket
 pronostic_ar: فوز Bilbao Basket
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 76-24
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Wednesday 30 December at 18:00 in Douala and Lagos, 17:00 in Accra and Dakar. ACB (Espagne).
@@ -13037,6 +13038,7 @@ Bilbao Basket: won 14, lost 6 of 20 competitive games this season, 92.05 scored 
 Forca Lleida: won 3, lost 11 of 14 competitive games this season, 90.36 scored and 101.29 conceded per game. Last five: L-L-W-W-L.
 Analysis pick: Bilbao Basket to win. Estimated probability 76%. No odds supplied by the source for this bet.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Bilbao Basket 89-79 Forca Lleida. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match mercredi 30 décembre à 18 h 00 (heure de Douala). ACB (Espagne).
 Bilbao Basket : 14 victoires et 6 défaites, 92,0 points marqués et 90,1 encaissés par match. À domicile : 9 victoires en 10 matchs. Sur ses 10 derniers matchs : 8 victoires, 90,8 points marqués et 88,6 encaissés en moyenne. Cinq derniers : V 100-95 chez Breogán (10/12), V 87-84 contre Casademont Zaragoza (13/12), V 92-91 contre Barcelona (20/12), V 98-93 contre KK Igokea (22/12), D 88-105 chez La Laguna Tenerife (27/12).
@@ -13049,6 +13051,7 @@ Raisonnement : Bilbao Basket a un meilleur bilan (14-6 contre 3-11) et un meille
 Principal risque : Un relâchement de Bilbao Basket, qui a perdu 2 de ses 10 derniers matchs.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Bilbao Basket 89-79 Forca Lleida. Pronostic gagné ✅.
 ---
 date: 2026-12-30 17:30
 competition: KHL
@@ -13061,12 +13064,14 @@ pronostic_es: Gana Dinamo Minsk (prórroga incluida)
 pronostic_ar: فوز Dinamo Minsk (شاملاً الوقت الإضافي)
 cote:
 bookmaker: 1xbet
+resultat: gagne
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Wednesday 30 December at 17:30 in Douala and Lagos, 16:30 in Accra and Dakar. KHL.
 Dinamo Minsk: won 20, lost 19 of 39 competitive games this season, 2.62 scored and 2.41 conceded per game. Last five: W-W-W-W-W.
 Lada Togliatti: won 8, lost 32 of 40 competitive games this season, 1.57 scored and 3.25 conceded per game. Last five: L-L-L-W-L.
 Analysis pick: Dinamo Minsk to win (incl. overtime). Estimated probability 72%. No odds supplied by the source for this bet.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Dinamo Minsk 3-2 Lada Togliatti. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match mercredi 30 décembre à 17 h 30 (heure de Douala). KHL.
 Dinamo Minsk : 20 victoires et 19 défaites (prolongations comprises) en 39 matchs, 2,62 buts marqués et 2,41 encaissés par match. À domicile : 14 victoires en 23 matchs. Sur ses 10 derniers matchs : 8 victoires, 1 allé(s) en prolongation. Cinq derniers : V 3-2 contre Severstal Cherepovets (16/12), V 2-1 contre CSKA Moscow (19/12), V 5-1 contre Salavat Yulayev Ufa (21/12), V 5-1 contre HC Sochi (23/12), V 2-0 contre Severstal Cherepovets (28/12).
@@ -13079,6 +13084,7 @@ Raisonnement : Dinamo Minsk a un meilleur bilan (20-19 contre 8-32) et un meille
 Principal risque : Au hockey, le gardien titulaire n'est connu qu'au dernier moment et un favori perd souvent : le pari reste incertain.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Dinamo Minsk 3-2 Lada Togliatti. Pronostic gagné ✅.
 ---
 date: 2026-12-30 10:00
 competition: KHL

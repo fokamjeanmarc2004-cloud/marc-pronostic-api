@@ -587,9 +587,33 @@
    "res": "perdu",
    "sc": "4-3",
    "sp": "hockey"
+  },
+  {
+   "comp": "ACB (Espagne)",
+   "cote": null,
+   "j": "2026-12-30",
+   "m": "Bilbao Basket – Forca Lleida",
+   "p": 0.76,
+   "par": "moteur",
+   "pari": "1",
+   "res": "gagne",
+   "sc": "89-79",
+   "sp": "basket"
+  },
+  {
+   "comp": "KHL",
+   "cote": null,
+   "j": "2026-12-30",
+   "m": "Dinamo Minsk – Lada Togliatti",
+   "p": 0.725,
+   "par": "moteur",
+   "pari": "1",
+   "res": "gagne",
+   "sc": "3-2",
+   "sp": "hockey"
   }
  ],
- "dernier_passage": "2026-12-30T14:30Z",
+ "dernier_passage": "2026-12-30T19:30Z",
  "paris": [
   {
    "chemin": "soccer/all",
@@ -683,62 +707,6 @@
    "source": "espn",
    "sport": "basket",
    "utc": "2026-12-31T00:00Z"
-  },
-  {
-   "chemin": null,
-   "comp": "ACB (Espagne)",
-   "cote": null,
-   "douala": "2026-12-30 18:00",
-   "e1": "Bilbao Basket",
-   "e2": "Forca Lleida",
-   "id": "s4820005",
-   "journee": "2026-12-30",
-   "lg": [
-    {
-     "f": "bcl-bilbao-basket"
-    },
-    null
-   ],
-   "libelle": "Victoire de Bilbao Basket",
-   "libelle_en": "Bilbao Basket to win",
-   "ligne": null,
-   "match": "Bilbao Basket – Forca Lleida",
-   "p": 0.76,
-   "pari": "1",
-   "prepare_a": "2026-12-30 05:30",
-   "slug_ligue": null,
-   "source": "s365",
-   "sport": "basket",
-   "utc": "2026-12-30T17:00Z"
-  },
-  {
-   "chemin": null,
-   "comp": "KHL",
-   "cote": null,
-   "douala": "2026-12-30 17:30",
-   "e1": "Dinamo Minsk",
-   "e2": "Lada Togliatti",
-   "id": "s4932737",
-   "journee": "2026-12-30",
-   "lg": [
-    {
-     "f": "khl-dinamo-minsk"
-    },
-    {
-     "f": "khl-lada-togliatti"
-    }
-   ],
-   "libelle": "Victoire de Dinamo Minsk (prolongation incluse)",
-   "libelle_en": "Dinamo Minsk to win (incl. overtime)",
-   "ligne": 5.5,
-   "match": "Dinamo Minsk – Lada Togliatti",
-   "p": 0.725,
-   "pari": "1",
-   "prepare_a": "2026-12-30 05:30",
-   "slug_ligue": null,
-   "source": "s365",
-   "sport": "hockey",
-   "utc": "2026-12-30T16:30Z"
   },
   {
    "chemin": null,
