@@ -12922,10 +12922,11 @@ pronostic_en: Philadelphia 76ers to win
 pronostic_es: Gana Philadelphia 76ers
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 20-80
 score: 105-116
-analyse_en: Tip-off Wednesday 30 December: 04:00 in Douala and Lagos on the night of 29 to 30 December, 03:00 in Accra and Dakar (10:00 PM in New York). Philadelphia are 21-11 with 10-5 away and an average of 111.0 points scored against 112.3 conceded. Sacramento are 4-26 with 2-15 at home, 107.1 scored against 118.8 conceded (-11.7 per game), on a 4-game losing streak. The bookmakers make Philadelphia 8.5-point favourites. My pick: Philadelphia 76ers to win. Bigger odds: Philadelphia to win by 8 points or more. Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
-analyse: Début du match mercredi 30 décembre : 4 h 00 à Douala et Lagos dans la nuit du 29 au 30 décembre, 3 h 00 à Accra et Dakar (22 h 00 à New York). Philadelphie a un bilan de 21 victoires et 11 défaites, dont 10-5 à l'extérieur, avec 111,0 points marqués et 112,3 encaissés en moyenne. Sacramento est à 4-26, avec 2-15 à domicile, 107,1 points marqués et 118,8 encaissés (-11,7 par match), sur une série de 4 défaites. Les bookmakers font de Philadelphie le favori avec 8,5 points d'écart. Mon choix : victoire de Philadelphia 76ers. Option plus grosse cote : Philadelphia gagne avec 8 points d'écart ou plus. La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+analyse_en: Tip-off Wednesday 30 December: 04:00 in Douala and Lagos on the night of 29 to 30 December, 03:00 in Accra and Dakar (10:00 PM in New York). Philadelphia are 21-11 with 10-5 away and an average of 111.0 points scored against 112.3 conceded. Sacramento are 4-26 with 2-15 at home, 107.1 scored against 118.8 conceded (-11.7 per game), on a 4-game losing streak. The bookmakers make Philadelphia 8.5-point favourites. My pick: Philadelphia 76ers to win. Bigger odds: Philadelphia to win by 8 points or more. Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus. Final score: Sacramento Kings 85-128 Philadelphia 76ers. Prediction won ✅.
+analyse: Début du match mercredi 30 décembre : 4 h 00 à Douala et Lagos dans la nuit du 29 au 30 décembre, 3 h 00 à Accra et Dakar (22 h 00 à New York). Philadelphie a un bilan de 21 victoires et 11 défaites, dont 10-5 à l'extérieur, avec 111,0 points marqués et 112,3 encaissés en moyenne. Sacramento est à 4-26, avec 2-15 à domicile, 107,1 points marqués et 118,8 encaissés (-11,7 par match), sur une série de 4 défaites. Les bookmakers font de Philadelphie le favori avec 8,5 points d'écart. Mon choix : victoire de Philadelphia 76ers. Option plus grosse cote : Philadelphia gagne avec 8 points d'écart ou plus. La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus. Score final : Sacramento Kings 85-128 Philadelphia 76ers. Pronostic gagné ✅.
 ---
 date: 2026-12-30 20:45
 competition: Premiership (Écosse)
@@ -13142,3 +13143,40 @@ Raisonnement : Unicaja Málaga a un meilleur bilan (13-7 contre 7-7) et un meill
 Principal risque : Un relâchement de Unicaja Málaga, qui a perdu 3 de ses 10 derniers matchs.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-30 20:30
+competition: Premier League
+equipe1: Coventry City
+equipe2: Brentford
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+cote:
+bookmaker: 1xbet
+proba: 28-30-42
+score: 1-2
+analyse_en: Kick-off Wednesday 30 December: 20:30 in Douala and Lagos, 19:30 in London, Accra and Dakar.
+Coventry City are 16th (5-1-11) with 18 goals scored and 37 conceded in 17 games, recent form L-D-L-L-W. Brentford are 7th (6-8-3) with 29 scored and 17 conceded, recent form D-L-W-D-D.
+Coventry's games average 3.2 goals (55 goals in 17 games) and Brentford's 2.7, and the bookmakers set the total at 2.5 with Brentford the favourites: at least 2 goals is the safest angle.
+My pick: Over 1.5 goals. Bigger odds: Brentford to win and over 1.5 goals.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi mercredi 30 décembre : 20h30 à Douala, 19h30 à Londres, Abidjan et Dakar.
+Coventry City est 16e (5-1-11) avec 18 buts marqués et 37 encaissés en 17 matchs, forme récente D-N-D-D-V. Brentford est 7e (6-8-3) avec 29 buts marqués et 17 encaissés, forme récente N-D-V-N-N.
+Les matchs de Coventry ont en moyenne 3,2 buts (55 buts en 17 matchs) et ceux de Brentford 2,7, et les bookmakers fixent le total à 2,5 buts avec Brentford favori : au moins 2 buts est l'option la plus solide.
+Mon choix : Plus de 1,5 but dans le match. Option plus grosse cote : Brentford gagne et plus de 1,5 but.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-31 02:00
+competition: NBA
+sport: basket
+equipe1: Chicago Bulls
+equipe2: Boston Celtics
+pronostic: Victoire de Boston Celtics
+pronostic_en: Boston Celtics to win
+pronostic_es: Gana Boston Celtics
+cote:
+bookmaker: 1xbet
+proba: 22-78
+score: 106-119
+analyse_en: Tip-off Wednesday 30 December: 02:00 in Douala and Lagos on the night of 30 to 31 December, 01:00 in Accra and Dakar (8:00 PM in Chicago). Boston are 24-8 with 10-6 away, 114.8 points scored against 104.4 conceded (+8.0 per game) and a 12-game winning streak. Chicago are 13-19 with 6-10 at home, 115.4 scored against 118.5 conceded (-3.0 per game). The bookmakers make Boston 11.5-point favourites. My pick: Boston Celtics to win. Bigger odds: Boston to win by 8 points or more. Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Début du match jeudi 31 décembre : 2 h 00 à Douala et Lagos dans la nuit du 30 au 31 décembre, 1 h 00 à Accra et Dakar (20 h 00 à Chicago). Boston a un bilan de 24 victoires et 8 défaites, dont 10-6 à l'extérieur, avec 114,8 points marqués et 104,4 encaissés (+8,0 par match), sur une série de 12 victoires. Chicago est à 13-19, avec 6-10 à domicile, 115,4 points marqués et 118,5 encaissés (-3,0 par match). Les bookmakers font de Boston le favori avec 11,5 points d'écart. Mon choix : victoire de Boston Celtics. Option plus grosse cote : Boston gagne avec 8 points d'écart ou plus. La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.

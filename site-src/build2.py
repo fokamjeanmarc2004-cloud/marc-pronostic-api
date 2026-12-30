@@ -7345,6 +7345,8 @@ HOME_VENUE = {
     "Racing Santander": ("El Sardinero", "Santander", "ES"),     "Slavia Prague": ("Fortuna Arena", "Prague", "CZ"),
     "Toulouse": ("Stadium de Toulouse", "Toulouse", "FR"), "Bayer Leverkusen": ("BayArena", "Leverkusen", "DE"),
     "Brentford": ("Gtech Community Stadium", "Londres", "GB"),
+    "Coventry City": ("Coventry Building Society Arena", "Coventry", "GB"),
+    "Chicago Bulls": ("United Center", "Chicago", "US"),
 }
 ORGANIZER = {"Ligue des Champions": ("UEFA", "https://www.uefa.com"), "Ligue Europa": ("UEFA", "https://www.uefa.com"), "Ligue Conférence": ("UEFA", "https://www.uefa.com"), "NBA": ("NBA", "https://www.nba.com"), "NHL": ("NHL", "https://www.nhl.com"), "Tennis": ("ATP Tour", "https://www.atptour.com"),
              "Ligue 1": ("Ligue de Football Professionnel", "https://www.lfp.fr"), "Premier League": ("Premier League", "https://www.premierleague.com"),
