@@ -1,22 +1,22 @@
-# Analyse automatique — passage du 2026-12-30 12:31 (heure de Douala)
+# Analyse automatique — passage du 2026-12-30 15:30 (heure de Douala)
 
-Journée étudiée : du 2026-12-30 06:00 au 2026-12-31 06:00. Prochaine annonce du bot : 13:00. Durée : 49 s.
+Journée étudiée : du 2026-12-30 06:00 au 2026-12-31 06:00. Prochaine annonce du bot : 16:00. Durée : 23 s.
 
 | Sport | Matchs trouvés | Étudiés | Nouveaux paris | Analyses sans pari | Déjà sur le site | Diagnostic |
 |---|---|---|---|---|---|---|
-| Football | 85 | 25 | 0 | 24 | 4 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
-| Basket | 215 | 22 | 1 | 21 | 0 | SÉLECTION : 1 pari(s) conseillé(s). |
-| Hockey sur glace | 19 | 8 | 0 | 8 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
+| Football | 85 | 17 | 0 | 16 | 5 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
+| Basket | 217 | 20 | 0 | 20 | 1 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
+| Hockey sur glace | 19 | 7 | 0 | 7 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
 
-Lectures : {'s365': 79, 'espn': 63} ; échecs : aucun.
+Lectures : {'espn': 57, 's365': 60} ; échecs : aucun.
 
 ## Nouveaux paris publiés sur le site
 
-- 2026-12-30 21:00 · Unicaja Málaga – Monbus Obradoiro (ACB (Espagne)) : Victoire de Unicaja Málaga — 74 %, cote non fournie par la source
+Aucun à ce passage.
 
 ## Résultats validés à ce passage
 
-- 🏒 Amur Khabarovsk – HC Sochi 4-3 : Moins de 5,5 buts dans le match (prolongation incluse) → perdu
+Aucun.
 
 ## Paris en attente de résultat
 
