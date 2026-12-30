@@ -1,14 +1,14 @@
-# Analyse automatique — passage du 2026-12-30 20:30 (heure de Douala)
+# Analyse automatique — passage du 2026-12-30 21:51 (heure de Douala)
 
-Journée étudiée : du 2026-12-30 06:00 au 2026-12-31 06:00. Prochaine annonce du bot : 21:00. Durée : 13 s.
+Journée étudiée : du 2026-12-30 06:00 au 2026-12-31 06:00. Prochaine annonce du bot : 06:00. Durée : 3 s.
 
 | Sport | Matchs trouvés | Étudiés | Nouveaux paris | Analyses sans pari | Déjà sur le site | Diagnostic |
 |---|---|---|---|---|---|---|
-| Football | 85 | 2 | 0 | 1 | 2 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
-| Basket | 217 | 4 | 0 | 4 | 1 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
-| Hockey sur glace | 19 | 5 | 0 | 5 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
+| Football | 85 | 0 | 0 | 0 | 0 | AUCUNE RENCONTRE À ÉTUDIER : matchs déjà commencés, reportés ou hors périmètre. |
+| Basket | 217 | 0 | 0 | 0 | 0 | AUCUNE RENCONTRE À ÉTUDIER : matchs déjà commencés, reportés ou hors périmètre. |
+| Hockey sur glace | 19 | 0 | 0 | 0 | 0 | AUCUNE RENCONTRE À ÉTUDIER : matchs déjà commencés, reportés ou hors périmètre. |
 
-Lectures : {'s365': 8, 'espn': 38} ; échecs : aucun.
+Lectures : {'espn': 6, 's365': 6} ; échecs : aucun.
 
 ## Nouveaux paris publiés sur le site
 
@@ -16,12 +16,12 @@ Aucun à ce passage.
 
 ## Résultats validés à ce passage
 
-- 🏀 Bilbao Basket – Forca Lleida 89-79 : Victoire de Bilbao Basket → gagne
-- 🏒 Dinamo Minsk – Lada Togliatti 3-2 : Victoire de Dinamo Minsk (prolongation incluse) → gagne
+Aucun.
 
 ## Football : matchs reportés ou annulés (écartés)
 
 - América – Santos (Club Friendly) : annulé
+- Ponte Preta – Uniao Barbarense (Club Friendly) : annulé
 - Al Ahli FC Obied – Haidob Al Nuhod (Premier League (Soudan)) : abandonné
 
 ## Hockey sur glace : matchs reportés ou annulés (écartés)
