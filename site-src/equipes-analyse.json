@@ -1,4 +1,10 @@
 {
+ "basket|Bilbao Basket|Forca Lleida|2026-12-30": [
+  {
+   "f": "bcl-bilbao-basket"
+  },
+  null
+ ],
  "basket|Chalon/Saone|ASVEL Villeurbanne|2026-12-28": [
   {
    "f": "fec-chalon-saone"
@@ -117,6 +123,14 @@
    "f": "khl-admiral-vladivostok"
   }
  ],
+ "hockey|Amur Khabarovsk|HC Sochi|2026-12-30": [
+  {
+   "f": "khl-amur-khabarovsk"
+  },
+  {
+   "f": "khl-hc-sochi"
+  }
+ ],
  "hockey|Amur Khabarovsk|Sibir Novosibirsk|2026-12-28": [
   {
    "f": "khl-amur-khabarovsk"
@@ -147,6 +161,14 @@
   },
   {
    "f": "khl-hc-sochi"
+  }
+ ],
+ "hockey|Dinamo Minsk|Lada Togliatti|2026-12-30": [
+  {
+   "f": "khl-dinamo-minsk"
+  },
+  {
+   "f": "khl-lada-togliatti"
   }
  ],
  "hockey|Lada Togliatti|Torpedo Nizhny Novgorod|2026-12-26": [

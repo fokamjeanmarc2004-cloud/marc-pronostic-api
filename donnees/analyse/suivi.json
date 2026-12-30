@@ -515,164 +515,247 @@
    "res": "gagne",
    "sc": "6-0",
    "sp": "foot"
+  },
+  {
+   "comp": "Liga Portugal",
+   "cote": null,
+   "j": "2026-12-29",
+   "m": "Benfica – Sporting Portugal",
+   "p": 0.888,
+   "par": "moteur",
+   "pari": "O15",
+   "res": "gagne",
+   "sc": "3-1",
+   "sp": "foot"
+  },
+  {
+   "comp": "English League One",
+   "cote": null,
+   "j": "2026-12-29",
+   "m": "Barnsley – Burton Albion",
+   "p": 0.855,
+   "par": "moteur",
+   "pari": "O15",
+   "res": "gagne",
+   "sc": "4-1",
+   "sp": "foot"
+  },
+  {
+   "comp": "Championship",
+   "cote": null,
+   "j": "2026-12-29",
+   "m": "Birmingham City – Cardiff City",
+   "p": 0.855,
+   "par": "moteur",
+   "pari": "O15",
+   "res": "gagne",
+   "sc": "3-4",
+   "sp": "foot"
+  },
+  {
+   "comp": "NBA",
+   "cote": null,
+   "j": "2026-12-30",
+   "m": "Indiana Pacers – LA Clippers",
+   "p": 0.754,
+   "par": "moteur",
+   "pari": "1",
+   "res": "gagne",
+   "sc": "120-118",
+   "sp": "basket"
+  },
+  {
+   "comp": "NHL",
+   "cote": 1.46,
+   "j": "2026-12-30",
+   "m": "Pittsburgh Penguins – Carolina Hurricanes",
+   "p": 0.643,
+   "par": "moteur",
+   "pari": "2",
+   "res": "gagne",
+   "sc": "4-7",
+   "sp": "hockey"
   }
  ],
- "dernier_passage": "2026-12-29T21:27Z",
+ "dernier_passage": "2026-12-30T04:30Z",
  "paris": [
   {
    "chemin": "soccer/all",
-   "comp": "Liga Portugal",
+   "comp": "Premiership (Écosse)",
    "cote": null,
-   "douala": "2026-12-29 21:45",
-   "e1": "Benfica",
-   "e2": "Sporting Portugal",
-   "id": "401885350",
-   "journee": "2026-12-29",
+   "douala": "2026-12-30 20:45",
+   "e1": "St Johnstone",
+   "e2": "Heart of Midlothian",
+   "id": "401878291",
+   "journee": "2026-12-30",
    "lg": [
     {
-     "i": "1929",
-     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png"
+     "i": "267",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png"
     },
     {
-     "i": "2250",
-     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png"
+     "i": "262",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png"
     }
    ],
    "libelle": "Plus de 1,5 but dans le match",
    "libelle_en": "Over 1.5 goals",
    "ligne": null,
-   "match": "Benfica – Sporting Portugal",
-   "p": 0.888,
+   "match": "St Johnstone – Heart of Midlothian",
+   "p": 0.893,
    "pari": "O15",
-   "prepare_a": "2026-12-29 00:55",
-   "slug_ligue": "por.1",
+   "prepare_a": "2026-12-30 05:30",
+   "slug_ligue": "sco.1",
    "source": "espn",
    "sport": "foot",
-   "utc": "2026-12-29T20:45Z"
+   "utc": "2026-12-30T19:45Z"
   },
   {
    "chemin": "soccer/all",
-   "comp": "English League One",
+   "comp": "Premier League",
    "cote": null,
-   "douala": "2026-12-29 20:45",
-   "e1": "Barnsley",
-   "e2": "Burton Albion",
-   "id": "401880036",
-   "journee": "2026-12-29",
+   "douala": "2026-12-30 20:30",
+   "e1": "Crystal Palace",
+   "e2": "Bournemouth",
+   "id": "401879193",
+   "journee": "2026-12-30",
    "lg": [
     {
-     "i": "397",
-     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/397.png"
+     "i": "384",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
     },
     {
-     "i": "2567",
-     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/2567.png"
+     "i": "349",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
     }
    ],
    "libelle": "Plus de 1,5 but dans le match",
    "libelle_en": "Over 1.5 goals",
    "ligne": null,
-   "match": "Barnsley – Burton Albion",
-   "p": 0.855,
+   "match": "Crystal Palace – Bournemouth",
+   "p": 0.853,
    "pari": "O15",
-   "prepare_a": "2026-12-29 00:55",
-   "slug_ligue": "eng.3",
+   "prepare_a": "2026-12-30 05:30",
+   "slug_ligue": "eng.1",
    "source": "espn",
    "sport": "foot",
-   "utc": "2026-12-29T19:45Z"
-  },
-  {
-   "chemin": "soccer/all",
-   "comp": "Championship",
-   "cote": null,
-   "douala": "2026-12-29 21:00",
-   "e1": "Birmingham City",
-   "e2": "Cardiff City",
-   "id": "401879677",
-   "journee": "2026-12-29",
-   "lg": [
-    {
-     "i": "392",
-     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/392.png"
-    },
-    {
-     "i": "347",
-     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png"
-    }
-   ],
-   "libelle": "Plus de 1,5 but dans le match",
-   "libelle_en": "Over 1.5 goals",
-   "ligne": null,
-   "match": "Birmingham City – Cardiff City",
-   "p": 0.855,
-   "pari": "O15",
-   "prepare_a": "2026-12-29 00:55",
-   "slug_ligue": "eng.2",
-   "source": "espn",
-   "sport": "foot",
-   "utc": "2026-12-29T20:00Z"
+   "utc": "2026-12-30T19:30Z"
   },
   {
    "chemin": "basketball/nba",
    "comp": "NBA",
-   "cote": null,
-   "douala": "2026-12-30 01:00",
-   "e1": "Indiana Pacers",
-   "e2": "LA Clippers",
-   "id": "401910213",
-   "journee": "2026-12-29",
+   "cote": 1.27,
+   "douala": "2026-12-31 01:00",
+   "e1": "Detroit Pistons",
+   "e2": "New Orleans Pelicans",
+   "id": "401910220",
+   "journee": "2026-12-30",
    "lg": [
     {
-     "i": "11",
-     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+     "i": "8",
+     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
     },
     {
-     "i": "12",
-     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+     "i": "3",
+     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
     }
    ],
-   "libelle": "Victoire de Indiana Pacers",
-   "libelle_en": "Indiana Pacers to win",
-   "ligne": null,
-   "match": "Indiana Pacers – LA Clippers",
-   "p": 0.754,
+   "libelle": "Victoire de Detroit Pistons",
+   "libelle_en": "Detroit Pistons to win",
+   "ligne": 220.5,
+   "match": "Detroit Pistons – New Orleans Pelicans",
+   "p": 0.745,
    "pari": "1",
-   "prepare_a": "2026-12-29 00:55",
+   "prepare_a": "2026-12-30 05:30",
    "slug_ligue": "nba",
    "source": "espn",
    "sport": "basket",
-   "utc": "2026-12-30T00:00Z"
+   "utc": "2026-12-31T00:00Z"
   },
   {
-   "chemin": "hockey/nhl",
-   "comp": "NHL",
-   "cote": 1.46,
-   "douala": "2026-12-30 01:00",
-   "e1": "Pittsburgh Penguins",
-   "e2": "Carolina Hurricanes",
-   "id": "401893023",
-   "journee": "2026-12-29",
+   "chemin": null,
+   "comp": "ACB (Espagne)",
+   "cote": null,
+   "douala": "2026-12-30 18:00",
+   "e1": "Bilbao Basket",
+   "e2": "Forca Lleida",
+   "id": "s4820005",
+   "journee": "2026-12-30",
    "lg": [
     {
-     "i": "16",
-     "u": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png"
+     "f": "bcl-bilbao-basket"
+    },
+    null
+   ],
+   "libelle": "Victoire de Bilbao Basket",
+   "libelle_en": "Bilbao Basket to win",
+   "ligne": null,
+   "match": "Bilbao Basket – Forca Lleida",
+   "p": 0.76,
+   "pari": "1",
+   "prepare_a": "2026-12-30 05:30",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "basket",
+   "utc": "2026-12-30T17:00Z"
+  },
+  {
+   "chemin": null,
+   "comp": "KHL",
+   "cote": null,
+   "douala": "2026-12-30 17:30",
+   "e1": "Dinamo Minsk",
+   "e2": "Lada Togliatti",
+   "id": "s4932737",
+   "journee": "2026-12-30",
+   "lg": [
+    {
+     "f": "khl-dinamo-minsk"
     },
     {
-     "i": "7",
-     "u": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/car.png"
+     "f": "khl-lada-togliatti"
     }
    ],
-   "libelle": "Victoire de Carolina Hurricanes (prolongation incluse)",
-   "libelle_en": "Carolina Hurricanes to win (incl. overtime)",
-   "ligne": 6.5,
-   "match": "Pittsburgh Penguins – Carolina Hurricanes",
-   "p": 0.643,
-   "pari": "2",
-   "prepare_a": "2026-12-29 12:30",
-   "slug_ligue": "nhl",
-   "source": "espn",
+   "libelle": "Victoire de Dinamo Minsk (prolongation incluse)",
+   "libelle_en": "Dinamo Minsk to win (incl. overtime)",
+   "ligne": 5.5,
+   "match": "Dinamo Minsk – Lada Togliatti",
+   "p": 0.725,
+   "pari": "1",
+   "prepare_a": "2026-12-30 05:30",
+   "slug_ligue": null,
+   "source": "s365",
    "sport": "hockey",
-   "utc": "2026-12-30T00:00Z"
+   "utc": "2026-12-30T16:30Z"
+  },
+  {
+   "chemin": null,
+   "comp": "KHL",
+   "cote": null,
+   "douala": "2026-12-30 10:00",
+   "e1": "Amur Khabarovsk",
+   "e2": "HC Sochi",
+   "id": "s4932735",
+   "journee": "2026-12-30",
+   "lg": [
+    {
+     "f": "khl-amur-khabarovsk"
+    },
+    {
+     "f": "khl-hc-sochi"
+    }
+   ],
+   "libelle": "Moins de 5,5 buts dans le match (prolongation incluse)",
+   "libelle_en": "Under 5.5 goals (incl. overtime)",
+   "ligne": 5.5,
+   "match": "Amur Khabarovsk – HC Sochi",
+   "p": 0.702,
+   "pari": "TOT-",
+   "prepare_a": "2026-12-30 05:30",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "hockey",
+   "utc": "2026-12-30T09:00Z"
   }
  ]
 }

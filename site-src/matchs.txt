@@ -12560,6 +12560,7 @@ pronostic_es: Más de 1,5 goles
 pronostic_ar: أكثر من 1.5 هدف
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 51-21-28
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Kick-off Tuesday 29 December at 21:45 in Douala and Lagos, 20:45 in Accra and Dakar. Liga Portugal.
@@ -12567,6 +12568,7 @@ Benfica: won 24, lost 3, drew 2 of 29 competitive games this season, 3.10 scored
 Sporting Portugal: won 15, lost 3, drew 5 of 23 competitive games this season, 2.39 scored and 1.00 conceded per game. Last five: W-D-W-W-W.
 Analysis pick: Over 1.5 goals. Estimated probability 89%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Benfica 3-1 Sporting Portugal. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Coup d’envoi mardi 29 décembre à 21 h 45 (heure de Douala). Liga Portugal.
 Benfica : 24 victoires, 2 nuls, 3 défaites en 29 matchs officiels cette saison, 3,10 buts marqués et 1,03 encaissés par match en moyenne. À domicile : 13 victoires en 14 matchs. Sur ses 10 derniers matchs : 10 avec 2 buts ou plus, 7 où les deux équipes ont marqué, 1 sans marquer. Cinq derniers : V 4-0 chez C.D. Nacional (05/12), V 6-1 contre OFI Crete (10/12), V 3-2 contre Braga (14/12), V 3-1 contre Tondela (17/12), V 5-2 chez Rio Ave (21/12).
@@ -12579,6 +12581,7 @@ Raisonnement : les deux équipes pèsent ensemble 3,75 buts attendus, et 17 de l
 Principal risque : Un match fermé : 3 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
 Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Benfica 3-1 Sporting Portugal. Pronostic gagné ✅.
 ---
 date: 2026-12-29 20:00
 competition: English National League
@@ -12623,6 +12626,7 @@ pronostic_es: Más de 1,5 goles
 pronostic_ar: أكثر من 1.5 هدف
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 42-22-36
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Kick-off Tuesday 29 December at 20:45 in Douala and Lagos, 19:45 in Accra and Dakar. English League One.
@@ -12630,6 +12634,7 @@ Barnsley: won 6, lost 15, drew 8 of 29 competitive games this season, 1.62 score
 Burton Albion: won 7, lost 11, drew 9 of 27 competitive games this season, 1.37 scored and 1.67 conceded per game. Last five: D-L-L-W-D.
 Analysis pick: Over 1.5 goals. Estimated probability 86%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Barnsley 4-1 Burton Albion. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Coup d’envoi mardi 29 décembre à 20 h 45 (heure de Douala). English League One.
 Barnsley : 6 victoires, 8 nuls, 15 défaites en 29 matchs officiels cette saison, 1,62 buts marqués et 2,03 encaissés par match en moyenne. À domicile : 4 victoires en 15 matchs. Sur ses 10 derniers matchs : 9 avec 2 buts ou plus, 7 où les deux équipes ont marqué, 3 sans marquer. Cinq derniers : D 1-2 chez Wigan Athletic (05/12), N 0-0 chez Peterborough United (12/12), N 1-1 contre Milton Keynes Dons (15/12), D 3-4 contre Huddersfield Town (19/12), V 3-1 chez Mansfield Town (26/12).
@@ -12642,6 +12647,7 @@ Raisonnement : les deux équipes pèsent ensemble 3,42 buts attendus, et 18 de l
 Principal risque : Un match fermé : 2 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
 Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Barnsley 4-1 Burton Albion. Pronostic gagné ✅.
 ---
 date: 2026-12-29 21:00
 competition: Championship
@@ -12653,6 +12659,7 @@ pronostic_es: Más de 1,5 goles
 pronostic_ar: أكثر من 1.5 هدف
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 42-23-35
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Kick-off Tuesday 29 December at 21:00 in Douala and Lagos, 20:00 in Accra and Dakar. Championship.
@@ -12660,6 +12667,7 @@ Birmingham City: won 12, lost 7, drew 6 of 25 competitive games this season, 1.6
 Cardiff City: won 8, lost 10, drew 7 of 25 competitive games this season, 1.76 scored and 1.84 conceded per game. Last five: W-D-W-W-L.
 Analysis pick: Over 1.5 goals. Estimated probability 85%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Birmingham City 3-4 Cardiff City. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Coup d’envoi mardi 29 décembre à 21 h 00 (heure de Douala). Championship.
 Birmingham City : 12 victoires, 6 nuls, 7 défaites en 25 matchs officiels cette saison, 1,64 buts marqués et 1,28 encaissés par match en moyenne. À domicile : 4 victoires en 12 matchs. Sur ses 10 derniers matchs : 8 avec 2 buts ou plus, 4 où les deux équipes ont marqué, 2 sans marquer. Cinq derniers : D 1-2 chez Charlton Athletic (05/12), N 3-3 contre Watford (08/12), V 1-0 chez Portsmouth (12/12), D 0-2 contre West Ham United (19/12), V 2-0 chez Blackburn Rovers (26/12).
@@ -12672,6 +12680,7 @@ Raisonnement : les deux équipes pèsent ensemble 3,41 buts attendus, et 17 de l
 Principal risque : Un match fermé : 3 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
 Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Birmingham City 3-4 Cardiff City. Pronostic gagné ✅.
 ---
 date: 2026-12-29 16:45
 competition: UAE Pro League (Émirats arabes unis)
@@ -12717,6 +12726,7 @@ pronostic_es: Gana Indiana Pacers
 pronostic_ar: فوز Indiana Pacers
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 75-25
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Wednesday 30 December at 01:00 in Douala and Lagos, 00:00 in Accra and Dakar. NBA.
@@ -12724,6 +12734,7 @@ Indiana Pacers: won 14, lost 18 of 32 competitive games this season, 113.53 scor
 LA Clippers: won 6, lost 25 of 31 competitive games this season, 108.35 scored and 116.13 conceded per game. Last five: L-L-W-L-L.
 Analysis pick: Indiana Pacers to win. Estimated probability 75%. No odds supplied by the source for this bet.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Indiana Pacers 120-118 LA Clippers. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match mercredi 30 décembre à 1 h 00 (heure de Douala), nuit du 29 au 30. NBA.
 Indiana Pacers : 14 victoires et 18 défaites, 113,5 points marqués et 113,1 encaissés par match. À domicile : 6 victoires en 14 matchs. Sur ses 10 derniers matchs : 6 victoires, 116,5 points marqués et 109,2 encaissés en moyenne. Cinq derniers : V 132-124 chez LA Clippers (21/12), D 108-109 chez Los Angeles Lakers (22/12), V 111-82 chez Phoenix Suns (24/12), V 118-114 chez Utah Jazz (26/12), D 102-125 chez Denver Nuggets (28/12).
@@ -12736,6 +12747,7 @@ Raisonnement : Indiana Pacers a un meilleur bilan (14-18 contre 6-25) et un meil
 Principal risque : Un relâchement de Indiana Pacers, qui a perdu 4 de ses 10 derniers matchs ; Indiana Pacers a joué la veille ; 3 joueurs annoncés absents côté Indiana Pacers (liste ESPN du jour).
 Sources : ESPN (calendrier, résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Indiana Pacers 120-118 LA Clippers. Pronostic gagné ✅.
 ---
 date: 2026-12-29 17:30
 competition: KHL
@@ -12781,12 +12793,14 @@ pronostic_es: Gana Carolina Hurricanes (prórroga incluida)
 pronostic_ar: فوز Carolina Hurricanes (شاملاً الوقت الإضافي)
 cote: 1.46
 bookmaker: 1xbet
+resultat: gagne
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Wednesday 30 December at 01:00 in Douala and Lagos, 00:00 in Accra and Dakar. NHL.
 Pittsburgh Penguins: won 15, lost 23 of 38 competitive games this season, 3.08 scored and 3.55 conceded per game. Last five: W-L-W-L-L.
 Carolina Hurricanes: won 29, lost 9 of 38 competitive games this season, 4.13 scored and 2.13 conceded per game. Last five: L-W-L-W-W.
 Analysis pick: Carolina Hurricanes to win (incl. overtime). Estimated probability 64%. Recorded odds: 1.46 (DraftKings via ESPN).
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Pittsburgh Penguins 4-7 Carolina Hurricanes. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match mercredi 30 décembre à 1 h 00 (heure de Douala), nuit du 29 au 30. NHL.
 Pittsburgh Penguins : 15 victoires et 23 défaites (prolongations comprises) en 38 matchs, 3,08 buts marqués et 3,55 encaissés par match. À domicile : 9 victoires en 20 matchs. Sur ses 10 derniers matchs : 5 victoires, 4 allé(s) en prolongation. Cinq derniers : V 6-2 contre Tampa Bay Lightning (16/12), D 2-3 contre Los Angeles Kings (18/12), V 5-4 contre Seattle Kraken (19/12), D 3-4 contre Buffalo Sabres (23/12), D 2-8 chez Carolina Hurricanes (27/12).
@@ -12799,6 +12813,7 @@ Raisonnement : Carolina Hurricanes a un meilleur bilan (29-9 contre 15-23) et un
 Principal risque : Au hockey, le gardien titulaire n'est connu qu'au dernier moment et un favori perd souvent : le pari reste incertain.
 Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Pittsburgh Penguins 4-7 Carolina Hurricanes. Pronostic gagné ✅.
 ---
 date: 2026-12-30 20:30
 competition: Premier League
@@ -12902,3 +12917,185 @@ proba: 20-80
 score: 105-116
 analyse_en: Tip-off Wednesday 30 December: 04:00 in Douala and Lagos on the night of 29 to 30 December, 03:00 in Accra and Dakar (10:00 PM in New York). Philadelphia are 21-11 with 10-5 away and an average of 111.0 points scored against 112.3 conceded. Sacramento are 4-26 with 2-15 at home, 107.1 scored against 118.8 conceded (-11.7 per game), on a 4-game losing streak. The bookmakers make Philadelphia 8.5-point favourites. My pick: Philadelphia 76ers to win. Bigger odds: Philadelphia to win by 8 points or more. Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
 analyse: Début du match mercredi 30 décembre : 4 h 00 à Douala et Lagos dans la nuit du 29 au 30 décembre, 3 h 00 à Accra et Dakar (22 h 00 à New York). Philadelphie a un bilan de 21 victoires et 11 défaites, dont 10-5 à l'extérieur, avec 111,0 points marqués et 112,3 encaissés en moyenne. Sacramento est à 4-26, avec 2-15 à domicile, 107,1 points marqués et 118,8 encaissés (-11,7 par match), sur une série de 4 défaites. Les bookmakers font de Philadelphie le favori avec 8,5 points d'écart. Mon choix : victoire de Philadelphia 76ers. Option plus grosse cote : Philadelphia gagne avec 8 points d'écart ou plus. La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-30 20:45
+competition: Premiership (Écosse)
+equipe1: St Johnstone
+equipe2: Heart of Midlothian
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+pronostic_ar: أكثر من 1.5 هدف
+cote:
+bookmaker: 1xbet
+proba: 34-21-45
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Kick-off Wednesday 30 December at 20:45 in Douala and Lagos, 19:45 in Accra and Dakar. Premiership (Écosse).
+St Johnstone: won 7, lost 9, drew 7 of 23 competitive games this season, 1.61 scored and 1.74 conceded per game. Last five: W-L-L-D-L.
+Heart of Midlothian: won 16, lost 12, drew 6 of 34 competitive games this season, 2.18 scored and 1.71 conceded per game. Last five: W-W-W-L-W.
+Analysis pick: Over 1.5 goals. Estimated probability 89%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Coup d’envoi mercredi 30 décembre à 20 h 45 (heure de Douala). Premiership (Écosse).
+St Johnstone : 7 victoires, 7 nuls, 9 défaites en 23 matchs officiels cette saison, 1,61 buts marqués et 1,74 encaissés par match en moyenne. À domicile : 4 victoires en 11 matchs. Sur ses 10 derniers matchs : 10 avec 2 buts ou plus, 9 où les deux équipes ont marqué, 1 sans marquer. Cinq derniers : V 7-2 chez Dundee United (28/11), D 1-4 contre St Mirren (02/12), D 1-5 chez Celtic (05/12), N 2-2 chez Hibernian (19/12), D 2-3 contre Aberdeen (26/12).
+Heart of Midlothian : 16 victoires, 6 nuls, 12 défaites en 34 matchs officiels cette saison, 2,18 buts marqués et 1,71 encaissés par match en moyenne. À l'extérieur : 6 victoires en 16 matchs. Sur ses 10 derniers matchs : 8 avec 2 buts ou plus, 4 où les deux équipes ont marqué, 0 sans marquer. Cinq derniers : V 1-0 contre Borac Banja Luka (10/12), V 3-0 contre Motherwell (13/12), V 2-0 chez Pafos (17/12), D 1-4 chez Rangers (20/12), V 1-0 contre Hibernian (27/12).
+Buts attendus par le modèle : 1,75 pour St Johnstone, 2,05 pour Heart of Midlothian. Probabilités : 34 % St Johnstone, 21 % nul, 45 % Heart of Midlothian.
+Cotes relevées (DraftKings, via ESPN) : St Johnstone 4,90, nul 4,50, Heart of Midlothian 1,59, plus de 3,5 : 2,30, moins : 1,59.
+Marchés comparés : Plus de 1,5 but dans le match 89 % (constaté sur les 10 derniers matchs : 90 %) ; Les deux équipes marquent 72 % (constaté sur les 10 derniers matchs : 65 %) ; Plus de 2,5 buts dans le match 73 % (constaté sur les 10 derniers matchs : 85 %).
+Choix de l'analyse : Plus de 1,5 but dans le match. Probabilité estimée 89 %, confiance élevée. Cote non fournie par la source pour ce pari. Le pari porte sur le temps réglementaire (90 minutes et arrêts de jeu), sans prolongation ni tirs au but.
+Raisonnement : les deux équipes pèsent ensemble 3,80 buts attendus, et 18 de leurs 20 derniers matchs ont eu au moins 2 buts. Il suffit de 2 buts, peu importe qui marque.
+Principal risque : Un match fermé : 2 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
+Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-30 20:30
+competition: Premier League
+equipe1: Crystal Palace
+equipe2: Bournemouth
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+pronostic_ar: أكثر من 1.5 هدف
+cote:
+bookmaker: 1xbet
+proba: 46-22-32
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Kick-off Wednesday 30 December at 20:30 in Douala and Lagos, 19:30 in Accra and Dakar. Premier League.
+Crystal Palace: won 8, lost 11, drew 7 of 26 competitive games this season, 1.58 scored and 1.85 conceded per game. Last five: D-W-W-D-D.
+Bournemouth: won 13, lost 8, drew 5 of 26 competitive games this season, 1.77 scored and 1.27 conceded per game. Last five: L-L-L-D-L.
+Analysis pick: Over 1.5 goals. Estimated probability 85%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Coup d’envoi mercredi 30 décembre à 20 h 30 (heure de Douala). Premier League.
+Crystal Palace : 8 victoires, 7 nuls, 11 défaites en 26 matchs officiels cette saison, 1,58 buts marqués et 1,85 encaissés par match en moyenne. À domicile : 6 victoires en 13 matchs. Sur ses 10 derniers matchs : 9 avec 2 buts ou plus, 9 où les deux équipes ont marqué, 0 sans marquer. Cinq derniers : N 2-2 chez Jagiellonia Bialystok (10/12), V 2-1 contre Manchester United (13/12), V 1-0 contre Sunderland (16/12), N 2-2 chez Sunderland (20/12), N 1-1 contre Arsenal (27/12).
+Bournemouth : 13 victoires, 5 nuls, 8 défaites en 26 matchs officiels cette saison, 1,77 buts marqués et 1,27 encaissés par match en moyenne. À l'extérieur : 6 victoires en 12 matchs. Sur ses 10 derniers matchs : 8 avec 2 buts ou plus, 6 où les deux équipes ont marqué, 3 sans marquer. Cinq derniers : D 2-3 contre Viktoria Plzen (10/12), D 1-4 chez Arsenal (13/12), D 2-4 chez Liverpool (16/12), N 1-1 contre Coventry City (19/12), D 0-1 chez Tottenham Hotspur (26/12).
+Buts attendus par le modèle : 1,87 pour Crystal Palace, 1,53 pour Bournemouth. Probabilités : 46 % Crystal Palace, 22 % nul, 32 % Bournemouth.
+Cotes relevées (DraftKings, via ESPN) : Crystal Palace 3,65, nul 3,80, Bournemouth 1,95, plus de 2,5 : 1,69, moins : 2,20.
+Marchés comparés : Plus de 1,5 but dans le match 85 % (constaté sur les 10 derniers matchs : 85 %) ; Les deux équipes marquent 66 % (constaté sur les 10 derniers matchs : 75 %) ; Plus de 2,5 buts dans le match 61 % (constaté sur les 10 derniers matchs : 65 %).
+Choix de l'analyse : Plus de 1,5 but dans le match. Probabilité estimée 85 %, confiance élevée. Cote non fournie par la source pour ce pari. Le pari porte sur le temps réglementaire (90 minutes et arrêts de jeu), sans prolongation ni tirs au but.
+Raisonnement : les deux équipes pèsent ensemble 3,40 buts attendus, et 17 de leurs 20 derniers matchs ont eu au moins 2 buts. Il suffit de 2 buts, peu importe qui marque.
+Principal risque : Un match fermé : 3 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
+Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-31 01:00
+competition: NBA
+sport: basket
+equipe1: Detroit Pistons
+equipe2: New Orleans Pelicans
+pronostic: Victoire de Detroit Pistons
+pronostic_en: Detroit Pistons to win
+pronostic_es: Gana Detroit Pistons
+pronostic_ar: فوز Detroit Pistons
+cote: 1.27
+bookmaker: 1xbet
+proba: 73-27
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Start Thursday 31 December at 01:00 in Douala and Lagos, 00:00 in Accra and Dakar. NBA.
+Detroit Pistons: won 19, lost 13 of 32 competitive games this season, 111.16 scored and 107.91 conceded per game. Last five: L-W-L-W-W.
+New Orleans Pelicans: won 8, lost 26 of 34 competitive games this season, 111.76 scored and 118.15 conceded per game. Last five: L-L-L-L-L.
+Analysis pick: Detroit Pistons to win. Estimated probability 74%. Recorded odds: 1.27 (DraftKings via ESPN).
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Début du match jeudi 31 décembre à 1 h 00 (heure de Douala), nuit du 30 au 31. NBA.
+Detroit Pistons : 19 victoires et 13 défaites, 111,2 points marqués et 107,9 encaissés par match. À domicile : 8 victoires en 15 matchs. Sur ses 10 derniers matchs : 5 victoires, 111,3 points marqués et 111,9 encaissés en moyenne. Cinq derniers : D 115-118 chez Boston Celtics (21/12), V 127-117 chez Oklahoma City Thunder (23/12), D 102-129 chez Atlanta Hawks (24/12), V 115-106 chez Chicago Bulls (27/12), V 104-97 contre Portland Trail Blazers (28/12).
+New Orleans Pelicans : 8 victoires et 26 défaites, 111,8 points marqués et 118,1 encaissés par match. À l'extérieur : 4 victoires en 15 matchs. Sur ses 10 derniers matchs : 1 victoire, 105,5 points marqués et 111,9 encaissés en moyenne. Cinq derniers : D 96-109 contre San Antonio Spurs (21/12), D 90-102 contre Memphis Grizzlies (22/12), D 98-108 contre Oklahoma City Thunder (24/12), D 110-113 chez Brooklyn Nets (27/12), D 95-108 chez Toronto Raptors (29/12).
+Score attendu par le modèle : 115-107 (écart 7,2 points pour Detroit Pistons, total 221 points).
+Cotes relevées (DraftKings, via ESPN) : Detroit Pistons 1,27, New Orleans Pelicans 3,93, plus de 220,5 : 1,88, moins : 1,94.
+Marchés comparés : Victoire de Detroit Pistons 74 % ; Plus de 220,5 points dans le match 51 % (constaté sur les 10 derniers matchs : 60 %) ; Moins de 220,5 points dans le match 49 % (constaté sur les 10 derniers matchs : 40 %).
+Choix de l'analyse : Victoire de Detroit Pistons. Probabilité estimée 74 %, confiance intermédiaire. Cote relevée : 1,27.
+Raisonnement : Detroit Pistons a un meilleur bilan (19-13 contre 8-26) et un meilleur écart moyen (3,2 points par match contre -6,4), avec l'avantage du terrain.
+Principal risque : Un relâchement de Detroit Pistons, qui a perdu 5 de ses 10 derniers matchs ; 4 joueurs annoncés absents côté Detroit Pistons (liste ESPN du jour).
+Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-30 18:00
+competition: ACB (Espagne)
+sport: basket
+equipe1: Bilbao Basket
+equipe2: Forca Lleida
+pronostic: Victoire de Bilbao Basket
+pronostic_en: Bilbao Basket to win
+pronostic_es: Gana Bilbao Basket
+pronostic_ar: فوز Bilbao Basket
+cote:
+bookmaker: 1xbet
+proba: 76-24
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Start Wednesday 30 December at 18:00 in Douala and Lagos, 17:00 in Accra and Dakar. ACB (Espagne).
+Bilbao Basket: won 14, lost 6 of 20 competitive games this season, 92.05 scored and 90.10 conceded per game. Last five: W-W-W-W-L.
+Forca Lleida: won 3, lost 11 of 14 competitive games this season, 90.36 scored and 101.29 conceded per game. Last five: L-L-W-W-L.
+Analysis pick: Bilbao Basket to win. Estimated probability 76%. No odds supplied by the source for this bet.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Début du match mercredi 30 décembre à 18 h 00 (heure de Douala). ACB (Espagne).
+Bilbao Basket : 14 victoires et 6 défaites, 92,0 points marqués et 90,1 encaissés par match. À domicile : 9 victoires en 10 matchs. Sur ses 10 derniers matchs : 8 victoires, 90,8 points marqués et 88,6 encaissés en moyenne. Cinq derniers : V 100-95 chez Breogán (10/12), V 87-84 contre Casademont Zaragoza (13/12), V 92-91 contre Barcelona (20/12), V 98-93 contre KK Igokea (22/12), D 88-105 chez La Laguna Tenerife (27/12).
+Forca Lleida : 3 victoires et 11 défaites, 90,4 points marqués et 101,3 encaissés par match. À l'extérieur : 1 victoire en 7 matchs. Sur ses 10 derniers matchs : 2 victoires, 89,2 points marqués et 102,4 encaissés en moyenne. Cinq derniers : D 78-92 contre La Laguna Tenerife (05/12), D 75-105 chez Barcelona (08/12), V 90-84 contre Unicaja Málaga (13/12), V 95-91 contre Breogán (19/12), D 85-96 chez MoraBanc Andorra (27/12).
+Score attendu par le modèle : 98-88 (écart 7,4 points pour Bilbao Basket, total 186 points).
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Victoire de Bilbao Basket 76 % ; Victoire de Forca Lleida 24 %.
+Choix de l'analyse : Victoire de Bilbao Basket. Probabilité estimée 76 %, confiance intermédiaire. Cote non fournie par la source pour ce pari.
+Raisonnement : Bilbao Basket a un meilleur bilan (14-6 contre 3-11) et un meilleur écart moyen (2,0 points par match contre -10,9), avec l'avantage du terrain.
+Principal risque : Un relâchement de Bilbao Basket, qui a perdu 2 de ses 10 derniers matchs.
+Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-30 17:30
+competition: KHL
+sport: hockey
+equipe1: Dinamo Minsk
+equipe2: Lada Togliatti
+pronostic: Victoire de Dinamo Minsk (prolongation incluse)
+pronostic_en: Dinamo Minsk to win (incl. overtime)
+pronostic_es: Gana Dinamo Minsk (prórroga incluida)
+pronostic_ar: فوز Dinamo Minsk (شاملاً الوقت الإضافي)
+cote:
+bookmaker: 1xbet
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Start Wednesday 30 December at 17:30 in Douala and Lagos, 16:30 in Accra and Dakar. KHL.
+Dinamo Minsk: won 20, lost 19 of 39 competitive games this season, 2.62 scored and 2.41 conceded per game. Last five: W-W-W-W-W.
+Lada Togliatti: won 8, lost 32 of 40 competitive games this season, 1.57 scored and 3.25 conceded per game. Last five: L-L-L-W-L.
+Analysis pick: Dinamo Minsk to win (incl. overtime). Estimated probability 72%. No odds supplied by the source for this bet.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Début du match mercredi 30 décembre à 17 h 30 (heure de Douala). KHL.
+Dinamo Minsk : 20 victoires et 19 défaites (prolongations comprises) en 39 matchs, 2,62 buts marqués et 2,41 encaissés par match. À domicile : 14 victoires en 23 matchs. Sur ses 10 derniers matchs : 8 victoires, 1 allé(s) en prolongation. Cinq derniers : V 3-2 contre Severstal Cherepovets (16/12), V 2-1 contre CSKA Moscow (19/12), V 5-1 contre Salavat Yulayev Ufa (21/12), V 5-1 contre HC Sochi (23/12), V 2-0 contre Severstal Cherepovets (28/12).
+Lada Togliatti : 8 victoires et 32 défaites (prolongations comprises) en 40 matchs, 1,57 buts marqués et 3,25 encaissés par match. À l'extérieur : 3 victoires en 19 matchs. Sur ses 10 derniers matchs : 1 victoire, 0 allé(s) en prolongation. Cinq derniers : D 2-4 contre Severstal Cherepovets (18/12), D 2-3 contre Neftekhimik Nizhnekamsk (20/12), D 1-3 contre Avtomobilist Yekaterinburg (24/12), V 3-2 contre Torpedo Nizhny Novgorod (26/12), D 1-3 chez Lokomotiv Yaroslavl (28/12).
+Buts attendus par le modèle : 3,13 pour Dinamo Minsk, 1,67 pour Lada Togliatti. Probabilité d'égalité après 60 minutes : 15 %.
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Victoire de Dinamo Minsk (prolongation incluse) 72 % ; Moins de 5,5 buts dans le match (prolongation incluse) 65 % (constaté sur les 10 derniers matchs : 70 %) ; Plus de 5,5 buts dans le match (prolongation incluse) 35 % (constaté sur les 10 derniers matchs : 30 %).
+Choix de l'analyse : Victoire de Dinamo Minsk (prolongation incluse). Probabilité estimée 72 %, confiance intermédiaire. Cote non fournie par la source pour ce pari.
+Raisonnement : Dinamo Minsk a un meilleur bilan (20-19 contre 8-32) et un meilleur écart moyen (0,21 buts par match contre -1,68), avec l'avantage du terrain.
+Principal risque : Au hockey, le gardien titulaire n'est connu qu'au dernier moment et un favori perd souvent : le pari reste incertain.
+Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-30 10:00
+competition: KHL
+sport: hockey
+equipe1: Amur Khabarovsk
+equipe2: HC Sochi
+pronostic: Moins de 5,5 buts dans le match (prolongation incluse)
+pronostic_en: Under 5.5 goals (incl. overtime)
+pronostic_es: Menos de 5,5 goles (prórroga incluida)
+pronostic_ar: أقل من 5.5 هدف (شاملاً الوقت الإضافي)
+cote:
+bookmaker: 1xbet
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Start Wednesday 30 December at 10:00 in Douala and Lagos, 09:00 in Accra and Dakar. KHL.
+Amur Khabarovsk: won 19, lost 19 of 38 competitive games this season, 2.03 scored and 1.89 conceded per game. Last five: W-W-L-W-L.
+HC Sochi: won 11, lost 29 of 40 competitive games this season, 1.70 scored and 3.40 conceded per game. Last five: L-L-W-L-L.
+Analysis pick: Under 5.5 goals (incl. overtime). Estimated probability 70%. No odds supplied by the source for this bet.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Début du match mercredi 30 décembre à 10 h 00 (heure de Douala). KHL.
+Amur Khabarovsk : 19 victoires et 19 défaites (prolongations comprises) en 38 matchs, 2,03 buts marqués et 1,89 encaissés par match. À domicile : 8 victoires en 16 matchs. Sur ses 10 derniers matchs : 3 victoires, 2 allé(s) en prolongation. Cinq derniers : V 2-0 chez Admiral Vladivostok (15/12), V 2-0 chez Sibir Novosibirsk (17/12), D 1-3 chez Barys Astana (19/12), V 2-1 contre Admiral Vladivostok (25/12), D 0-3 contre Sibir Novosibirsk (28/12).
+HC Sochi : 11 victoires et 29 défaites (prolongations comprises) en 40 matchs, 1,70 buts marqués et 3,40 encaissés par match. À l'extérieur : 5 victoires en 17 matchs. Sur ses 10 derniers matchs : 3 victoires, 0 allé(s) en prolongation. Cinq derniers : D 1-5 contre Metallurg Magnitogorsk (15/12), D 1-3 contre Lokomotiv Yaroslavl (17/12), V 4-2 chez Shanghai Dragons (21/12), D 1-5 chez Dinamo Minsk (23/12), D 1-2 chez Admiral Vladivostok (28/12).
+Buts attendus par le modèle : 2,74 pour Amur Khabarovsk, 1,77 pour HC Sochi. Probabilité d'égalité après 60 minutes : 18 %.
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Moins de 5,5 buts dans le match (prolongation incluse) 70 % (constaté sur les 10 derniers matchs : 70 %) ; Victoire de Amur Khabarovsk (prolongation incluse) 66 % ; Victoire de HC Sochi (prolongation incluse) 34 %.
+Choix de l'analyse : Moins de 5,5 buts dans le match (prolongation incluse). Probabilité estimée 70 %, confiance intermédiaire. Cote non fournie par la source pour ce pari.
+Raisonnement : le modèle attend 4,51 buts pour une ligne à 5,5, et 70 % des 20 derniers matchs des deux équipes sont allés dans ce sens.
+Principal risque : Un match fermé ou un but dans une cage vide change le total en fin de rencontre.
+Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
