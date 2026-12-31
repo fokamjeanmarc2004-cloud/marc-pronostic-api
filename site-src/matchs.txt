@@ -13227,6 +13227,7 @@ pronostic_es: Más de 1,5 goles
 pronostic_ar: أكثر من 1.5 هدف
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 43-21-36
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Kick-off Thursday 31 December at 16:10 in Douala and Lagos, 15:10 in Accra and Dakar. Saudi Pro League.
@@ -13234,6 +13235,7 @@ Al Kholood: won 7, lost 5, drew 5 of 17 competitive games this season, 1.88 scor
 Al Hazem: won 4, lost 9, drew 4 of 17 competitive games this season, 1.47 scored and 1.94 conceded per game. Last five: L-L-W-L-L.
 Analysis pick: Over 1.5 goals. Estimated probability 90%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Al Kholood 1-3 Al Hazem. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Coup d’envoi jeudi 31 décembre à 16 h 10 (heure de Douala). Saudi Pro League.
 Al Kholood : 7 victoires, 5 nuls, 5 défaites en 17 matchs officiels cette saison, 1,88 buts marqués et 1,88 encaissés par match en moyenne. À domicile : 4 victoires en 7 matchs. Sur ses 10 derniers matchs : 10 avec 2 buts ou plus, 7 où les deux équipes ont marqué, 3 sans marquer. Cinq derniers : V 2-1 contre Al Khaleej (27/11), V 3-1 chez Neom SC (04/12), N 1-1 chez Abha (07/12), N 2-2 contre Al Hilal (11/12), V 2-1 chez Al Fateh (16/12).
@@ -13246,6 +13248,7 @@ Raisonnement : les deux équipes pèsent ensemble 3,91 buts attendus, et 18 de l
 Principal risque : Un match fermé : 2 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
 Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Al Kholood 1-3 Al Hazem. Pronostic gagné ✅.
 ---
 date: 2026-12-31 14:15
 competition: Premier League (Soudan)
@@ -13257,6 +13260,7 @@ pronostic_es: Más de 1,5 goles
 pronostic_ar: أكثر من 1.5 هدف
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 52-22-26
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Kick-off Thursday 31 December at 14:15 in Douala and Lagos, 13:15 in Accra and Dakar. Premier League (Soudan).
@@ -13264,6 +13268,7 @@ Al Nasir Omdurman: won 5, lost 1, drew 1 of 7 competitive games this season, 2.5
 Kober Khartoum: won 5, lost 8, drew 4 of 17 competitive games this season, 1.35 scored and 1.41 conceded per game. Last five: D-W-W-D-W.
 Analysis pick: Over 1.5 goals. Estimated probability 84%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Al Nasir Omdurman 1-2 Kober Khartoum. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Coup d’envoi jeudi 31 décembre à 14 h 15 (heure de Douala). Premier League (Soudan).
 Al Nasir Omdurman : 5 victoires, 1 nul, 1 défaite en 7 matchs officiels cette saison, 2,57 buts marqués et 0,71 encaissés par match en moyenne. À domicile : 4 victoires en 5 matchs. Sur ses 7 derniers matchs : 7 avec 2 buts ou plus, 4 où les deux équipes ont marqué, 0 sans marquer. Cinq derniers : V 2-1 contre Ahli Khartoum (05/12), V 5-0 contre Haidob Al Nuhod (11/12), V 3-1 chez Al Ahli FC Obied (14/12), V 4-0 contre Al Fjer Football Club (18/12), V 2-0 contre Hay Al Wadi (23/12).
@@ -13276,6 +13281,7 @@ Raisonnement : les deux équipes pèsent ensemble 3,32 buts attendus, et 14 de l
 Principal risque : Un match fermé : 3 des 17 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Al Nasir Omdurman 1-2 Kober Khartoum. Pronostic gagné ✅.
 ---
 date: 2026-12-31 14:00
 competition: Egypt Cup (Égypte)
@@ -13287,6 +13293,7 @@ pronostic_es: Pyramids o empate
 pronostic_ar: Pyramids أو تعادل
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 63-23-14
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Kick-off Thursday 31 December at 14:00 in Douala and Lagos, 13:00 in Accra and Dakar. Egypt Cup (Égypte).
@@ -13294,6 +13301,7 @@ Pyramids: won 22, lost 0, drew 2 of 24 competitive games this season, 2.25 score
 National Bank Of Egypt: won 5, lost 6, drew 5 of 16 competitive games this season, 1.25 scored and 1.19 conceded per game. Last five: D-W-L-D-L.
 Analysis pick: Pyramids or draw. Estimated probability 86%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Pyramids 1-0 National Bank Of Egypt (regular time). Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Coup d’envoi jeudi 31 décembre à 14 h 00 (heure de Douala). Egypt Cup (Égypte).
 Pyramids : 22 victoires, 2 nuls, 0 défaite en 24 matchs officiels cette saison, 2,25 buts marqués et 0,42 encaissés par match en moyenne. À domicile : 12 victoires en 13 matchs. Sur ses 10 derniers matchs : 8 avec 2 buts ou plus, 2 où les deux équipes ont marqué, 1 sans marquer. Cinq derniers : V 2-0 chez Petrojet (10/12), V 2-0 contre National Bank Of Egypt (14/12), N 1-1 contre Al Hilal Omdurman (18/12), N 0-0 chez Smouha (23/12), V 1-0 contre Zamalek SC (27/12).
@@ -13306,6 +13314,7 @@ Raisonnement : Pyramids marque 2,25 buts par match et en encaisse 0,42, et le mo
 Principal risque : Une victoire de National Bank Of Egypt, estimée à 14 %.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Pyramids 1-0 National Bank Of Egypt (score à la fin du temps réglementaire). Pronostic gagné ✅.
 ---
 date: 2026-12-31 12:35
 competition: CBA (Chine)
