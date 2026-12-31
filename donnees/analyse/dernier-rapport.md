@@ -1,39 +1,40 @@
-# Analyse automatique — passage du 2026-12-30 21:51 (heure de Douala)
+# Analyse automatique — passage du 2026-12-31 05:30 (heure de Douala)
 
-Journée étudiée : du 2026-12-30 06:00 au 2026-12-31 06:00. Prochaine annonce du bot : 06:00. Durée : 3 s.
+Journée étudiée : du 2026-12-31 06:00 au 2027-01-01 06:00. Prochaine annonce du bot : 06:00. Durée : 30 s.
 
 | Sport | Matchs trouvés | Étudiés | Nouveaux paris | Analyses sans pari | Déjà sur le site | Diagnostic |
 |---|---|---|---|---|---|---|
-| Football | 85 | 0 | 0 | 0 | 0 | AUCUNE RENCONTRE À ÉTUDIER : matchs déjà commencés, reportés ou hors périmètre. |
-| Basket | 217 | 0 | 0 | 0 | 0 | AUCUNE RENCONTRE À ÉTUDIER : matchs déjà commencés, reportés ou hors périmètre. |
-| Hockey sur glace | 19 | 0 | 0 | 0 | 0 | AUCUNE RENCONTRE À ÉTUDIER : matchs déjà commencés, reportés ou hors périmètre. |
+| Football | 60 | 15 | 3 | 11 | 0 | SÉLECTION : 3 pari(s) conseillé(s). |
+| Basket | 140 | 13 | 2 | 11 | 0 | SÉLECTION : 2 pari(s) conseillé(s). |
+| Hockey sur glace | 11 | 8 | 0 | 8 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
 
-Lectures : {'espn': 6, 's365': 6} ; échecs : aucun.
+Lectures : {'espn': 78, 's365': 33} ; échecs : aucun.
 
 ## Nouveaux paris publiés sur le site
 
-Aucun à ce passage.
+- 2026-12-31 16:10 · Al Kholood – Al Hazem (Saudi Pro League) : Plus de 1,5 but dans le match — 90 %, cote non fournie par la source
+- 2026-12-31 14:15 · Al Nasir Omdurman – Kober Khartoum (Premier League (Soudan)) : Plus de 1,5 but dans le match — 84 %, cote non fournie par la source
+- 2026-12-31 14:00 · Pyramids – National Bank Of Egypt (Egypt Cup (Égypte)) : Pyramids ou match nul — 86 %, cote non fournie par la source
+- 2026-12-31 12:35 · Zhejiang Golden Bulls – Fujian Sturgeons (CBA (Chine)) : Victoire de Zhejiang Golden Bulls — 80 %, cote non fournie par la source
+- 2026-12-31 21:00 · Atlanta Hawks – Milwaukee Bucks (NBA) : Victoire de Atlanta Hawks — 76 %, cote 1.25
 
 ## Résultats validés à ce passage
 
-Aucun.
+- ⚽ St Johnstone – Heart of Midlothian 0-0 : Plus de 1,5 but dans le match → perdu
+- ⚽ Crystal Palace – Bournemouth 0-2 : Plus de 1,5 but dans le match → gagne
+- 🏀 Detroit Pistons – New Orleans Pelicans 115-97 : Victoire de Detroit Pistons → gagne
+- 🏀 Unicaja Málaga – Monbus Obradoiro 90-83 : Victoire de Unicaja Málaga → gagne
 
 ## Football : matchs reportés ou annulés (écartés)
 
-- América – Santos (Club Friendly) : annulé
-- Ponte Preta – Uniao Barbarense (Club Friendly) : annulé
-- Al Ahli FC Obied – Haidob Al Nuhod (Premier League (Soudan)) : abandonné
-
-## Hockey sur glace : matchs reportés ou annulés (écartés)
-
-- Michalovce – Liptovský Mikulas (Extraliga (Slovaquie)) : reporté
-- HC Dukla Trenčín – Zilina (Extraliga (Slovaquie)) : reporté
+- JKT Tanzania – Mashujaa Fc (Ligi Kuu Bara (Tanzanie)) : reporté
 
 ## Paris en attente de résultat
 
-- 2026-12-30 20:45 · St Johnstone – Heart of Midlothian : Plus de 1,5 but dans le match
-- 2026-12-30 20:30 · Crystal Palace – Bournemouth : Plus de 1,5 but dans le match
-- 2026-12-31 01:00 · Detroit Pistons – New Orleans Pelicans : Victoire de Detroit Pistons
-- 2026-12-30 21:00 · Unicaja Málaga – Monbus Obradoiro : Victoire de Unicaja Málaga
+- 2026-12-31 16:10 · Al Kholood – Al Hazem : Plus de 1,5 but dans le match
+- 2026-12-31 14:15 · Al Nasir Omdurman – Kober Khartoum : Plus de 1,5 but dans le match
+- 2026-12-31 14:00 · Pyramids – National Bank Of Egypt : Pyramids ou match nul
+- 2026-12-31 12:35 · Zhejiang Golden Bulls – Fujian Sturgeons : Victoire de Zhejiang Golden Bulls
+- 2026-12-31 21:00 · Atlanta Hawks – Milwaukee Bucks : Victoire de Atlanta Hawks
 
-Bilan des paris automatiques validés depuis la mise en service : 45 gagné(s), 6 perdu(s) sur 51.
+Bilan des paris automatiques validés depuis la mise en service : 48 gagné(s), 7 perdu(s) sur 55.

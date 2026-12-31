@@ -1,0 +1,261 @@
+{
+ "analyses": {
+  "401891812": {
+   "match": "Utah Mammoth – Colorado Avalanche",
+   "sport": "hockey"
+  },
+  "401892109": {
+   "match": "Auckland FC – Adelaide United FC",
+   "sport": "foot"
+  },
+  "401892110": {
+   "match": "Central Coast Mariners FC – Melbourne City FC",
+   "sport": "foot"
+  },
+  "401893035": {
+   "match": "Ottawa Senators – Pittsburgh Penguins",
+   "sport": "hockey"
+  },
+  "401893036": {
+   "match": "Detroit Red Wings – Carolina Hurricanes",
+   "sport": "hockey"
+  },
+  "401893037": {
+   "match": "Tampa Bay Lightning – Montreal Canadiens",
+   "sport": "hockey"
+  },
+  "401893038": {
+   "match": "Columbus Blue Jackets – Washington Capitals",
+   "sport": "hockey"
+  },
+  "401893039": {
+   "match": "Vegas Golden Knights – St. Louis Blues",
+   "sport": "hockey"
+  },
+  "401893040": {
+   "match": "Calgary Flames – Winnipeg Jets",
+   "sport": "hockey"
+  },
+  "401893041": {
+   "match": "Dallas Stars – New York Rangers",
+   "sport": "hockey"
+  },
+  "401900843": {
+   "match": "Al Ittihad – Al Taawoun",
+   "sport": "foot"
+  },
+  "401900844": {
+   "match": "Al Ettifaq – Al Fayha",
+   "sport": "foot"
+  },
+  "401910226": {
+   "match": "Charlotte Hornets – San Antonio Spurs",
+   "sport": "basket"
+  },
+  "401910228": {
+   "match": "Cleveland Cavaliers – LA Clippers",
+   "sport": "basket"
+  },
+  "401910229": {
+   "match": "Indiana Pacers – Orlando Magic",
+   "sport": "basket"
+  },
+  "401910230": {
+   "match": "Minnesota Timberwolves – Denver Nuggets",
+   "sport": "basket"
+  },
+  "401910231": {
+   "match": "Sacramento Kings – Brooklyn Nets",
+   "sport": "basket"
+  },
+  "401910232": {
+   "match": "New Orleans Pelicans – Los Angeles Lakers",
+   "sport": "basket"
+  },
+  "401910233": {
+   "match": "Oklahoma City Thunder – Miami Heat",
+   "sport": "basket"
+  },
+  "401910234": {
+   "match": "Phoenix Suns – New York Knicks",
+   "sport": "basket"
+  },
+  "s4761812": {
+   "match": "Illawarra Hawks – South East Melbourne",
+   "sport": "basket"
+  },
+  "s4761813": {
+   "match": "Cairns Taipans – New Zealand Breakers",
+   "sport": "basket"
+  },
+  "s4782245": {
+   "match": "Polisi Tanzania FC – Simba SC",
+   "sport": "foot"
+  },
+  "s4863468": {
+   "match": "Guangdong Southern Tigers – Liaoning Flying Leopards",
+   "sport": "basket"
+  },
+  "s4911803": {
+   "match": "Zamalek SC – ENPPI",
+   "sport": "foot"
+  },
+  "s4929823": {
+   "match": "Al Sadaqa – New Benghazi FC",
+   "sport": "foot"
+  },
+  "s4929824": {
+   "match": "Khaleej Sirte – Tahaddy Benghazi",
+   "sport": "foot"
+  },
+  "s4929825": {
+   "match": "Hilal Benghazi – Al Ahli Benghazi",
+   "sport": "foot"
+  },
+  "s4929830": {
+   "match": "Al Shomooa SC – Assabah Club",
+   "sport": "foot"
+  },
+  "s4932138": {
+   "match": "Hay Al Wadi – Ahli Khartoum",
+   "sport": "foot"
+  }
+ },
+ "paris": {
+  "401900842": {
+   "chemin": "soccer/all",
+   "comp": "Saudi Pro League",
+   "cote": null,
+   "douala": "2026-12-31 16:10",
+   "e1": "Al Kholood",
+   "e2": "Al Hazem",
+   "lg": [
+    {
+     "i": "22028",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png"
+    },
+    {
+     "i": "21964",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Al Kholood – Al Hazem",
+   "p": 0.9,
+   "pari": "O15",
+   "prepare_a": "2026-12-31 05:30",
+   "slug_ligue": "ksa.1",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2026-12-31T15:10Z"
+  },
+  "401910227": {
+   "chemin": "basketball/nba",
+   "comp": "NBA",
+   "cote": 1.25,
+   "douala": "2026-12-31 21:00",
+   "e1": "Atlanta Hawks",
+   "e2": "Milwaukee Bucks",
+   "lg": [
+    {
+     "i": "1",
+     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+    },
+    {
+     "i": "15",
+     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+    }
+   ],
+   "libelle": "Victoire de Atlanta Hawks",
+   "libelle_en": "Atlanta Hawks to win",
+   "ligne": 228.5,
+   "match": "Atlanta Hawks – Milwaukee Bucks",
+   "p": 0.763,
+   "pari": "1",
+   "prepare_a": "2026-12-31 05:30",
+   "slug_ligue": "nba",
+   "source": "espn",
+   "sport": "basket",
+   "utc": "2026-12-31T20:00Z"
+  },
+  "s4863467": {
+   "chemin": null,
+   "comp": "CBA (Chine)",
+   "cote": null,
+   "douala": "2026-12-31 12:35",
+   "e1": "Zhejiang Golden Bulls",
+   "e2": "Fujian Sturgeons",
+   "lg": [
+    {
+     "f": "cba-zhejiang-golden-bulls"
+    },
+    {
+     "f": "cba-fujian-sturgeons"
+    }
+   ],
+   "libelle": "Victoire de Zhejiang Golden Bulls",
+   "libelle_en": "Zhejiang Golden Bulls to win",
+   "ligne": null,
+   "match": "Zhejiang Golden Bulls – Fujian Sturgeons",
+   "p": 0.804,
+   "pari": "1",
+   "prepare_a": "2026-12-31 05:30",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "basket",
+   "utc": "2026-12-31T11:35Z"
+  },
+  "s4911804": {
+   "chemin": null,
+   "comp": "Egypt Cup (Égypte)",
+   "cote": null,
+   "douala": "2026-12-31 14:00",
+   "e1": "Pyramids",
+   "e2": "National Bank Of Egypt",
+   "lg": [
+    {
+     "f": "egy-pyramids"
+    },
+    {
+     "f": "egy-national-bank-of-egypt"
+    }
+   ],
+   "libelle": "Pyramids ou match nul",
+   "libelle_en": "Pyramids or draw",
+   "ligne": null,
+   "match": "Pyramids – National Bank Of Egypt",
+   "p": 0.862,
+   "pari": "1X",
+   "prepare_a": "2026-12-31 05:30",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "foot",
+   "utc": "2026-12-31T13:00Z"
+  },
+  "s4932137": {
+   "chemin": null,
+   "comp": "Premier League (Soudan)",
+   "cote": null,
+   "douala": "2026-12-31 14:15",
+   "e1": "Al Nasir Omdurman",
+   "e2": "Kober Khartoum",
+   "lg": [
+    null,
+    null
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Al Nasir Omdurman – Kober Khartoum",
+   "p": 0.844,
+   "pari": "O15",
+   "prepare_a": "2026-12-31 05:30",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "foot",
+   "utc": "2026-12-31T13:15Z"
+  }
+ }
+}

@@ -35,9 +35,17 @@
 "nom": "Bolivian Liga Profesional Promotion/Relegation Playoffs",
 "slug": "bol.ply.rel"
 },
+"20922": {
+"nom": "Taca de Portugal",
+"slug": "por.taca.portugal"
+},
 "20955": {
 "nom": "French Première Ligue",
 "slug": "fra.w.1"
+},
+"21231": {
+"nom": "Saudi Pro League",
+"slug": "ksa.1"
 },
 "23541": {
 "nom": "Mexican Liga BBVA MX Femenil",

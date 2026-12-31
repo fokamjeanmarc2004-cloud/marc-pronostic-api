@@ -69,6 +69,14 @@
    "f": "ec-derthona-basket-tortona"
   }
  ],
+ "basket|Zhejiang Golden Bulls|Fujian Sturgeons|2026-12-31": [
+  {
+   "f": "cba-zhejiang-golden-bulls"
+  },
+  {
+   "f": "cba-fujian-sturgeons"
+  }
+ ],
  "basket|Zhejiang Golden Bulls|Ningbo Rockets|2026-12-27": [
   {
    "f": "cba-zhejiang-golden-bulls"
@@ -119,6 +127,14 @@
   {
    "i": "132334",
    "u": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png"
+  }
+ ],
+ "foot|Pyramids|National Bank Of Egypt|2026-12-31": [
+  {
+   "f": "egy-pyramids"
+  },
+  {
+   "f": "egy-national-bank-of-egypt"
   }
  ],
  "hockey|Amur Khabarovsk|Admiral Vladivostok|2026-12-25": [

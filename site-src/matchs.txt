@@ -12938,6 +12938,7 @@ pronostic_es: Más de 1,5 goles
 pronostic_ar: أكثر من 1.5 هدف
 cote:
 bookmaker: 1xbet
+resultat: perdu
 proba: 34-21-45
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Kick-off Wednesday 30 December at 20:45 in Douala and Lagos, 19:45 in Accra and Dakar. Premiership (Écosse).
@@ -12945,6 +12946,7 @@ St Johnstone: won 7, lost 9, drew 7 of 23 competitive games this season, 1.61 sc
 Heart of Midlothian: won 16, lost 12, drew 6 of 34 competitive games this season, 2.18 scored and 1.71 conceded per game. Last five: W-W-W-L-W.
 Analysis pick: Over 1.5 goals. Estimated probability 89%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: St Johnstone 0-0 Heart of Midlothian. Prediction lost ❌.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Coup d’envoi mercredi 30 décembre à 20 h 45 (heure de Douala). Premiership (Écosse).
 St Johnstone : 7 victoires, 7 nuls, 9 défaites en 23 matchs officiels cette saison, 1,61 buts marqués et 1,74 encaissés par match en moyenne. À domicile : 4 victoires en 11 matchs. Sur ses 10 derniers matchs : 10 avec 2 buts ou plus, 9 où les deux équipes ont marqué, 1 sans marquer. Cinq derniers : V 7-2 chez Dundee United (28/11), D 1-4 contre St Mirren (02/12), D 1-5 chez Celtic (05/12), N 2-2 chez Hibernian (19/12), D 2-3 contre Aberdeen (26/12).
@@ -12957,6 +12959,7 @@ Raisonnement : les deux équipes pèsent ensemble 3,80 buts attendus, et 18 de l
 Principal risque : Un match fermé : 2 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
 Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : St Johnstone 0-0 Heart of Midlothian. Pronostic perdu ❌.
 ---
 date: 2026-12-30 20:30
 competition: Premier League
@@ -12968,6 +12971,7 @@ pronostic_es: Más de 1,5 goles
 pronostic_ar: أكثر من 1.5 هدف
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 46-22-32
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Kick-off Wednesday 30 December at 20:30 in Douala and Lagos, 19:30 in Accra and Dakar. Premier League.
@@ -12975,6 +12979,7 @@ Crystal Palace: won 8, lost 11, drew 7 of 26 competitive games this season, 1.58
 Bournemouth: won 13, lost 8, drew 5 of 26 competitive games this season, 1.77 scored and 1.27 conceded per game. Last five: L-L-L-D-L.
 Analysis pick: Over 1.5 goals. Estimated probability 85%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Crystal Palace 0-2 Bournemouth. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Coup d’envoi mercredi 30 décembre à 20 h 30 (heure de Douala). Premier League.
 Crystal Palace : 8 victoires, 7 nuls, 11 défaites en 26 matchs officiels cette saison, 1,58 buts marqués et 1,85 encaissés par match en moyenne. À domicile : 6 victoires en 13 matchs. Sur ses 10 derniers matchs : 9 avec 2 buts ou plus, 9 où les deux équipes ont marqué, 0 sans marquer. Cinq derniers : N 2-2 chez Jagiellonia Bialystok (10/12), V 2-1 contre Manchester United (13/12), V 1-0 contre Sunderland (16/12), N 2-2 chez Sunderland (20/12), N 1-1 contre Arsenal (27/12).
@@ -12987,6 +12992,7 @@ Raisonnement : les deux équipes pèsent ensemble 3,40 buts attendus, et 17 de l
 Principal risque : Un match fermé : 3 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
 Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Crystal Palace 0-2 Bournemouth. Pronostic gagné ✅.
 ---
 date: 2026-12-31 01:00
 competition: NBA
@@ -12999,6 +13005,7 @@ pronostic_es: Gana Detroit Pistons
 pronostic_ar: فوز Detroit Pistons
 cote: 1.27
 bookmaker: 1xbet
+resultat: gagne
 proba: 73-27
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Thursday 31 December at 01:00 in Douala and Lagos, 00:00 in Accra and Dakar. NBA.
@@ -13006,6 +13013,7 @@ Detroit Pistons: won 19, lost 13 of 32 competitive games this season, 111.16 sco
 New Orleans Pelicans: won 8, lost 26 of 34 competitive games this season, 111.76 scored and 118.15 conceded per game. Last five: L-L-L-L-L.
 Analysis pick: Detroit Pistons to win. Estimated probability 74%. Recorded odds: 1.27 (DraftKings via ESPN).
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Detroit Pistons 115-97 New Orleans Pelicans. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match jeudi 31 décembre à 1 h 00 (heure de Douala), nuit du 30 au 31. NBA.
 Detroit Pistons : 19 victoires et 13 défaites, 111,2 points marqués et 107,9 encaissés par match. À domicile : 8 victoires en 15 matchs. Sur ses 10 derniers matchs : 5 victoires, 111,3 points marqués et 111,9 encaissés en moyenne. Cinq derniers : D 115-118 chez Boston Celtics (21/12), V 127-117 chez Oklahoma City Thunder (23/12), D 102-129 chez Atlanta Hawks (24/12), V 115-106 chez Chicago Bulls (27/12), V 104-97 contre Portland Trail Blazers (28/12).
@@ -13018,6 +13026,7 @@ Raisonnement : Detroit Pistons a un meilleur bilan (19-13 contre 8-26) et un mei
 Principal risque : Un relâchement de Detroit Pistons, qui a perdu 5 de ses 10 derniers matchs ; 4 joueurs annoncés absents côté Detroit Pistons (liste ESPN du jour).
 Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Detroit Pistons 115-97 New Orleans Pelicans. Pronostic gagné ✅.
 ---
 date: 2026-12-30 18:00
 competition: ACB (Espagne)
@@ -13130,6 +13139,7 @@ pronostic_es: Gana Unicaja Málaga
 pronostic_ar: فوز Unicaja Málaga
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 73-27
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Wednesday 30 December at 21:00 in Douala and Lagos, 20:00 in Accra and Dakar. ACB (Espagne).
@@ -13137,6 +13147,7 @@ Unicaja Málaga: won 13, lost 7 of 20 competitive games this season, 89.45 score
 Monbus Obradoiro: won 7, lost 7 of 14 competitive games this season, 88.36 scored and 92.86 conceded per game. Last five: L-L-W-W-W.
 Analysis pick: Unicaja Málaga to win. Estimated probability 73%. No odds supplied by the source for this bet.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Unicaja Málaga 90-83 Monbus Obradoiro. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match mercredi 30 décembre à 21 h 00 (heure de Douala). ACB (Espagne).
 Unicaja Málaga : 13 victoires et 7 défaites, 89,5 points marqués et 82,5 encaissés par match. À domicile : 6 victoires en 9 matchs. Sur ses 10 derniers matchs : 7 victoires, 88,5 points marqués et 82,0 encaissés en moyenne. Cinq derniers : D 84-90 chez Forca Lleida (13/12), V 74-73 chez Pallacanestro Reggiana (15/12), V 115-98 contre Joventut de Badalona (19/12), V 89-88 contre Juventus (23/12), V 89-78 chez Leyma Coruña (27/12).
@@ -13149,6 +13160,7 @@ Raisonnement : Unicaja Málaga a un meilleur bilan (13-7 contre 7-7) et un meill
 Principal risque : Un relâchement de Unicaja Málaga, qui a perdu 3 de ses 10 derniers matchs.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Unicaja Málaga 90-83 Monbus Obradoiro. Pronostic gagné ✅.
 ---
 date: 2026-12-30 20:30
 competition: Premier League
@@ -13186,3 +13198,155 @@ proba: 22-78
 score: 106-119
 analyse_en: Tip-off Wednesday 30 December: 02:00 in Douala and Lagos on the night of 30 to 31 December, 01:00 in Accra and Dakar (8:00 PM in Chicago). Boston are 24-8 with 10-6 away, 114.8 points scored against 104.4 conceded (+8.0 per game) and a 12-game winning streak. Chicago are 13-19 with 6-10 at home, 115.4 scored against 118.5 conceded (-3.0 per game). The bookmakers make Boston 11.5-point favourites. My pick: Boston Celtics to win. Bigger odds: Boston to win by 8 points or more. Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
 analyse: Début du match jeudi 31 décembre : 2 h 00 à Douala et Lagos dans la nuit du 30 au 31 décembre, 1 h 00 à Accra et Dakar (20 h 00 à Chicago). Boston a un bilan de 24 victoires et 8 défaites, dont 10-6 à l'extérieur, avec 114,8 points marqués et 104,4 encaissés (+8,0 par match), sur une série de 12 victoires. Chicago est à 13-19, avec 6-10 à domicile, 115,4 points marqués et 118,5 encaissés (-3,0 par match). Les bookmakers font de Boston le favori avec 11,5 points d'écart. Mon choix : victoire de Boston Celtics. Option plus grosse cote : Boston gagne avec 8 points d'écart ou plus. La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-31 16:10
+competition: Saudi Pro League
+equipe1: Al Kholood
+equipe2: Al Hazem
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+pronostic_ar: أكثر من 1.5 هدف
+cote:
+bookmaker: 1xbet
+proba: 43-21-36
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Kick-off Thursday 31 December at 16:10 in Douala and Lagos, 15:10 in Accra and Dakar. Saudi Pro League.
+Al Kholood: won 7, lost 5, drew 5 of 17 competitive games this season, 1.88 scored and 1.88 conceded per game. Last five: W-W-D-D-W.
+Al Hazem: won 4, lost 9, drew 4 of 17 competitive games this season, 1.47 scored and 1.94 conceded per game. Last five: L-L-W-L-L.
+Analysis pick: Over 1.5 goals. Estimated probability 90%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Coup d’envoi jeudi 31 décembre à 16 h 10 (heure de Douala). Saudi Pro League.
+Al Kholood : 7 victoires, 5 nuls, 5 défaites en 17 matchs officiels cette saison, 1,88 buts marqués et 1,88 encaissés par match en moyenne. À domicile : 4 victoires en 7 matchs. Sur ses 10 derniers matchs : 10 avec 2 buts ou plus, 7 où les deux équipes ont marqué, 3 sans marquer. Cinq derniers : V 2-1 contre Al Khaleej (27/11), V 3-1 chez Neom SC (04/12), N 1-1 chez Abha (07/12), N 2-2 contre Al Hilal (11/12), V 2-1 chez Al Fateh (16/12).
+Al Hazem : 4 victoires, 4 nuls, 9 défaites en 17 matchs officiels cette saison, 1,47 buts marqués et 1,94 encaissés par match en moyenne. À l'extérieur : 3 victoires en 9 matchs. Sur ses 10 derniers matchs : 8 avec 2 buts ou plus, 8 où les deux équipes ont marqué, 2 sans marquer. Cinq derniers : D 2-4 chez Al Khaleej (29/10), D 0-1 contre Al Nassr (28/11), V 6-2 chez Al Riyadh (05/12), D 1-2 chez Al Ettifaq (12/12), D 1-6 contre Al Qadsiah (15/12).
+Buts attendus par le modèle : 2,04 pour Al Kholood, 1,87 pour Al Hazem. Probabilités : 43 % Al Kholood, 21 % nul, 36 % Al Hazem.
+Cotes relevées (DraftKings, via ESPN) : Al Kholood 2,05, nul 3,70, Al Hazem 3,30, plus de 2,5 : 1,62, moins : 2,20.
+Marchés comparés : Plus de 1,5 but dans le match 90 % (constaté sur les 10 derniers matchs : 90 %) ; Les deux équipes marquent 74 % (constaté sur les 10 derniers matchs : 75 %) ; Plus de 2,5 buts dans le match 66 % (constaté sur les 10 derniers matchs : 75 %).
+Choix de l'analyse : Plus de 1,5 but dans le match. Probabilité estimée 90 %, confiance élevée. Cote non fournie par la source pour ce pari. Le pari porte sur le temps réglementaire (90 minutes et arrêts de jeu), sans prolongation ni tirs au but.
+Raisonnement : les deux équipes pèsent ensemble 3,91 buts attendus, et 18 de leurs 20 derniers matchs ont eu au moins 2 buts. Il suffit de 2 buts, peu importe qui marque.
+Principal risque : Un match fermé : 2 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
+Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-31 14:15
+competition: Premier League (Soudan)
+equipe1: Al Nasir Omdurman
+equipe2: Kober Khartoum
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+pronostic_ar: أكثر من 1.5 هدف
+cote:
+bookmaker: 1xbet
+proba: 52-22-26
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Kick-off Thursday 31 December at 14:15 in Douala and Lagos, 13:15 in Accra and Dakar. Premier League (Soudan).
+Al Nasir Omdurman: won 5, lost 1, drew 1 of 7 competitive games this season, 2.57 scored and 0.71 conceded per game. Last five: W-W-W-W-W.
+Kober Khartoum: won 5, lost 8, drew 4 of 17 competitive games this season, 1.35 scored and 1.41 conceded per game. Last five: D-W-W-D-W.
+Analysis pick: Over 1.5 goals. Estimated probability 84%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Coup d’envoi jeudi 31 décembre à 14 h 15 (heure de Douala). Premier League (Soudan).
+Al Nasir Omdurman : 5 victoires, 1 nul, 1 défaite en 7 matchs officiels cette saison, 2,57 buts marqués et 0,71 encaissés par match en moyenne. À domicile : 4 victoires en 5 matchs. Sur ses 7 derniers matchs : 7 avec 2 buts ou plus, 4 où les deux équipes ont marqué, 0 sans marquer. Cinq derniers : V 2-1 contre Ahli Khartoum (05/12), V 5-0 contre Haidob Al Nuhod (11/12), V 3-1 chez Al Ahli FC Obied (14/12), V 4-0 contre Al Fjer Football Club (18/12), V 2-0 contre Hay Al Wadi (23/12).
+Kober Khartoum : 5 victoires, 4 nuls, 8 défaites en 17 matchs officiels cette saison, 1,35 buts marqués et 1,41 encaissés par match en moyenne. À l'extérieur : 2 victoires en 10 matchs. Sur ses 10 derniers matchs : 7 avec 2 buts ou plus, 2 où les deux équipes ont marqué, 3 sans marquer. Cinq derniers : N 1-1 contre Hay Al Wadi (10/12), V 3-0 contre Al Fjer Football Club (15/12), V 3-0 contre Al Ahli FC Obied (19/12), N 2-2 chez Hilal Al Fashir (23/12), V 5-0 chez Ahli Khartoum (27/12).
+Buts attendus par le modèle : 1,98 pour Al Nasir Omdurman, 1,34 pour Kober Khartoum. Probabilités : 52 % Al Nasir Omdurman, 22 % nul, 26 % Kober Khartoum.
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Plus de 1,5 but dans le match 84 % (constaté sur les 10 derniers matchs : 82 %) ; Les deux équipes marquent 64 % (constaté sur les 10 derniers matchs : 35 %) ; Plus de 2,5 buts dans le match 64 % (constaté sur les 10 derniers matchs : 65 %).
+Choix de l'analyse : Plus de 1,5 but dans le match. Probabilité estimée 84 %, confiance élevée. Cote non fournie par la source pour ce pari. Le pari porte sur le temps réglementaire (90 minutes et arrêts de jeu), sans prolongation ni tirs au but.
+Raisonnement : les deux équipes pèsent ensemble 3,32 buts attendus, et 14 de leurs 17 derniers matchs ont eu au moins 2 buts. Il suffit de 2 buts, peu importe qui marque.
+Principal risque : Un match fermé : 3 des 17 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
+Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-31 14:00
+competition: Egypt Cup (Égypte)
+equipe1: Pyramids
+equipe2: National Bank Of Egypt
+pronostic: Pyramids ou match nul
+pronostic_en: Pyramids or draw
+pronostic_es: Pyramids o empate
+pronostic_ar: Pyramids أو تعادل
+cote:
+bookmaker: 1xbet
+proba: 63-23-14
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Kick-off Thursday 31 December at 14:00 in Douala and Lagos, 13:00 in Accra and Dakar. Egypt Cup (Égypte).
+Pyramids: won 22, lost 0, drew 2 of 24 competitive games this season, 2.25 scored and 0.42 conceded per game. Last five: W-W-D-D-W.
+National Bank Of Egypt: won 5, lost 6, drew 5 of 16 competitive games this season, 1.25 scored and 1.19 conceded per game. Last five: D-W-L-D-L.
+Analysis pick: Pyramids or draw. Estimated probability 86%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Coup d’envoi jeudi 31 décembre à 14 h 00 (heure de Douala). Egypt Cup (Égypte).
+Pyramids : 22 victoires, 2 nuls, 0 défaite en 24 matchs officiels cette saison, 2,25 buts marqués et 0,42 encaissés par match en moyenne. À domicile : 12 victoires en 13 matchs. Sur ses 10 derniers matchs : 8 avec 2 buts ou plus, 2 où les deux équipes ont marqué, 1 sans marquer. Cinq derniers : V 2-0 chez Petrojet (10/12), V 2-0 contre National Bank Of Egypt (14/12), N 1-1 contre Al Hilal Omdurman (18/12), N 0-0 chez Smouha (23/12), V 1-0 contre Zamalek SC (27/12).
+National Bank Of Egypt : 5 victoires, 5 nuls, 6 défaites en 16 matchs officiels cette saison, 1,25 buts marqués et 1,19 encaissés par match en moyenne. À l'extérieur : 1 victoire en 8 matchs. Sur ses 10 derniers matchs : 9 avec 2 buts ou plus, 6 où les deux équipes ont marqué, 2 sans marquer. Cinq derniers : N 1-1 contre Smouha (01/12), V 3-0 contre El Gounah (08/12), D 0-2 chez Pyramids (14/12), N 2-2 contre El Qanah FC (22/12), D 0-1 chez ENPPI (27/12).
+Buts attendus par le modèle : 1,69 pour Pyramids, 0,64 pour National Bank Of Egypt. Probabilités : 63 % Pyramids, 23 % nul, 14 % National Bank Of Egypt.
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Pyramids ou match nul 86 % ; Moins de 3,5 buts dans le match 79 % (constaté sur les 10 derniers matchs : 85 %) ; Victoire de Pyramids 63 %.
+Choix de l'analyse : Pyramids ou match nul. Probabilité estimée 86 %, confiance élevée. Cote non fournie par la source pour ce pari. Le pari porte sur le temps réglementaire (90 minutes et arrêts de jeu), sans prolongation ni tirs au but.
+Raisonnement : Pyramids marque 2,25 buts par match et en encaisse 0,42, et le modèle comme les cotes le placent devant à domicile ; le nul en plus couvre deux résultats sur trois.
+Principal risque : Une victoire de National Bank Of Egypt, estimée à 14 %.
+Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-31 12:35
+competition: CBA (Chine)
+sport: basket
+equipe1: Zhejiang Golden Bulls
+equipe2: Fujian Sturgeons
+pronostic: Victoire de Zhejiang Golden Bulls
+pronostic_en: Zhejiang Golden Bulls to win
+pronostic_es: Gana Zhejiang Golden Bulls
+pronostic_ar: فوز Zhejiang Golden Bulls
+cote:
+bookmaker: 1xbet
+proba: 80-20
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Start Thursday 31 December at 12:35 in Douala and Lagos, 11:35 in Accra and Dakar. CBA (Chine).
+Zhejiang Golden Bulls: won 16, lost 3 of 19 competitive games this season, 87.42 scored and 76.89 conceded per game. Last five: W-W-W-W-W.
+Fujian Sturgeons: won 8, lost 11 of 19 competitive games this season, 89.84 scored and 92.47 conceded per game. Last five: L-W-L-W-L.
+Analysis pick: Zhejiang Golden Bulls to win. Estimated probability 80%. No odds supplied by the source for this bet.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Début du match jeudi 31 décembre à 12 h 35 (heure de Douala). CBA (Chine).
+Zhejiang Golden Bulls : 16 victoires et 3 défaites, 87,4 points marqués et 76,9 encaissés par match. À domicile : 8 victoires en 9 matchs. Sur ses 10 derniers matchs : 10 victoires, 90,7 points marqués et 76,8 encaissés en moyenne. Cinq derniers : V 89-83 chez Fujian Sturgeons (19/12), V 103-91 contre Shanxi Brave Dragons (21/12), V 75-66 chez Ningbo Rockets (23/12), V 83-66 chez Nanjing Monkey King (25/12), V 98-79 contre Ningbo Rockets (27/12).
+Fujian Sturgeons : 8 victoires et 11 défaites, 89,8 points marqués et 92,5 encaissés par match. À l'extérieur : 3 victoires en 10 matchs. Sur ses 10 derniers matchs : 3 victoires, 88,1 points marqués et 95,8 encaissés en moyenne. Cinq derniers : D 83-89 contre Zhejiang Golden Bulls (19/12), V 98-87 contre Nanjing Monkey King (21/12), D 103-116 chez Liaoning Flying Leopards (23/12), V 81-74 chez Xinjiang Flying Tigers (25/12), D 68-99 chez Shanxi Brave Dragons (28/12).
+Score attendu par le modèle : 93-82 (écart 9,0 points pour Zhejiang Golden Bulls, total 174 points).
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Victoire de Zhejiang Golden Bulls 80 % ; Victoire de Fujian Sturgeons 20 %.
+Choix de l'analyse : Victoire de Zhejiang Golden Bulls. Probabilité estimée 80 %, confiance élevée. Cote non fournie par la source pour ce pari.
+Raisonnement : Zhejiang Golden Bulls a un meilleur bilan (16-3 contre 8-11) et un meilleur écart moyen (10,5 points par match contre -2,6), avec l'avantage du terrain.
+Principal risque : Un relâchement de Zhejiang Golden Bulls, qui a perdu 0 de ses 10 derniers matchs.
+Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-31 21:00
+competition: NBA
+sport: basket
+equipe1: Atlanta Hawks
+equipe2: Milwaukee Bucks
+pronostic: Victoire de Atlanta Hawks
+pronostic_en: Atlanta Hawks to win
+pronostic_es: Gana Atlanta Hawks
+pronostic_ar: فوز Atlanta Hawks
+cote: 1.25
+bookmaker: 1xbet
+proba: 75-25
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Start Thursday 31 December at 21:00 in Douala and Lagos, 20:00 in Accra and Dakar. NBA.
+Atlanta Hawks: won 19, lost 13 of 32 competitive games this season, 113.38 scored and 112.06 conceded per game. Last five: L-W-L-L-W.
+Milwaukee Bucks: won 5, lost 29 of 34 competitive games this season, 108.53 scored and 119.56 conceded per game. Last five: L-L-L-L-L.
+Analysis pick: Atlanta Hawks to win. Estimated probability 76%. Recorded odds: 1.25 (DraftKings via ESPN).
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Début du match jeudi 31 décembre à 21 h 00 (heure de Douala). NBA.
+Atlanta Hawks : 19 victoires et 13 défaites, 113,4 points marqués et 112,1 encaissés par match. À domicile : 9 victoires en 16 matchs. Sur ses 10 derniers matchs : 5 victoires, 109,9 points marqués et 113,1 encaissés en moyenne. Cinq derniers : D 110-120 contre Oklahoma City Thunder (21/12), V 129-102 contre Detroit Pistons (24/12), D 107-111 contre Charlotte Hornets (26/12), D 96-132 chez San Antonio Spurs (28/12), V 112-111 contre Chicago Bulls (30/12).
+Milwaukee Bucks : 5 victoires et 29 défaites, 108,5 points marqués et 119,6 encaissés par match. À l'extérieur : 1 victoire en 17 matchs. Sur ses 10 derniers matchs : 0 victoire, 104,6 points marqués et 119,3 encaissés en moyenne. Cinq derniers : D 101-116 contre Golden State Warriors (21/12), D 103-118 chez San Antonio Spurs (22/12), D 96-104 contre Minnesota Timberwolves (24/12), D 92-113 chez Orlando Magic (28/12), D 104-116 chez Oklahoma City Thunder (30/12).
+Score attendu par le modèle : 116-107 (écart 7,6 points pour Atlanta Hawks, total 222 points).
+Cotes relevées (DraftKings, via ESPN) : Atlanta Hawks 1,25, Milwaukee Bucks 4,20, plus de 228,5 : 1,91, moins : 1,91.
+Marchés comparés : Victoire de Atlanta Hawks 76 % ; Moins de 228,5 points dans le match 57 % (constaté sur les 10 derniers matchs : 55 %) ; Plus de 228,5 points dans le match 43 % (constaté sur les 10 derniers matchs : 45 %).
+Choix de l'analyse : Victoire de Atlanta Hawks. Probabilité estimée 76 %, confiance intermédiaire. Cote relevée : 1,25.
+Raisonnement : Atlanta Hawks a un meilleur bilan (19-13 contre 5-29) et un meilleur écart moyen (1,3 points par match contre -11,0), avec l'avantage du terrain.
+Principal risque : Un relâchement de Atlanta Hawks, qui a perdu 5 de ses 10 derniers matchs ; Atlanta Hawks a joué la veille ; 5 joueurs annoncés absents côté Atlanta Hawks (liste ESPN du jour).
+Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.

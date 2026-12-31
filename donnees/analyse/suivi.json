@@ -611,129 +611,202 @@
    "res": "gagne",
    "sc": "3-2",
    "sp": "hockey"
+  },
+  {
+   "comp": "Premiership (Écosse)",
+   "cote": null,
+   "j": "2026-12-30",
+   "m": "St Johnstone – Heart of Midlothian",
+   "p": 0.893,
+   "par": "moteur",
+   "pari": "O15",
+   "res": "perdu",
+   "sc": "0-0",
+   "sp": "foot"
+  },
+  {
+   "comp": "Premier League",
+   "cote": null,
+   "j": "2026-12-30",
+   "m": "Crystal Palace – Bournemouth",
+   "p": 0.853,
+   "par": "moteur",
+   "pari": "O15",
+   "res": "gagne",
+   "sc": "0-2",
+   "sp": "foot"
+  },
+  {
+   "comp": "NBA",
+   "cote": 1.27,
+   "j": "2026-12-31",
+   "m": "Detroit Pistons – New Orleans Pelicans",
+   "p": 0.745,
+   "par": "moteur",
+   "pari": "1",
+   "res": "gagne",
+   "sc": "115-97",
+   "sp": "basket"
+  },
+  {
+   "comp": "ACB (Espagne)",
+   "cote": null,
+   "j": "2026-12-30",
+   "m": "Unicaja Málaga – Monbus Obradoiro",
+   "p": 0.735,
+   "par": "moteur",
+   "pari": "1",
+   "res": "gagne",
+   "sc": "90-83",
+   "sp": "basket"
   }
  ],
- "dernier_passage": "2026-12-30T20:51Z",
+ "dernier_passage": "2026-12-31T04:30Z",
  "paris": [
   {
    "chemin": "soccer/all",
-   "comp": "Premiership (Écosse)",
+   "comp": "Saudi Pro League",
    "cote": null,
-   "douala": "2026-12-30 20:45",
-   "e1": "St Johnstone",
-   "e2": "Heart of Midlothian",
-   "id": "401878291",
-   "journee": "2026-12-30",
+   "douala": "2026-12-31 16:10",
+   "e1": "Al Kholood",
+   "e2": "Al Hazem",
+   "id": "401900842",
+   "journee": "2026-12-31",
    "lg": [
     {
-     "i": "267",
-     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png"
+     "i": "22028",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png"
     },
     {
-     "i": "262",
-     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png"
+     "i": "21964",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/21964.png"
     }
    ],
    "libelle": "Plus de 1,5 but dans le match",
    "libelle_en": "Over 1.5 goals",
    "ligne": null,
-   "match": "St Johnstone – Heart of Midlothian",
-   "p": 0.893,
+   "match": "Al Kholood – Al Hazem",
+   "p": 0.9,
    "pari": "O15",
-   "prepare_a": "2026-12-30 05:30",
-   "slug_ligue": "sco.1",
+   "prepare_a": "2026-12-31 05:30",
+   "slug_ligue": "ksa.1",
    "source": "espn",
    "sport": "foot",
-   "utc": "2026-12-30T19:45Z"
+   "utc": "2026-12-31T15:10Z"
   },
   {
-   "chemin": "soccer/all",
-   "comp": "Premier League",
+   "chemin": null,
+   "comp": "Premier League (Soudan)",
    "cote": null,
-   "douala": "2026-12-30 20:30",
-   "e1": "Crystal Palace",
-   "e2": "Bournemouth",
-   "id": "401879193",
-   "journee": "2026-12-30",
+   "douala": "2026-12-31 14:15",
+   "e1": "Al Nasir Omdurman",
+   "e2": "Kober Khartoum",
+   "id": "s4932137",
+   "journee": "2026-12-31",
    "lg": [
-    {
-     "i": "384",
-     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
-    },
-    {
-     "i": "349",
-     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png"
-    }
+    null,
+    null
    ],
    "libelle": "Plus de 1,5 but dans le match",
    "libelle_en": "Over 1.5 goals",
    "ligne": null,
-   "match": "Crystal Palace – Bournemouth",
-   "p": 0.853,
+   "match": "Al Nasir Omdurman – Kober Khartoum",
+   "p": 0.844,
    "pari": "O15",
-   "prepare_a": "2026-12-30 05:30",
-   "slug_ligue": "eng.1",
-   "source": "espn",
+   "prepare_a": "2026-12-31 05:30",
+   "slug_ligue": null,
+   "source": "s365",
    "sport": "foot",
-   "utc": "2026-12-30T19:30Z"
+   "utc": "2026-12-31T13:15Z"
+  },
+  {
+   "chemin": null,
+   "comp": "Egypt Cup (Égypte)",
+   "cote": null,
+   "douala": "2026-12-31 14:00",
+   "e1": "Pyramids",
+   "e2": "National Bank Of Egypt",
+   "id": "s4911804",
+   "journee": "2026-12-31",
+   "lg": [
+    {
+     "f": "egy-pyramids"
+    },
+    {
+     "f": "egy-national-bank-of-egypt"
+    }
+   ],
+   "libelle": "Pyramids ou match nul",
+   "libelle_en": "Pyramids or draw",
+   "ligne": null,
+   "match": "Pyramids – National Bank Of Egypt",
+   "p": 0.862,
+   "pari": "1X",
+   "prepare_a": "2026-12-31 05:30",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "foot",
+   "utc": "2026-12-31T13:00Z"
+  },
+  {
+   "chemin": null,
+   "comp": "CBA (Chine)",
+   "cote": null,
+   "douala": "2026-12-31 12:35",
+   "e1": "Zhejiang Golden Bulls",
+   "e2": "Fujian Sturgeons",
+   "id": "s4863467",
+   "journee": "2026-12-31",
+   "lg": [
+    {
+     "f": "cba-zhejiang-golden-bulls"
+    },
+    {
+     "f": "cba-fujian-sturgeons"
+    }
+   ],
+   "libelle": "Victoire de Zhejiang Golden Bulls",
+   "libelle_en": "Zhejiang Golden Bulls to win",
+   "ligne": null,
+   "match": "Zhejiang Golden Bulls – Fujian Sturgeons",
+   "p": 0.804,
+   "pari": "1",
+   "prepare_a": "2026-12-31 05:30",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "basket",
+   "utc": "2026-12-31T11:35Z"
   },
   {
    "chemin": "basketball/nba",
    "comp": "NBA",
-   "cote": 1.27,
-   "douala": "2026-12-31 01:00",
-   "e1": "Detroit Pistons",
-   "e2": "New Orleans Pelicans",
-   "id": "401910220",
-   "journee": "2026-12-30",
+   "cote": 1.25,
+   "douala": "2026-12-31 21:00",
+   "e1": "Atlanta Hawks",
+   "e2": "Milwaukee Bucks",
+   "id": "401910227",
+   "journee": "2026-12-31",
    "lg": [
     {
-     "i": "8",
-     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
+     "i": "1",
+     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
     },
     {
-     "i": "3",
-     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
+     "i": "15",
+     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
     }
    ],
-   "libelle": "Victoire de Detroit Pistons",
-   "libelle_en": "Detroit Pistons to win",
-   "ligne": 220.5,
-   "match": "Detroit Pistons – New Orleans Pelicans",
-   "p": 0.745,
+   "libelle": "Victoire de Atlanta Hawks",
+   "libelle_en": "Atlanta Hawks to win",
+   "ligne": 228.5,
+   "match": "Atlanta Hawks – Milwaukee Bucks",
+   "p": 0.763,
    "pari": "1",
-   "prepare_a": "2026-12-30 05:30",
+   "prepare_a": "2026-12-31 05:30",
    "slug_ligue": "nba",
    "source": "espn",
    "sport": "basket",
-   "utc": "2026-12-31T00:00Z"
-  },
-  {
-   "chemin": null,
-   "comp": "ACB (Espagne)",
-   "cote": null,
-   "douala": "2026-12-30 21:00",
-   "e1": "Unicaja Málaga",
-   "e2": "Monbus Obradoiro",
-   "id": "s4820727",
-   "journee": "2026-12-30",
-   "lg": [
-    {
-     "f": "bcl-unicaja-malaga"
-    },
-    null
-   ],
-   "libelle": "Victoire de Unicaja Málaga",
-   "libelle_en": "Unicaja Málaga to win",
-   "ligne": null,
-   "match": "Unicaja Málaga – Monbus Obradoiro",
-   "p": 0.735,
-   "pari": "1",
-   "prepare_a": "2026-12-30 12:31",
-   "slug_ligue": null,
-   "source": "s365",
-   "sport": "basket",
-   "utc": "2026-12-30T20:00Z"
+   "utc": "2026-12-31T20:00Z"
   }
  ]
 }
