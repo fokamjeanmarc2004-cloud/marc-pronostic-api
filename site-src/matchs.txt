@@ -13368,3 +13368,70 @@ Raisonnement : Atlanta Hawks a un meilleur bilan (19-13 contre 5-29) et un meill
 Principal risque : Un relâchement de Atlanta Hawks, qui a perdu 5 de ses 10 derniers matchs ; Atlanta Hawks a joué la veille ; 5 joueurs annoncés absents côté Atlanta Hawks (liste ESPN du jour).
 Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2027-01-01 21:00
+competition: Premier League
+equipe1: Leeds United
+equipe2: Everton
+pronostic: Leeds United ou match nul
+pronostic_en: Leeds United or draw
+pronostic_es: Leeds United o empate
+cote:
+bookmaker: 1xbet
+proba: 54-26-20
+score: 1-0
+analyse_en: Kick-off Friday 1 January: 21:00 in Douala and Lagos, 20:00 in London, Accra and Dakar.
+Leeds United are 5th (8-6-4) with 27 goals scored and 14 conceded in 18 games, recent form W-L-W-D-W. Everton are 14th (4-7-7) with 18 scored and 25 conceded, recent form D-L-L-W-L.
+Leeds have lost only 4 of 18 league games, while Everton have lost 7 and have the weakest attack of the two. ESPN makes Leeds the favourites (LEE -120) with a goal line at 2.5: not losing at home is the safest angle.
+My pick: Leeds United or draw. Bigger odds: Leeds United to win.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi vendredi 1er janvier : 21h00 à Douala et Lagos, 20h00 à Londres, Accra et Dakar.
+Leeds United est 5e (8 victoires, 6 nuls, 4 défaites) avec 27 buts marqués et 14 encaissés en 18 matchs, forme récente V-D-V-N-V. Everton est 14e (4 victoires, 7 nuls, 7 défaites) avec 18 buts marqués et 25 encaissés, forme récente N-D-D-V-D.
+Leeds n'a perdu que 4 matchs sur 18, alors qu'Everton en a perdu 7 et a la moins bonne attaque des deux. ESPN donne Leeds favori (LEE -120) avec une ligne à 2,5 buts : ne pas perdre à domicile est l'option la plus solide.
+Mon choix : Leeds United ou match nul. Option plus grosse cote : victoire de Leeds United.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-31 19:00
+competition: NBA
+sport: basket
+equipe1: Charlotte Hornets
+equipe2: San Antonio Spurs
+pronostic: Victoire de San Antonio Spurs
+pronostic_en: San Antonio Spurs to win
+pronostic_es: Gana San Antonio Spurs
+cote:
+bookmaker: 1xbet
+proba: 22-78
+score: 104-116
+analyse_en: Tip-off Thursday 31 December: 19:00 in Douala and Lagos, 18:00 in Accra and Dakar (1:00 PM in Charlotte). San Antonio are 29-6 with 16-2 away, 115.6 points scored against 104.9 conceded (+10.7 per game) and a 6-game winning streak. Charlotte are 14-18 with 9-9 at home, 105.7 scored against 108.1 conceded (-2.4 per game). ESPN makes San Antonio 8.5-point favourites. My pick: San Antonio Spurs to win. Bigger odds: San Antonio to win by 5 points or more. Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Début du match jeudi 31 décembre : 19 h 00 à Douala et Lagos, 18 h 00 à Accra et Dakar (13 h 00 à Charlotte). San Antonio a un bilan de 29 victoires et 6 défaites, dont 16-2 à l'extérieur, avec 115,6 points marqués et 104,9 encaissés (+10,7 par match), sur une série de 6 victoires. Charlotte est à 14-18, avec 9-9 à domicile, 105,7 points marqués et 108,1 encaissés (-2,4 par match). ESPN fait de San Antonio le favori avec 8,5 points d'écart. Mon choix : victoire de San Antonio Spurs. Option plus grosse cote : San Antonio gagne avec 5 points d'écart ou plus. La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2026-12-31 21:00
+competition: NBA
+sport: basket
+equipe1: Cleveland Cavaliers
+equipe2: LA Clippers
+pronostic: Victoire de Cleveland Cavaliers
+pronostic_en: Cleveland Cavaliers to win
+pronostic_es: Gana Cleveland Cavaliers
+cote:
+bookmaker: 1xbet
+proba: 80-20
+score: 118-106
+analyse_en: Tip-off Thursday 31 December: 21:00 in Douala and Lagos, 20:00 in Accra and Dakar (3:00 PM in Cleveland). Cleveland are 15-18 with 10-8 at home, 115.7 points scored against 117.0 conceded (-1.3 per game). The LA Clippers are 6-26 with just 1 win in 16 away games, 108.7 scored against 116.3 conceded (-7.6 per game) and 3 losses in a row. ESPN makes Cleveland 11.5-point favourites. My pick: Cleveland Cavaliers to win. Bigger odds: Cleveland to win by 8 points or more. Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Début du match jeudi 31 décembre : 21 h 00 à Douala et Lagos, 20 h 00 à Accra et Dakar (15 h 00 à Cleveland). Cleveland a un bilan de 15 victoires et 18 défaites, dont 10-8 à domicile, avec 115,7 points marqués et 117,0 encaissés (-1,3 par match). Les Clippers sont à 6-26, avec seulement 1 victoire en 16 matchs à l'extérieur, 108,7 points marqués et 116,3 encaissés (-7,6 par match), sur 3 défaites de suite. ESPN fait de Cleveland le favori avec 11,5 points d'écart. Mon choix : victoire de Cleveland Cavaliers. Option plus grosse cote : Cleveland gagne avec 8 points d'écart ou plus. La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2027-01-01 02:00
+competition: NBA
+sport: basket
+equipe1: New Orleans Pelicans
+equipe2: Los Angeles Lakers
+pronostic: Victoire de Los Angeles Lakers
+pronostic_en: Los Angeles Lakers to win
+pronostic_es: Gana Los Angeles Lakers
+cote:
+bookmaker: 1xbet
+proba: 18-82
+score: 106-120
+analyse_en: Tip-off Friday 1 January: 02:00 in Douala and Lagos on the night of 31 December to 1 January, 01:00 in Accra and Dakar (7:00 PM in New Orleans). The Lakers are 25-8 with 13-3 away, 116.9 points scored against 112.4 conceded (+4.5 per game). New Orleans are 8-27 with 4-15 at home, 111.3 scored against 118.1 conceded (-6.8 per game) and 9 losses in a row. ESPN makes the Lakers 12.5-point favourites. My pick: Los Angeles Lakers to win. Bigger odds: Lakers to win by 8 points or more. Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Début du match vendredi 1er janvier : 2 h 00 à Douala et Lagos dans la nuit du 31 décembre au 1er janvier, 1 h 00 à Accra et Dakar (19 h 00 à La Nouvelle-Orléans). Les Lakers ont un bilan de 25 victoires et 8 défaites, dont 13-3 à l'extérieur, avec 116,9 points marqués et 112,4 encaissés (+4,5 par match). La Nouvelle-Orléans est à 8-27, avec 4-15 à domicile, 111,3 points marqués et 118,1 encaissés (-6,8 par match), sur 9 défaites de suite. ESPN fait des Lakers le favori avec 12,5 points d'écart. Mon choix : victoire de Los Angeles Lakers. Option plus grosse cote : les Lakers gagnent avec 8 points d'écart ou plus. La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
