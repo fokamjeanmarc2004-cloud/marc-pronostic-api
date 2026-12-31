@@ -13318,6 +13318,7 @@ pronostic_es: Gana Zhejiang Golden Bulls
 pronostic_ar: فوز Zhejiang Golden Bulls
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 80-20
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Thursday 31 December at 12:35 in Douala and Lagos, 11:35 in Accra and Dakar. CBA (Chine).
@@ -13325,6 +13326,7 @@ Zhejiang Golden Bulls: won 16, lost 3 of 19 competitive games this season, 87.42
 Fujian Sturgeons: won 8, lost 11 of 19 competitive games this season, 89.84 scored and 92.47 conceded per game. Last five: L-W-L-W-L.
 Analysis pick: Zhejiang Golden Bulls to win. Estimated probability 80%. No odds supplied by the source for this bet.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Zhejiang Golden Bulls 90-66 Fujian Sturgeons. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match jeudi 31 décembre à 12 h 35 (heure de Douala). CBA (Chine).
 Zhejiang Golden Bulls : 16 victoires et 3 défaites, 87,4 points marqués et 76,9 encaissés par match. À domicile : 8 victoires en 9 matchs. Sur ses 10 derniers matchs : 10 victoires, 90,7 points marqués et 76,8 encaissés en moyenne. Cinq derniers : V 89-83 chez Fujian Sturgeons (19/12), V 103-91 contre Shanxi Brave Dragons (21/12), V 75-66 chez Ningbo Rockets (23/12), V 83-66 chez Nanjing Monkey King (25/12), V 98-79 contre Ningbo Rockets (27/12).
@@ -13337,6 +13339,7 @@ Raisonnement : Zhejiang Golden Bulls a un meilleur bilan (16-3 contre 8-11) et u
 Principal risque : Un relâchement de Zhejiang Golden Bulls, qui a perdu 0 de ses 10 derniers matchs.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Zhejiang Golden Bulls 90-66 Fujian Sturgeons. Pronostic gagné ✅.
 ---
 date: 2026-12-31 21:00
 competition: NBA
