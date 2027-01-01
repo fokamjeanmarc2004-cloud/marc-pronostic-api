@@ -13434,10 +13434,13 @@ pronostic_en: Cleveland Cavaliers to win
 pronostic_es: Gana Cleveland Cavaliers
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 80-20
 score: 118-106
 analyse_en: Tip-off Thursday 31 December: 21:00 in Douala and Lagos, 20:00 in Accra and Dakar (3:00 PM in Cleveland). Cleveland are 15-18 with 10-8 at home, 115.7 points scored against 117.0 conceded (-1.3 per game). The LA Clippers are 6-26 with just 1 win in 16 away games, 108.7 scored against 116.3 conceded (-7.6 per game) and 3 losses in a row. ESPN makes Cleveland 11.5-point favourites. My pick: Cleveland Cavaliers to win. Bigger odds: Cleveland to win by 8 points or more. Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Cleveland Cavaliers 135-123 LA Clippers. Prediction won ✅.
 analyse: Début du match jeudi 31 décembre : 21 h 00 à Douala et Lagos, 20 h 00 à Accra et Dakar (15 h 00 à Cleveland). Cleveland a un bilan de 15 victoires et 18 défaites, dont 10-8 à domicile, avec 115,7 points marqués et 117,0 encaissés (-1,3 par match). Les Clippers sont à 6-26, avec seulement 1 victoire en 16 matchs à l'extérieur, 108,7 points marqués et 116,3 encaissés (-7,6 par match), sur 3 défaites de suite. ESPN fait de Cleveland le favori avec 11,5 points d'écart. Mon choix : victoire de Cleveland Cavaliers. Option plus grosse cote : Cleveland gagne avec 8 points d'écart ou plus. La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Cleveland Cavaliers 135-123 LA Clippers. Pronostic gagné ✅.
 ---
 date: 2027-01-01 02:00
 competition: NBA
@@ -13698,4 +13701,138 @@ Choix de l'analyse : Victoire de Toronto Raptors. Probabilité estimée 72 %, co
 Raisonnement : Toronto Raptors a un meilleur bilan (14-19 contre 6-27) et un meilleur écart moyen (-0,5 points par match contre -7,7), avec l'avantage du terrain.
 Principal risque : Un relâchement de Toronto Raptors, qui a perdu 6 de ses 10 derniers matchs ; 3 joueurs annoncés absents côté Toronto Raptors (liste ESPN du jour).
 Sources : ESPN (calendrier, résultats de la saison, cotes Draft Kings). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2027-01-02 16:00
+competition: Premier League
+equipe1: Arsenal
+equipe2: Ipswich Town
+pronostic: Arsenal gagne et plus de 1,5 but
+pronostic_en: Arsenal to win and over 1.5 goals
+pronostic_es: Gana Arsenal y más de 1,5 goles
+cote:
+bookmaker: 1xbet
+proba: 82-12-6
+score: 3-0
+analyse_en: Kick-off Saturday 2 January: 16:00 in Douala and Lagos, 15:00 in London, Accra and Dakar.
+Arsenal are 1st (12-5-1) with 31 goals scored and 16 conceded in 18 games, recent form WDWWL. Ipswich Town are 20th (3-4-11) with 18 scored and 39 conceded, recent form LDLLL.
+Ipswich concede more than 2 goals per game (39 in 18), and the bookmakers make Arsenal very big favourites (-575) with the total at 3.5.
+My pick: Arsenal to win and over 1.5 goals. Bigger odds: Arsenal to win and over 2.5 goals.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi samedi 2 janvier : 16h00 à Douala, 15h00 à Londres, Abidjan et Dakar.
+Arsenal est 1er (12-5-1) avec 31 buts marqués et 16 encaissés en 18 matchs, forme récente WDWWL. Ipswich Town est 20e (3-4-11) avec 18 buts marqués et 39 encaissés, forme récente LDLLL.
+Ipswich encaisse plus de 2 buts par match (39 en 18) et les bookmakers font d'Arsenal un très gros favori (-575) avec un total fixé à 3,5 buts.
+Mon choix : Arsenal gagne et plus de 1,5 but. Option plus grosse cote : Arsenal gagne et plus de 2,5 buts.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2027-01-02 16:00
+competition: Premier League
+equipe1: Liverpool
+equipe2: Coventry City
+pronostic: Liverpool gagne et plus de 1,5 but
+pronostic_en: Liverpool to win and over 1.5 goals
+pronostic_es: Gana Liverpool y más de 1,5 goles
+cote:
+bookmaker: 1xbet
+proba: 78-14-8
+score: 3-1
+analyse_en: Kick-off Saturday 2 January: 16:00 in Douala and Lagos, 15:00 in London, Accra and Dakar.
+Liverpool are 4th (9-6-3) with 29 goals scored and 19 conceded in 18 games, recent form WDWWD. Coventry City are 17th (5-1-12) with 19 scored and 40 conceded, recent form LLDLL.
+Coventry concede 2.2 goals per game and the bookmakers make Liverpool big favourites (-425) with the total at 3.5.
+My pick: Liverpool to win and over 1.5 goals. Bigger odds: Liverpool to win and over 2.5 goals.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi samedi 2 janvier : 16h00 à Douala, 15h00 à Londres, Abidjan et Dakar.
+Liverpool est 4e (9-6-3) avec 29 buts marqués et 19 encaissés en 18 matchs, forme récente WDWWD. Coventry City est 17e (5-1-12) avec 19 buts marqués et 40 encaissés, forme récente LLDLL.
+Coventry encaisse 2,2 buts par match et les bookmakers font de Liverpool un gros favori (-425) avec un total fixé à 3,5 buts.
+Mon choix : Liverpool gagne et plus de 1,5 but. Option plus grosse cote : Liverpool gagne et plus de 2,5 buts.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2027-01-02 18:00
+competition: Serie A
+equipe1: AS Roma
+equipe2: Frosinone
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+cote:
+bookmaker: 1xbet
+proba: 68-18-14
+score: 2-1
+analyse_en: Kick-off Saturday 2 January: 18:00 in Douala and Lagos, 17:00 in London, Accra and Dakar.
+AS Roma are 4th (10-3-3) with 41 goals scored and 17 conceded in 16 games, recent form LLDLW. Frosinone are 7th (8-3-5) with 37 scored and 32 conceded, recent form LWDWL.
+Roma's games average 3.6 goals (58 in 16) and Frosinone's 4.3 (69 in 16), and the bookmakers set the total at 4.5: at least 2 goals is the safest angle.
+My pick: Over 1.5 goals. Bigger odds: AS Roma to win and over 1.5 goals.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi samedi 2 janvier : 18h00 à Douala, 17h00 à Londres, Abidjan et Dakar.
+L'AS Roma est 4e (10-3-3) avec 41 buts marqués et 17 encaissés en 16 matchs, forme récente LLDLW. Frosinone est 7e (8-3-5) avec 37 buts marqués et 32 encaissés, forme récente LWDWL.
+Les matchs de la Roma ont en moyenne 3,6 buts (58 en 16) et ceux de Frosinone 4,3 (69 en 16), et les bookmakers fixent le total à 4,5 buts : au moins 2 buts est l'option la plus solide.
+Mon choix : Plus de 1,5 but dans le match. Option plus grosse cote : l'AS Roma gagne et plus de 1,5 but.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2027-01-02 21:00
+competition: Liga
+equipe1: Espanyol
+equipe2: Barcelone
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+cote:
+bookmaker: 1xbet
+proba: 6-14-80
+score: 1-3
+analyse_en: Kick-off Saturday 2 January: 21:00 in Douala and Lagos, 20:00 in London, Accra and Dakar.
+Espanyol are 10th (5-6-6) with 19 goals scored and 17 conceded in 17 games, recent form DDDDW. Barcelona are 1st (17-0-1) with 71 scored and 18 conceded in 18 games.
+Barcelona's games average 4.9 goals (89 in 18) and the bookmakers set the total at 3.5 with Barcelona at -600: at least 2 goals is the safest angle.
+My pick: Over 1.5 goals. Bigger odds: Barcelona to win and over 2.5 goals.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi samedi 2 janvier : 21h00 à Douala, 20h00 à Londres, Abidjan et Dakar.
+Espanyol est 10e (5-6-6) avec 19 buts marqués et 17 encaissés en 17 matchs, forme récente DDDDW. Barcelone est 1er (17-0-1) avec 71 buts marqués et 18 encaissés en 18 matchs.
+Les matchs de Barcelone ont en moyenne 4,9 buts (89 en 18) et les bookmakers fixent le total à 3,5 buts avec Barcelone à -600 : au moins 2 buts est l'option la plus solide.
+Mon choix : Plus de 1,5 but dans le match. Option plus grosse cote : Barcelone gagne et plus de 2,5 buts.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2027-01-01 23:00
+competition: NBA
+sport: basket
+equipe1: Washington Wizards
+equipe2: San Antonio Spurs
+pronostic: Victoire de San Antonio Spurs
+pronostic_en: San Antonio Spurs to win
+pronostic_es: Gana San Antonio Spurs
+cote:
+bookmaker: 1xbet
+proba: 12-88
+score: 106-120
+analyse_en: Tip-off Friday 1 January: 23:00 in Douala and Lagos, 22:00 in Accra and Dakar (5:00 pm in Washington).
+San Antonio Spurs are 30-6 (115.6 points scored, 104.6 conceded per game, 17-2 on the road). Washington Wizards are 12-22 (108.9 scored, 115.2 conceded, 7-9 at home).
+The bookmakers make the Spurs 12.5-point favourites: best record and best points difference, even away.
+My pick: San Antonio Spurs to win. Bigger odds: San Antonio Spurs -7.5 handicap.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Début du match vendredi 1er janvier : 23h00 à Douala (17h00 à Washington).
+San Antonio Spurs a 30 victoires et 6 défaites (115,6 points marqués et 104,6 encaissés par match, 17-2 à l'extérieur). Washington Wizards a 12 victoires et 22 défaites (108,9 marqués, 115,2 encaissés, 7-9 à domicile).
+Les bookmakers font des Spurs des favoris de 12,5 points : meilleur bilan et meilleur écart de points, même à l'extérieur.
+Mon choix : Victoire de San Antonio Spurs. Option plus grosse cote : San Antonio Spurs handicap -7,5.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2027-01-02 02:00
+competition: NBA
+sport: basket
+equipe1: Milwaukee Bucks
+equipe2: Philadelphia 76ers
+pronostic: Victoire de Philadelphia 76ers
+pronostic_en: Philadelphia 76ers to win
+pronostic_es: Gana Philadelphia 76ers
+cote:
+bookmaker: 1xbet
+proba: 10-90
+score: 104-118
+analyse_en: Tip-off Friday 1 January: 02:00 in Douala and Lagos on Saturday 2 January, 01:00 in Accra and Dakar (7:00 pm in Milwaukee).
+Philadelphia 76ers are 22-12 (111.7 points scored per game, 11-6 on the road). Milwaukee Bucks are 5-30 (108.6 scored, 119.8 conceded), on a 12-game losing streak and 4-13 at home.
+The bookmakers make Philadelphia 11.5-point favourites.
+My pick: Philadelphia 76ers to win. Bigger odds: Philadelphia 76ers -5.5 handicap.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Début du match samedi 2 janvier à 2h00 à Douala (19h00 à Milwaukee, soir du 1er janvier).
+Philadelphia 76ers a 22 victoires et 12 défaites (111,7 points marqués par match, 11-6 à l'extérieur). Milwaukee Bucks a 5 victoires et 30 défaites (108,6 marqués, 119,8 encaissés), sur une série de 12 défaites et 4-13 à domicile.
+Les bookmakers font de Philadelphie un favori de 11,5 points.
+Mon choix : Victoire de Philadelphia 76ers. Option plus grosse cote : Philadelphia 76ers handicap -5,5.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
