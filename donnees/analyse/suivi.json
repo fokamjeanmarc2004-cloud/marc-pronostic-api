@@ -721,7 +721,7 @@
    "sp": "basket"
   }
  ],
- "dernier_passage": "2027-01-01T04:30Z",
+ "dernier_passage": "2027-01-01T11:31Z",
  "paris": [
   {
    "chemin": null,
@@ -929,6 +929,37 @@
    "source": "espn",
    "sport": "basket",
    "utc": "2027-01-02T02:30Z"
+  },
+  {
+   "chemin": "basketball/nba",
+   "comp": "NBA",
+   "cote": 1.31,
+   "douala": "2027-01-02 01:30",
+   "e1": "Toronto Raptors",
+   "e2": "LA Clippers",
+   "id": "401910237",
+   "journee": "2027-01-01",
+   "lg": [
+    {
+     "i": "28",
+     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+    },
+    {
+     "i": "12",
+     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+    }
+   ],
+   "libelle": "Victoire de Toronto Raptors",
+   "libelle_en": "Toronto Raptors to win",
+   "ligne": 217.5,
+   "match": "Toronto Raptors – LA Clippers",
+   "p": 0.724,
+   "pari": "1",
+   "prepare_a": "2027-01-01 12:31",
+   "slug_ligue": "nba",
+   "source": "espn",
+   "sport": "basket",
+   "utc": "2027-01-02T00:30Z"
   }
  ]
 }

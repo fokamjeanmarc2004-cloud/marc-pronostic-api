@@ -13668,3 +13668,34 @@ Raisonnement : Boston Celtics a un meilleur bilan (26-8 contre 9-25) et un meill
 Principal risque : Un écart attendu de seulement 5,8 points : un soir d'adresse de l'adversaire suffit ; Boston Celtics a joué la veille.
 Sources : ESPN (calendrier, résultats de la saison, cotes Draft Kings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2027-01-02 01:30
+competition: NBA
+sport: basket
+equipe1: Toronto Raptors
+equipe2: LA Clippers
+pronostic: Victoire de Toronto Raptors
+pronostic_en: Toronto Raptors to win
+pronostic_es: Gana Toronto Raptors
+pronostic_ar: فوز Toronto Raptors
+cote: 1.31
+bookmaker: 1xbet
+proba: 71-29
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Start Saturday 2 January at 01:30 in Douala and Lagos, 00:30 in Accra and Dakar. NBA.
+Toronto Raptors: won 14, lost 19 of 33 competitive games this season, 110.42 scored and 110.94 conceded per game. Last five: L-L-L-W-W.
+LA Clippers: won 6, lost 27 of 33 competitive games this season, 109.09 scored and 116.82 conceded per game. Last five: W-L-L-L-L.
+Analysis pick: Toronto Raptors to win. Estimated probability 72%. Recorded odds: 1.31 (Draft Kings via ESPN).
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Début du match samedi 2 janvier à 1 h 30 (heure de Douala), nuit du 1 au 2. NBA.
+Toronto Raptors : 14 victoires et 19 défaites, 110,4 points marqués et 110,9 encaissés par match. À domicile : 9 victoires en 17 matchs. Sur ses 10 derniers matchs : 4 victoires, 103,6 points marqués et 108,9 encaissés en moyenne. Cinq derniers : D 102-109 chez Washington Wizards (23/12), D 104-141 chez Memphis Grizzlies (24/12), D 84-94 chez Orlando Magic (27/12), V 108-95 contre New Orleans Pelicans (29/12), V 113-100 contre Washington Wizards (31/12).
+LA Clippers : 6 victoires et 27 défaites, 109,1 points marqués et 116,8 encaissés par match. À l'extérieur : 1 victoire en 17 matchs. Sur ses 10 derniers matchs : 1 victoire, 108,2 points marqués et 120,0 encaissés en moyenne. Cinq derniers : V 114-109 contre Golden State Warriors (24/12), D 100-122 contre Memphis Grizzlies (27/12), D 117-119 contre Philadelphia 76ers (28/12), D 118-120 chez Indiana Pacers (30/12), D 123-135 chez Cleveland Cavaliers (31/12).
+Score attendu par le modèle : 114-107 (écart 6,7 points pour Toronto Raptors, total 221 points).
+Cotes relevées (Draft Kings, via ESPN) : Toronto Raptors 1,31, LA Clippers 3,62, plus de 217,5 : 1,91, moins : 1,91.
+Marchés comparés : Victoire de Toronto Raptors 72 % ; Plus de 217,5 points dans le match 54 % (constaté sur les 10 derniers matchs : 50 %) ; Moins de 217,5 points dans le match 46 % (constaté sur les 10 derniers matchs : 50 %).
+Choix de l'analyse : Victoire de Toronto Raptors. Probabilité estimée 72 %, confiance intermédiaire. Cote relevée : 1,31.
+Raisonnement : Toronto Raptors a un meilleur bilan (14-19 contre 6-27) et un meilleur écart moyen (-0,5 points par match contre -7,7), avec l'avantage du terrain.
+Principal risque : Un relâchement de Toronto Raptors, qui a perdu 6 de ses 10 derniers matchs ; 3 joueurs annoncés absents côté Toronto Raptors (liste ESPN du jour).
+Sources : ESPN (calendrier, résultats de la saison, cotes Draft Kings). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
