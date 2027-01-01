@@ -1,14 +1,14 @@
-# Analyse automatique — passage du 2027-01-01 15:30 (heure de Douala)
+# Analyse automatique — passage du 2027-01-01 20:31 (heure de Douala)
 
-Journée étudiée : du 2027-01-01 06:00 au 2027-01-02 06:00. Prochaine annonce du bot : 16:00. Durée : 19 s.
+Journée étudiée : du 2027-01-01 06:00 au 2027-01-02 06:00. Prochaine annonce du bot : 21:00. Durée : 6 s.
 
 | Sport | Matchs trouvés | Étudiés | Nouveaux paris | Analyses sans pari | Déjà sur le site | Diagnostic |
 |---|---|---|---|---|---|---|
-| Football | 90 | 5 | 0 | 5 | 1 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
+| Football | 90 | 0 | 0 | 0 | 0 | AUCUNE RENCONTRE À ÉTUDIER : matchs déjà commencés, reportés ou hors périmètre. |
 | Basket | 64 | 2 | 0 | 2 | 2 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
-| Hockey sur glace | 5 | 5 | 0 | 5 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
+| Hockey sur glace | 5 | 3 | 0 | 3 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
 
-Lectures : {'s365': 13, 'espn': 33} ; échecs : aucun.
+Lectures : {'s365': 8, 'espn': 23} ; échecs : aucun.
 
 ## Nouveaux paris publiés sur le site
 
@@ -16,7 +16,10 @@ Aucun à ce passage.
 
 ## Résultats validés à ce passage
 
-- 🏀 Tianjin Gold Lions – Sichuan Blue Whales 89-84 : Victoire de Tianjin Gold Lions → gagne
+- ⚽ Muaither – Mesaimeer SC 1-4 : Plus de 1,5 but dans le match → gagne
+- ⚽ Southampton – Cardiff City 2-1 : Plus de 1,5 but dans le match → gagne
+- ⚽ Al Ahly SC – Petrojet 0-0 : Al Ahly SC ou match nul → gagne (score à la fin du temps réglementaire)
+- ⚽ Bristol City – West Ham United 1-2 : West Ham United ou match nul → gagne
 
 ## Football : matchs reportés ou annulés (écartés)
 
@@ -26,12 +29,8 @@ Aucun à ce passage.
 
 ## Paris en attente de résultat
 
-- 2027-01-01 14:15 · Muaither – Mesaimeer SC : Plus de 1,5 but dans le match
-- 2027-01-01 16:00 · Southampton – Cardiff City : Plus de 1,5 but dans le match
-- 2027-01-01 16:00 · Al Ahly SC – Petrojet : Al Ahly SC ou match nul
 - 2027-01-02 05:00 · Wellington Phoenix – Newcastle Jets : Plus de 1,5 but dans le match
-- 2027-01-01 16:00 · Bristol City – West Ham United : West Ham United ou match nul
 - 2027-01-02 03:30 · Utah Jazz – Boston Celtics : Victoire de Boston Celtics
 - 2027-01-02 01:30 · Toronto Raptors – LA Clippers : Victoire de Toronto Raptors
 
-Bilan des paris automatiques validés depuis la mise en service : 54 gagné(s), 7 perdu(s) sur 61.
+Bilan des paris automatiques validés depuis la mise en service : 58 gagné(s), 7 perdu(s) sur 65.

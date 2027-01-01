@@ -731,95 +731,58 @@
    "res": "gagne",
    "sc": "89-84",
    "sp": "basket"
-  }
- ],
- "dernier_passage": "2027-01-01T14:30Z",
- "paris": [
+  },
   {
-   "chemin": null,
    "comp": "Amir Cup - Qualifications (Qatar)",
    "cote": null,
-   "douala": "2027-01-01 14:15",
-   "e1": "Muaither",
-   "e2": "Mesaimeer SC",
-   "id": "s4925794",
-   "journee": "2027-01-01",
-   "lg": [
-    null,
-    null
-   ],
-   "libelle": "Plus de 1,5 but dans le match",
-   "libelle_en": "Over 1.5 goals",
-   "ligne": null,
-   "match": "Muaither – Mesaimeer SC",
+   "j": "2027-01-01",
+   "m": "Muaither – Mesaimeer SC",
    "p": 0.891,
+   "par": "moteur",
    "pari": "O15",
-   "prepare_a": "2027-01-01 05:30",
-   "slug_ligue": null,
-   "source": "s365",
-   "sport": "foot",
-   "utc": "2027-01-01T13:15Z"
+   "res": "gagne",
+   "sc": "1-4",
+   "sp": "foot"
   },
   {
-   "chemin": "soccer/all",
    "comp": "Championship",
    "cote": null,
-   "douala": "2027-01-01 16:00",
-   "e1": "Southampton",
-   "e2": "Cardiff City",
-   "id": "401879658",
-   "journee": "2027-01-01",
-   "lg": [
-    {
-     "i": "376",
-     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png"
-    },
-    {
-     "i": "347",
-     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png"
-    }
-   ],
-   "libelle": "Plus de 1,5 but dans le match",
-   "libelle_en": "Over 1.5 goals",
-   "ligne": null,
-   "match": "Southampton – Cardiff City",
+   "j": "2027-01-01",
+   "m": "Southampton – Cardiff City",
    "p": 0.868,
+   "par": "moteur",
    "pari": "O15",
-   "prepare_a": "2027-01-01 05:30",
-   "slug_ligue": "eng.2",
-   "source": "espn",
-   "sport": "foot",
-   "utc": "2027-01-01T15:00Z"
+   "res": "gagne",
+   "sc": "2-1",
+   "sp": "foot"
   },
   {
-   "chemin": null,
    "comp": "Egypt Cup (Égypte)",
    "cote": null,
-   "douala": "2027-01-01 16:00",
-   "e1": "Al Ahly SC",
-   "e2": "Petrojet",
-   "id": "s4911802",
-   "journee": "2027-01-01",
-   "lg": [
-    {
-     "f": "egy-al-ahly-sc"
-    },
-    {
-     "f": "egy-petrojet"
-    }
-   ],
-   "libelle": "Al Ahly SC ou match nul",
-   "libelle_en": "Al Ahly SC or draw",
-   "ligne": null,
-   "match": "Al Ahly SC – Petrojet",
+   "j": "2027-01-01",
+   "m": "Al Ahly SC – Petrojet",
    "p": 0.883,
+   "par": "moteur",
    "pari": "1X",
-   "prepare_a": "2027-01-01 05:30",
-   "slug_ligue": null,
-   "source": "s365",
-   "sport": "foot",
-   "utc": "2027-01-01T15:00Z"
+   "res": "gagne",
+   "sc": "0-0",
+   "sp": "foot"
   },
+  {
+   "comp": "Championship",
+   "cote": null,
+   "j": "2027-01-01",
+   "m": "Bristol City – West Ham United",
+   "p": 0.832,
+   "par": "moteur",
+   "pari": "X2",
+   "res": "gagne",
+   "sc": "1-2",
+   "sp": "foot"
+  }
+ ],
+ "dernier_passage": "2027-01-01T19:31Z",
+ "paris": [
   {
    "chemin": "soccer/all",
    "comp": "A-League",
@@ -850,37 +813,6 @@
    "source": "espn",
    "sport": "foot",
    "utc": "2027-01-02T04:00Z"
-  },
-  {
-   "chemin": "soccer/all",
-   "comp": "Championship",
-   "cote": null,
-   "douala": "2027-01-01 16:00",
-   "e1": "Bristol City",
-   "e2": "West Ham United",
-   "id": "401879664",
-   "journee": "2027-01-01",
-   "lg": [
-    {
-     "i": "333",
-     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png"
-    },
-    {
-     "i": "371",
-     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png"
-    }
-   ],
-   "libelle": "West Ham United ou match nul",
-   "libelle_en": "West Ham United or draw",
-   "ligne": null,
-   "match": "Bristol City – West Ham United",
-   "p": 0.832,
-   "pari": "X2",
-   "prepare_a": "2027-01-01 05:30",
-   "slug_ligue": "eng.2",
-   "source": "espn",
-   "sport": "foot",
-   "utc": "2027-01-01T15:00Z"
   },
   {
    "chemin": "basketball/nba",
