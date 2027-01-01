@@ -13416,10 +13416,13 @@ pronostic_en: San Antonio Spurs to win
 pronostic_es: Gana San Antonio Spurs
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 22-78
 score: 104-116
 analyse_en: Tip-off Thursday 31 December: 19:00 in Douala and Lagos, 18:00 in Accra and Dakar (1:00 PM in Charlotte). San Antonio are 29-6 with 16-2 away, 115.6 points scored against 104.9 conceded (+10.7 per game) and a 6-game winning streak. Charlotte are 14-18 with 9-9 at home, 105.7 scored against 108.1 conceded (-2.4 per game). ESPN makes San Antonio 8.5-point favourites. My pick: San Antonio Spurs to win. Bigger odds: San Antonio to win by 5 points or more. Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Charlotte Hornets 93-115 San Antonio Spurs. Prediction won ✅: San Antonio Spurs to win.
 analyse: Début du match jeudi 31 décembre : 19 h 00 à Douala et Lagos, 18 h 00 à Accra et Dakar (13 h 00 à Charlotte). San Antonio a un bilan de 29 victoires et 6 défaites, dont 16-2 à l'extérieur, avec 115,6 points marqués et 104,9 encaissés (+10,7 par match), sur une série de 6 victoires. Charlotte est à 14-18, avec 9-9 à domicile, 105,7 points marqués et 108,1 encaissés (-2,4 par match). ESPN fait de San Antonio le favori avec 8,5 points d'écart. Mon choix : victoire de San Antonio Spurs. Option plus grosse cote : San Antonio gagne avec 5 points d'écart ou plus. La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Charlotte Hornets 93-115 San Antonio Spurs. Pronostic gagné ✅ : Victoire de San Antonio Spurs.
 ---
 date: 2026-12-31 21:00
 competition: NBA
@@ -13446,10 +13449,13 @@ pronostic_en: Los Angeles Lakers to win
 pronostic_es: Gana Los Angeles Lakers
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 18-82
 score: 106-120
 analyse_en: Tip-off Friday 1 January: 02:00 in Douala and Lagos on the night of 31 December to 1 January, 01:00 in Accra and Dakar (7:00 PM in New Orleans). The Lakers are 25-8 with 13-3 away, 116.9 points scored against 112.4 conceded (+4.5 per game). New Orleans are 8-27 with 4-15 at home, 111.3 scored against 118.1 conceded (-6.8 per game) and 9 losses in a row. ESPN makes the Lakers 12.5-point favourites. My pick: Los Angeles Lakers to win. Bigger odds: Lakers to win by 8 points or more. Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: New Orleans Pelicans 111-116 Los Angeles Lakers. Prediction won ✅: Los Angeles Lakers to win.
 analyse: Début du match vendredi 1er janvier : 2 h 00 à Douala et Lagos dans la nuit du 31 décembre au 1er janvier, 1 h 00 à Accra et Dakar (19 h 00 à La Nouvelle-Orléans). Les Lakers ont un bilan de 25 victoires et 8 défaites, dont 13-3 à l'extérieur, avec 116,9 points marqués et 112,4 encaissés (+4,5 par match). La Nouvelle-Orléans est à 8-27, avec 4-15 à domicile, 111,3 points marqués et 118,1 encaissés (-6,8 par match), sur 9 défaites de suite. ESPN fait des Lakers le favori avec 12,5 points d'écart. Mon choix : victoire de Los Angeles Lakers. Option plus grosse cote : les Lakers gagnent avec 8 points d'écart ou plus. La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : New Orleans Pelicans 111-116 Los Angeles Lakers. Pronostic gagné ✅ : Victoire de Los Angeles Lakers.
 ---
 date: 2027-01-01 14:15
 competition: Amir Cup - Qualifications (Qatar)
