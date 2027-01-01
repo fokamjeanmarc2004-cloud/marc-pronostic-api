@@ -719,9 +719,21 @@
    "res": "gagne",
    "sc": "128-111",
    "sp": "basket"
+  },
+  {
+   "comp": "CBA (Chine)",
+   "cote": null,
+   "j": "2027-01-01",
+   "m": "Tianjin Gold Lions – Sichuan Blue Whales",
+   "p": 0.738,
+   "par": "moteur",
+   "pari": "1",
+   "res": "gagne",
+   "sc": "89-84",
+   "sp": "basket"
   }
  ],
- "dernier_passage": "2027-01-01T13:04Z",
+ "dernier_passage": "2027-01-01T14:30Z",
  "paris": [
   {
    "chemin": null,
@@ -869,35 +881,6 @@
    "source": "espn",
    "sport": "foot",
    "utc": "2027-01-01T15:00Z"
-  },
-  {
-   "chemin": null,
-   "comp": "CBA (Chine)",
-   "cote": null,
-   "douala": "2027-01-01 12:35",
-   "e1": "Tianjin Gold Lions",
-   "e2": "Sichuan Blue Whales",
-   "id": "s4863474",
-   "journee": "2027-01-01",
-   "lg": [
-    {
-     "f": "cba-tianjin-gold-lions"
-    },
-    {
-     "f": "cba-sichuan-blue-whales"
-    }
-   ],
-   "libelle": "Victoire de Tianjin Gold Lions",
-   "libelle_en": "Tianjin Gold Lions to win",
-   "ligne": null,
-   "match": "Tianjin Gold Lions – Sichuan Blue Whales",
-   "p": 0.738,
-   "pari": "1",
-   "prepare_a": "2027-01-01 05:30",
-   "slug_ligue": null,
-   "source": "s365",
-   "sport": "basket",
-   "utc": "2027-01-01T11:35Z"
   },
   {
    "chemin": "basketball/nba",

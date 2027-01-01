@@ -13621,6 +13621,7 @@ pronostic_es: Gana Tianjin Gold Lions
 pronostic_ar: فوز Tianjin Gold Lions
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 74-26
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Friday 1 January at 12:35 in Douala and Lagos, 11:35 in Accra and Dakar. CBA (Chine).
@@ -13628,6 +13629,7 @@ Tianjin Gold Lions: won 6, lost 14 of 20 competitive games this season, 94.80 sc
 Sichuan Blue Whales: won 4, lost 16 of 20 competitive games this season, 79.70 scored and 95.15 conceded per game. Last five: L-L-W-L-W.
 Analysis pick: Tianjin Gold Lions to win. Estimated probability 74%. No odds supplied by the source for this bet.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Tianjin Gold Lions 89-84 Sichuan Blue Whales. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match vendredi 1er janvier à 12 h 35 (heure de Douala). CBA (Chine).
 Tianjin Gold Lions : 6 victoires et 14 défaites, 94,8 points marqués et 97,8 encaissés par match. À domicile : 5 victoires en 10 matchs. Sur ses 10 derniers matchs : 3 victoires, 98,7 points marqués et 101,8 encaissés en moyenne. Cinq derniers : D 87-93 contre Jilin Northeast Tigers (20/12), D 94-101 contre Shenzhen Leopards (23/12), D 103-109 chez Liaoning Flying Leopards (25/12), V 106-97 contre Jilin Northeast Tigers (28/12), D 97-102 chez Nanjing Monkey King (30/12).
@@ -13640,6 +13642,7 @@ Raisonnement : Tianjin Gold Lions a un meilleur bilan (6-14 contre 4-16) et un m
 Principal risque : Un relâchement de Tianjin Gold Lions, qui a perdu 7 de ses 10 derniers matchs.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Tianjin Gold Lions 89-84 Sichuan Blue Whales. Pronostic gagné ✅.
 ---
 date: 2027-01-02 03:30
 competition: NBA
