@@ -1,22 +1,27 @@
-# Analyse automatique — passage du 2027-01-01 12:31 (heure de Douala)
+# Analyse automatique — passage du 2027-01-01 14:04 (heure de Douala)
 
-Journée étudiée : du 2027-01-01 06:00 au 2027-01-02 06:00. Prochaine annonce du bot : 13:00. Durée : 27 s.
+Journée étudiée : du 2027-01-01 06:00 au 2027-01-02 06:00. Prochaine annonce du bot : 16:00. Durée : 18 s.
 
 | Sport | Matchs trouvés | Étudiés | Nouveaux paris | Analyses sans pari | Déjà sur le site | Diagnostic |
 |---|---|---|---|---|---|---|
-| Football | 90 | 40 | 0 | 40 | 1 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
-| Basket | 64 | 5 | 1 | 4 | 0 | SÉLECTION : 1 pari(s) conseillé(s). |
+| Football | 90 | 5 | 0 | 5 | 1 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
+| Basket | 64 | 2 | 0 | 2 | 2 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
 | Hockey sur glace | 5 | 5 | 0 | 5 | 0 | AUCUNE SÉLECTION : des matchs ont été étudiés, aucun pari n'atteint le seuil. |
 
-Lectures : {'espn': 132, 's365': 22} ; échecs : aucun.
+Lectures : {'espn': 33, 's365': 12} ; échecs : aucun.
 
 ## Nouveaux paris publiés sur le site
 
-- 2027-01-02 01:30 · Toronto Raptors – LA Clippers (NBA) : Victoire de Toronto Raptors — 72 %, cote 1.31
+Aucun à ce passage.
 
 ## Résultats validés à ce passage
 
 Aucun.
+
+## Football : matchs reportés ou annulés (écartés)
+
+- Swindon Town – Crawley Town (English League Two) : reporté
+- Hay Al Wadi – Ahli Khartoum (Premier League (Soudan)) : reporté
 
 ## Paris en attente de résultat
 
