@@ -55,6 +55,14 @@
    "f": "cba-beijing-ducks"
   }
  ],
+ "basket|Tianjin Gold Lions|Sichuan Blue Whales|2027-01-01": [
+  {
+   "f": "cba-tianjin-gold-lions"
+  },
+  {
+   "f": "cba-sichuan-blue-whales"
+  }
+ ],
  "basket|Unicaja Málaga|Monbus Obradoiro|2026-12-30": [
   {
    "f": "bcl-unicaja-malaga"
@@ -101,6 +109,14 @@
   {
    "i": "817",
    "u": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png"
+  }
+ ],
+ "foot|Al Ahly SC|Petrojet|2027-01-01": [
+  {
+   "f": "egy-al-ahly-sc"
+  },
+  {
+   "f": "egy-petrojet"
   }
  ],
  "foot|Al Ain|Ajman Club|2026-12-29": [

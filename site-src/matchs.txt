@@ -13361,6 +13361,7 @@ pronostic_es: Gana Atlanta Hawks
 pronostic_ar: فوز Atlanta Hawks
 cote: 1.25
 bookmaker: 1xbet
+resultat: gagne
 proba: 75-25
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Thursday 31 December at 21:00 in Douala and Lagos, 20:00 in Accra and Dakar. NBA.
@@ -13368,6 +13369,7 @@ Atlanta Hawks: won 19, lost 13 of 32 competitive games this season, 113.38 score
 Milwaukee Bucks: won 5, lost 29 of 34 competitive games this season, 108.53 scored and 119.56 conceded per game. Last five: L-L-L-L-L.
 Analysis pick: Atlanta Hawks to win. Estimated probability 76%. Recorded odds: 1.25 (DraftKings via ESPN).
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Atlanta Hawks 128-111 Milwaukee Bucks. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match jeudi 31 décembre à 21 h 00 (heure de Douala). NBA.
 Atlanta Hawks : 19 victoires et 13 défaites, 113,4 points marqués et 112,1 encaissés par match. À domicile : 9 victoires en 16 matchs. Sur ses 10 derniers matchs : 5 victoires, 109,9 points marqués et 113,1 encaissés en moyenne. Cinq derniers : D 110-120 contre Oklahoma City Thunder (21/12), V 129-102 contre Detroit Pistons (24/12), D 107-111 contre Charlotte Hornets (26/12), D 96-132 chez San Antonio Spurs (28/12), V 112-111 contre Chicago Bulls (30/12).
@@ -13380,6 +13382,7 @@ Raisonnement : Atlanta Hawks a un meilleur bilan (19-13 contre 5-29) et un meill
 Principal risque : Un relâchement de Atlanta Hawks, qui a perdu 5 de ses 10 derniers matchs ; Atlanta Hawks a joué la veille ; 5 joueurs annoncés absents côté Atlanta Hawks (liste ESPN du jour).
 Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Atlanta Hawks 128-111 Milwaukee Bucks. Pronostic gagné ✅.
 ---
 date: 2027-01-01 21:00
 competition: Premier League
@@ -13447,3 +13450,215 @@ proba: 18-82
 score: 106-120
 analyse_en: Tip-off Friday 1 January: 02:00 in Douala and Lagos on the night of 31 December to 1 January, 01:00 in Accra and Dakar (7:00 PM in New Orleans). The Lakers are 25-8 with 13-3 away, 116.9 points scored against 112.4 conceded (+4.5 per game). New Orleans are 8-27 with 4-15 at home, 111.3 scored against 118.1 conceded (-6.8 per game) and 9 losses in a row. ESPN makes the Lakers 12.5-point favourites. My pick: Los Angeles Lakers to win. Bigger odds: Lakers to win by 8 points or more. Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
 analyse: Début du match vendredi 1er janvier : 2 h 00 à Douala et Lagos dans la nuit du 31 décembre au 1er janvier, 1 h 00 à Accra et Dakar (19 h 00 à La Nouvelle-Orléans). Les Lakers ont un bilan de 25 victoires et 8 défaites, dont 13-3 à l'extérieur, avec 116,9 points marqués et 112,4 encaissés (+4,5 par match). La Nouvelle-Orléans est à 8-27, avec 4-15 à domicile, 111,3 points marqués et 118,1 encaissés (-6,8 par match), sur 9 défaites de suite. ESPN fait des Lakers le favori avec 12,5 points d'écart. Mon choix : victoire de Los Angeles Lakers. Option plus grosse cote : les Lakers gagnent avec 8 points d'écart ou plus. La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2027-01-01 14:15
+competition: Amir Cup - Qualifications (Qatar)
+equipe1: Muaither
+equipe2: Mesaimeer SC
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+pronostic_ar: أكثر من 1.5 هدف
+cote:
+bookmaker: 1xbet
+proba: 66-17-17
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Kick-off Friday 1 January at 14:15 in Douala and Lagos, 13:15 in Accra and Dakar. Amir Cup - Qualifications (Qatar).
+Muaither: won 13, lost 7, drew 6 of 26 competitive games this season, 2.42 scored and 1.50 conceded per game. Last five: D-W-L-W-W.
+Mesaimeer SC: won 4, lost 16, drew 3 of 23 competitive games this season, 1.17 scored and 1.74 conceded per game. Last five: L-L-L-L-D.
+Analysis pick: Over 1.5 goals. Estimated probability 89%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Coup d’envoi vendredi 1er janvier à 14 h 15 (heure de Douala). Amir Cup - Qualifications (Qatar).
+Muaither : 13 victoires, 6 nuls, 7 défaites en 26 matchs officiels cette saison, 2,42 buts marqués et 1,50 encaissés par match en moyenne. À domicile : 6 victoires en 13 matchs. Sur ses 10 derniers matchs : 9 avec 2 buts ou plus, 6 où les deux équipes ont marqué, 2 sans marquer. Cinq derniers : N 3-3 contre Al Waab (26/11), V 4-2 chez Al Khor (01/12), D 0-2 contre Markhiya SC (12/12), V 10-0 contre Qatar SC (20/12), V 4-1 chez Al Sailiya (27/12).
+Mesaimeer SC : 4 victoires, 3 nuls, 16 défaites en 23 matchs officiels cette saison, 1,17 buts marqués et 1,74 encaissés par match en moyenne. À l'extérieur : 0 victoire en 11 matchs. Sur ses 10 derniers matchs : 7 avec 2 buts ou plus, 6 où les deux équipes ont marqué, 3 sans marquer. Cinq derniers : D 0-1 contre Qatar U23 (26/11), D 1-2 chez Markhiya SC (02/12), D 0-1 contre Al Khor (11/12), D 2-3 contre Al Arabi Doha (21/12), N 2-2 chez Shahaniya SC (28/12).
+Buts attendus par le modèle : 2,56 pour Muaither, 1,23 pour Mesaimeer SC. Probabilités : 66 % Muaither, 17 % nul, 16 % Mesaimeer SC.
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Plus de 1,5 but dans le match 89 % (constaté sur les 10 derniers matchs : 80 %) ; Plus de 2,5 buts dans le match 73 % (constaté sur les 10 derniers matchs : 65 %) ; Muaither ou match nul 84 %.
+Choix de l'analyse : Plus de 1,5 but dans le match. Probabilité estimée 89 %, confiance élevée. Cote non fournie par la source pour ce pari. Le pari porte sur le temps réglementaire (90 minutes et arrêts de jeu), sans prolongation ni tirs au but.
+Raisonnement : les deux équipes pèsent ensemble 3,78 buts attendus, et 16 de leurs 20 derniers matchs ont eu au moins 2 buts. Il suffit de 2 buts, peu importe qui marque.
+Principal risque : Un match fermé : 4 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
+Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2027-01-01 16:00
+competition: Championship
+equipe1: Southampton
+equipe2: Cardiff City
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+pronostic_ar: أكثر من 1.5 هدف
+cote:
+bookmaker: 1xbet
+proba: 41-22-37
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Kick-off Friday 1 January at 16:00 in Douala and Lagos, 15:00 in Accra and Dakar. Championship.
+Southampton: won 12, lost 8, drew 6 of 26 competitive games this season, 1.69 scored and 1.38 conceded per game. Last five: D-L-W-L-L.
+Cardiff City: won 9, lost 10, drew 7 of 26 competitive games this season, 1.85 scored and 1.88 conceded per game. Last five: D-W-W-L-W.
+Analysis pick: Over 1.5 goals. Estimated probability 87%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Coup d’envoi vendredi 1er janvier à 16 h 00 (heure de Douala). Championship.
+Southampton : 12 victoires, 6 nuls, 8 défaites en 26 matchs officiels cette saison, 1,69 buts marqués et 1,38 encaissés par match en moyenne. À domicile : 9 victoires en 13 matchs. Sur ses 10 derniers matchs : 9 avec 2 buts ou plus, 6 où les deux équipes ont marqué, 2 sans marquer. Cinq derniers : N 1-1 contre Burnley (09/12), D 1-4 chez Cardiff City (12/12), V 3-2 contre Blackburn Rovers (19/12), D 1-2 chez Charlton Athletic (26/12), D 0-3 contre West Ham United (29/12).
+Cardiff City : 9 victoires, 7 nuls, 10 défaites en 26 matchs officiels cette saison, 1,85 buts marqués et 1,88 encaissés par match en moyenne. À l'extérieur : 2 victoires en 12 matchs. Sur ses 10 derniers matchs : 9 avec 2 buts ou plus, 7 où les deux équipes ont marqué, 3 sans marquer. Cinq derniers : N 1-1 chez West Bromwich Albion (08/12), V 4-1 contre Southampton (12/12), V 4-1 chez Bristol City (19/12), D 0-1 contre Millwall (26/12), V 4-3 chez Birmingham City (29/12).
+Buts attendus par le modèle : 1,82 pour Southampton, 1,72 pour Cardiff City. Probabilités : 41 % Southampton, 22 % nul, 37 % Cardiff City.
+Cotes relevées (DraftKings, via ESPN) : Southampton 2,00, nul 4,20, Cardiff City 3,25, plus de 3,5 : 1,77, moins : 2,00.
+Marchés comparés : Plus de 1,5 but dans le match 87 % (constaté sur les 10 derniers matchs : 90 %) ; Les deux équipes marquent 69 % (constaté sur les 10 derniers matchs : 65 %) ; Plus de 2,5 buts dans le match 69 % (constaté sur les 10 derniers matchs : 65 %).
+Choix de l'analyse : Plus de 1,5 but dans le match. Probabilité estimée 87 %, confiance élevée. Cote non fournie par la source pour ce pari. Le pari porte sur le temps réglementaire (90 minutes et arrêts de jeu), sans prolongation ni tirs au but.
+Raisonnement : les deux équipes pèsent ensemble 3,53 buts attendus, et 18 de leurs 20 derniers matchs ont eu au moins 2 buts. Il suffit de 2 buts, peu importe qui marque.
+Principal risque : Un match fermé : 2 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
+Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2027-01-01 16:00
+competition: Egypt Cup (Égypte)
+equipe1: Al Ahly SC
+equipe2: Petrojet
+pronostic: Al Ahly SC ou match nul
+pronostic_en: Al Ahly SC or draw
+pronostic_es: Al Ahly SC o empate
+pronostic_ar: Al Ahly SC أو تعادل
+cote:
+bookmaker: 1xbet
+proba: 69-19-12
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Kick-off Friday 1 January at 16:00 in Douala and Lagos, 15:00 in Accra and Dakar. Egypt Cup (Égypte).
+Al Ahly SC: won 17, lost 2, drew 3 of 22 competitive games this season, 2.32 scored and 0.73 conceded per game. Last five: W-W-W-D-W.
+Petrojet: won 3, lost 8, drew 5 of 16 competitive games this season, 0.94 scored and 1.56 conceded per game. Last five: L-L-L-L-D.
+Analysis pick: Al Ahly SC or draw. Estimated probability 88%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Coup d’envoi vendredi 1er janvier à 16 h 00 (heure de Douala). Egypt Cup (Égypte).
+Al Ahly SC : 17 victoires, 3 nuls, 2 défaites en 22 matchs officiels cette saison, 2,32 buts marqués et 0,73 encaissés par match en moyenne. À domicile : 10 victoires en 12 matchs. Sur ses 10 derniers matchs : 9 avec 2 buts ou plus, 4 où les deux équipes ont marqué, 1 sans marquer. Cinq derniers : V 2-1 chez Ghazl El-Mehalla (10/12), V 4-1 contre Petrol Asyut (14/12), V 3-1 contre Raja Casablanca (20/12), N 2-2 chez Ceramica Cleopatra (24/12), V 3-0 contre Al Ittehad (28/12).
+Petrojet : 3 victoires, 5 nuls, 8 défaites en 16 matchs officiels cette saison, 0,94 buts marqués et 1,56 encaissés par match en moyenne. À l'extérieur : 1 victoire en 8 matchs. Sur ses 10 derniers matchs : 7 avec 2 buts ou plus, 2 où les deux équipes ont marqué, 7 sans marquer. Cinq derniers : D 0-2 contre Abo Qir Semad (02/12), D 0-2 contre Pyramids (10/12), D 2-5 chez Zed FC (14/12), D 0-1 contre Modern Sport FC (24/12), N 0-0 chez El Qanah FC (28/12).
+Buts attendus par le modèle : 2,12 pour Al Ahly SC, 0,73 pour Petrojet. Probabilités : 69 % Al Ahly SC, 19 % nul, 12 % Petrojet.
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Al Ahly SC ou match nul 88 % ; Victoire de Al Ahly SC 69 % ; Plus de 1,5 but dans le match 78 % (constaté sur les 10 derniers matchs : 80 %).
+Choix de l'analyse : Al Ahly SC ou match nul. Probabilité estimée 88 %, confiance élevée. Cote non fournie par la source pour ce pari. Le pari porte sur le temps réglementaire (90 minutes et arrêts de jeu), sans prolongation ni tirs au but.
+Raisonnement : Al Ahly SC marque 2,32 buts par match et en encaisse 0,73, et le modèle comme les cotes le placent devant à domicile ; le nul en plus couvre deux résultats sur trois.
+Principal risque : Une victoire de Petrojet, estimée à 12 %.
+Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2027-01-02 05:00
+competition: A-League
+equipe1: Wellington Phoenix
+equipe2: Newcastle Jets
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+pronostic_ar: أكثر من 1.5 هدف
+cote:
+bookmaker: 1xbet
+proba: 59-20-21
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Kick-off Saturday 2 January at 05:00 in Douala and Lagos, 04:00 in Accra and Dakar. A-League.
+Wellington Phoenix: won 6, lost 2, drew 1 of 9 competitive games this season, 2.11 scored and 1.00 conceded per game. Last five: L-W-W-L-W.
+Newcastle Jets: won 0, lost 10, drew 3 of 13 competitive games this season, 1.15 scored and 2.85 conceded per game. Last five: L-L-L-D-L.
+Analysis pick: Over 1.5 goals. Estimated probability 85%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Coup d’envoi samedi 2 janvier à 5 h 00 (heure de Douala), nuit du 1 au 2. A-League.
+Wellington Phoenix : 6 victoires, 1 nul, 2 défaites en 9 matchs officiels cette saison, 2,11 buts marqués et 1,00 encaissés par match en moyenne. À domicile : 3 victoires en 5 matchs. Sur ses 9 derniers matchs : 8 avec 2 buts ou plus, 6 où les deux équipes ont marqué, 1 sans marquer. Cinq derniers : D 1-2 contre Macarthur FC (22/11), V 2-1 contre Adelaide United FC (06/12), V 6-1 chez Western Sydney Wanderers FC (13/12), D 1-3 contre Auckland FC (19/12), V 2-1 chez Melbourne Victory (29/12).
+Newcastle Jets : 0 victoire, 3 nuls, 10 défaites en 13 matchs officiels cette saison, 1,15 buts marqués et 2,85 encaissés par match en moyenne. À l'extérieur : 0 victoire en 8 matchs. Sur ses 10 derniers matchs : 9 avec 2 buts ou plus, 8 où les deux équipes ont marqué, 2 sans marquer. Cinq derniers : D 1-2 contre Kashiwa Reysol (24/11), D 0-1 chez Vissel Kobe (01/12), D 1-2 chez Melbourne Victory (12/12), N 1-1 chez Adelaide United FC (20/12), D 2-4 chez Western Sydney Wanderers FC (26/12).
+Buts attendus par le modèle : 2,18 pour Wellington Phoenix, 1,21 pour Newcastle Jets. Probabilités : 59 % Wellington Phoenix, 20 % nul, 20 % Newcastle Jets.
+Cotes relevées (DraftKings, via ESPN) : Wellington Phoenix 2,00, nul 4,10, Newcastle Jets 3,25, plus de 3,5 : 2,05, moins : 1,71.
+Marchés comparés : Plus de 1,5 but dans le match 85 % (constaté sur les 10 derniers matchs : 89 %) ; Wellington Phoenix ou match nul 75 % ; Plus de 2,5 buts dans le match 66 % (constaté sur les 10 derniers matchs : 74 %).
+Choix de l'analyse : Plus de 1,5 but dans le match. Probabilité estimée 85 %, confiance élevée. Cote non fournie par la source pour ce pari. Le pari porte sur le temps réglementaire (90 minutes et arrêts de jeu), sans prolongation ni tirs au but.
+Raisonnement : les deux équipes pèsent ensemble 3,39 buts attendus, et 17 de leurs 19 derniers matchs ont eu au moins 2 buts. Il suffit de 2 buts, peu importe qui marque.
+Principal risque : Un match fermé : 2 des 19 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
+Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2027-01-01 16:00
+competition: Championship
+equipe1: Bristol City
+equipe2: West Ham United
+pronostic: West Ham United ou match nul
+pronostic_en: West Ham United or draw
+pronostic_es: West Ham United o empate
+pronostic_ar: West Ham United أو تعادل
+cote:
+bookmaker: 1xbet
+proba: 14-20-66
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Kick-off Friday 1 January at 16:00 in Douala and Lagos, 15:00 in Accra and Dakar. Championship.
+Bristol City: won 5, lost 15, drew 5 of 25 competitive games this season, 0.84 scored and 1.84 conceded per game. Last five: L-L-L-D-L.
+West Ham United: won 12, lost 7, drew 8 of 27 competitive games this season, 2.11 scored and 1.26 conceded per game. Last five: L-W-W-D-W.
+Analysis pick: West Ham United or draw. Estimated probability 83%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Coup d’envoi vendredi 1er janvier à 16 h 00 (heure de Douala). Championship.
+Bristol City : 5 victoires, 5 nuls, 15 défaites en 25 matchs officiels cette saison, 0,84 buts marqués et 1,84 encaissés par match en moyenne. À domicile : 2 victoires en 13 matchs. Sur ses 10 derniers matchs : 9 avec 2 buts ou plus, 4 où les deux équipes ont marqué, 6 sans marquer. Cinq derniers : D 0-3 chez Derby County (09/12), D 0-2 chez West Ham United (12/12), D 1-4 contre Cardiff City (19/12), N 1-1 chez Queens Park Rangers (26/12), D 0-3 contre Stoke City (29/12).
+West Ham United : 12 victoires, 8 nuls, 7 défaites en 27 matchs officiels cette saison, 2,11 buts marqués et 1,26 encaissés par match en moyenne. À l'extérieur : 6 victoires en 13 matchs. Sur ses 10 derniers matchs : 8 avec 2 buts ou plus, 4 où les deux équipes ont marqué, 2 sans marquer. Cinq derniers : D 0-2 contre Middlesbrough (08/12), V 2-0 contre Bristol City (12/12), V 2-0 chez Birmingham City (19/12), N 1-1 contre Norwich City (26/12), V 3-0 chez Southampton (29/12).
+Buts attendus par le modèle : 0,86 pour Bristol City, 2,08 pour West Ham United. Probabilités : 14 % Bristol City, 20 % nul, 66 % West Ham United.
+Cotes relevées (DraftKings, via ESPN) : Bristol City 5,00, nul 4,10, West Ham United 1,67, plus de 2,5 : 1,83, moins : 1,91.
+Marchés comparés : West Ham United ou match nul 83 % ; Plus de 1,5 but dans le match 79 % (constaté sur les 10 derniers matchs : 85 %) ; Victoire de West Ham United 62 %.
+Choix de l'analyse : West Ham United ou match nul. Probabilité estimée 83 %, confiance élevée. Cote non fournie par la source pour ce pari. Le pari porte sur le temps réglementaire (90 minutes et arrêts de jeu), sans prolongation ni tirs au but.
+Raisonnement : West Ham United marque 2,11 buts par match et en encaisse 1,26, et le modèle comme les cotes le placent devant à l'extérieur ; le nul en plus couvre deux résultats sur trois.
+Principal risque : Une victoire de Bristol City, estimée à 14 %.
+Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2027-01-01 12:35
+competition: CBA (Chine)
+sport: basket
+equipe1: Tianjin Gold Lions
+equipe2: Sichuan Blue Whales
+pronostic: Victoire de Tianjin Gold Lions
+pronostic_en: Tianjin Gold Lions to win
+pronostic_es: Gana Tianjin Gold Lions
+pronostic_ar: فوز Tianjin Gold Lions
+cote:
+bookmaker: 1xbet
+proba: 74-26
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Start Friday 1 January at 12:35 in Douala and Lagos, 11:35 in Accra and Dakar. CBA (Chine).
+Tianjin Gold Lions: won 6, lost 14 of 20 competitive games this season, 94.80 scored and 97.80 conceded per game. Last five: L-L-L-W-L.
+Sichuan Blue Whales: won 4, lost 16 of 20 competitive games this season, 79.70 scored and 95.15 conceded per game. Last five: L-L-W-L-W.
+Analysis pick: Tianjin Gold Lions to win. Estimated probability 74%. No odds supplied by the source for this bet.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Début du match vendredi 1er janvier à 12 h 35 (heure de Douala). CBA (Chine).
+Tianjin Gold Lions : 6 victoires et 14 défaites, 94,8 points marqués et 97,8 encaissés par match. À domicile : 5 victoires en 10 matchs. Sur ses 10 derniers matchs : 3 victoires, 98,7 points marqués et 101,8 encaissés en moyenne. Cinq derniers : D 87-93 contre Jilin Northeast Tigers (20/12), D 94-101 contre Shenzhen Leopards (23/12), D 103-109 chez Liaoning Flying Leopards (25/12), V 106-97 contre Jilin Northeast Tigers (28/12), D 97-102 chez Nanjing Monkey King (30/12).
+Sichuan Blue Whales : 4 victoires et 16 défaites, 79,7 points marqués et 95,2 encaissés par match. À l'extérieur : 1 victoire en 10 matchs. Sur ses 10 derniers matchs : 2 victoires, 80,3 points marqués et 95,9 encaissés en moyenne. Cinq derniers : D 70-86 contre Guangdong Southern Tigers (21/12), D 91-120 chez Shanghai Sharks (23/12), V 97-82 contre Guangzhou Loong Lions (25/12), D 76-109 contre Beijing Ducks (28/12), V 104-103 contre Shandong Golden Stars (30/12).
+Score attendu par le modèle : 97-88 (écart 7,4 points pour Tianjin Gold Lions, total 186 points).
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Victoire de Tianjin Gold Lions 74 % ; Victoire de Sichuan Blue Whales 26 %.
+Choix de l'analyse : Victoire de Tianjin Gold Lions. Probabilité estimée 74 %, confiance intermédiaire. Cote non fournie par la source pour ce pari.
+Raisonnement : Tianjin Gold Lions a un meilleur bilan (6-14 contre 4-16) et un meilleur écart moyen (-3,0 points par match contre -15,5), avec l'avantage du terrain.
+Principal risque : Un relâchement de Tianjin Gold Lions, qui a perdu 7 de ses 10 derniers matchs.
+Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2027-01-02 03:30
+competition: NBA
+sport: basket
+equipe1: Utah Jazz
+equipe2: Boston Celtics
+pronostic: Victoire de Boston Celtics
+pronostic_en: Boston Celtics to win
+pronostic_es: Gana Boston Celtics
+pronostic_ar: فوز Boston Celtics
+cote: 1.32
+bookmaker: 1xbet
+proba: 31-69
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Start Saturday 2 January at 03:30 in Douala and Lagos, 02:30 in Accra and Dakar. NBA.
+Utah Jazz: won 9, lost 25 of 34 competitive games this season, 111.74 scored and 117.26 conceded per game. Last five: L-W-L-W-L.
+Boston Celtics: won 26, lost 8 of 34 competitive games this season, 114.18 scored and 103.65 conceded per game. Last five: W-W-W-W-W.
+Analysis pick: Boston Celtics to win. Estimated probability 71%. Recorded odds: 1.32 (Draft Kings via ESPN).
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Début du match samedi 2 janvier à 3 h 30 (heure de Douala), nuit du 1 au 2. NBA.
+Utah Jazz : 9 victoires et 25 défaites, 111,7 points marqués et 117,3 encaissés par match. À domicile : 3 victoires en 17 matchs. Sur ses 10 derniers matchs : 3 victoires, 117,2 points marqués et 123,3 encaissés en moyenne. Cinq derniers : D 115-119 chez Cleveland Cavaliers (21/12), V 127-114 chez New York Knicks (24/12), D 114-118 contre Indiana Pacers (26/12), V 122-117 chez Sacramento Kings (28/12), D 111-115 contre New York Knicks (31/12).
+Boston Celtics : 26 victoires et 8 défaites, 114,2 points marqués et 103,6 encaissés par match. À l'extérieur : 11 victoires en 17 matchs. Sur ses 10 derniers matchs : 10 victoires, 121,1 points marqués et 105,9 encaissés en moyenne. Cinq derniers : V 118-115 contre Detroit Pistons (21/12), V 107-104 contre Portland Trail Blazers (24/12), V 131-85 contre Miami Heat (25/12), V 134-120 contre Cleveland Cavaliers (29/12), V 115-100 chez Chicago Bulls (31/12).
+Score attendu par le modèle : 109-116 (écart 5,8 points pour Boston Celtics, total 225 points).
+Cotes relevées (Draft Kings, via ESPN) : Utah Jazz 3,49, Boston Celtics 1,32, plus de 224,5 : 1,91, moins : 1,91.
+Marchés comparés : Victoire de Boston Celtics 71 % ; Plus de 224,5 points dans le match 50 % (constaté sur les 10 derniers matchs : 75 %) ; Moins de 224,5 points dans le match 50 % (constaté sur les 10 derniers matchs : 25 %).
+Choix de l'analyse : Victoire de Boston Celtics. Probabilité estimée 71 %, confiance intermédiaire. Cote relevée : 1,32.
+Raisonnement : Boston Celtics a un meilleur bilan (26-8 contre 9-25) et un meilleur écart moyen (10,5 points par match contre -5,5), même à l'extérieur.
+Principal risque : Un écart attendu de seulement 5,8 points : un soir d'adresse de l'adversaire suffit ; Boston Celtics a joué la veille.
+Sources : ESPN (calendrier, résultats de la saison, cotes Draft Kings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.

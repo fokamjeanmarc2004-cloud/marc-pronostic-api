@@ -707,40 +707,228 @@
    "res": "gagne",
    "sc": "1-0",
    "sp": "foot"
+  },
+  {
+   "comp": "NBA",
+   "cote": 1.25,
+   "j": "2026-12-31",
+   "m": "Atlanta Hawks – Milwaukee Bucks",
+   "p": 0.763,
+   "par": "moteur",
+   "pari": "1",
+   "res": "gagne",
+   "sc": "128-111",
+   "sp": "basket"
   }
  ],
- "dernier_passage": "2026-12-31T21:00Z",
+ "dernier_passage": "2027-01-01T04:30Z",
  "paris": [
+  {
+   "chemin": null,
+   "comp": "Amir Cup - Qualifications (Qatar)",
+   "cote": null,
+   "douala": "2027-01-01 14:15",
+   "e1": "Muaither",
+   "e2": "Mesaimeer SC",
+   "id": "s4925794",
+   "journee": "2027-01-01",
+   "lg": [
+    null,
+    null
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Muaither – Mesaimeer SC",
+   "p": 0.891,
+   "pari": "O15",
+   "prepare_a": "2027-01-01 05:30",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "foot",
+   "utc": "2027-01-01T13:15Z"
+  },
+  {
+   "chemin": "soccer/all",
+   "comp": "Championship",
+   "cote": null,
+   "douala": "2027-01-01 16:00",
+   "e1": "Southampton",
+   "e2": "Cardiff City",
+   "id": "401879658",
+   "journee": "2027-01-01",
+   "lg": [
+    {
+     "i": "376",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png"
+    },
+    {
+     "i": "347",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Southampton – Cardiff City",
+   "p": 0.868,
+   "pari": "O15",
+   "prepare_a": "2027-01-01 05:30",
+   "slug_ligue": "eng.2",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2027-01-01T15:00Z"
+  },
+  {
+   "chemin": null,
+   "comp": "Egypt Cup (Égypte)",
+   "cote": null,
+   "douala": "2027-01-01 16:00",
+   "e1": "Al Ahly SC",
+   "e2": "Petrojet",
+   "id": "s4911802",
+   "journee": "2027-01-01",
+   "lg": [
+    {
+     "f": "egy-al-ahly-sc"
+    },
+    {
+     "f": "egy-petrojet"
+    }
+   ],
+   "libelle": "Al Ahly SC ou match nul",
+   "libelle_en": "Al Ahly SC or draw",
+   "ligne": null,
+   "match": "Al Ahly SC – Petrojet",
+   "p": 0.883,
+   "pari": "1X",
+   "prepare_a": "2027-01-01 05:30",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "foot",
+   "utc": "2027-01-01T15:00Z"
+  },
+  {
+   "chemin": "soccer/all",
+   "comp": "A-League",
+   "cote": null,
+   "douala": "2027-01-02 05:00",
+   "e1": "Wellington Phoenix",
+   "e2": "Newcastle Jets",
+   "id": "401892107",
+   "journee": "2027-01-01",
+   "lg": [
+    {
+     "i": "8352",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/8352.png"
+    },
+    {
+     "i": "5323",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/5323.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Wellington Phoenix – Newcastle Jets",
+   "p": 0.852,
+   "pari": "O15",
+   "prepare_a": "2027-01-01 05:30",
+   "slug_ligue": "aus.1",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2027-01-02T04:00Z"
+  },
+  {
+   "chemin": "soccer/all",
+   "comp": "Championship",
+   "cote": null,
+   "douala": "2027-01-01 16:00",
+   "e1": "Bristol City",
+   "e2": "West Ham United",
+   "id": "401879664",
+   "journee": "2027-01-01",
+   "lg": [
+    {
+     "i": "333",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png"
+    },
+    {
+     "i": "371",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png"
+    }
+   ],
+   "libelle": "West Ham United ou match nul",
+   "libelle_en": "West Ham United or draw",
+   "ligne": null,
+   "match": "Bristol City – West Ham United",
+   "p": 0.832,
+   "pari": "X2",
+   "prepare_a": "2027-01-01 05:30",
+   "slug_ligue": "eng.2",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2027-01-01T15:00Z"
+  },
+  {
+   "chemin": null,
+   "comp": "CBA (Chine)",
+   "cote": null,
+   "douala": "2027-01-01 12:35",
+   "e1": "Tianjin Gold Lions",
+   "e2": "Sichuan Blue Whales",
+   "id": "s4863474",
+   "journee": "2027-01-01",
+   "lg": [
+    {
+     "f": "cba-tianjin-gold-lions"
+    },
+    {
+     "f": "cba-sichuan-blue-whales"
+    }
+   ],
+   "libelle": "Victoire de Tianjin Gold Lions",
+   "libelle_en": "Tianjin Gold Lions to win",
+   "ligne": null,
+   "match": "Tianjin Gold Lions – Sichuan Blue Whales",
+   "p": 0.738,
+   "pari": "1",
+   "prepare_a": "2027-01-01 05:30",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "basket",
+   "utc": "2027-01-01T11:35Z"
+  },
   {
    "chemin": "basketball/nba",
    "comp": "NBA",
-   "cote": 1.25,
-   "douala": "2026-12-31 21:00",
-   "e1": "Atlanta Hawks",
-   "e2": "Milwaukee Bucks",
-   "id": "401910227",
-   "journee": "2026-12-31",
+   "cote": 1.32,
+   "douala": "2027-01-02 03:30",
+   "e1": "Utah Jazz",
+   "e2": "Boston Celtics",
+   "id": "401910240",
+   "journee": "2027-01-01",
    "lg": [
     {
-     "i": "1",
-     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+     "i": "26",
+     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
     },
     {
-     "i": "15",
-     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+     "i": "2",
+     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
     }
    ],
-   "libelle": "Victoire de Atlanta Hawks",
-   "libelle_en": "Atlanta Hawks to win",
-   "ligne": 228.5,
-   "match": "Atlanta Hawks – Milwaukee Bucks",
-   "p": 0.763,
-   "pari": "1",
-   "prepare_a": "2026-12-31 05:30",
+   "libelle": "Victoire de Boston Celtics",
+   "libelle_en": "Boston Celtics to win",
+   "ligne": 224.5,
+   "match": "Utah Jazz – Boston Celtics",
+   "p": 0.708,
+   "pari": "2",
+   "prepare_a": "2027-01-01 05:30",
    "slug_ligue": "nba",
    "source": "espn",
    "sport": "basket",
-   "utc": "2026-12-31T20:00Z"
+   "utc": "2027-01-02T02:30Z"
   }
  ]
 }

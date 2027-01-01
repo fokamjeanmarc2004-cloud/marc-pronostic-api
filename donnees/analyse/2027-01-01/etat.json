@@ -1,0 +1,403 @@
+{
+ "analyses": {
+  "401879657": {
+   "match": "Swansea City – Charlton Athletic",
+   "sport": "foot"
+  },
+  "401879659": {
+   "match": "Norwich City – Lincoln City",
+   "sport": "foot"
+  },
+  "401879660": {
+   "match": "Millwall – Wolverhampton Wanderers",
+   "sport": "foot"
+  },
+  "401879661": {
+   "match": "Middlesbrough – Preston North End",
+   "sport": "foot"
+  },
+  "401879662": {
+   "match": "Derby County – Blackburn Rovers",
+   "sport": "foot"
+  },
+  "401879663": {
+   "match": "Burnley – Sheffield United",
+   "sport": "foot"
+  },
+  "401879665": {
+   "match": "Birmingham City – Portsmouth",
+   "sport": "foot"
+  },
+  "401880014": {
+   "match": "Wycombe Wanderers – Leicester City",
+   "sport": "foot"
+  },
+  "401880015": {
+   "match": "Wigan Athletic – Bradford City",
+   "sport": "foot"
+  },
+  "401880017": {
+   "match": "Sheffield Wednesday – Huddersfield Town",
+   "sport": "foot"
+  },
+  "401880018": {
+   "match": "Reading – Milton Keynes Dons",
+   "sport": "foot"
+  },
+  "401880020": {
+   "match": "Leyton Orient – Oxford United",
+   "sport": "foot"
+  },
+  "401880022": {
+   "match": "Bromley – Stevenage",
+   "sport": "foot"
+  },
+  "401880023": {
+   "match": "Blackpool – Doncaster Rovers",
+   "sport": "foot"
+  },
+  "401880024": {
+   "match": "Barnsley – Notts County",
+   "sport": "foot"
+  },
+  "401880025": {
+   "match": "AFC Wimbledon – Peterborough United",
+   "sport": "foot"
+  },
+  "401880562": {
+   "match": "Watford – Queens Park Rangers",
+   "sport": "foot"
+  },
+  "401880563": {
+   "match": "West Bromwich Albion – Stoke City",
+   "sport": "foot"
+  },
+  "401880564": {
+   "match": "Wrexham – Bolton Wanderers",
+   "sport": "foot"
+  },
+  "401880672": {
+   "match": "Grimsby Town – Tranmere Rovers",
+   "sport": "foot"
+  },
+  "401880674": {
+   "match": "Crewe Alexandra – Oldham Athletic",
+   "sport": "foot"
+  },
+  "401880675": {
+   "match": "Colchester United – Rotherham United",
+   "sport": "foot"
+  },
+  "401880676": {
+   "match": "Accrington Stanley – Shrewsbury Town",
+   "sport": "foot"
+  },
+  "401892108": {
+   "match": "Western Sydney Wanderers FC – Macarthur FC",
+   "sport": "foot"
+  },
+  "401893042": {
+   "match": "Nashville Predators – Florida Panthers",
+   "sport": "hockey"
+  },
+  "401893043": {
+   "match": "Chicago Blackhawks – Boston Bruins",
+   "sport": "hockey"
+  },
+  "401893044": {
+   "match": "Anaheim Ducks – New Jersey Devils",
+   "sport": "hockey"
+  },
+  "401893045": {
+   "match": "San Jose Sharks – Philadelphia Flyers",
+   "sport": "hockey"
+  },
+  "401893046": {
+   "match": "Pittsburgh Penguins – Minnesota Wild",
+   "sport": "hockey"
+  },
+  "401900838": {
+   "match": "Neom SC – Al Ahli",
+   "sport": "foot"
+  },
+  "401900840": {
+   "match": "Al Nassr – Al Hilal",
+   "sport": "foot"
+  },
+  "401900845": {
+   "match": "Abha – Al Fateh",
+   "sport": "foot"
+  },
+  "401910235": {
+   "match": "Washington Wizards – San Antonio Spurs",
+   "sport": "basket"
+  },
+  "401910236": {
+   "match": "Detroit Pistons – Orlando Magic",
+   "sport": "basket"
+  },
+  "401910237": {
+   "match": "Toronto Raptors – LA Clippers",
+   "sport": "basket"
+  },
+  "401910238": {
+   "match": "Milwaukee Bucks – Philadelphia 76ers",
+   "sport": "basket"
+  },
+  "401910239": {
+   "match": "Houston Rockets – Dallas Mavericks",
+   "sport": "basket"
+  },
+  "s4761814": {
+   "match": "Tasmania Jackjumpers – Perth Wildcats",
+   "sport": "basket"
+  },
+  "s4782243": {
+   "match": "Coastal Union – Mbeya City",
+   "sport": "foot"
+  },
+  "s4863469": {
+   "match": "Guangzhou Loong Lions – Jiangsu Dragons",
+   "sport": "basket"
+  },
+  "s4863470": {
+   "match": "Ningbo Rockets – Xinjiang Flying Tigers",
+   "sport": "basket"
+  },
+  "s4863471": {
+   "match": "Qingdao Eagles – Shanxi Brave Dragons",
+   "sport": "basket"
+  },
+  "s4863472": {
+   "match": "Shandong Golden Stars – Zhejiang Lions",
+   "sport": "basket"
+  },
+  "s4863473": {
+   "match": "Shanghai Sharks – Beijing Ducks",
+   "sport": "basket"
+  },
+  "s4908316": {
+   "match": "Defence Force SC – Adama Kenema",
+   "sport": "foot"
+  },
+  "s4908317": {
+   "match": "Halaba Ketema – Awassa Kenema",
+   "sport": "foot"
+  },
+  "s4925793": {
+   "match": "Al Kharitiyat – Al Waab",
+   "sport": "foot"
+  },
+  "s4929826": {
+   "match": "Al Butnan FC – Al Sharara",
+   "sport": "foot"
+  },
+  "s4929827": {
+   "match": "Al Akhdar – Al Taawun",
+   "sport": "foot"
+  },
+  "s4929831": {
+   "match": "Al Ittihad – Al Watan",
+   "sport": "foot"
+  },
+  "s4932138": {
+   "match": "Hay Al Wadi – Ahli Khartoum",
+   "sport": "foot"
+  }
+ },
+ "paris": {
+  "401879658": {
+   "chemin": "soccer/all",
+   "comp": "Championship",
+   "cote": null,
+   "douala": "2027-01-01 16:00",
+   "e1": "Southampton",
+   "e2": "Cardiff City",
+   "lg": [
+    {
+     "i": "376",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png"
+    },
+    {
+     "i": "347",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Southampton – Cardiff City",
+   "p": 0.868,
+   "pari": "O15",
+   "prepare_a": "2027-01-01 05:30",
+   "slug_ligue": "eng.2",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2027-01-01T15:00Z"
+  },
+  "401879664": {
+   "chemin": "soccer/all",
+   "comp": "Championship",
+   "cote": null,
+   "douala": "2027-01-01 16:00",
+   "e1": "Bristol City",
+   "e2": "West Ham United",
+   "lg": [
+    {
+     "i": "333",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/333.png"
+    },
+    {
+     "i": "371",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png"
+    }
+   ],
+   "libelle": "West Ham United ou match nul",
+   "libelle_en": "West Ham United or draw",
+   "ligne": null,
+   "match": "Bristol City – West Ham United",
+   "p": 0.832,
+   "pari": "X2",
+   "prepare_a": "2027-01-01 05:30",
+   "slug_ligue": "eng.2",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2027-01-01T15:00Z"
+  },
+  "401892107": {
+   "chemin": "soccer/all",
+   "comp": "A-League",
+   "cote": null,
+   "douala": "2027-01-02 05:00",
+   "e1": "Wellington Phoenix",
+   "e2": "Newcastle Jets",
+   "lg": [
+    {
+     "i": "8352",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/8352.png"
+    },
+    {
+     "i": "5323",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/5323.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Wellington Phoenix – Newcastle Jets",
+   "p": 0.852,
+   "pari": "O15",
+   "prepare_a": "2027-01-01 05:30",
+   "slug_ligue": "aus.1",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2027-01-02T04:00Z"
+  },
+  "401910240": {
+   "chemin": "basketball/nba",
+   "comp": "NBA",
+   "cote": 1.32,
+   "douala": "2027-01-02 03:30",
+   "e1": "Utah Jazz",
+   "e2": "Boston Celtics",
+   "lg": [
+    {
+     "i": "26",
+     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+    },
+    {
+     "i": "2",
+     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
+    }
+   ],
+   "libelle": "Victoire de Boston Celtics",
+   "libelle_en": "Boston Celtics to win",
+   "ligne": 224.5,
+   "match": "Utah Jazz – Boston Celtics",
+   "p": 0.708,
+   "pari": "2",
+   "prepare_a": "2027-01-01 05:30",
+   "slug_ligue": "nba",
+   "source": "espn",
+   "sport": "basket",
+   "utc": "2027-01-02T02:30Z"
+  },
+  "s4863474": {
+   "chemin": null,
+   "comp": "CBA (Chine)",
+   "cote": null,
+   "douala": "2027-01-01 12:35",
+   "e1": "Tianjin Gold Lions",
+   "e2": "Sichuan Blue Whales",
+   "lg": [
+    {
+     "f": "cba-tianjin-gold-lions"
+    },
+    {
+     "f": "cba-sichuan-blue-whales"
+    }
+   ],
+   "libelle": "Victoire de Tianjin Gold Lions",
+   "libelle_en": "Tianjin Gold Lions to win",
+   "ligne": null,
+   "match": "Tianjin Gold Lions – Sichuan Blue Whales",
+   "p": 0.738,
+   "pari": "1",
+   "prepare_a": "2027-01-01 05:30",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "basket",
+   "utc": "2027-01-01T11:35Z"
+  },
+  "s4911802": {
+   "chemin": null,
+   "comp": "Egypt Cup (Égypte)",
+   "cote": null,
+   "douala": "2027-01-01 16:00",
+   "e1": "Al Ahly SC",
+   "e2": "Petrojet",
+   "lg": [
+    {
+     "f": "egy-al-ahly-sc"
+    },
+    {
+     "f": "egy-petrojet"
+    }
+   ],
+   "libelle": "Al Ahly SC ou match nul",
+   "libelle_en": "Al Ahly SC or draw",
+   "ligne": null,
+   "match": "Al Ahly SC – Petrojet",
+   "p": 0.883,
+   "pari": "1X",
+   "prepare_a": "2027-01-01 05:30",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "foot",
+   "utc": "2027-01-01T15:00Z"
+  },
+  "s4925794": {
+   "chemin": null,
+   "comp": "Amir Cup - Qualifications (Qatar)",
+   "cote": null,
+   "douala": "2027-01-01 14:15",
+   "e1": "Muaither",
+   "e2": "Mesaimeer SC",
+   "lg": [
+    null,
+    null
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Muaither – Mesaimeer SC",
+   "p": 0.891,
+   "pari": "O15",
+   "prepare_a": "2027-01-01 05:30",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "foot",
+   "utc": "2027-01-01T13:15Z"
+  }
+ }
+}
