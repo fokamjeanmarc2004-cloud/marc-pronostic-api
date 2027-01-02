@@ -13941,6 +13941,7 @@ pronostic_es: Gana Zhejiang Golden Bulls
 pronostic_ar: فوز Zhejiang Golden Bulls
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 73-27
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Saturday 2 January at 12:35 in Douala and Lagos, 11:35 in Accra and Dakar. CBA (Chine).
@@ -13948,6 +13949,7 @@ Zhejiang Golden Bulls: won 17, lost 3 of 20 competitive games this season, 87.55
 Shenzhen Leopards: won 10, lost 10 of 20 competitive games this season, 82.35 scored and 87.85 conceded per game. Last five: L-W-L-W-W.
 Analysis pick: Zhejiang Golden Bulls to win. Estimated probability 73%. No odds supplied by the source for this bet.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Zhejiang Golden Bulls 98-72 Shenzhen Leopards. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match samedi 2 janvier à 12 h 35 (heure de Douala). CBA (Chine).
 Zhejiang Golden Bulls : 17 victoires et 3 défaites, 87,5 points marqués et 76,3 encaissés par match. À domicile : 9 victoires en 10 matchs. Sur ses 10 derniers matchs : 10 victoires, 90,5 points marqués et 75,4 encaissés en moyenne. Cinq derniers : V 103-91 contre Shanxi Brave Dragons (21/12), V 75-66 chez Ningbo Rockets (23/12), V 83-66 chez Nanjing Monkey King (25/12), V 98-79 contre Ningbo Rockets (27/12), V 90-66 contre Fujian Sturgeons (31/12).
@@ -13960,6 +13962,7 @@ Raisonnement : Zhejiang Golden Bulls a un meilleur bilan (17-3 contre 10-10) et 
 Principal risque : Un relâchement de Zhejiang Golden Bulls, qui a perdu 0 de ses 10 derniers matchs.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Zhejiang Golden Bulls 98-72 Shenzhen Leopards. Pronostic gagné ✅.
 ---
 date: 2027-01-03 16:15
 competition: Liga

@@ -815,9 +815,21 @@
    "res": "gagne",
    "sc": "107-121",
    "sp": "basket"
+  },
+  {
+   "comp": "CBA (Chine)",
+   "cote": null,
+   "j": "2027-01-02",
+   "m": "Zhejiang Golden Bulls – Shenzhen Leopards",
+   "p": 0.734,
+   "par": "moteur",
+   "pari": "1",
+   "res": "gagne",
+   "sc": "98-72",
+   "sp": "basket"
   }
  ],
- "dernier_passage": "2027-01-02T11:30Z",
+ "dernier_passage": "2027-01-02T14:30Z",
  "paris": [
   {
    "chemin": "soccer/all",
@@ -880,35 +892,6 @@
    "source": "espn",
    "sport": "foot",
    "utc": "2027-01-02T16:30Z"
-  },
-  {
-   "chemin": null,
-   "comp": "CBA (Chine)",
-   "cote": null,
-   "douala": "2027-01-02 12:35",
-   "e1": "Zhejiang Golden Bulls",
-   "e2": "Shenzhen Leopards",
-   "id": "s4863478",
-   "journee": "2027-01-02",
-   "lg": [
-    {
-     "f": "cba-zhejiang-golden-bulls"
-    },
-    {
-     "f": "cba-shenzhen-leopards"
-    }
-   ],
-   "libelle": "Victoire de Zhejiang Golden Bulls",
-   "libelle_en": "Zhejiang Golden Bulls to win",
-   "ligne": null,
-   "match": "Zhejiang Golden Bulls – Shenzhen Leopards",
-   "p": 0.734,
-   "pari": "1",
-   "prepare_a": "2027-01-02 05:30",
-   "slug_ligue": null,
-   "source": "s365",
-   "sport": "basket",
-   "utc": "2027-01-02T11:35Z"
   }
  ]
 }

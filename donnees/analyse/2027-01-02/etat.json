@@ -32,6 +32,26 @@
    "match": "Brest – Marseille",
    "sport": "foot"
   },
+  "401876658": {
+   "match": "Montpellier – Guingamp",
+   "sport": "foot"
+  },
+  "401876660": {
+   "match": "Grenoble – Sochaux",
+   "sport": "foot"
+  },
+  "401876661": {
+   "match": "Dunkerque – Boulogne",
+   "sport": "foot"
+  },
+  "401876662": {
+   "match": "Dijon FCO – Nantes",
+   "sport": "foot"
+  },
+  "401876663": {
+   "match": "Clermont Foot – Pau",
+   "sport": "foot"
+  },
   "401878287": {
    "match": "Motherwell – St Johnstone",
    "sport": "foot"
@@ -68,6 +88,10 @@
    "match": "Brentford – Crystal Palace",
    "sport": "foot"
   },
+  "401882284": {
+   "match": "Real Valladolid – Burgos",
+   "sport": "foot"
+  },
   "401882748": {
    "match": "Real Sociedad – Osasuna",
    "sport": "foot"
@@ -78,6 +102,18 @@
   },
   "401882753": {
    "match": "Levante – Valencia",
+   "sport": "foot"
+  },
+  "401883074": {
+   "match": "Granada – Almería",
+   "sport": "foot"
+  },
+  "401883075": {
+   "match": "Girona – CD Sabadell",
+   "sport": "foot"
+  },
+  "401885340": {
+   "match": "Sporting Portugal – Santa Clara",
    "sport": "foot"
   },
   "401893047": {
@@ -256,6 +292,10 @@
    "match": "Jilin Northeast Tigers – Nanjing Monkey King",
    "sport": "basket"
   },
+  "s4866876": {
+   "match": "Al Wasl – Al Nasr Dubai",
+   "sport": "foot"
+  },
   "s4876932": {
    "match": "Aigle Moungo – Colombe",
    "sport": "foot"
@@ -263,6 +303,22 @@
   "s4877558": {
    "match": "FMP Belgrade – BC Slovan Bratislava",
    "sport": "basket"
+  },
+  "s4884870": {
+   "match": "Unisport Bafang – Stade Renard",
+   "sport": "foot"
+  },
+  "s4925791": {
+   "match": "Markhiya SC – Al Khor",
+   "sport": "foot"
+  },
+  "s4929829": {
+   "match": "Military Union SC – Al-Afreky SC",
+   "sport": "foot"
+  },
+  "s4929833": {
+   "match": "Al-Magd – Al-Athad Misrata",
+   "sport": "foot"
   },
   "s4931724": {
    "match": "Olympique Khouribga – Usm Oujda",
@@ -276,6 +332,10 @@
    "match": "SCC Mohammédia – Olympique Dcheira",
    "sport": "foot"
   },
+  "s4931727": {
+   "match": "Ittihad Khemisset – JSM Laayoune",
+   "sport": "foot"
+  },
   "s4931871": {
    "match": "MB Rouisset – MC Oran",
    "sport": "foot"
@@ -284,12 +344,20 @@
    "match": "Us Biskra – Olympique Akbou",
    "sport": "foot"
   },
+  "s4932701": {
+   "match": "Korofina – AS Kayes",
+   "sport": "foot"
+  },
   "s4932702": {
    "match": "Onze Créateurs – AS Real Bamako",
    "sport": "foot"
   },
   "s4932703": {
    "match": "Bakaridjan – Stade Malien",
+   "sport": "foot"
+  },
+  "s4932954": {
+   "match": "Ittihad Tanger – CODM Meknes",
    "sport": "foot"
   },
   "s4932960": {
@@ -318,6 +386,14 @@
   },
   "s4934036": {
    "match": "Teungueth – Casa Sport",
+   "sport": "foot"
+  },
+  "s4934046": {
+   "match": "Wydad Temara – El Jadida",
+   "sport": "foot"
+  },
+  "s4934047": {
+   "match": "CR Khemis Zemamra – Maghreb Tétouan",
    "sport": "foot"
   },
   "s4934299": {
