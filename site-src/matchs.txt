@@ -13960,3 +13960,94 @@ Raisonnement : Zhejiang Golden Bulls a un meilleur bilan (17-3 contre 10-10) et 
 Principal risque : Un relâchement de Zhejiang Golden Bulls, qui a perdu 0 de ses 10 derniers matchs.
 Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2027-01-03 16:15
+competition: Liga
+equipe1: Real Madrid
+equipe2: Getafe
+pronostic: Real Madrid gagne et plus de 1,5 but
+pronostic_en: Real Madrid to win and over 1.5 goals
+pronostic_es: Gana Real Madrid y más de 1,5 goles
+cote:
+bookmaker: 1xbet
+proba: 85-10-5
+score: 3-0
+analyse_en: Kick-off Sunday 3 January: 16:15 in Douala and Lagos, 15:15 in London, Accra and Dakar.
+Real Madrid are 2nd (14-1-3) with 47 goals scored and 14 conceded in 18 games, recent form WWWWD. Getafe are 16th (4-4-9) with only 9 scored and 26 conceded in 17 games, recent form DWLWL.
+Real average 2.6 goals per game and the bookmakers make them huge favourites (-1200) with the total at 3.5.
+My pick: Real Madrid to win and over 1.5 goals. Bigger odds: Real Madrid to win and over 2.5 goals.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Coup d'envoi dimanche 3 janvier : 16h15 à Douala, 15h15 à Londres, Abidjan et Dakar.
+Le Real Madrid est 2e (14-1-3) avec 47 buts marqués et 14 encaissés en 18 matchs, forme récente WWWWD. Getafe est 16e (4-4-9) avec seulement 9 buts marqués et 26 encaissés en 17 matchs, forme récente DWLWL.
+Le Real marque 2,6 buts par match et les bookmakers en font un énorme favori (-1200) avec un total fixé à 3,5 buts.
+Mon choix : Real Madrid gagne et plus de 1,5 but. Option plus grosse cote : Real Madrid gagne et plus de 2,5 buts.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2027-01-03 02:00
+competition: NBA
+sport: basket
+equipe1: Chicago Bulls
+equipe2: Los Angeles Lakers
+pronostic: Victoire de Los Angeles Lakers
+pronostic_en: Los Angeles Lakers to win
+pronostic_es: Gana Los Angeles Lakers
+cote:
+bookmaker: 1xbet
+proba: 26-74
+score: 108-117
+analyse_en: Tip-off Sunday 3 January at 02:00 in Douala and Lagos (Saturday 2 January, 7:00 pm in Chicago), 01:00 in Accra and Dakar.
+The Lakers are 26-8 (14-3 on the road) and score 116.9 points while conceding 112.4 per game. The Bulls are 13-20 and concede 118.4 points per game.
+The bookmakers make the Lakers 7.5-point favourites with the total at 233.5.
+My pick: Los Angeles Lakers to win. Bigger odds: Lakers -7.5 handicap.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Début du match dimanche 3 janvier à 2h00 à Douala (samedi 2 janvier, 19h à Chicago), 1h00 à Accra et Dakar.
+Les Lakers sont 26-8 (14-3 à l'extérieur) et marquent 116,9 points en encaissant 112,4 par match. Les Bulls sont 13-20 et encaissent 118,4 points par match.
+Les bookmakers font des Lakers des favoris à -7,5 points avec un total fixé à 233,5.
+Mon choix : victoire de Los Angeles Lakers. Option plus grosse cote : Lakers handicap -7,5.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2027-01-03 02:00
+competition: NBA
+sport: basket
+equipe1: Oklahoma City Thunder
+equipe2: Utah Jazz
+pronostic: Victoire de Oklahoma City Thunder
+pronostic_en: Oklahoma City Thunder to win
+pronostic_es: Gana Oklahoma City Thunder
+cote:
+bookmaker: 1xbet
+proba: 80-20
+score: 119-106
+analyse_en: Tip-off Sunday 3 January at 02:00 in Douala and Lagos (Saturday 2 January, 7:00 pm in Oklahoma City), 01:00 in Accra and Dakar.
+The Thunder are 20-14 (10-5 at home), on a 5-game winning streak, scoring 113.5 and conceding 110.2 per game. The Jazz are 9-26 and concede 117.4 points per game.
+The bookmakers make the Thunder 11.5-point favourites with the total at 230.5.
+My pick: Oklahoma City Thunder to win. Bigger odds: Thunder -7.5 handicap.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Début du match dimanche 3 janvier à 2h00 à Douala (samedi 2 janvier, 19h à Oklahoma City), 1h00 à Accra et Dakar.
+Le Thunder est 20-14 (10-5 à domicile), sur 5 victoires de suite, avec 113,5 points marqués et 110,2 encaissés par match. Le Jazz est 9-26 et encaisse 117,4 points par match.
+Les bookmakers font du Thunder un favori à -11,5 points avec un total fixé à 230,5.
+Mon choix : victoire d'Oklahoma City Thunder. Option plus grosse cote : Thunder handicap -7,5.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2027-01-03 03:00
+competition: NBA
+sport: basket
+equipe1: Phoenix Suns
+equipe2: Sacramento Kings
+pronostic: Victoire de Phoenix Suns
+pronostic_en: Phoenix Suns to win
+pronostic_es: Gana Phoenix Suns
+cote:
+bookmaker: 1xbet
+proba: 82-18
+score: 118-105
+analyse_en: Tip-off Sunday 3 January at 03:00 in Douala and Lagos (Saturday 2 January, 7:00 pm in Phoenix), 02:00 in Accra and Dakar.
+The Suns are 18-16 (10-9 at home), on a 3-game winning streak, scoring 112.5 and conceding 113.3 per game. The Kings are 4-28 (2-11 on the road) and concede 119.4 points per game.
+The bookmakers make the Suns 13.5-point favourites with the total at 225.5.
+My pick: Phoenix Suns to win. Bigger odds: Suns -7.5 handicap.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Début du match dimanche 3 janvier à 3h00 à Douala (samedi 2 janvier, 19h à Phoenix), 2h00 à Accra et Dakar.
+Les Suns sont 18-16 (10-9 à domicile), sur 3 victoires de suite, avec 112,5 points marqués et 113,3 encaissés par match. Les Kings sont 4-28 (2-11 à l'extérieur) et encaissent 119,4 points par match.
+Les bookmakers font des Suns des favoris à -13,5 points avec un total fixé à 225,5.
+Mon choix : victoire de Phoenix Suns. Option plus grosse cote : Suns handicap -7,5.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
