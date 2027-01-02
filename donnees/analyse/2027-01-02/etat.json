@@ -1,0 +1,383 @@
+{
+ "analyses": {
+  "401874986": {
+   "match": "Monza – Milan",
+   "sport": "foot"
+  },
+  "401875014": {
+   "match": "Fiorentina – Lazio",
+   "sport": "foot"
+  },
+  "401875042": {
+   "match": "Torino – Venezia",
+   "sport": "foot"
+  },
+  "401875057": {
+   "match": "Cagliari – Genoa",
+   "sport": "foot"
+  },
+  "401876361": {
+   "match": "Toulouse – Angers",
+   "sport": "foot"
+  },
+  "401876363": {
+   "match": "AS Monaco – Nice",
+   "sport": "foot"
+  },
+  "401876364": {
+   "match": "Lorient – AJ Auxerre",
+   "sport": "foot"
+  },
+  "401876367": {
+   "match": "Brest – Marseille",
+   "sport": "foot"
+  },
+  "401878287": {
+   "match": "Motherwell – St Johnstone",
+   "sport": "foot"
+  },
+  "401878288": {
+   "match": "Heart of Midlothian – Kilmarnock",
+   "sport": "foot"
+  },
+  "401878289": {
+   "match": "Falkirk – Hibernian",
+   "sport": "foot"
+  },
+  "401878290": {
+   "match": "Dundee – Dundee United",
+   "sport": "foot"
+  },
+  "401878728": {
+   "match": "Brighton & Hove Albion – Manchester United",
+   "sport": "foot"
+  },
+  "401878729": {
+   "match": "Bournemouth – Aston Villa",
+   "sport": "foot"
+  },
+  "401879178": {
+   "match": "Sunderland – Hull City",
+   "sport": "foot"
+  },
+  "401879179": {
+   "match": "Nottingham Forest – Fulham",
+   "sport": "foot"
+  },
+  "401879184": {
+   "match": "Brentford – Crystal Palace",
+   "sport": "foot"
+  },
+  "401882748": {
+   "match": "Real Sociedad – Osasuna",
+   "sport": "foot"
+  },
+  "401882750": {
+   "match": "Rayo Vallecano – Atlético Madrid",
+   "sport": "foot"
+  },
+  "401882753": {
+   "match": "Levante – Valencia",
+   "sport": "foot"
+  },
+  "401893047": {
+   "match": "Detroit Red Wings – Edmonton Oilers",
+   "sport": "hockey"
+  },
+  "401893048": {
+   "match": "Florida Panthers – Montreal Canadiens",
+   "sport": "hockey"
+  },
+  "401893049": {
+   "match": "Tampa Bay Lightning – Buffalo Sabres",
+   "sport": "hockey"
+  },
+  "401893050": {
+   "match": "Washington Capitals – Ottawa Senators",
+   "sport": "hockey"
+  },
+  "401893051": {
+   "match": "Carolina Hurricanes – Nashville Predators",
+   "sport": "hockey"
+  },
+  "401893052": {
+   "match": "Columbus Blue Jackets – Boston Bruins",
+   "sport": "hockey"
+  },
+  "401893053": {
+   "match": "Minnesota Wild – St. Louis Blues",
+   "sport": "hockey"
+  },
+  "401893054": {
+   "match": "Winnipeg Jets – Calgary Flames",
+   "sport": "hockey"
+  },
+  "401893055": {
+   "match": "San Jose Sharks – Toronto Maple Leafs",
+   "sport": "hockey"
+  },
+  "401893056": {
+   "match": "Dallas Stars – Chicago Blackhawks",
+   "sport": "hockey"
+  },
+  "401893057": {
+   "match": "Los Angeles Kings – New Jersey Devils",
+   "sport": "hockey"
+  },
+  "401893058": {
+   "match": "Utah Mammoth – Vancouver Canucks",
+   "sport": "hockey"
+  },
+  "401893059": {
+   "match": "Vegas Golden Knights – Colorado Avalanche",
+   "sport": "hockey"
+  },
+  "401893060": {
+   "match": "Seattle Kraken – New York Islanders",
+   "sport": "hockey"
+  },
+  "401900438": {
+   "match": "Al Diriyah – Al Shabab",
+   "sport": "foot"
+  },
+  "401900841": {
+   "match": "Al Faisaly – Al Riyadh",
+   "sport": "foot"
+  },
+  "401910241": {
+   "match": "Charlotte Hornets – Cleveland Cavaliers",
+   "sport": "basket"
+  },
+  "401910242": {
+   "match": "Denver Nuggets – New York Knicks",
+   "sport": "basket"
+  },
+  "401910243": {
+   "match": "Indiana Pacers – Minnesota Timberwolves",
+   "sport": "basket"
+  },
+  "401910244": {
+   "match": "New Orleans Pelicans – Miami Heat",
+   "sport": "basket"
+  },
+  "401910245": {
+   "match": "Atlanta Hawks – Dallas Mavericks",
+   "sport": "basket"
+  },
+  "401910246": {
+   "match": "Chicago Bulls – Los Angeles Lakers",
+   "sport": "basket"
+  },
+  "401910247": {
+   "match": "Oklahoma City Thunder – Utah Jazz",
+   "sport": "basket"
+  },
+  "401910248": {
+   "match": "Golden State Warriors – Brooklyn Nets",
+   "sport": "basket"
+  },
+  "401910249": {
+   "match": "Phoenix Suns – Sacramento Kings",
+   "sport": "basket"
+  },
+  "401910250": {
+   "match": "Portland Trail Blazers – Boston Celtics",
+   "sport": "basket"
+  },
+  "s4761815": {
+   "match": "ADELAIDE 36ers – South East Melbourne",
+   "sport": "basket"
+  },
+  "s4761816": {
+   "match": "Illawarra Hawks – Cairns Taipans",
+   "sport": "basket"
+  },
+  "s4800261": {
+   "match": "Olympique Béja – Club Africain Tunis",
+   "sport": "foot"
+  },
+  "s4800262": {
+   "match": "Esperance ST – CA Bizertin",
+   "sport": "foot"
+  },
+  "s4800263": {
+   "match": "AS Marsa – Stade Tunisien",
+   "sport": "foot"
+  },
+  "s4800266": {
+   "match": "ES Metlaoui – Progres Sakiet",
+   "sport": "foot"
+  },
+  "s4810676": {
+   "match": "Olimpia Milano – Pallacanestro Varese",
+   "sport": "basket"
+  },
+  "s4810677": {
+   "match": "Dolomiti Energia Trento – Scaligera Basket Verona",
+   "sport": "basket"
+  },
+  "s4820008": {
+   "match": "Unicaja Málaga – Bilbao Basket",
+   "sport": "basket"
+  },
+  "s4820729": {
+   "match": "Monbus Obradoiro – Valencia Basket",
+   "sport": "basket"
+  },
+  "s4846368": {
+   "match": "KK Borac Cacak – KK Budućnost",
+   "sport": "basket"
+  },
+  "s4863475": {
+   "match": "Fujian Sturgeons – Liaoning Flying Leopards",
+   "sport": "basket"
+  },
+  "s4863476": {
+   "match": "Guangdong Southern Tigers – Beijing Royal Fighters",
+   "sport": "basket"
+  },
+  "s4863477": {
+   "match": "Jilin Northeast Tigers – Nanjing Monkey King",
+   "sport": "basket"
+  },
+  "s4876932": {
+   "match": "Aigle Moungo – Colombe",
+   "sport": "foot"
+  },
+  "s4931724": {
+   "match": "Olympique Khouribga – Usm Oujda",
+   "sport": "foot"
+  },
+  "s4931725": {
+   "match": "Stade Marocain – Union Yacoub El Mansour",
+   "sport": "foot"
+  },
+  "s4931726": {
+   "match": "SCC Mohammédia – Olympique Dcheira",
+   "sport": "foot"
+  },
+  "s4931871": {
+   "match": "MB Rouisset – MC Oran",
+   "sport": "foot"
+  },
+  "s4931872": {
+   "match": "Us Biskra – Olympique Akbou",
+   "sport": "foot"
+  },
+  "s4932702": {
+   "match": "Onze Créateurs – AS Real Bamako",
+   "sport": "foot"
+  },
+  "s4932703": {
+   "match": "Bakaridjan – Stade Malien",
+   "sport": "foot"
+  },
+  "s4932960": {
+   "match": "Hassania Agadir – Amal Tiznit",
+   "sport": "foot"
+  },
+  "s4933431": {
+   "match": "Zadar – Kk Spartak Subotica",
+   "sport": "basket"
+  },
+  "s4934032": {
+   "match": "Dakar SC – Stade Mbour",
+   "sport": "foot"
+  },
+  "s4934033": {
+   "match": "Génération Foot – Gorée",
+   "sport": "foot"
+  },
+  "s4934299": {
+   "match": "Mouna – ISCA",
+   "sport": "foot"
+  }
+ },
+ "paris": {
+  "401876360": {
+   "chemin": "soccer/all",
+   "comp": "Ligue 1",
+   "cote": null,
+   "douala": "2027-01-02 21:00",
+   "e1": "Troyes",
+   "e2": "Stade Rennais",
+   "lg": [
+    {
+     "i": "170",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png"
+    },
+    {
+     "i": "169",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Troyes – Stade Rennais",
+   "p": 0.893,
+   "pari": "O15",
+   "prepare_a": "2027-01-02 05:30",
+   "slug_ligue": "fra.1",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2027-01-02T20:00Z"
+  },
+  "401900839": {
+   "chemin": "soccer/all",
+   "comp": "Saudi Pro League",
+   "cote": null,
+   "douala": "2027-01-02 17:30",
+   "e1": "Al Qadsiah",
+   "e2": "Al Khaleej",
+   "lg": [
+    {
+     "i": "22022",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/22022.png"
+    },
+    {
+     "i": "21829",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/21829.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Al Qadsiah – Al Khaleej",
+   "p": 0.869,
+   "pari": "O15",
+   "prepare_a": "2027-01-02 05:30",
+   "slug_ligue": "ksa.1",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2027-01-02T16:30Z"
+  },
+  "s4863478": {
+   "chemin": null,
+   "comp": "CBA (Chine)",
+   "cote": null,
+   "douala": "2027-01-02 12:35",
+   "e1": "Zhejiang Golden Bulls",
+   "e2": "Shenzhen Leopards",
+   "lg": [
+    {
+     "f": "cba-zhejiang-golden-bulls"
+    },
+    {
+     "f": "cba-shenzhen-leopards"
+    }
+   ],
+   "libelle": "Victoire de Zhejiang Golden Bulls",
+   "libelle_en": "Zhejiang Golden Bulls to win",
+   "ligne": null,
+   "match": "Zhejiang Golden Bulls – Shenzhen Leopards",
+   "p": 0.734,
+   "pari": "1",
+   "prepare_a": "2027-01-02 05:30",
+   "slug_ligue": null,
+   "source": "s365",
+   "sport": "basket",
+   "utc": "2027-01-02T11:35Z"
+  }
+ }
+}

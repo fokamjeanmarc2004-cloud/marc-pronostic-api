@@ -779,9 +779,21 @@
    "res": "gagne",
    "sc": "1-2",
    "sp": "foot"
+  },
+  {
+   "comp": "NBA",
+   "cote": 1.31,
+   "j": "2027-01-02",
+   "m": "Toronto Raptors – LA Clippers",
+   "p": 0.724,
+   "par": "moteur",
+   "pari": "1",
+   "res": "gagne",
+   "sc": "130-95",
+   "sp": "basket"
   }
  ],
- "dernier_passage": "2027-01-01T21:25Z",
+ "dernier_passage": "2027-01-02T04:30Z",
  "paris": [
   {
    "chemin": "soccer/all",
@@ -837,6 +849,7 @@
    "libelle_en": "Boston Celtics to win",
    "ligne": 224.5,
    "match": "Utah Jazz – Boston Celtics",
+   "note": "match pas encore terminé selon la source",
    "p": 0.708,
    "pari": "2",
    "prepare_a": "2027-01-01 05:30",
@@ -846,35 +859,95 @@
    "utc": "2027-01-02T02:30Z"
   },
   {
-   "chemin": "basketball/nba",
-   "comp": "NBA",
-   "cote": 1.31,
-   "douala": "2027-01-02 01:30",
-   "e1": "Toronto Raptors",
-   "e2": "LA Clippers",
-   "id": "401910237",
-   "journee": "2027-01-01",
+   "chemin": "soccer/all",
+   "comp": "Ligue 1",
+   "cote": null,
+   "douala": "2027-01-02 21:00",
+   "e1": "Troyes",
+   "e2": "Stade Rennais",
+   "id": "401876360",
+   "journee": "2027-01-02",
    "lg": [
     {
-     "i": "28",
-     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
+     "i": "170",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png"
     },
     {
-     "i": "12",
-     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+     "i": "169",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png"
     }
    ],
-   "libelle": "Victoire de Toronto Raptors",
-   "libelle_en": "Toronto Raptors to win",
-   "ligne": 217.5,
-   "match": "Toronto Raptors – LA Clippers",
-   "p": 0.724,
-   "pari": "1",
-   "prepare_a": "2027-01-01 12:31",
-   "slug_ligue": "nba",
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Troyes – Stade Rennais",
+   "p": 0.893,
+   "pari": "O15",
+   "prepare_a": "2027-01-02 05:30",
+   "slug_ligue": "fra.1",
    "source": "espn",
+   "sport": "foot",
+   "utc": "2027-01-02T20:00Z"
+  },
+  {
+   "chemin": "soccer/all",
+   "comp": "Saudi Pro League",
+   "cote": null,
+   "douala": "2027-01-02 17:30",
+   "e1": "Al Qadsiah",
+   "e2": "Al Khaleej",
+   "id": "401900839",
+   "journee": "2027-01-02",
+   "lg": [
+    {
+     "i": "22022",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/22022.png"
+    },
+    {
+     "i": "21829",
+     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/21829.png"
+    }
+   ],
+   "libelle": "Plus de 1,5 but dans le match",
+   "libelle_en": "Over 1.5 goals",
+   "ligne": null,
+   "match": "Al Qadsiah – Al Khaleej",
+   "p": 0.869,
+   "pari": "O15",
+   "prepare_a": "2027-01-02 05:30",
+   "slug_ligue": "ksa.1",
+   "source": "espn",
+   "sport": "foot",
+   "utc": "2027-01-02T16:30Z"
+  },
+  {
+   "chemin": null,
+   "comp": "CBA (Chine)",
+   "cote": null,
+   "douala": "2027-01-02 12:35",
+   "e1": "Zhejiang Golden Bulls",
+   "e2": "Shenzhen Leopards",
+   "id": "s4863478",
+   "journee": "2027-01-02",
+   "lg": [
+    {
+     "f": "cba-zhejiang-golden-bulls"
+    },
+    {
+     "f": "cba-shenzhen-leopards"
+    }
+   ],
+   "libelle": "Victoire de Zhejiang Golden Bulls",
+   "libelle_en": "Zhejiang Golden Bulls to win",
+   "ligne": null,
+   "match": "Zhejiang Golden Bulls – Shenzhen Leopards",
+   "p": 0.734,
+   "pari": "1",
+   "prepare_a": "2027-01-02 05:30",
+   "slug_ligue": null,
+   "source": "s365",
    "sport": "basket",
-   "utc": "2027-01-02T00:30Z"
+   "utc": "2027-01-02T11:35Z"
   }
  ]
 }

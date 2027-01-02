@@ -13698,6 +13698,7 @@ pronostic_es: Gana Toronto Raptors
 pronostic_ar: فوز Toronto Raptors
 cote: 1.31
 bookmaker: 1xbet
+resultat: gagne
 proba: 71-29
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Saturday 2 January at 01:30 in Douala and Lagos, 00:30 in Accra and Dakar. NBA.
@@ -13705,6 +13706,7 @@ Toronto Raptors: won 14, lost 19 of 33 competitive games this season, 110.42 sco
 LA Clippers: won 6, lost 27 of 33 competitive games this season, 109.09 scored and 116.82 conceded per game. Last five: W-L-L-L-L.
 Analysis pick: Toronto Raptors to win. Estimated probability 72%. Recorded odds: 1.31 (Draft Kings via ESPN).
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Toronto Raptors 130-95 LA Clippers. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match samedi 2 janvier à 1 h 30 (heure de Douala), nuit du 1 au 2. NBA.
 Toronto Raptors : 14 victoires et 19 défaites, 110,4 points marqués et 110,9 encaissés par match. À domicile : 9 victoires en 17 matchs. Sur ses 10 derniers matchs : 4 victoires, 103,6 points marqués et 108,9 encaissés en moyenne. Cinq derniers : D 102-109 chez Washington Wizards (23/12), D 104-141 chez Memphis Grizzlies (24/12), D 84-94 chez Orlando Magic (27/12), V 108-95 contre New Orleans Pelicans (29/12), V 113-100 contre Washington Wizards (31/12).
@@ -13717,6 +13719,7 @@ Raisonnement : Toronto Raptors a un meilleur bilan (14-19 contre 6-27) et un mei
 Principal risque : Un relâchement de Toronto Raptors, qui a perdu 6 de ses 10 derniers matchs ; 3 joueurs annoncés absents côté Toronto Raptors (liste ESPN du jour).
 Sources : ESPN (calendrier, résultats de la saison, cotes Draft Kings). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Toronto Raptors 130-95 LA Clippers. Pronostic gagné ✅.
 ---
 date: 2027-01-02 16:00
 competition: Premier League
@@ -13850,4 +13853,95 @@ analyse: Début du match samedi 2 janvier à 2h00 à Douala (19h00 à Milwaukee,
 Philadelphia 76ers a 22 victoires et 12 défaites (111,7 points marqués par match, 11-6 à l'extérieur). Milwaukee Bucks a 5 victoires et 30 défaites (108,6 marqués, 119,8 encaissés), sur une série de 12 défaites et 4-13 à domicile.
 Les bookmakers font de Philadelphie un favori de 11,5 points.
 Mon choix : Victoire de Philadelphia 76ers. Option plus grosse cote : Philadelphia 76ers handicap -5,5.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2027-01-02 21:00
+competition: Ligue 1
+equipe1: Troyes
+equipe2: Stade Rennais
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+pronostic_ar: أكثر من 1.5 هدف
+cote:
+bookmaker: 1xbet
+proba: 37-21-42
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Kick-off Saturday 2 January at 21:00 in Douala and Lagos, 20:00 in Accra and Dakar. Ligue 1.
+Troyes: won 5, lost 8, drew 2 of 15 competitive games this season, 1.33 scored and 1.60 conceded per game. Last five: W-L-L-W-W.
+Stade Rennais: won 10, lost 6, drew 5 of 21 competitive games this season, 2.14 scored and 1.76 conceded per game. Last five: L-W-W-W-W.
+Analysis pick: Over 1.5 goals. Estimated probability 89%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Coup d’envoi samedi 2 janvier à 21 h 00 (heure de Douala). Ligue 1.
+Troyes : 5 victoires, 2 nuls, 8 défaites en 15 matchs officiels cette saison, 1,33 buts marqués et 1,60 encaissés par match en moyenne. À domicile : 2 victoires en 7 matchs. Sur ses 10 derniers matchs : 7 avec 2 buts ou plus, 4 où les deux équipes ont marqué, 3 sans marquer. Cinq derniers : V 3-1 contre Le Havre AC (20/11), D 1-4 chez Nice (28/11), D 1-2 contre Lyon (06/12), V 1-0 chez Brest (12/12), V 7-0 chez St Paul en Jarez (19/12).
+Stade Rennais : 10 victoires, 5 nuls, 6 défaites en 21 matchs officiels cette saison, 2,14 buts marqués et 1,76 encaissés par match en moyenne. À l'extérieur : 2 victoires en 10 matchs. Sur ses 10 derniers matchs : 9 avec 2 buts ou plus, 8 où les deux équipes ont marqué, 1 sans marquer. Cinq derniers : D 2-3 chez Toulouse (29/11), V 4-3 contre Brest (06/12), V 2-1 contre Dinamo Zagreb (10/12), V 4-2 contre AS Monaco (13/12), V 6-0 chez Sablé FC (20/12).
+Buts attendus par le modèle : 1,83 pour Troyes, 1,97 pour Stade Rennais. Probabilités : 37 % Troyes, 21 % nul, 42 % Stade Rennais.
+Cotes relevées (DraftKings, via ESPN) : Troyes 3,50, nul 3,90, Stade Rennais 1,95, plus de 3,5 : 2,40, moins : 1,56.
+Marchés comparés : Plus de 1,5 but dans le match 89 % (constaté sur les 10 derniers matchs : 80 %) ; Plus de 2,5 buts dans le match 73 % (constaté sur les 10 derniers matchs : 65 %) ; Les deux équipes marquent 72 % (constaté sur les 10 derniers matchs : 60 %).
+Choix de l'analyse : Plus de 1,5 but dans le match. Probabilité estimée 89 %, confiance élevée. Cote non fournie par la source pour ce pari. Le pari porte sur le temps réglementaire (90 minutes et arrêts de jeu), sans prolongation ni tirs au but.
+Raisonnement : les deux équipes pèsent ensemble 3,80 buts attendus, et 16 de leurs 20 derniers matchs ont eu au moins 2 buts. Il suffit de 2 buts, peu importe qui marque.
+Principal risque : Un match fermé : 4 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
+Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2027-01-02 17:30
+competition: Saudi Pro League
+equipe1: Al Qadsiah
+equipe2: Al Khaleej
+pronostic: Plus de 1,5 but dans le match
+pronostic_en: Over 1.5 goals
+pronostic_es: Más de 1,5 goles
+pronostic_ar: أكثر من 1.5 هدف
+cote:
+bookmaker: 1xbet
+proba: 63-19-18
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Kick-off Saturday 2 January at 17:30 in Douala and Lagos, 16:30 in Accra and Dakar. Saudi Pro League.
+Al Qadsiah: won 17, lost 3, drew 3 of 23 competitive games this season, 2.78 scored and 0.91 conceded per game. Last five: W-L-W-W-W.
+Al Khaleej: won 3, lost 7, drew 7 of 17 competitive games this season, 1.12 scored and 1.94 conceded per game. Last five: W-L-D-L-L.
+Analysis pick: Over 1.5 goals. Estimated probability 87%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Coup d’envoi samedi 2 janvier à 17 h 30 (heure de Douala). Saudi Pro League.
+Al Qadsiah : 17 victoires, 3 nuls, 3 défaites en 23 matchs officiels cette saison, 2,78 buts marqués et 0,91 encaissés par match en moyenne. À domicile : 7 victoires en 11 matchs. Sur ses 10 derniers matchs : 9 avec 2 buts ou plus, 6 où les deux équipes ont marqué, 1 sans marquer. Cinq derniers : V 2-0 contre Al Fayha (27/11), D 0-1 chez Al Nassr (04/12), V 3-2 contre Al-Shamal (07/12), V 2-1 contre Al Fateh (11/12), V 6-1 chez Al Hazem (15/12).
+Al Khaleej : 3 victoires, 7 nuls, 7 défaites en 17 matchs officiels cette saison, 1,12 buts marqués et 1,94 encaissés par match en moyenne. À l'extérieur : 1 victoire en 9 matchs. Sur ses 10 derniers matchs : 10 avec 2 buts ou plus, 9 où les deux équipes ont marqué, 0 sans marquer. Cinq derniers : V 4-2 contre Al Hazem (29/10), D 1-2 chez Al Kholood (27/11), N 2-2 contre Al Ittihad (04/12), D 1-3 chez Al Faisaly (10/12), D 1-5 contre Al Diriyah (18/12).
+Buts attendus par le modèle : 2,35 pour Al Qadsiah, 1,20 pour Al Khaleej. Probabilités : 63 % Al Qadsiah, 19 % nul, 18 % Al Khaleej.
+Cotes relevées (DraftKings, via ESPN) : Al Qadsiah 1,29, nul 6,50, Al Khaleej 7,50, plus de 3,5 : 1,80, moins : 1,95.
+Marchés comparés : Plus de 1,5 but dans le match 87 % (constaté sur les 10 derniers matchs : 95 %) ; Al Qadsiah ou match nul 85 % ; Victoire de Al Qadsiah 68 %.
+Choix de l'analyse : Plus de 1,5 but dans le match. Probabilité estimée 87 %, confiance élevée. Cote non fournie par la source pour ce pari. Le pari porte sur le temps réglementaire (90 minutes et arrêts de jeu), sans prolongation ni tirs au but.
+Raisonnement : les deux équipes pèsent ensemble 3,55 buts attendus, et 19 de leurs 20 derniers matchs ont eu au moins 2 buts. Il suffit de 2 buts, peu importe qui marque.
+Principal risque : Un match fermé : 1 des 20 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
+Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings). Chiffres arrêtés avant le match.
+La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+---
+date: 2027-01-02 12:35
+competition: CBA (Chine)
+sport: basket
+equipe1: Zhejiang Golden Bulls
+equipe2: Shenzhen Leopards
+pronostic: Victoire de Zhejiang Golden Bulls
+pronostic_en: Zhejiang Golden Bulls to win
+pronostic_es: Gana Zhejiang Golden Bulls
+pronostic_ar: فوز Zhejiang Golden Bulls
+cote:
+bookmaker: 1xbet
+proba: 73-27
+analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
+Start Saturday 2 January at 12:35 in Douala and Lagos, 11:35 in Accra and Dakar. CBA (Chine).
+Zhejiang Golden Bulls: won 17, lost 3 of 20 competitive games this season, 87.55 scored and 76.35 conceded per game. Last five: W-W-W-W-W.
+Shenzhen Leopards: won 10, lost 10 of 20 competitive games this season, 82.35 scored and 87.85 conceded per game. Last five: L-W-L-W-W.
+Analysis pick: Zhejiang Golden Bulls to win. Estimated probability 73%. No odds supplied by the source for this bet.
+Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
+Début du match samedi 2 janvier à 12 h 35 (heure de Douala). CBA (Chine).
+Zhejiang Golden Bulls : 17 victoires et 3 défaites, 87,5 points marqués et 76,3 encaissés par match. À domicile : 9 victoires en 10 matchs. Sur ses 10 derniers matchs : 10 victoires, 90,5 points marqués et 75,4 encaissés en moyenne. Cinq derniers : V 103-91 contre Shanxi Brave Dragons (21/12), V 75-66 chez Ningbo Rockets (23/12), V 83-66 chez Nanjing Monkey King (25/12), V 98-79 contre Ningbo Rockets (27/12), V 90-66 contre Fujian Sturgeons (31/12).
+Shenzhen Leopards : 10 victoires et 10 défaites, 82,3 points marqués et 87,8 encaissés par match. À l'extérieur : 4 victoires en 10 matchs. Sur ses 10 derniers matchs : 6 victoires, 85,9 points marqués et 83,2 encaissés en moyenne. Cinq derniers : D 65-92 chez Shandong Golden Stars (20/12), V 101-94 chez Tianjin Gold Lions (23/12), D 69-70 contre Zhejiang Lions (25/12), V 97-85 contre Nanjing Monkey King (27/12), V 93-84 contre Ningbo Rockets (29/12).
+Score attendu par le modèle : 89-79 (écart 8,4 points pour Zhejiang Golden Bulls, total 167 points).
+Cotes : la source n'en fournit pas pour ce match. Aucune cote n'est donnée ici : vérifie-la chez ton bookmaker.
+Marchés comparés : Victoire de Zhejiang Golden Bulls 73 % ; Victoire de Shenzhen Leopards 27 %.
+Choix de l'analyse : Victoire de Zhejiang Golden Bulls. Probabilité estimée 73 %, confiance intermédiaire. Cote non fournie par la source pour ce pari.
+Raisonnement : Zhejiang Golden Bulls a un meilleur bilan (17-3 contre 10-10) et un meilleur écart moyen (11,2 points par match contre -5,5), avec l'avantage du terrain.
+Principal risque : Un relâchement de Zhejiang Golden Bulls, qui a perdu 0 de ses 10 derniers matchs.
+Sources : 365scores (calendrier et résultats de la saison). Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.

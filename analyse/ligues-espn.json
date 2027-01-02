@@ -99,6 +99,10 @@
 "nom": "International Friendly",
 "slug": "fifa.friendly"
 },
+"3926": {
+"nom": "French Ligue 2",
+"slug": "fra.2"
+},
 "3927": {
 "nom": "German 2. Bundesliga",
 "slug": "ger.2"
@@ -150,6 +154,10 @@
 "700": {
 "nom": "English Premier League",
 "slug": "eng.1"
+},
+"710": {
+"nom": "French Ligue 1",
+"slug": "fra.1"
 },
 "715": {
 "nom": "Portuguese Primeira Liga",
