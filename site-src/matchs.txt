@@ -13572,6 +13572,7 @@ pronostic_es: Más de 1,5 goles
 pronostic_ar: أكثر من 1.5 هدف
 cote:
 bookmaker: 1xbet
+resultat: gagne
 proba: 59-20-21
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Kick-off Saturday 2 January at 05:00 in Douala and Lagos, 04:00 in Accra and Dakar. A-League.
@@ -13579,6 +13580,7 @@ Wellington Phoenix: won 6, lost 2, drew 1 of 9 competitive games this season, 2.
 Newcastle Jets: won 0, lost 10, drew 3 of 13 competitive games this season, 1.15 scored and 2.85 conceded per game. Last five: L-L-L-D-L.
 Analysis pick: Over 1.5 goals. Estimated probability 85%. No odds supplied by the source for this bet. The bet covers regular time (90 minutes plus stoppage time), not extra time or penalties.
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Wellington Phoenix 2-3 Newcastle Jets. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Coup d’envoi samedi 2 janvier à 5 h 00 (heure de Douala), nuit du 1 au 2. A-League.
 Wellington Phoenix : 6 victoires, 1 nul, 2 défaites en 9 matchs officiels cette saison, 2,11 buts marqués et 1,00 encaissés par match en moyenne. À domicile : 3 victoires en 5 matchs. Sur ses 9 derniers matchs : 8 avec 2 buts ou plus, 6 où les deux équipes ont marqué, 1 sans marquer. Cinq derniers : D 1-2 contre Macarthur FC (22/11), V 2-1 contre Adelaide United FC (06/12), V 6-1 chez Western Sydney Wanderers FC (13/12), D 1-3 contre Auckland FC (19/12), V 2-1 chez Melbourne Victory (29/12).
@@ -13591,6 +13593,7 @@ Raisonnement : les deux équipes pèsent ensemble 3,39 buts attendus, et 17 de l
 Principal risque : Un match fermé : 2 des 19 derniers matchs des deux équipes ont fini avec 0 ou 1 but.
 Sources : ESPN (calendrier, résultats de la saison, cotes DraftKings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Wellington Phoenix 2-3 Newcastle Jets. Pronostic gagné ✅.
 ---
 date: 2027-01-01 16:00
 competition: Championship
@@ -13670,6 +13673,7 @@ pronostic_es: Gana Boston Celtics
 pronostic_ar: فوز Boston Celtics
 cote: 1.32
 bookmaker: 1xbet
+resultat: gagne
 proba: 31-69
 analyse_en: Automatic analysis: it is computed from statistics and recorded odds. It is separate from Cousin Marc's own Côte de 2 coupon.
 Start Saturday 2 January at 03:30 in Douala and Lagos, 02:30 in Accra and Dakar. NBA.
@@ -13677,6 +13681,7 @@ Utah Jazz: won 9, lost 25 of 34 competitive games this season, 111.74 scored and
 Boston Celtics: won 26, lost 8 of 34 competitive games this season, 114.18 scored and 103.65 conceded per game. Last five: W-W-W-W-W.
 Analysis pick: Boston Celtics to win. Estimated probability 71%. Recorded odds: 1.32 (Draft Kings via ESPN).
 Odds vary from one bookmaker to another, so compare before you bet. You can play this prediction on 1xBet, Melbet, Paripesa or WinWin: sign up with the promo code FFN to get your welcome bonus.
+Final score: Utah Jazz 107-121 Boston Celtics. Prediction won ✅.
 analyse: Analyse automatique : elle est calculée à partir des statistiques et des cotes relevées. Elle est distincte du coupon Côte de 2 de Cousin Marc.
 Début du match samedi 2 janvier à 3 h 30 (heure de Douala), nuit du 1 au 2. NBA.
 Utah Jazz : 9 victoires et 25 défaites, 111,7 points marqués et 117,3 encaissés par match. À domicile : 3 victoires en 17 matchs. Sur ses 10 derniers matchs : 3 victoires, 117,2 points marqués et 123,3 encaissés en moyenne. Cinq derniers : D 115-119 chez Cleveland Cavaliers (21/12), V 127-114 chez New York Knicks (24/12), D 114-118 contre Indiana Pacers (26/12), V 122-117 chez Sacramento Kings (28/12), D 111-115 contre New York Knicks (31/12).
@@ -13689,6 +13694,7 @@ Raisonnement : Boston Celtics a un meilleur bilan (26-8 contre 9-25) et un meill
 Principal risque : Un écart attendu de seulement 5,8 points : un soir d'adresse de l'adversaire suffit ; Boston Celtics a joué la veille.
 Sources : ESPN (calendrier, résultats de la saison, cotes Draft Kings), horaire recoupé avec 365scores. Chiffres arrêtés avant le match.
 La cote exacte dépend du bookmaker : compare avant de jouer. Tu peux jouer ce pronostic sur 1xBet, Melbet, Paripesa ou WinWin : inscris-toi avec le code promo FFN pour avoir ton bonus.
+Score final : Utah Jazz 107-121 Boston Celtics. Pronostic gagné ✅.
 ---
 date: 2027-01-02 01:30
 competition: NBA

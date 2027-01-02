@@ -192,6 +192,10 @@
    "match": "Illawarra Hawks – Cairns Taipans",
    "sport": "basket"
   },
+  "s4761818": {
+   "match": "New Zealand Breakers – Perth Wildcats",
+   "sport": "basket"
+  },
   "s4800261": {
    "match": "Olympique Béja – Club Africain Tunis",
    "sport": "foot"
@@ -216,8 +220,20 @@
    "match": "Dolomiti Energia Trento – Scaligera Basket Verona",
    "sport": "basket"
   },
+  "s4810681": {
+   "match": "Pallacanestro Reggiana – Roma Basketball",
+   "sport": "basket"
+  },
+  "s4814668": {
+   "match": "Maxima Roma – Scafati",
+   "sport": "basket"
+  },
   "s4820008": {
    "match": "Unicaja Málaga – Bilbao Basket",
+   "sport": "basket"
+  },
+  "s4820009": {
+   "match": "Real Madrid – La Laguna Tenerife",
    "sport": "basket"
   },
   "s4820729": {
@@ -243,6 +259,10 @@
   "s4876932": {
    "match": "Aigle Moungo – Colombe",
    "sport": "foot"
+  },
+  "s4877558": {
+   "match": "FMP Belgrade – BC Slovan Bratislava",
+   "sport": "basket"
   },
   "s4931724": {
    "match": "Olympique Khouribga – Usm Oujda",
@@ -286,6 +306,18 @@
   },
   "s4934033": {
    "match": "Génération Foot – Gorée",
+   "sport": "foot"
+  },
+  "s4934034": {
+   "match": "AS Pikine – ASC Diambars",
+   "sport": "foot"
+  },
+  "s4934035": {
+   "match": "Essamaye FC – Jaraaf",
+   "sport": "foot"
+  },
+  "s4934036": {
+   "match": "Teungueth – Casa Sport",
    "sport": "foot"
   },
   "s4934299": {

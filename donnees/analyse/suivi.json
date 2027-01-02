@@ -791,73 +791,34 @@
    "res": "gagne",
    "sc": "130-95",
    "sp": "basket"
-  }
- ],
- "dernier_passage": "2027-01-02T04:30Z",
- "paris": [
+  },
   {
-   "chemin": "soccer/all",
    "comp": "A-League",
    "cote": null,
-   "douala": "2027-01-02 05:00",
-   "e1": "Wellington Phoenix",
-   "e2": "Newcastle Jets",
-   "id": "401892107",
-   "journee": "2027-01-01",
-   "lg": [
-    {
-     "i": "8352",
-     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/8352.png"
-    },
-    {
-     "i": "5323",
-     "u": "https://a.espncdn.com/i/teamlogos/soccer/500/5323.png"
-    }
-   ],
-   "libelle": "Plus de 1,5 but dans le match",
-   "libelle_en": "Over 1.5 goals",
-   "ligne": null,
-   "match": "Wellington Phoenix – Newcastle Jets",
+   "j": "2027-01-02",
+   "m": "Wellington Phoenix – Newcastle Jets",
    "p": 0.852,
+   "par": "moteur",
    "pari": "O15",
-   "prepare_a": "2027-01-01 05:30",
-   "slug_ligue": "aus.1",
-   "source": "espn",
-   "sport": "foot",
-   "utc": "2027-01-02T04:00Z"
+   "res": "gagne",
+   "sc": "2-3",
+   "sp": "foot"
   },
   {
-   "chemin": "basketball/nba",
    "comp": "NBA",
    "cote": 1.32,
-   "douala": "2027-01-02 03:30",
-   "e1": "Utah Jazz",
-   "e2": "Boston Celtics",
-   "id": "401910240",
-   "journee": "2027-01-01",
-   "lg": [
-    {
-     "i": "26",
-     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
-    },
-    {
-     "i": "2",
-     "u": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
-    }
-   ],
-   "libelle": "Victoire de Boston Celtics",
-   "libelle_en": "Boston Celtics to win",
-   "ligne": 224.5,
-   "match": "Utah Jazz – Boston Celtics",
-   "note": "match pas encore terminé selon la source",
+   "j": "2027-01-02",
+   "m": "Utah Jazz – Boston Celtics",
    "p": 0.708,
+   "par": "moteur",
    "pari": "2",
-   "prepare_a": "2027-01-01 05:30",
-   "slug_ligue": "nba",
-   "source": "espn",
-   "sport": "basket",
-   "utc": "2027-01-02T02:30Z"
-  },
+   "res": "gagne",
+   "sc": "107-121",
+   "sp": "basket"
+  }
+ ],
+ "dernier_passage": "2027-01-02T11:30Z",
+ "paris": [
   {
    "chemin": "soccer/all",
    "comp": "Ligue 1",
